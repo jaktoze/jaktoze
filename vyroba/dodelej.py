@@ -6,7 +6,7 @@ hot = json.loads(H.read_text()) if H.exists() else {}; W = [w['id'] for w in jso
 ot = lambda id: hashlib.sha1((K / f'lekce/{id}/lekce.json').read_bytes()).hexdigest()[:12]
 P = [id for id in W if (K / f'lekce/{id}/lekce.json').exists() and (hot.get(id) != ot(id) or not (K / f'lekce/{id}/obal.jpg').exists())]
 if '--ptej' in sys.argv: print('ano' if P else 'ne'); raise SystemExit
-if '--hotovo' in sys.argv: H.write_text(json.dumps({id: ot(id) for id in W if (K / f'lekce/{id}/lekce.json').exists()}, indent=0)); raise SystemExit
+if '--hotovo' in sys.argv: H.write_text(json.dumps({id: ot(id) for id in W if (K / f'lekce/{id}/lekce.json').exists() and (K / f'lekce/{id}/obal.jpg').exists()}, indent=0)); raise SystemExit
 env = {**os.environ, 'JAKTOZE': str(K)}; (K / 'prace').mkdir(exist_ok=True)
 for id in P: # jedna vadná lekce nesmí zastavit ostatní
     ok = all(subprocess.run([sys.executable, str(Z / s), *a], env=env).returncode == 0 for s, a in (('obaly.py', ['--jen', id]), ('obrazky.py', [id])))

@@ -19,7 +19,8 @@
 ],
 "spravce.js": [
 "spravce-876a4ac0.js",
-"spravce-47f1826a.js"
+"spravce-47f1826a.js",
+"spravce-9c9ed704.js"
 ],
 "stahni.js": [
 "stahni-e72da807.js",
@@ -30,9 +31,11 @@
 ],
 "styl.css": [
 "styl-d208d54c.css",
-"styl-a3039676.css"
+"styl-a3039676.css",
+"styl-ae963957.css"
 ],
 "nahraj.js": [
-"nahraj-520436c4.js"
+"nahraj-520436c4.js",
+"nahraj-6ef9b71e.js"
 ]
 }
