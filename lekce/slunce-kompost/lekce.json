@@ -1,0 +1,3682 @@
+{
+ "id": "slunce-kompost",
+ "datum": "2027-01-02",
+ "styl": "skicak",
+ "znak": {
+  "typ": "slunce"
+ },
+ "obor": {
+  "cs": "vesmír a matematika",
+  "en": "space and mathematics"
+ },
+ "barvy": {
+  "pozadi": "#2a1002",
+  "pozadi2": "#a34a0a",
+  "akcent": "#ffe08a"
+ },
+ "titul": {
+  "cs": "Slunce topí slabě jako kompost",
+  "en": "The Sun is as feeble as compost"
+ },
+ "uvod": {
+  "cs": "V samém středu Slunce je 15 milionů stupňů. Krychle metr krát metr odtamtud by přesto topila jen jako tři staré žárovky.",
+  "en": "At the very centre of the Sun it is 15 million degrees. Yet a cube of it one metre across would give off only as much heat as three old light bulbs."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Když metr krychlový ze středu Slunce topí tak slabě, proč je tam patnáct milionů stupňů?",
+   "en": "If a cubic metre at the Sun’s centre gives off so little heat, why is it fifteen million degrees there?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Je obrovské a teplo uvnitř drží",
+     "en": "It is huge and traps its heat"
+    }
+   },
+   {
+    "t": {
+     "cs": "Vodík tam vybuchuje jako v bombě",
+     "en": "Hydrogen explodes there as in a bomb"
+    },
+    "proc": {
+     "cs": "Kdyby to byl výbuch, krychle by netopila jako tři žárovky. Jádra vodíku se ve Slunci spojují jen velmi zřídka.",
+     "en": "If it were an explosion, the cube would not match three light bulbs. Hydrogen nuclei in the Sun join only very rarely."
+    }
+   },
+   {
+    "t": {
+     "cs": "Zahřívá se zvenku, od horkého povrchu",
+     "en": "It is heated from outside, by the hot surface"
+    },
+    "proc": {
+     "cs": "Je to naopak. 99 procent tepla vzniká v jádru a na povrch se teprve dostává.",
+     "en": "It is the other way round. 99 percent of the heat is made in the core and then makes its way to the surface."
+    }
+   },
+   {
+    "t": {
+     "cs": "Vodík tam hoří v čistém kyslíku",
+     "en": "Hydrogen burns there in pure oxygen"
+    },
+    "proc": {
+     "cs": "Ve Slunci nic nehoří. Jádra vodíku se tam spojují na helium a při tom se uvolní teplo.",
+     "en": "Nothing burns in the Sun. Hydrogen nuclei join into helium, and that releases heat."
+    }
+   },
+   {
+    "t": {
+     "cs": "Zůstalo horké od svého vzniku",
+     "en": "It is still hot from when it formed"
+    },
+    "proc": {
+     "cs": "Slunce teplo ztrácí každou vteřinu. Bez nového tepla ze středu by dávno vychladlo.",
+     "en": "The Sun loses heat every second. Without fresh heat from the centre it would have cooled long ago."
+    }
+   },
+   {
+    "t": {
+     "cs": "Ve vesmíru ho nemá co ochladit",
+     "en": "Nothing in space can cool it"
+    },
+    "proc": {
+     "cs": "Slunce chladne pořád. Teplo z něj odnáší světlo, které cítíme na tváři.",
+     "en": "The Sun is cooling all the time. The light we feel on our faces carries its heat away."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Teplo vzniká uvnitř, ale ven se dostane jen přes povrch.",
+    "en": "Heat is made inside, but it can only leave through the surface."
+   },
+   {
+    "cs": "Hrnek čaje vystydne dřív než plný hrnec.",
+    "en": "A cup of tea cools sooner than a full pot."
+   },
+   {
+    "cs": "Když kouli zvětšíš desetkrát, má tisíckrát víc hmoty uvnitř, ale jen stokrát větší povrch.",
+    "en": "Make a ball ten times wider and it holds a thousand times more matter, but has only a hundred times more surface."
+   },
+   {
+    "cs": "Světlu z jádra trvá cesta skoro celým Sluncem kolem 170 000 let.",
+    "en": "Light from the core takes around 170,000 years to work its way out."
+   }
+  ],
+  "odpoved": {
+   "cs": "Každý kousek jádra topí slabě, ale je jich nepředstavitelně mnoho. Teplo se přes tolik hmoty dostává ven jen pomalu, a tak se uvnitř drží obrovský žár.",
+   "en": "Each bit of the core gives off little heat, but there is an unimaginable number of them. Heat gets out through so much matter only slowly, so the inside stays tremendously hot."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Metr krychlový ze středu Slunce vydává asi 276 wattů. Podobně topí stejně velká hromada čerstvého kompostu.",
+   "en": "A cubic metre from the centre of the Sun gives off about 276 watts. An equally large heap of active compost is similar."
+  },
+  {
+   "cs": "Lidské tělo topí na svou velikost ještě víc, asi pětkrát.",
+   "en": "For its size, the human body gives off even more heat, about five times as much."
+  },
+  {
+   "cs": "Slunce je žhavé díky velikosti. Tepla vzniká dohromady obrovsky moc a ven se dostává pomalu.",
+   "en": "The Sun is hot because of its size. All together it makes a vast amount of heat, which gets out slowly."
+  }
+ ],
+ "nakres": {
+  "kresba": {
+   "prvky": {
+    "su": {
+     "typ": "slunce",
+     "pos": [
+      -0.35,
+      0.55
+     ],
+     "m": 1.95,
+     "kolebani": 4,
+     "vrstva": 1
+    },
+    "hr": {
+     "typ": "hromada",
+     "dily": [
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -1.0,
+         0
+        ],
+        [
+         -0.8,
+         0.5
+        ],
+        [
+         -0.35,
+         0.85
+        ],
+        [
+         0.2,
+         0.9
+        ],
+        [
+         0.7,
+         0.6
+        ],
+        [
+         1.0,
+         0
+        ],
+        [
+         0.4,
+         -0.05
+        ],
+        [
+         -0.4,
+         -0.05
+        ]
+       ]
+      ],
+      [
+       "krivka",
+       "#5fcb6d",
+       [
+        [
+         -0.5,
+         0.3
+        ],
+        [
+         -0.35,
+         0.5
+        ],
+        [
+         -0.15,
+         0.4
+        ]
+       ],
+       0.08
+      ],
+      [
+       "krivka",
+       "#ff9d3c",
+       [
+        [
+         0.1,
+         0.55
+        ],
+        [
+         0.3,
+         0.65
+        ],
+        [
+         0.45,
+         0.45
+        ]
+       ],
+       0.08
+      ],
+      [
+       "krivka",
+       "#ffd21f",
+       [
+        [
+         -0.1,
+         0.15
+        ],
+        [
+         0.1,
+         0.25
+        ],
+        [
+         0.35,
+         0.12
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       -0.45,
+       0.12,
+       0.07
+      ],
+      [
+       "kruh",
+       "#5fcb6d",
+       0.62,
+       0.22,
+       0.07
+      ]
+     ],
+     "pos": [
+      1.2,
+      -2.05
+     ],
+     "m": 1.05,
+     "vrstva": 3
+    },
+    "kp": {
+     "typ": "kopce",
+     "pos": [
+      0,
+      -2.0
+     ],
+     "vlna": 0.15,
+     "delka": 1,
+     "barva": "#8fd18b",
+     "vrstva": 2
+    },
+    "pa0": {
+     "typ": "proud",
+     "body": [
+      [
+       1.1,
+       -1.0
+      ],
+      [
+       1.0,
+       -0.7
+      ],
+      [
+       1.25,
+       -0.45
+      ],
+      [
+       1.1,
+       -0.15
+      ]
+     ],
+     "tl": 0.06,
+     "barva": "#c9cfe0",
+     "rychlost": 0.5,
+     "vrstva": 4
+    },
+    "ko": {
+     "typ": "kostka",
+     "dily": [
+      [
+       "tvar",
+       "#ffb84d",
+       [
+        [
+         -0.8,
+         -0.8
+        ],
+        [
+         0.45,
+         -0.8
+        ],
+        [
+         0.45,
+         0.45
+        ],
+        [
+         -0.8,
+         0.45
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#ffd98a",
+       [
+        [
+         -0.8,
+         0.45
+        ],
+        [
+         -0.4,
+         0.85
+        ],
+        [
+         0.85,
+         0.85
+        ],
+        [
+         0.45,
+         0.45
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#f08a2a",
+       [
+        [
+         0.45,
+         -0.8
+        ],
+        [
+         0.85,
+         -0.4
+        ],
+        [
+         0.85,
+         0.85
+        ],
+        [
+         0.45,
+         0.45
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      18.75,
+      -0.15
+     ],
+     "m": 1.35,
+     "videt": 0,
+     "vrstva": 2,
+     "kolebani": 1
+    },
+    "ro": {
+     "typ": "cara",
+     "body": [
+      [
+       20.45,
+       0.12
+      ],
+      [
+       20.95,
+       0.12
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#1b2559",
+     "videt": 0
+    },
+    "ro2": {
+     "typ": "cara",
+     "body": [
+      [
+       20.45,
+       -0.2
+      ],
+      [
+       20.95,
+       -0.2
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#1b2559",
+     "videt": 0
+    },
+    "za": {
+     "typ": "zarovka",
+     "pos": [
+      21.85,
+      1.15
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 3
+    },
+    "zb": {
+     "typ": "zarovka",
+     "pos": [
+      21.85,
+      -0.35
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 3,
+     "faze": 1
+    },
+    "zc": {
+     "typ": "zarovka",
+     "pos": [
+      21.85,
+      -1.85
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 3,
+     "faze": 2
+    },
+    "zem": {
+     "typ": "cara",
+     "body": [
+      [
+       37.3,
+       -1.6
+      ],
+      [
+       42.7,
+       -1.6
+      ]
+     ],
+     "tl": 0.08,
+     "barva": "#1b2559",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "k1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       37.75,
+       -1.6
+      ],
+      [
+       38.85,
+       -1.6
+      ],
+      [
+       38.85,
+       -0.92
+      ],
+      [
+       37.75,
+       -0.92
+      ]
+     ],
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "k2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       39.45,
+       -1.6
+      ],
+      [
+       40.55,
+       -1.6
+      ],
+      [
+       40.55,
+       -0.86
+      ],
+      [
+       39.45,
+       -0.86
+      ]
+     ],
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "k3": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       41.15,
+       -1.6
+      ],
+      [
+       42.25,
+       -1.6
+      ],
+      [
+       42.25,
+       1.85
+      ],
+      [
+       41.15,
+       1.85
+      ]
+     ],
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "i1": {
+     "typ": "slunce",
+     "pos": [
+      38.3,
+      -0.25
+     ],
+     "m": 0.6,
+     "kolebani": 5,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "i2": {
+     "typ": "hromada",
+     "dily": [
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -1.0,
+         0
+        ],
+        [
+         -0.8,
+         0.5
+        ],
+        [
+         -0.35,
+         0.85
+        ],
+        [
+         0.2,
+         0.9
+        ],
+        [
+         0.7,
+         0.6
+        ],
+        [
+         1.0,
+         0
+        ],
+        [
+         0.4,
+         -0.05
+        ],
+        [
+         -0.4,
+         -0.05
+        ]
+       ]
+      ],
+      [
+       "krivka",
+       "#5fcb6d",
+       [
+        [
+         -0.5,
+         0.3
+        ],
+        [
+         -0.35,
+         0.5
+        ],
+        [
+         -0.15,
+         0.4
+        ]
+       ],
+       0.08
+      ],
+      [
+       "krivka",
+       "#ff9d3c",
+       [
+        [
+         0.1,
+         0.55
+        ],
+        [
+         0.3,
+         0.65
+        ],
+        [
+         0.45,
+         0.45
+        ]
+       ],
+       0.08
+      ],
+      [
+       "krivka",
+       "#ffd21f",
+       [
+        [
+         -0.1,
+         0.15
+        ],
+        [
+         0.1,
+         0.25
+        ],
+        [
+         0.35,
+         0.12
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       -0.45,
+       0.12,
+       0.07
+      ],
+      [
+       "kruh",
+       "#5fcb6d",
+       0.62,
+       0.22,
+       0.07
+      ]
+     ],
+     "pos": [
+      40,
+      -0.8
+     ],
+     "m": 0.6,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "i3": {
+     "typ": "clovek",
+     "pos": [
+      41.7,
+      1.9
+     ],
+     "m": 0.78,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "j1": {
+     "typ": "jadro",
+     "dily": [
+      [
+       "kruh",
+       "#ff4a5f",
+       0,
+       0,
+       0.42
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.2,
+       -0.055,
+       0.4,
+       0.11,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.055,
+       -0.2,
+       0.11,
+       0.4,
+       0.02
+      ]
+     ],
+     "pos": [
+      58.0,
+      0
+     ],
+     "m": 1.6,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "j2": {
+     "typ": "jadro",
+     "dily": [
+      [
+       "kruh",
+       "#ff4a5f",
+       0,
+       0,
+       0.42
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.2,
+       -0.055,
+       0.4,
+       0.11,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.055,
+       -0.2,
+       0.11,
+       0.4,
+       0.02
+      ]
+     ],
+     "pos": [
+      62.0,
+      0
+     ],
+     "m": 1.6,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "od3": {
+     "typ": "sipky",
+     "od": [
+      [
+       59.2,
+       1.25
+      ],
+      [
+       60.8,
+       1.25
+      ]
+     ],
+     "do": [
+      [
+       58.2,
+       1.25
+      ],
+      [
+       61.8,
+       1.25
+      ]
+     ],
+     "tl": 0.14,
+     "barva": "#a98bf0",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "m1": {
+     "typ": "mnohouhelnik",
+     "hladky": 1,
+     "body": [
+      [
+       100.45,
+       0.0
+      ],
+      [
+       100.428,
+       0.139
+      ],
+      [
+       100.364,
+       0.265
+      ],
+      [
+       100.265,
+       0.364
+      ],
+      [
+       100.139,
+       0.428
+      ],
+      [
+       100.0,
+       0.45
+      ],
+      [
+       99.861,
+       0.428
+      ],
+      [
+       99.735,
+       0.364
+      ],
+      [
+       99.636,
+       0.265
+      ],
+      [
+       99.572,
+       0.139
+      ],
+      [
+       99.55,
+       0.0
+      ],
+      [
+       99.572,
+       -0.139
+      ],
+      [
+       99.636,
+       -0.265
+      ],
+      [
+       99.735,
+       -0.364
+      ],
+      [
+       99.861,
+       -0.428
+      ],
+      [
+       100.0,
+       -0.45
+      ],
+      [
+       100.139,
+       -0.428
+      ],
+      [
+       100.265,
+       -0.364
+      ],
+      [
+       100.364,
+       -0.265
+      ],
+      [
+       100.428,
+       -0.139
+      ]
+     ],
+     "barva": "#ffb84d",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "m2": {
+     "typ": "sipky",
+     "od": [
+      [
+       100.525,
+       0.163
+      ],
+      [
+       100.122,
+       0.536
+      ],
+      [
+       99.597,
+       0.374
+      ],
+      [
+       99.475,
+       -0.163
+      ],
+      [
+       99.878,
+       -0.536
+      ],
+      [
+       100.403,
+       -0.374
+      ]
+     ],
+     "do": [
+      [
+       100.955,
+       0.296
+      ],
+      [
+       100.222,
+       0.975
+      ],
+      [
+       99.266,
+       0.68
+      ],
+      [
+       99.045,
+       -0.296
+      ],
+      [
+       99.778,
+       -0.975
+      ],
+      [
+       100.734,
+       -0.68
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 3,
+     "tl": 0.1,
+     "barva": "#ff4a5f"
+    },
+    "sl5": {
+     "typ": "kruh",
+     "r": 2.05,
+     "pos": [
+      80,
+      0
+     ],
+     "barva": "#ffdf80",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "ja5": {
+     "typ": "kruh",
+     "r": 0.55,
+     "pos": [
+      80,
+      0
+     ],
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "ce5": {
+     "typ": "proud",
+     "body": [
+      [
+       80.0,
+       0.0
+      ],
+      [
+       80.359,
+       0.272
+      ],
+      [
+       80.612,
+       0.644
+      ],
+      [
+       80.245,
+       0.905
+      ],
+      [
+       80.101,
+       1.331
+      ],
+      [
+       79.879,
+       1.722
+      ],
+      [
+       79.761,
+       1.246
+      ],
+      [
+       79.323,
+       1.143
+      ],
+      [
+       79.533,
+       1.541
+      ],
+      [
+       79.78,
+       1.188
+      ],
+      [
+       79.465,
+       1.509
+      ],
+      [
+       79.462,
+       1.066
+      ],
+      [
+       79.069,
+       1.286
+      ],
+      [
+       79.188,
+       0.864
+      ],
+      [
+       79.022,
+       1.282
+      ],
+      [
+       78.971,
+       0.835
+      ],
+      [
+       78.523,
+       0.874
+      ],
+      [
+       78.844,
+       0.508
+      ],
+      [
+       78.49,
+       0.23
+      ],
+      [
+       78.824,
+       0.128
+      ],
+      [
+       78.381,
+       0.202
+      ],
+      [
+       78.793,
+       0.023
+      ],
+      [
+       78.417,
+       -0.225
+      ],
+      [
+       78.277,
+       0.203
+      ],
+      [
+       78.727,
+       -0.003
+      ],
+      [
+       79.06,
+       -0.306
+      ],
+      [
+       78.786,
+       -0.664
+      ],
+      [
+       78.4,
+       -0.432
+      ],
+      [
+       78.795,
+       -0.146
+      ],
+      [
+       78.643,
+       0.277
+      ],
+      [
+       78.937,
+       0.062
+      ],
+      [
+       79.368,
+       0.191
+      ],
+      [
+       79.282,
+       0.633
+      ],
+      [
+       78.839,
+       0.714
+      ],
+      [
+       79.289,
+       0.706
+      ],
+      [
+       78.905,
+       0.94
+      ],
+      [
+       78.603,
+       0.607
+      ],
+      [
+       78.995,
+       0.577
+      ],
+      [
+       78.546,
+       0.543
+      ],
+      [
+       78.876,
+       0.229
+      ],
+      [
+       78.461,
+       0.055
+      ],
+      [
+       78.878,
+       0.225
+      ],
+      [
+       78.92,
+       -0.223
+      ],
+      [
+       78.956,
+       0.225
+      ],
+      [
+       79.154,
+       0.629
+      ],
+      [
+       79.588,
+       0.749
+      ],
+      [
+       79.945,
+       0.475
+      ],
+      [
+       81.2,
+       1.0
+      ],
+      [
+       81.0,
+       1.35
+      ],
+      [
+       81.45,
+       1.4
+      ],
+      [
+       81.7,
+       1.75
+      ],
+      [
+       82.35,
+       2.4
+      ]
+     ],
+     "postup": 0.02,
+     "hlava": 0.12,
+     "tl": 0.055,
+     "barva": "#ff4a5f",
+     "rychlost": 0.8,
+     "hladka": 0,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "g6": {
+     "typ": "kruh",
+     "r": 2.0,
+     "pos": [
+      120,
+      0
+     ],
+     "barva": "#ffdf80",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "h6": {
+     "typ": "kruh",
+     "r": 1,
+     "pos": [
+      120,
+      0
+     ],
+     "m": 0.75,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "h6b": {
+     "typ": "kruh",
+     "r": 1,
+     "pos": [
+      120,
+      0
+     ],
+     "m": 0.75,
+     "barva": "#ff9d3c",
+     "a": 0,
+     "videt": 0,
+     "vrstva": 2.1
+    },
+    "gr6": {
+     "typ": "sipky",
+     "od": [
+      [
+       121.863,
+       0.576
+      ],
+      [
+       120.91,
+       1.725
+      ],
+      [
+       119.424,
+       1.863
+      ],
+      [
+       118.275,
+       0.91
+      ],
+      [
+       118.137,
+       -0.576
+      ],
+      [
+       119.09,
+       -1.725
+      ],
+      [
+       120.576,
+       -1.863
+      ],
+      [
+       121.725,
+       -0.91
+      ]
+     ],
+     "do": [
+      [
+       121.433,
+       0.443
+      ],
+      [
+       120.7,
+       1.327
+      ],
+      [
+       119.557,
+       1.433
+      ],
+      [
+       118.673,
+       0.7
+      ],
+      [
+       118.567,
+       -0.443
+      ],
+      [
+       119.3,
+       -1.327
+      ],
+      [
+       120.443,
+       -1.433
+      ],
+      [
+       121.327,
+       -0.7
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 3,
+     "tl": 0.1,
+     "barva": "#5ab8ff"
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0.1,
+     5,
+     5.3
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "su": {
+       "videt": 0
+      },
+      "hr": {
+       "videt": 0
+      },
+      "kp": {
+       "videt": 0
+      },
+      "pa0": {
+       "videt": 0
+      },
+      "ko": {
+       "videt": 1
+      },
+      "ro": {
+       "videt": 1
+      },
+      "ro2": {
+       "videt": 1
+      },
+      "za": {
+       "videt": 1
+      },
+      "zb": {
+       "videt": 1
+      },
+      "zc": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20.1,
+      -0.2,
+      5.6,
+      5
+     ]
+    },
+    {
+     "zmeny": {
+      "ko": {
+       "videt": 0
+      },
+      "ro": {
+       "videt": 0
+      },
+      "ro2": {
+       "videt": 0
+      },
+      "za": {
+       "videt": 0
+      },
+      "zb": {
+       "videt": 0
+      },
+      "zc": {
+       "videt": 0
+      },
+      "zem": {
+       "videt": 1
+      },
+      "k1": {
+       "videt": 1
+      },
+      "k2": {
+       "videt": 1
+      },
+      "k3": {
+       "videt": 1
+      },
+      "i1": {
+       "videt": 1
+      },
+      "i2": {
+       "videt": 1
+      },
+      "i3": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40,
+      0.55,
+      5.6,
+      5.6
+     ]
+    },
+    {
+     "zmeny": {
+      "zem": {
+       "videt": 0
+      },
+      "k1": {
+       "videt": 0
+      },
+      "k2": {
+       "videt": 0
+      },
+      "k3": {
+       "videt": 0
+      },
+      "i1": {
+       "videt": 0
+      },
+      "i2": {
+       "videt": 0
+      },
+      "i3": {
+       "videt": 0
+      },
+      "j1": {
+       "videt": 1
+      },
+      "j2": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Přibliž jádra",
+       "en": "Push them together"
+      },
+      "zmeny": {
+       "j1": {
+        "pos": [
+         59.15,
+         0
+        ]
+       },
+       "j2": {
+        "pos": [
+         60.85,
+         0
+        ]
+       },
+       "od3": {
+        "videt": 1
+       }
+      },
+      "tempo": 1.6
+     },
+     "kamera": [
+      60,
+      0.15,
+      5.6,
+      4
+     ]
+    },
+    {
+     "zmeny": {
+      "j1": {
+       "videt": 0
+      },
+      "j2": {
+       "videt": 0
+      },
+      "od3": {
+       "videt": 0
+      },
+      "m1": {
+       "videt": 1
+      },
+      "m2": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Zvětši kouli",
+       "en": "Grow the ball"
+      },
+      "zmeny": {
+       "m1": {
+        "body": [
+         [
+          101.75,
+          0.0
+         ],
+         [
+          101.664,
+          0.541
+         ],
+         [
+          101.416,
+          1.029
+         ],
+         [
+          101.029,
+          1.416
+         ],
+         [
+          100.541,
+          1.664
+         ],
+         [
+          100.0,
+          1.75
+         ],
+         [
+          99.459,
+          1.664
+         ],
+         [
+          98.971,
+          1.416
+         ],
+         [
+          98.584,
+          1.029
+         ],
+         [
+          98.336,
+          0.541
+         ],
+         [
+          98.25,
+          0.0
+         ],
+         [
+          98.336,
+          -0.541
+         ],
+         [
+          98.584,
+          -1.029
+         ],
+         [
+          98.971,
+          -1.416
+         ],
+         [
+          99.459,
+          -1.664
+         ],
+         [
+          100.0,
+          -1.75
+         ],
+         [
+          100.541,
+          -1.664
+         ],
+         [
+          101.029,
+          -1.416
+         ],
+         [
+          101.416,
+          -1.029
+         ],
+         [
+          101.664,
+          -0.541
+         ]
+        ]
+       },
+       "m2": {
+        "od": [
+         [
+          101.767,
+          0.547
+         ],
+         [
+          100.41,
+          1.804
+         ],
+         [
+          98.643,
+          1.257
+         ],
+         [
+          98.233,
+          -0.547
+         ],
+         [
+          99.59,
+          -1.804
+         ],
+         [
+          101.357,
+          -1.257
+         ]
+        ],
+        "do": [
+         [
+          102.197,
+          0.68
+         ],
+         [
+          100.51,
+          2.243
+         ],
+         [
+          98.313,
+          1.563
+         ],
+         [
+          97.803,
+          -0.68
+         ],
+         [
+          99.49,
+          -2.243
+         ],
+         [
+          101.687,
+          -1.563
+         ]
+        ]
+       }
+      },
+      "tempo": 2.6
+     },
+     "kamera": [
+      100,
+      0,
+      5.4,
+      5.4
+     ]
+    },
+    {
+     "zmeny": {
+      "m1": {
+       "videt": 0
+      },
+      "m2": {
+       "videt": 0
+      },
+      "sl5": {
+       "videt": 1
+      },
+      "ja5": {
+       "videt": 1
+      },
+      "ce5": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Pusť světlo ven",
+       "en": "Let the light out"
+      },
+      "zmeny": {
+       "ce5": {
+        "postup": 1
+       }
+      },
+      "tempo": 5
+     },
+     "kamera": [
+      80.1,
+      0.15,
+      5,
+      5.2
+     ]
+    },
+    {
+     "zmeny": {
+      "sl5": {
+       "videt": 0
+      },
+      "ja5": {
+       "videt": 0
+      },
+      "ce5": {
+       "videt": 0
+      },
+      "g6": {
+       "videt": 1
+      },
+      "h6": {
+       "videt": 1
+      },
+      "h6b": {
+       "videt": 1
+      },
+      "gr6": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Nech střed zvětšit",
+       "en": "Let the core swell"
+      },
+      "zmeny": {
+       "h6": {
+        "m": 1.25
+       },
+       "h6b": {
+        "m": 1.25,
+        "a": 1
+       }
+      },
+      "tempo": 2.6
+     },
+     "kamera": [
+      120,
+      0,
+      5,
+      5.2
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "1 metr krychlový",
+      "en": "1 cubic metre"
+     },
+     "u": [
+      18.6,
+      -1.75
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "střed Slunce",
+      "en": "centre of the Sun"
+     },
+     "u": [
+      18.75,
+      1.55
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "střed Slunce",
+      "en": "Sun’s centre"
+     },
+     "u": [
+      38.3,
+      -1.95
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "kompost",
+      "en": "compost"
+     },
+     "u": [
+      40,
+      -1.95
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "člověk",
+      "en": "human"
+     },
+     "u": [
+      41.7,
+      -1.95
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "jádro vodíku",
+      "en": "hydrogen nucleus"
+     },
+     "u": [
+      58.0,
+      -1.05
+     ],
+     "od": 2,
+     "do": 2,
+     "jen": 0
+    },
+    {
+     "text": {
+      "cs": "odpuzují se",
+      "en": "they repel"
+     },
+     "u": [
+      60,
+      1.7
+     ],
+     "od": 2,
+     "do": 2,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "teplo uniká povrchem",
+      "en": "heat leaves the surface"
+     },
+     "u": [
+      100,
+      -2.5
+     ],
+     "od": 3,
+     "do": 3,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "z jádra na povrch",
+      "en": "from core to surface"
+     },
+     "u": [
+      80,
+      -2.4
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "tíha drží střed stlačený",
+      "en": "weight squeezes the core"
+     },
+     "u": [
+      120,
+      -2.35
+     ],
+     "od": 5,
+     "do": 5
+    }
+   ]
+  },
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Vyřízni v duchu krychli ze středu Slunce, metr na každou stranu. Podle výpočtů vydává asi 276 wattů. To jsou skoro tři staré stowattové žárovky.",
+     "en": "In your mind, cut a cube from the Sun’s centre, one metre each way. Calculations say it gives off about 276 watts. That is almost three old 100-watt bulbs."
+    },
+    "lenoch": {
+     "cs": "Krychle ze středu Slunce topí jako tři žárovky.",
+     "en": "A cube from the Sun’s centre heats like three light bulbs."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Stejně velká hromada kompostu, ve které pracují bakterie, topí podobně. Lidské tělo dá na svou velikost asi pětkrát víc tepla než střed Slunce.",
+     "en": "An equally large compost heap full of busy bacteria is similar. For its size, the human body gives off about five times more heat than the Sun’s centre."
+    },
+    "lenoch": {
+     "cs": "Na stejnou velikost topí člověk víc než Slunce.",
+     "en": "Size for size, a human gives off more heat than the Sun."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Teplo vzniká, když se spojí jádra vodíku. Ta se ale navzájem odpuzují. Skoro všechny srážky skončí odrazem a spojení je velmi vzácné.",
+     "en": "Heat is made when hydrogen nuclei join. But they repel each other. Almost all collisions end with a bounce and joining is very rare."
+    },
+    "lenoch": {
+     "cs": "Jádra vodíku se skoro vždy odrazí. Proto topí Slunce slabě.",
+     "en": "Hydrogen nuclei almost always bounce off. That is why the Sun heats weakly."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Teplo vzniká v celém objemu, ale uniká jen povrchem. Když je koule desetkrát širší, topí tisíckrát víc a povrch má jen stokrát větší. Proto se rozpálí.",
+     "en": "Heat is made throughout but leaves only through the surface. A ball ten times wider makes a thousand times more heat with a hundred times more surface."
+    },
+    "lenoch": {
+     "cs": "Čím větší koule, tím hůř se teplo dostává ven.",
+     "en": "The bigger the ball, the harder it is for heat to get out."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Světlo z jádra pořád do něčeho naráží a mění směr. Než se probije vnitřkem Slunce ven, trvá to podle odhadu asi 170 000 let.",
+     "en": "Light from the core keeps bumping into things and changing direction. It takes an estimated 170,000 years to work its way out through the Sun’s interior."
+    },
+    "lenoch": {
+     "cs": "Světlo se ven z jádra prodírá tisíce let.",
+     "en": "Light struggles out of the core for thousands of years."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Slunce se samo hlídá. Kdyby střed topil víc, roztáhl by se, zchladl a topení by zase zesláblo. Proto svítí klidně miliardy let.",
+     "en": "The Sun keeps itself in check. If the core heated more, it would swell, cool and weaken again. That is why it shines steadily for billions of years."
+    },
+    "lenoch": {
+     "cs": "Když střed topí moc, roztáhne se a sám se zklidní.",
+     "en": "If the core heats too much, it swells and calms down."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Kolik topí střed Slunce",
+    "en": "How much the centre heats"
+   },
+   "p": [
+    {
+     "cs": "Jádro Slunce má uprostřed 15 milionů stupňů. Hmota je tam tak stlačená, že litr váží 150 kilogramů. Přesto z metru krychlového vychází jen 276 wattů. Blíž k okraji jádra je to dokonce jen 7 wattů.",
+     "en": "The Sun’s core is 15 million degrees at the centre. Matter there is so squeezed that a litre weighs 150 kilograms. Yet a cubic metre gives off only 276 watts. Near the edge of the core it is just 7 watts."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "s": {
+      "typ": "slunce",
+      "pos": [
+       -1.6,
+       0.15
+      ],
+      "m": 1.35,
+      "kolebani": 4
+     },
+     "k": {
+      "typ": "kostka",
+      "dily": [
+       [
+        "tvar",
+        "#ffb84d",
+        [
+         [
+          -0.8,
+          -0.8
+         ],
+         [
+          0.45,
+          -0.8
+         ],
+         [
+          0.45,
+          0.45
+         ],
+         [
+          -0.8,
+          0.45
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#ffd98a",
+        [
+         [
+          -0.8,
+          0.45
+         ],
+         [
+          -0.4,
+          0.85
+         ],
+         [
+          0.85,
+          0.85
+         ],
+         [
+          0.45,
+          0.45
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#f08a2a",
+        [
+         [
+          0.45,
+          -0.8
+         ],
+         [
+          0.85,
+          -0.4
+         ],
+         [
+          0.85,
+          0.85
+         ],
+         [
+          0.45,
+          0.45
+         ]
+        ]
+       ]
+      ],
+      "pos": [
+       1.75,
+       0.0
+      ],
+      "m": 1.0,
+      "vrstva": 3
+     },
+     "c": {
+      "typ": "cara",
+      "body": [
+       [
+        -1.55,
+        0.15
+       ],
+       [
+        0.8,
+        0.05
+       ]
+      ],
+      "carkovana": 1,
+      "tl": 0.07,
+      "barva": "#1b2559",
+      "vrstva": 4
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "276 wattů",
+       "en": "276 watts"
+      },
+      "u": [
+       1.75,
+       -1.3
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Ty topíš víc",
+    "en": "You give off more"
+   },
+   "p": [
+    {
+     "cs": "Dospělý člověk vydává v klidu asi 100 wattů a jeho tělo zabere kolem 0,07 metru krychlového. Kdybys složil lidi těsně do krychle metr na metr, dali by přes 1 400 wattů. Na stejný objem je to asi pětkrát víc než střed Slunce.",
+     "en": "A resting adult gives off about 100 watts, and the body takes up around 0.07 cubic metres. Pack people tightly into a cube one metre across and they would give over 1,400 watts. Volume for volume, that is about five times the centre of the Sun."
+    },
+    {
+     "cs": "Teplo přitom není totéž co teplota. Watty říkají, kolik tepla přibývá. Teplota ukazuje, kolik se ho uvnitř nahromadilo.",
+     "en": "Heat output is not the same as temperature. Watts tell you how much heat is being added. Temperature shows how much has built up inside."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "z": {
+      "typ": "cara",
+      "body": [
+       [
+        -3,
+        -1.4
+       ],
+       [
+        3,
+        -1.4
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#1b2559"
+     },
+     "c": {
+      "typ": "clovek",
+      "pos": [
+       -1.4,
+       -1.4
+      ],
+      "m": 1.7,
+      "kolebani": 1.5,
+      "vrstva": 2
+     },
+     "h": {
+      "typ": "hromada",
+      "dily": [
+       [
+        "hladky",
+        "#7a4a2c",
+        [
+         [
+          -1.0,
+          0
+         ],
+         [
+          -0.8,
+          0.5
+         ],
+         [
+          -0.35,
+          0.85
+         ],
+         [
+          0.2,
+          0.9
+         ],
+         [
+          0.7,
+          0.6
+         ],
+         [
+          1.0,
+          0
+         ],
+         [
+          0.4,
+          -0.05
+         ],
+         [
+          -0.4,
+          -0.05
+         ]
+        ]
+       ],
+       [
+        "krivka",
+        "#5fcb6d",
+        [
+         [
+          -0.5,
+          0.3
+         ],
+         [
+          -0.35,
+          0.5
+         ],
+         [
+          -0.15,
+          0.4
+         ]
+        ],
+        0.08
+       ],
+       [
+        "krivka",
+        "#ff9d3c",
+        [
+         [
+          0.1,
+          0.55
+         ],
+         [
+          0.3,
+          0.65
+         ],
+         [
+          0.45,
+          0.45
+         ]
+        ],
+        0.08
+       ],
+       [
+        "krivka",
+        "#ffd21f",
+        [
+         [
+          -0.1,
+          0.15
+         ],
+         [
+          0.1,
+          0.25
+         ],
+         [
+          0.35,
+          0.12
+         ]
+        ],
+        0.07
+       ],
+       [
+        "kruh",
+        "#ff4a5f",
+        -0.45,
+        0.12,
+        0.07
+       ],
+       [
+        "kruh",
+        "#5fcb6d",
+        0.62,
+        0.22,
+        0.07
+       ]
+      ],
+      "pos": [
+       1.4,
+       -1.35
+      ],
+      "m": 1.25,
+      "vrstva": 2
+     },
+     "p": {
+      "typ": "proud",
+      "body": [
+       [
+        1.4,
+        -0.05
+       ],
+       [
+        1.2999999999999998,
+        0.2
+       ],
+       [
+        1.5,
+        0.45
+       ],
+       [
+        1.4,
+        0.75
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#ff4a5f",
+      "rychlost": 0.6,
+      "videt": 1,
+      "vrstva": 3
+     },
+     "q": {
+      "typ": "proud",
+      "body": [
+       [
+        -0.55,
+        0.4
+       ],
+       [
+        -0.65,
+        0.65
+       ],
+       [
+        -0.45000000000000007,
+        0.9
+       ],
+       [
+        -0.55,
+        1.2000000000000002
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#ff4a5f",
+      "rychlost": 0.6,
+      "videt": 1,
+      "vrstva": 3
+     }
+    },
+    "popisky": []
+   }
+  },
+  {
+   "h": {
+    "cs": "Proč nevybuchne",
+    "en": "Why it does not explode"
+   },
+   "p": [
+    {
+     "cs": "Slunce žije ze spojování jader vodíku na helium (jaderná fúze). Jádra mají stejný elektrický náboj, a tak se odpuzují. I při milionech stupňů se spojí jen výjimečně.",
+     "en": "The Sun lives on hydrogen nuclei joining into helium (nuclear fusion). The nuclei carry the same electric charge, so they repel. Even at millions of degrees they join only once in a while."
+    },
+    {
+     "cs": "Je to štěstí. Vodík díky tomu ubývá pomalu a Slunce svítí už asi čtyři a půl miliardy let. Vodíková bomba spálí svůj vodík naráz.",
+     "en": "That is lucky. The hydrogen runs out slowly, and the Sun has been shining for about four and a half billion years. A hydrogen bomb uses up its fuel all at once."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "a": {
+      "typ": "jadro",
+      "dily": [
+       [
+        "kruh",
+        "#ff4a5f",
+        0,
+        0,
+        0.42
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        -0.2,
+        -0.055,
+        0.4,
+        0.11,
+        0.02
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        -0.055,
+        -0.2,
+        0.11,
+        0.4,
+        0.02
+       ]
+      ],
+      "pos": [
+       -1.7,
+       0.1
+      ],
+      "m": 1.7
+     },
+     "b": {
+      "typ": "jadro",
+      "dily": [
+       [
+        "kruh",
+        "#ff4a5f",
+        0,
+        0,
+        0.42
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        -0.2,
+        -0.055,
+        0.4,
+        0.11,
+        0.02
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        -0.055,
+        -0.2,
+        0.11,
+        0.4,
+        0.02
+       ]
+      ],
+      "pos": [
+       1.7,
+       0.1
+      ],
+      "m": 1.7
+     },
+     "s": {
+      "typ": "sipky",
+      "od": [
+       [
+        -0.75,
+        0.1
+       ],
+       [
+        0.75,
+        0.1
+       ]
+      ],
+      "do": [
+       [
+        -0.15,
+        0.1
+       ],
+       [
+        0.15,
+        0.1
+       ]
+      ],
+      "tl": 0.12,
+      "barva": "#a98bf0"
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "srážka",
+       "en": "collision"
+      },
+      "u": [
+       0,
+       0.85
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Velikost dělá žár",
+    "en": "Size makes the heat"
+   },
+   "p": [
+    {
+     "cs": "Hromada kompostu má povrch blízko, takže teplo rychle uteče. Slunce má v průměru 1,4 milionu kilometrů. Dohromady vydá každou vteřinu asi 386 kvadrilionů joulů (386 a za tím 24 nul).",
+     "en": "A compost heap has its surface close by, so heat escapes fast. The Sun is 1.4 million kilometres across. All together it gives off about 386 septillion joules every second (386 followed by 24 zeros)."
+    },
+    {
+     "cs": "Teplo ale musí projít stovkami tisíc kilometrů hmoty. Uvnitř se ho proto drží obrovské množství. Kdyby byl kompost velký jako Slunce, taky by se neudržel při šedesáti stupních.",
+     "en": "But the heat has to pass through hundreds of thousands of kilometres of matter. So an enormous amount stays inside. If compost were as big as the Sun, it would not stay lukewarm either."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "m": {
+      "typ": "kruh",
+      "r": 0.35,
+      "pos": [
+       -2.1,
+       -0.9
+      ],
+      "barva": "#ffb84d"
+     },
+     "v": {
+      "typ": "kruh",
+      "r": 1.6,
+      "pos": [
+       1.1,
+       0.05
+      ],
+      "barva": "#ffb84d"
+     },
+     "p": {
+      "typ": "proud",
+      "body": [
+       [
+        -2.1,
+        -0.4
+       ],
+       [
+        -2.2,
+        -0.15000000000000002
+       ],
+       [
+        -2.0,
+        0.09999999999999998
+       ],
+       [
+        -2.1,
+        0.4
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#ff4a5f",
+      "rychlost": 0.6,
+      "videt": 1,
+      "vrstva": 3
+     },
+     "q": {
+      "typ": "proud",
+      "body": [
+       [
+        -1.85,
+        -0.45
+       ],
+       [
+        -1.9500000000000002,
+        -0.2
+       ],
+       [
+        -1.75,
+        0.04999999999999999
+       ],
+       [
+        -1.85,
+        0.35000000000000003
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#ff4a5f",
+      "rychlost": 0.6,
+      "videt": 1,
+      "vrstva": 3
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "vychladne brzy",
+       "en": "cools quickly"
+      },
+      "u": [
+       -2.1,
+       -1.6
+      ]
+     },
+     {
+      "text": {
+       "cs": "teplo drží",
+       "en": "keeps its heat"
+      },
+      "u": [
+       1.1,
+       0.05
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Světlo na dlouhé cestě",
+    "en": "Light on a long journey"
+   },
+   "p": [
+    {
+     "cs": "Světlo, které vznikne v jádru, neletí rovnou ven. Hmota je tam tak hustá, že do něčeho narazí skoro hned. Odrazí se náhodným směrem, zase narazí a pořád dokola. Odhad mluví o 170 000 letech.",
+     "en": "Light made in the core does not fly straight out. Matter there is so dense that it hits something almost at once. It bounces off in a random direction, hits something again, and so on. The estimate is 170,000 years."
+    },
+    {
+     "cs": "Od povrchu Slunce k nám už je to jen osm minut. Teplo, které tě dnes hřeje na tváři, tedy vzniklo v době, kdy v Evropě žili neandertálci.",
+     "en": "From the surface of the Sun it then takes only eight minutes to reach us. So the warmth on your face today was made when Neanderthals lived in Europe."
+    }
+   ],
+   "obr": {
+    "krok": 4,
+    "u": 1,
+    "kamera": [
+     80.2,
+     0.15,
+     7,
+     4.7
+    ],
+    "popisky": []
+   }
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Proč musí být elektrárna žhavější než Slunce",
+   "en": "Why a power plant must be hotter than the Sun"
+  },
+  "p": [
+   {
+    "cs": "Lidé se snaží spojovat jádra vodíku i na Zemi. Kdyby jen napodobili střed Slunce, měli by z krychle tři žárovky. Taková elektrárna by nestála za to.",
+    "en": "People are trying to join hydrogen nuclei on Earth too. If they merely copied the Sun’s centre, a cube of it would light three bulbs. Such a power plant would not be worth building."
+   },
+   {
+    "cs": "Obří tlak Slunce navíc napodobit neumíme. Pokusný reaktor ITER ve Francii má proto dosáhnout 150 milionů stupňů, desetkrát víc než jádro Slunce. Používá i jiné druhy vodíku (deuterium a tritium), které se spojují snáz.",
+    "en": "Nor can we copy the Sun’s immense pressure. That is why the ITER test reactor in France is meant to reach 150 million degrees, ten times the Sun’s core. It also uses other kinds of hydrogen (deuterium and tritium), which join more easily."
+   }
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0,
+    6.4,
+    4.2
+   ],
+   "prvky": {
+    "p": {
+     "typ": "prstenec",
+     "dily": [
+      [
+       "hladky",
+       "#c9cfe0",
+       [
+        [
+         -1.8,
+         0
+        ],
+        [
+         -1.5,
+         0.75
+        ],
+        [
+         -0.6,
+         1.12
+        ],
+        [
+         0.6,
+         1.12
+        ],
+        [
+         1.5,
+         0.75
+        ],
+        [
+         1.8,
+         0
+        ],
+        [
+         1.5,
+         -0.75
+        ],
+        [
+         0.6,
+         -1.12
+        ],
+        [
+         -0.6,
+         -1.12
+        ],
+        [
+         -1.5,
+         -0.75
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#ff9fd8",
+       [
+        [
+         -1.45,
+         0
+        ],
+        [
+         -1.2,
+         0.55
+        ],
+        [
+         -0.5,
+         0.85
+        ],
+        [
+         0.5,
+         0.85
+        ],
+        [
+         1.2,
+         0.55
+        ],
+        [
+         1.45,
+         0
+        ],
+        [
+         1.2,
+         -0.55
+        ],
+        [
+         0.5,
+         -0.85
+        ],
+        [
+         -0.5,
+         -0.85
+        ],
+        [
+         -1.2,
+         -0.55
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -0.7,
+         0
+        ],
+        [
+         -0.5,
+         0.3
+        ],
+        [
+         0,
+         0.42
+        ],
+        [
+         0.5,
+         0.3
+        ],
+        [
+         0.7,
+         0
+        ],
+        [
+         0.5,
+         -0.3
+        ],
+        [
+         0,
+         -0.42
+        ],
+        [
+         -0.5,
+         -0.3
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      -0.9,
+      0.15
+     ],
+     "m": 1.1,
+     "kolebani": 1
+    },
+    "t": {
+     "typ": "teplomer",
+     "stav": 1,
+     "pos": [
+      2.2,
+      -0.55
+     ],
+     "m": 1.35,
+     "vrstva": 3
+    }
+   },
+   "popisky": [
+    {
+     "text": {
+      "cs": "horký plyn v magnetech",
+      "en": "hot gas held by magnets"
+     },
+     "u": [
+      -0.9,
+      -1.5
+     ]
+    }
+   ]
+  }
+ },
+ "pohled": [
+  {
+   "cs": "Srovnání s kompostem ber jako přirovnání. Každá hromada topí jinak: záleží na tom, co v ní je a jak je horká. Moc horký kompost si dokonce sám zabije bakterie, které ho hřejí. Číslo 276 wattů platí jen pro úplný střed a pochází z modelů, ne z teploměru.",
+   "en": "Take the compost comparison as a comparison. Every heap heats differently, depending on what is in it and how warm it gets. Compost that gets too hot even kills the bacteria that heat it. The figure of 276 watts is for the very centre only and comes from models, not from a thermometer."
+  },
+  {
+   "cs": "Záleží i na tom, jestli porovnáváš objem, nebo váhu. Hmota ve středu Slunce je 150krát těžší než voda. Na kilogram tedy topí ještě mnohem slaběji než ty, asi osm setkrát.",
+   "en": "It also matters whether you compare volume or weight. Matter at the Sun’s centre is 150 times heavier than water. So per kilogram it gives off far less heat than you do, roughly eight hundred times less."
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "Proč se kompost nerozpálí jako Slunce, i když topí podobně?",
+    "en": "Why does compost not get as hot as the Sun, although it heats at a similar rate?"
+   },
+   "a": [
+    {
+     "cs": "Je malý a teplo z něj rychle uteče",
+     "en": "It is small and loses heat quickly"
+    },
+    {
+     "cs": "Bakterie teplo hned zase spotřebují",
+     "en": "Bacteria use the heat up again at once"
+    },
+    {
+     "cs": "Není v něm dost kyslíku k hoření",
+     "en": "There is too little oxygen for it to burn"
+    }
+   ],
+   "proc": {
+    "cs": "Z malé hromady je na povrch blízko. Ze středu Slunce vede cesta přes stovky tisíc kilometrů.",
+    "en": "In a small heap the surface is close. From the Sun’s centre the way leads through hundreds of thousands of kilometres."
+   }
+  },
+  {
+   "q": {
+    "cs": "Koule bude dvakrát širší a každý její kousek topí stejně jako dřív. Co se stane?",
+    "en": "A ball becomes twice as wide and every bit of it heats as before. What happens?"
+   },
+   "a": [
+    {
+     "cs": "Bude teplejší, tepla přibyde víc než povrchu",
+     "en": "It gets hotter, heat grows more than surface"
+    },
+    {
+     "cs": "Bude chladnější, protože má větší povrch",
+     "en": "It gets cooler because its surface is larger"
+    },
+    {
+     "cs": "Zůstane stejně teplá, poměr se nezmění",
+     "en": "It stays the same, the ratio does not change"
+    }
+   ],
+   "proc": {
+    "cs": "Objem vzroste osmkrát, povrch jen čtyřikrát. Na každý kousek povrchu tak vychází dvakrát víc tepla.",
+    "en": "Volume grows eightfold, surface only fourfold. So twice as much heat has to leave through each bit of surface."
+   }
+  },
+  {
+   "q": {
+    "cs": "Proč Slunce svítí miliardy let a nevyhoří hned?",
+    "en": "Why has the Sun shone for billions of years instead of using itself up at once?"
+   },
+   "a": [
+    {
+     "cs": "Jádra vodíku se spojují jen zřídka",
+     "en": "Hydrogen nuclei join only rarely"
+    },
+    {
+     "cs": "Z vesmíru do něj padá nový vodík",
+     "en": "Fresh hydrogen keeps falling in from space"
+    },
+    {
+     "cs": "Hoří jen tenká vrstva na povrchu",
+     "en": "Only a thin layer on the surface burns"
+    }
+   ],
+   "proc": {
+    "cs": "Jádra se odpuzují a skoro vždy se jen odrazí. Paliva proto ubývá velmi pomalu.",
+    "en": "The nuclei repel each other and nearly always just bounce. So the fuel runs down very slowly."
+   }
+  },
+  {
+   "q": {
+    "cs": "Co by udělalo jádro Slunce, kdyby začalo topit víc?",
+    "en": "What would the Sun’s core do if it began to heat more?"
+   },
+   "a": [
+    {
+     "cs": "Roztáhlo by se a zase zesláblo",
+     "en": "It would swell and weaken again"
+    },
+    {
+     "cs": "Topilo by pořád víc, až by vybuchlo",
+     "en": "It would heat more and more until it exploded"
+    },
+    {
+     "cs": "Smrštilo by se a zhaslo",
+     "en": "It would shrink and go out"
+    }
+   ],
+   "proc": {
+    "cs": "Teplejší jádro se roztáhne proti tíze hmoty nad sebou. Tím zchladne a jádra se spojují méně často.",
+    "en": "A hotter core expands against the weight above it. That cools it, and nuclei join less often."
+   }
+  },
+  {
+   "q": {
+    "cs": "Slon váží skoro jako padesát lidí. Komu na kilogram váhy uteče teplo snáz?",
+    "en": "An elephant weighs about as much as fifty people. Who loses heat more easily per kilogram?"
+   },
+   "a": [
+    {
+     "cs": "Člověku, má na svou váhu víc povrchu",
+     "en": "The human, with more surface for its weight"
+    },
+    {
+     "cs": "Slonovi, protože má víc kůže",
+     "en": "The elephant, because it has more skin"
+    },
+    {
+     "cs": "Oběma stejně, mají stejnou teplotu",
+     "en": "Both the same, they have equal temperature"
+    }
+   ],
+   "proc": {
+    "cs": "Platí totéž co u Slunce. Větší tělo má na každý kilogram méně povrchu, a tak teplo drží líp.",
+    "en": "The same rule as for the Sun. A larger body has less surface per kilogram, so it holds heat better."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Nalij stejně teplou vodu z kohoutku do hrnku a do velkého hrnce. Počkej dvacet minut a zkus teplotu prstem. Hrnek vystydne víc, i když voda byla stejná. Vařící vodu nepoužívej, ať se neopaříš.",
+   "en": "Fill a cup and a large pot with equally warm tap water. Wait twenty minutes and test the temperature with a finger. The cup cools more, although the water was the same. Do not use boiling water, so you do not get scalded."
+  },
+  "postup": [
+   {
+    "cs": "Nalij stejně teplou vodu do hrnku a do hrnce.",
+    "en": "Pour equally warm water into a cup and a pot."
+   },
+   {
+    "cs": "Nech obojí dvacet minut stát.",
+    "en": "Let both stand for twenty minutes."
+   },
+   {
+    "cs": "Zkus vodu prstem nebo teploměrem.",
+    "en": "Test the water with a finger or a thermometer."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "t0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -3.6,
+       -1.2
+      ],
+      [
+       3.6,
+       -1.2
+      ],
+      [
+       3.6,
+       -2.3
+      ],
+      [
+       -3.6,
+       -2.3
+      ]
+     ],
+     "barva": "#ecc793",
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "h0": {
+     "typ": "hrnicek",
+     "dily": [
+      [
+       "obdelnik",
+       "#5ab8ff",
+       -0.42,
+       -0.45,
+       0.84,
+       0.95,
+       0.08
+      ],
+      [
+       "krivka",
+       "#5ab8ff",
+       [
+        [
+         0.42,
+         0.3
+        ],
+        [
+         0.75,
+         0.25
+        ],
+        [
+         0.75,
+         -0.15
+        ],
+        [
+         0.42,
+         -0.2
+        ]
+       ],
+       0.12
+      ]
+     ],
+     "pos": [
+      -1.75,
+      -0.72
+     ],
+     "m": 1.0,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "n0": {
+     "typ": "hrnec",
+     "dily": [
+      [
+       "obdelnik",
+       "#c9cfe0",
+       -1.05,
+       -0.75,
+       2.1,
+       1.5,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       -1.42,
+       0.25,
+       0.4,
+       0.18,
+       0.06
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       1.02,
+       0.25,
+       0.4,
+       0.18,
+       0.06
+      ],
+      [
+       "obdelnik",
+       "#8fd3ff",
+       -0.98,
+       0.55,
+       1.96,
+       0.2,
+       0.06
+      ]
+     ],
+     "pos": [
+      1.1,
+      -0.3
+     ],
+     "m": 1.2,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "p0": {
+     "typ": "proud",
+     "body": [
+      [
+       -1.75,
+       -0.05
+      ],
+      [
+       -1.85,
+       0.2
+      ],
+      [
+       -1.65,
+       0.45
+      ],
+      [
+       -1.75,
+       0.75
+      ]
+     ],
+     "tl": 0.07,
+     "barva": "#ff4a5f",
+     "rychlost": 0.6,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "p1": {
+     "typ": "proud",
+     "body": [
+      [
+       1.1,
+       0.75
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       1.2000000000000002,
+       1.25
+      ],
+      [
+       1.1,
+       1.55
+      ]
+     ],
+     "tl": 0.07,
+     "barva": "#ff4a5f",
+     "rychlost": 0.6,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "t1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       16.4,
+       -1.2
+      ],
+      [
+       23.6,
+       -1.2
+      ],
+      [
+       23.6,
+       -2.3
+      ],
+      [
+       16.4,
+       -2.3
+      ]
+     ],
+     "barva": "#ecc793",
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "h1": {
+     "typ": "hrnicek",
+     "dily": [
+      [
+       "obdelnik",
+       "#5ab8ff",
+       -0.42,
+       -0.45,
+       0.84,
+       0.95,
+       0.08
+      ],
+      [
+       "krivka",
+       "#5ab8ff",
+       [
+        [
+         0.42,
+         0.3
+        ],
+        [
+         0.75,
+         0.25
+        ],
+        [
+         0.75,
+         -0.15
+        ],
+        [
+         0.42,
+         -0.2
+        ]
+       ],
+       0.12
+      ]
+     ],
+     "pos": [
+      18.0,
+      -0.72
+     ],
+     "m": 1.0,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "n1": {
+     "typ": "hrnec",
+     "dily": [
+      [
+       "obdelnik",
+       "#c9cfe0",
+       -1.05,
+       -0.75,
+       2.1,
+       1.5,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       -1.42,
+       0.25,
+       0.4,
+       0.18,
+       0.06
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       1.02,
+       0.25,
+       0.4,
+       0.18,
+       0.06
+      ],
+      [
+       "obdelnik",
+       "#8fd3ff",
+       -0.98,
+       0.55,
+       1.96,
+       0.2,
+       0.06
+      ]
+     ],
+     "pos": [
+      20.35,
+      -0.3
+     ],
+     "m": 1.2,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "ho": {
+     "typ": "hodiny",
+     "pos": [
+      22.05,
+      0.9
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "vrstva": 2,
+     "kolebani": 1
+    },
+    "t2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       36.4,
+       -1.2
+      ],
+      [
+       43.6,
+       -1.2
+      ],
+      [
+       43.6,
+       -2.3
+      ],
+      [
+       36.4,
+       -2.3
+      ]
+     ],
+     "barva": "#ecc793",
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "h2": {
+     "typ": "hrnicek",
+     "dily": [
+      [
+       "obdelnik",
+       "#5ab8ff",
+       -0.42,
+       -0.45,
+       0.84,
+       0.95,
+       0.08
+      ],
+      [
+       "krivka",
+       "#5ab8ff",
+       [
+        [
+         0.42,
+         0.3
+        ],
+        [
+         0.75,
+         0.25
+        ],
+        [
+         0.75,
+         -0.15
+        ],
+        [
+         0.42,
+         -0.2
+        ]
+       ],
+       0.12
+      ]
+     ],
+     "pos": [
+      38.25,
+      -0.72
+     ],
+     "m": 1.0,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "n2": {
+     "typ": "hrnec",
+     "dily": [
+      [
+       "obdelnik",
+       "#c9cfe0",
+       -1.05,
+       -0.75,
+       2.1,
+       1.5,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       -1.42,
+       0.25,
+       0.4,
+       0.18,
+       0.06
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       1.02,
+       0.25,
+       0.4,
+       0.18,
+       0.06
+      ],
+      [
+       "obdelnik",
+       "#8fd3ff",
+       -0.98,
+       0.55,
+       1.96,
+       0.2,
+       0.06
+      ]
+     ],
+     "pos": [
+      41.1,
+      -0.3
+     ],
+     "m": 1.2,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "p2": {
+     "typ": "proud",
+     "body": [
+      [
+       41.1,
+       0.75
+      ],
+      [
+       41.0,
+       1.0
+      ],
+      [
+       41.2,
+       1.25
+      ],
+      [
+       41.1,
+       1.55
+      ]
+     ],
+     "tl": 0.07,
+     "barva": "#ff4a5f",
+     "rychlost": 0.6,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "tp1": {
+     "typ": "teplomer",
+     "stav": 0.2,
+     "pos": [
+      38.95,
+      0.25
+     ],
+     "m": 0.8,
+     "rot": -12,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "tp2": {
+     "typ": "teplomer",
+     "stav": 0.85,
+     "pos": [
+      42.0,
+      0.95
+     ],
+     "m": 0.8,
+     "rot": -12,
+     "videt": 0,
+     "vrstva": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0.1,
+     5.8,
+     3.9
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "t0": {
+       "videt": 1
+      },
+      "h0": {
+       "videt": 1
+      },
+      "n0": {
+       "videt": 1
+      },
+      "p0": {
+       "videt": 1
+      },
+      "p1": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0,
+      0.1,
+      5.8,
+      3.9
+     ]
+    },
+    {
+     "zmeny": {
+      "t0": {
+       "videt": 0
+      },
+      "h0": {
+       "videt": 0
+      },
+      "n0": {
+       "videt": 0
+      },
+      "p0": {
+       "videt": 0
+      },
+      "p1": {
+       "videt": 0
+      },
+      "t1": {
+       "videt": 1
+      },
+      "h1": {
+       "videt": 1
+      },
+      "n1": {
+       "videt": 1
+      },
+      "ho": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Počkej",
+       "en": "Wait"
+      },
+      "zmeny": {
+       "ho": {
+        "rot": -180
+       }
+      },
+      "tempo": 2.4
+     },
+     "kamera": [
+      20.2,
+      0.1,
+      5.8,
+      3.9
+     ]
+    },
+    {
+     "zmeny": {
+      "t1": {
+       "videt": 0
+      },
+      "h1": {
+       "videt": 0
+      },
+      "n1": {
+       "videt": 0
+      },
+      "ho": {
+       "videt": 0
+      },
+      "t2": {
+       "videt": 1
+      },
+      "h2": {
+       "videt": 1
+      },
+      "n2": {
+       "videt": 1
+      },
+      "p2": {
+       "videt": 1
+      },
+      "tp1": {
+       "videt": 1
+      },
+      "tp2": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40.2,
+      0.1,
+      5.8,
+      3.9
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "20 minut",
+      "en": "20 minutes"
+     },
+     "u": [
+      22.05,
+      1.8
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "chladnější",
+      "en": "cooler"
+     },
+     "u": [
+      38.0,
+      0.55
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "teplejší",
+      "en": "warmer"
+     },
+     "u": [
+      40.2,
+      1.35
+     ],
+     "od": 2,
+     "do": 2
+    }
+   ]
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Jak víme, co se děje uvnitř Slunce?",
+     "en": "How do we know what happens inside the Sun?"
+    },
+    "hledej": {
+     "cs": "sluneční neutrina co říkají o jádru Slunce",
+     "en": "solar neutrinos what they tell us about the core"
+    }
+   },
+   {
+    "q": {
+     "cs": "Proč se kompost zahřívá?",
+     "en": "Why does compost get warm?"
+    },
+    "hledej": {
+     "cs": "proč se kompost zahřívá bakterie teplota",
+     "en": "why compost heats up bacteria temperature"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jak daleko je fúzní elektrárna?",
+     "en": "How far off is a fusion power plant?"
+    },
+    "hledej": {
+     "cs": "ITER fúzní reaktor současný stav",
+     "en": "ITER fusion reactor current status"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Proč jsou sloni pomalí a myši hltavé",
+     "en": "Slow elephants, hungry mice"
+    },
+    "proc": {
+     "cs": "Proč musí malé zvíře jíst skoro pořád?",
+     "en": "Why must a small animal eat almost all the time?"
+    },
+    "hledej": {
+     "cs": "velikost těla metabolismus Kleiberův zákon",
+     "en": "body size metabolism Kleiber law"
+    }
+   },
+   {
+    "t": {
+     "cs": "Tunelování",
+     "en": "Quantum tunnelling"
+    },
+    "proc": {
+     "cs": "Jak se jádra spojí, i když na to nemají dost síly?",
+     "en": "How do nuclei join although they lack the energy for it?"
+    },
+    "hledej": {
+     "cs": "tunelový jev Slunce fúze",
+     "en": "quantum tunnelling Sun fusion"
+    }
+   },
+   {
+    "t": {
+     "cs": "Červení trpaslíci",
+     "en": "Red dwarfs"
+    },
+    "proc": {
+     "cs": "Které hvězdy budou svítit ještě za bilion let?",
+     "en": "Which stars will still shine in a trillion years?"
+    },
+    "hledej": {
+     "cs": "červený trpaslík životnost hvězdy",
+     "en": "red dwarf star lifetime"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "How the Sun works: Fusion and Quantum Tunneling",
+    "url": "https://www.youtube.com/watch?v=gS1dpowPlE8",
+    "jazyk": "en",
+    "kanal": "minutephysics",
+    "delka": "1:07",
+    "proc": {
+     "cs": "Minuta kreslení o tom, jak se ve Slunci spojují jádra.",
+     "en": "One drawn minute on how nuclei join in the Sun."
+    }
+   },
+   {
+    "nazev": "Fusion Power Explained – Future or Failure",
+    "url": "https://www.youtube.com/watch?v=mZsaaturR6E",
+    "jazyk": "en",
+    "kanal": "Kurzgesagt – In a Nutshell",
+    "delka": "6:16",
+    "proc": {
+     "cs": "Animované video o fúzních elektrárnách na Zemi.",
+     "en": "An animated video on fusion power plants on Earth."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "Solar core (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Solar_core",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Přehled čísel o jádru Slunce i s odkazy na zdroje.",
+     "en": "An overview of figures on the Sun’s core with links to sources."
+    }
+   },
+   {
+    "nazev": "Star Light, Star Bright (ScienceBlogs)",
+    "url": "https://scienceblogs.com/builtonfacts/2009/01/26/star-light-star-bright",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Fyzik počítá, kolik wattů vychází na metr krychlový Slunce.",
+     "en": "A physicist works out how many watts a cubic metre of the Sun gives."
+    }
+   },
+   {
+    "nazev": "What is Fusion? (ITER)",
+    "url": "https://www.iter.org/node/2277",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Jak fúze funguje ve Slunci a jak ji chtějí zopakovat na Zemi.",
+     "en": "How fusion works in the Sun and how people want to repeat it on Earth."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Střed Slunce: 15 milionů stupňů, 150 g/cm³, asi 276,5 W/m³; u okraje jádra 6,9 W/m³; 99 procent výkonu vzniká v jádru",
+   "zdroj": "https://en.wikipedia.org/wiki/Solar_core",
+   "citace": "fusion power is estimated by models to be about 276.5 watts/m3"
+  },
+  {
+   "tvrzeni": "Výkon středu je podobný aktivnímu kompostu a nižší než u lidského těla; žár způsobuje obrovský objem a pomalý odvod tepla",
+   "zdroj": "https://en.wikipedia.org/wiki/Solar_core",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Slunce vydává asi 3,86×10²⁶ joulů za sekundu; světlo se z jádra dostává ven asi 170 000 let",
+   "zdroj": "https://en.wikipedia.org/wiki/Solar_core",
+   "citace": "releasing energy at a rate of 3.86×1026 joules per second"
+  },
+  {
+   "tvrzeni": "Samoregulace: silnější topení jádro roztáhne a zeslabí; Slunce je staré asi 4,5 miliardy let",
+   "zdroj": "https://en.wikipedia.org/wiki/Solar_core",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "276,5 wattu je skoro tři stowattové žárovky",
+   "zdroj": "https://reference.org/news/Sun/7IXYRdhj",
+   "citace": "that's almost three of the old 100W light bulbs"
+  },
+  {
+   "tvrzeni": "Člověk vydává v klidu asi 100 wattů",
+   "zdroj": "https://c21.phas.ubc.ca/article/heat-balance-in-the-human-body-2",
+   "citace": "a reasonable approximation for the BMR of a human is about 100 W"
+  },
+  {
+   "tvrzeni": "Výkon kompostu kolísá podle teploty, moc horký kompost zabíjí vlastní mikroorganismy",
+   "zdroj": "https://what-if.xkcd.com/148",
+   "citace": "a hot compost pile kills off the organisms that do the composting"
+  },
+  {
+   "tvrzeni": "Kráva, kompost i člověk vydávají na metr krychlový víc nebo stejně; Slunce má poloměr asi 700 000 km",
+   "zdroj": "https://scienceblogs.com/builtonfacts/2009/01/26/star-light-star-bright",
+   "citace": "Your average cow can do that, and so could your average compost heap"
+  },
+  {
+   "tvrzeni": "ITER má dosáhnout 150 milionů stupňů, desetkrát víc než jádro Slunce, protože tlak Slunce nejde napodobit",
+   "zdroj": "https://iter.org/node/18506",
+   "citace": "much higher temperatures are necessary in the laboratory to compensate"
+  },
+  {
+   "tvrzeni": "Fúze ve Slunci je spojování jader vodíku na helium",
+   "zdroj": "https://www.iter.org/node/2277",
+   "citace": "hydrogen nuclei collide, fuse into heavier helium atoms"
+  },
+  {
+   "tvrzeni": "Reaktory používají deuterium a tritium",
+   "zdroj": "https://interestingengineering.com/energy/hotter-than-the-sun-fusion-reactors",
+   "citace": "Many fusion designs use deuterium and tritium"
+  },
+  {
+   "tvrzeni": "Vlastní výpočet: 100 W na 0,07 m³ je asi 1 430 W/m³, tedy pětkrát 276; na kilogram 1,4 W proti 0,0018 W, tedy asi 800krát",
+   "zdroj": "https://en.wikipedia.org/wiki/Solar_core",
+   "citace": ""
+  }
+ ]
+}
