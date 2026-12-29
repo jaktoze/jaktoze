@@ -1,0 +1,17 @@
+sada: {'tema': 'deepseek-v4-pro', 'autor': 'deepseek-v4-pro', 'overovatel': 'deepseek-v4-pro', 'kreslir': 'deepseek-flash', 'ctenar': 'deepseek-flash'}
+téma vybráno
+  autor: 0.013 $, 9 s (celkem 0.01 $), výstup 511, hledání 2, tool_use
+  autor: 0.002 $, 4 s (celkem 0.02 $), výstup 312, hledání 0, tool_use
+  autor: 0.012 $, 8 s (celkem 0.03 $), výstup 416, hledání 2, tool_use
+  autor: 0.005 $, 4 s (celkem 0.03 $), výstup 186, hledání 1, tool_use
+  autor: 0.065 $, 332 s (celkem 0.10 $), výstup 30267, hledání 1, end_turn
+  text vrácen: ["lekce má špatný tvar: KeyError: 'cs'"]
+  autor: 0.026 $, 38 s (celkem 0.12 $), výstup 2814, hledání 0, end_turn
+  text vrácen: ["lekce má špatný tvar: KeyError: 'cs'"]
+  autor: 0.008 $, 36 s (celkem 0.13 $), výstup 2966, hledání 0, end_turn
+  text vrácen: ["lekce má špatný tvar: KeyError: 'cs'"]
+  autor: 0.015 $, 79 s (celkem 0.15 $), výstup 6591, hledání 0, end_turn
+  text vrácen: ["lekce má špatný tvar: KeyError: 'cs'"]
+  autor: 0.006 $, 21 s (celkem 0.15 $), výstup 1981, hledání 0, end_turn
+NEPOVEDLO SE: text neprošel kontrolou: lekce má špatný tvar: KeyError: 'cs'
+cena celkem 0.15 $, čas 540 s

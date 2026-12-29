@@ -1,0 +1,25 @@
+{
+ "sada": "deepseek-pro",
+ "nazev": "DeepSeek Pro (kreslí Flash)",
+ "cena": 0.1525,
+ "doba": 540,
+ "casti": {
+  "autor": {
+   "doba": 532.0,
+   "cena": 0.1526,
+   "volani": 9
+  }
+ },
+ "modely": {
+  "tema": "deepseek-v4-pro",
+  "autor": "deepseek-v4-pro",
+  "overovatel": "deepseek-v4-pro",
+  "kreslir": "deepseek-flash",
+  "ctenar": "deepseek-flash"
+ },
+ "ok": false,
+ "vady": [
+  "text neprošel kontrolou: lekce má špatný tvar: KeyError: 'cs'"
+ ],
+ "zobrazit": false
+}
