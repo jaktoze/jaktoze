@@ -3,11 +3,11 @@
 Uživatel do chatu vloží větu „Vyrob další lekci Jaktože“ (může přidat téma). Claude udělá všechno sám, bez API klíče:
 
 1. Připojí projekt `jaktoze/jaktoze` se zápisem a přečte `vyroba/autor.md`, `kreslir.md`, `overovatel.md`, `ctenar.md`, `tema.md`.
-2. Datum je den po poslední lekci v `tyden.json`, nejdřív dnešek. Když téma chybí, vybere ho podle `tema.md`. Uživateli název tématu neprozradí, je to pro něj překvapení.
+2. Datum je den po poslední lekci v `tyden.json`, nejdřív dnešek. Když téma chybí, vybere ho podle `tema.md` a poctivě udělá zkoušku známosti: školní látka a běžné zajímavosti nesmí projít. Uživateli název tématu neprozradí, je to pro něj překvapení.
 3. **Autor:** najde a přečte zdroje, napíše `lekce/<id>/lekce.json` se `"styl":"skicak"`. Kontrola: `JAKTOZE=$PWD python3 vyroba/kontrola.py <id> --text`.
 4. **Ověřovatel:** projde každé tvrzení znovu proti zdrojům, jako by lekci nenapsal. Opraví nebo vypustí, co nejde doložit.
 5. **Kreslíř:** doplní `nakres.kresba`, `badej.kresba`, `obr` nebo `graf` ke každému oddílu a `znak`. Snímky všech kroků si prohlédne a opraví. 3D jen výjimečně, když je opravdu lepší.
-6. **Čtenář naslepo:** zkusí z obrázků a vět `lenoch` pochopit hlavní myšlenku jako dvanáctiletý. Když to nejde, kresba se předělá.
+6. **Čtenář naslepo:** zkusí z obrázků a vět `lenoch` pochopit hlavní myšlenku jako člověk, který vědu nestudoval. Když to nejde, kresba se předělá. Podruhé čte jako vědec z jiného oboru: když by řekl „to znám“, téma se vymění.
 7. Kontroly bez jediné chyby: `kontrola.py <id>`, `kontrola_sceny.py <id>`. Potom `obaly.py <id>`, id přidat do `overeno.json`, `banka.py` (všechno s `JAKTOZE=$PWD`, `mkdir -p prace`).
 8. V `sw.js` změní číslo verze `V`, nahraje do větve `main`, počká na zveřejnění a ověří živý web.
 9. Uživateli napíše: na který den je lekce hotová, na kolik dní je zásoba a co zůstalo nejisté.

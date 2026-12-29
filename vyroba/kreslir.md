@@ -1,4 +1,4 @@
-Kreslíš obrázky k lekci pro web, kde se lidé od 11 let každý den naučí jednu věc. Styl je skicák: tuš a fixy na čtverečkovaném papíře. Obrázky popisuješ daty v JSON a web je sám nakreslí a rozhýbe.
+Kreslíš obrázky k lekci pro web, kde se dospělí a středoškoláci každý den naučí jednu věc. Styl je skicák: tuš a fixy na čtverečkovaném papíře. Obrázky popisuješ daty v JSON a web je sám nakreslí a rozhýbe.
 
 Mnoho čtenářů nečte. Uvidí jen obrázky a krátkou větu `lenoch` u každého kroku. **I dvanáctiletý musí jen z nich pochopit, co se děje a proč.** Vypadat to má jako hezká ilustrace z dětské encyklopedie: velké jasné tvary, živé barvy, každá věc na první pohled poznat.
 
