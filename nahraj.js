@@ -14,7 +14,7 @@ Tahle část platí, i kdyby pokyny výš říkaly něco jiného.
 Každá lekce je **jeden JSON**. Texty mají tvar z části 2. Navíc v něm bude:
 - \`"styl":"skicak"\`
 - \`"id"\`: krátký název bez háčků a mezer, třeba \`"sklo"\`
-- \`"datum":""\` nech prázdné, doplní ho web
+- \`"datum"\`: když je u tématu datum, opiš ho sem přesně, třeba \`"2027-01-06"\`. Jinak nech prázdné, doplní ho web
 - \`"znak"\`: malá ikona lekce, třeba \`{"typ":"mesic"}\`
 - \`nakres.kresba\`: nákres z části 3, přesně tolik kroků, kolik je v \`nakres.kroky\`
 - \`badej.kresba\`: domácí pokus z části 3, přesně 3 kroky
@@ -33,7 +33,7 @@ export function zadani(pocet, temata) {
 
 Vyrob ${vic ? `${pocet} lekcí` : 'jednu lekci'} pro český vzdělávací web Jaktože…? (https://jaktoze.cz). Výsledek mi dej jako JSON, na web ho nahraju sám. Nepotřebuješ přístup ke GitHubu. Potřebuješ ale hledat na webu a číst zdroje. Když to neumíš, řekni to hned a lekci nepiš.
 
-${T.slice(0, pocet).length ? `Témata:\n${T.slice(0, pocet).map((t, i) => `${i + 1}. ${t}`).join('\n')}${chce ? `\nZbylá témata (${pocet - T.length}) vyber podle části 1.` : ''}` : `Téma ${vic ? 'každé lekce ' : ''}vyber podle části 1.`}${vic ? '\nDělej je po jedné, každou z jiného oboru, a každou hotovou hned odevzdej.' : ''}
+${T.slice(0, pocet).length ? `Témata:\n${T.slice(0, pocet).map((t, i) => `${i + 1}. ${t}`).join('\n')}${chce ? `\nZbylá témata (${pocet - T.length}) vyber podle části 1.` : ''}` : `Téma ${vic ? 'každé lekce ' : ''}vyber podle části 1.`}${T.some(t => /^20\d\d-/.test(t)) ? '\nU témat z plánu je den vydání, obor a jádro. Obor zachovej. Jádro nejdřív ověř ve zdrojích, a když neplatí, řekni to a lekci uprav podle pravdy.' : ''}${vic ? '\nDělej je po jedné, každou z jiného oboru, a každou hotovou hned odevzdej.' : ''}
 
 Tohle už na webu je, neopakuj to ani v podobné verzi:
 ${C.SP().X.map(w => '- ' + w.titul.cs).join('\n')}
@@ -152,7 +152,7 @@ async function klik(v, kam) {
 async function naWeb(ID) {
   if (C.SP().zmena) return { chyba: 'V záložce Lekce máš neuložené změny. Nejdřív je ulož nebo vrať.' }; const g = async (c, o) => { const r = await C.gh('/' + c, o); if (!r) throw Error('GitHub neodpovídá. Zkus to znovu.'); if (!r.ok) throw Error(C.chybaZ(r)); return r.json(); }, J = o => ({ method: 'POST', body: JSON.stringify(o) });
   const ref = await g('git/ref/heads/main'), kom = await g('git/commits/' + ref.object.sha), cti = async f => JSON.parse(C.z8((await g(`contents/${f}?ref=${ref.object.sha}`)).content)), X = await cti('tyden.json'), O = await cti('overeno.json').catch(() => []), S = [], d = C.dnes(); const obs = new Set(X.filter(w => !w.vypnuto).map(w => w.datum)), dny = [];
-  for (const id of ID) { if (X.some(w => w.id === id)) return { chyba: `Lekce ${id} už na webu je.` }; const L = structuredClone(N[id].L); let den = d; while (obs.has(den)) den = C.plus(den, 1); obs.add(den); L.datum = den; dny.push(C.den(L.datum)); if (N[id].fakta && !O.includes(id)) O.push(id);
+  for (const id of ID) { if (X.some(w => w.id === id)) return { chyba: `Lekce ${id} už na webu je.` }; const L = structuredClone(N[id].L); let den = /^20\d\d-\d\d-\d\d$/.test(L.datum ?? '') && L.datum >= d && !obs.has(L.datum) ? L.datum : d; while (obs.has(den)) den = C.plus(den, 1); obs.add(den); L.datum = den; dny.push(C.den(L.datum)); if (N[id].fakta && !O.includes(id)) O.push(id);
     X.push({ id, datum: L.datum, titul: L.titul, obor: L.obor, uvod: L.uvod, hledat: Object.fromEntries(JA.map(j => [j, [L.uvod[j], L.zahada.otazka[j], ...L.text.map(o => o.h[j]), L.priklad.h[j]].join(' ')])), styl: 'skicak', ...L.barvy }); S.push({ path: `lekce/${id}/lekce.json`, content: JSON.stringify(L, null, 1) }); }
   X.sort((a, b) => a.datum.localeCompare(b.datum)); S.push({ path: 'tyden.json', content: JSON.stringify(X) }, { path: 'overeno.json', content: JSON.stringify(O) });
   const strom = await g('git/trees', J({ base_tree: kom.tree.sha, tree: S.map(s => ({ ...s, mode: '100644', type: 'blob' })) })), novy = await g('git/commits', J({ message: `Nové lekce ze správy: ${ID.join(', ')}`, tree: strom.sha, parents: [ref.object.sha] })); await g('git/refs/heads/main', { method: 'PATCH', body: JSON.stringify({ sha: novy.sha }) });

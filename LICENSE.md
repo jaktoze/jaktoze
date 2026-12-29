@@ -1,10 +1,8 @@
 # Práva k použití
 
-## Lekce: bez omezení
+## Lekce: uveďte zdroj jaktoze.cz
 
-Texty a obrázky lekcí dáváme volně k dispozici pod [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.cs), vzdáváme se k nim tedy autorských práv v nejširší míře, jakou zákon dovoluje. Patří sem obsah souborů ve složkách `lekce/*/` (kromě `scena.js`), obrázky, které appka z lekcí kreslí, a vyrobená PDF a prezentace.
-
-Můžete je používat, upravovat a šířit k čemukoli. Zdroj uvádět nemusíte.
+Texty a obrázky lekcí, PDF i prezentace můžete zdarma používat, upravovat a šířit. Jediná podmínka je uvést zdroj jaktoze.cz. Patří sem obsah souborů ve složkách `lekce/*/` (kromě `scena.js`), obrázky, které appka z lekcí kreslí, a vyrobená PDF a prezentace.
 
 Netýká se to krátkých citací z cizích zdrojů ani odkazovaných videí a článků. Ty patří svým autorům.
 
@@ -18,4 +16,4 @@ Three.js, d3, PptxGenJS, JSZip, pdf-lib, fontkit, world-atlas a písma Onest a C
 
 ---
 
-**English summary:** lesson texts and pictures are CC0, use them any way you like, no credit needed. The app code and name are all rights reserved. Third-party parts keep their own licences, see the `licence` folder.
+**English summary:** you may use, change and share the lesson texts and pictures for free. The only condition is to credit jaktoze.cz. The app code and name are all rights reserved. Third-party parts keep their own licences, see the `licence` folder.

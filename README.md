@@ -8,4 +8,4 @@ Každý den jedna věc, kterou pochopíš a dokážeš vysvětlit dál. Pro stř
 
 Lekce píše AI a fakta porovnává se zdroji, které jsou u každé lekce uvedené. I tak se může stát chyba.
 
-**Práva:** lekce můžete používat a upravovat bez omezení, zdroj uvádět nemusíte (CC0). Kód appky je jen k nahlédnutí, všechna práva vyhrazena. Podrobnosti jsou v [LICENSE.md](LICENSE.md).
+**Práva:** lekce můžete zdarma používat, upravovat a šířit, stačí uvést zdroj jaktoze.cz. Kód appky je jen k nahlédnutí, všechna práva vyhrazena. Podrobnosti jsou v [LICENSE.md](LICENSE.md).

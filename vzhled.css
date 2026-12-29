@@ -185,3 +185,13 @@ details{box-shadow:0 1px 0 var(--li),0 -1px 0 var(--li)}summary{min-height:60px;
 .dnw{flex:none;min-width:0;position:relative;z-index:3}@media(max-width:359px){#dny b{width:36px;height:36px;font-size:16px}}
 @media(min-width:1000px){.dnw{display:flex;align-items:center;gap:4px;translate:0 11px}.dnw>button{width:38px!important;min-height:38px!important;padding:0!important;display:grid;place-items:center;color:var(--mute);border-radius:50%;translate:0 -2px}.dnw>button[disabled]{opacity:.25}.dnw>button .i{width:20px!important;height:20px!important}}
 @media(min-width:1000px) and (max-width:1250px){.hl #dny{width:330px}#dny b{width:38px;height:38px}}
+.hl .zn{touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.kdy{margin:0 0 8px!important;font-size:16px!important;line-height:1.3;color:var(--mute)}.kdy b{color:var(--at);font-weight:700}
+@media(max-width:999px){#temata .dnw{margin:4px calc(-1*var(--kraj)) 12px}#temata #dny{padding-top:4px}#uvod .tx{padding-top:18px}}
+/* plán témat ve správě */
+.kal .pl{box-shadow:inset 0 0 0 1.5px #c5cfea;background:#fafbff}.kal .pl em{display:none}.kal .pl::after{content:'';width:8px;height:8px;border-radius:50%;background:#9db4ea;margin-top:8px}.plr small{color:var(--mute)}.plr .ob0{width:12px;height:40px;border-radius:6px;flex:none}#okn textarea{width:100%;min-height:96px;font-size:17px;line-height:1.45}
+@media(min-width:1000px){.kal .pl::after{display:none}.kal .pl em{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;font:500 14px/1.25 Onest,sans-serif;color:var(--mute);padding-top:2px}}
+/* kvíz po jedné otázce */
+.kvd{display:flex;gap:6px;margin:0 0 20px}.kvd button{flex:1;min-height:0;height:26px;padding:0;background:none;border-radius:6px;position:relative}.kvd button::after{content:'';position:absolute;left:0;right:0;top:9px;height:8px;border-radius:4px;background:#dfe5f3}.kvd .ano::after{background:var(--ok)}.kvd .ne::after{background:#d9566c}.kvd [aria-current]::after{box-shadow:0 0 0 2px var(--p),0 0 0 4px var(--mo)}
+.kvu{margin-bottom:18px!important}.kvc{margin:0 0 6px!important;font-size:16px}.ksl{min-height:390px}.ksl .q{margin-bottom:0}.kdl{display:flex!important;align-items:center;justify-content:center;gap:12px;margin-top:20px}#nap .ot{overflow-x:clip}
+@media(prefers-reduced-motion:no-preference){.ksl.dop{animation:kdop .28s ease-out}.ksl.zpe{animation:kzpe .28s ease-out}}@keyframes kdop{from{transform:translateX(70%);opacity:0}}@keyframes kzpe{from{transform:translateX(-70%);opacity:0}}
