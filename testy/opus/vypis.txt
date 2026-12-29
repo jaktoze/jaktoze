@@ -1,0 +1,2 @@
+sada: {'tema': 'claude-opus-5-6', 'autor': 'claude-opus-5-6', 'overovatel': 'claude-opus-5-6', 'kreslir': 'claude-opus-5-6', 'ctenar': 'claude-opus-5-6'}
+téma vybráno
