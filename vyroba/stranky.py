@@ -1,0 +1,64 @@
+"""Stránky lekcí pro vyhledávače: python3 vyroba/stranky.py
+Každá lekce, která už vyšla, dostane vlastní adresu /lekce/<id>/ a /lekce/<id>/en/. Budoucí a vypnuté lekce stránku nemají.
+Spouští se samo každý den a po každé změně lekcí (.github/workflows/stranky.yml). Nepoužívá žádnou AI ani knihovny navíc."""
+import json, os, pathlib, datetime, zoneinfo, re
+from html import escape as e
+K = pathlib.Path(os.environ.get('JAKTOZE') or pathlib.Path(__file__).resolve().parent.parent)
+WEB = 'https://jaktoze.cz'; DNES = datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Prague')).date().isoformat()
+T = {'cs': dict(cta='Projít lekci s pohyblivými obrázky', cta2='Nejdřív si tipneš, pak se to dozvíš krok za krokem.', krok='Krok za krokem', pohled='Jiný pohled', zdroje='Odkud to víme', vic='Další lekce', vse='Všechny lekce', cely='Knihovna', lic='Text a obrázky smíš použít a sdílet s uvedením zdroje Jaktože…? (CC BY 4.0).', jiny='English', ai='Text i obrázky vyrábí AI. Další AI kontroluje fakta proti těmto zdrojům.', popis='Krátké kreslené lekce o tom, jak věci opravdu fungují. S ověřenými zdroji, zdarma a bez reklam.'),
+     'en': dict(cta='Open the lesson with moving pictures', cta2='Take a guess first, then find out step by step.', krok='Step by step', pohled='Another view', zdroje='How we know', vic='More lessons', vse='All lessons', cely='Library', lic='You may use and share the text and pictures if you credit Jaktože…? (CC BY 4.0).', jiny='Česky', ai='An AI makes the text and pictures. Another AI checks the facts against these sources.', popis='Short drawn lessons about how things really work. With checked sources, free and without ads.')}
+MES = 'ledna února března dubna května června července srpna září října listopadu prosince'.split()
+MEN = 'January February March April May June July August September October November December'.split()
+def den(x, l): r, m, d = map(int, x.split('-')); return f'{d}. {MES[m-1]} {r}' if l == 'cs' else f'{d} {MEN[m-1]} {r}'
+def kratky(x, n=155): return x if len(x) <= n else x[:n].rsplit(' ', 1)[0].rstrip(',.;: ') + '…'
+def adresa(id, l): return f'/lekce/{id}/' + ('en/' if l == 'en' else '')
+PISMO = re.search(r'<style>(@font-face.*?)</style>', open(K / 'index.html', encoding='utf-8').read(), re.S)[1].replace('url(pisma/', 'url(/pisma/')
+def stranka(l, titul, popis, cesta, telo, obr='/og.jpg', druha=None, ld=None, typ='article'):
+    return f'''<!DOCTYPE html>
+<html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{e(titul)}</title><meta name="description" content="{e(kratky(popis))}"><link rel="canonical" href="{WEB}{cesta}">
+{''.join(f'<link rel="alternate" hreflang="{h}" href="{WEB}{a}">' for h, a in (druha or []))}
+<meta property="og:site_name" content="Jaktože…?"><meta property="og:type" content="{typ}"><meta property="og:url" content="{WEB}{cesta}"><meta property="og:title" content="{e(titul)}"><meta property="og:description" content="{e(kratky(popis))}"><meta property="og:image" content="{WEB}{obr}"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/ikona-180.png" type="image/png"><link rel="apple-touch-icon" href="/ikona-180.png"><meta name="theme-color" content="#ffffff">
+{f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}</script>' if ld else ''}
+<style>{PISMO}</style><link rel="stylesheet" href="/vzhled.css"></head><body class="ctu">
+<header class="hl"><a class="zn" href="/" aria-label="Jaktože…?"><i>jak</i><i>to</i><i>že</i><b>…?</b></a><nav><a href="/lekce/{'en/' if l == 'en' else ''}">{T[l]['cely']}</a>{f'<a href="{druha[1 if l == "cs" else 0][1]}" hreflang="{"en" if l == "cs" else "cs"}">{T[l]["jiny"]}</a>' if druha else ''}</nav></header>
+{telo}
+</body></html>
+'''
+def zapis(p, x):
+    p.parent.mkdir(parents=True, exist_ok=True)
+    if not p.exists() or p.read_text(encoding='utf-8') != x: p.write_text(x, encoding='utf-8'); print('nové', p.relative_to(K))
+VSE = json.load(open(K / 'tyden.json', encoding='utf-8')); VEN = [w for w in VSE if w['datum'] <= DNES and not w.get('vypnuto')]
+VEN.sort(key=lambda w: w['datum'], reverse=True)
+def karta(w, l): return f'''<a class="karta" href="{adresa(w['id'], l)}"><span class="ob"><img src="/lekce/{w['id']}/obal.jpg" alt="" loading="lazy" width="600" height="600"></span><span class="ka"><small class="obr2">{e(w['obor'][l])}</small><span class="na">{e(w['titul'][l])}</span><span class="uv">{e(w.get('uvod', {}).get(l, ''))}</span><small class="dt">{den(w['datum'], l)}</small></span></a>'''
+for w in VSE: # co ještě nevyšlo nebo je vypnuté, stránku nemá
+    if w not in VEN:
+        for p in (K / f"lekce/{w['id']}/index.html", K / f"lekce/{w['id']}/en/index.html"):
+            if p.exists(): p.unlink(); print('smazáno', p.relative_to(K))
+for w in VEN:
+    id = w['id']; L = json.load(open(K / f'lekce/{id}/lekce.json', encoding='utf-8')); D = K / f'lekce/{id}'
+    druha = [('cs', adresa(id, 'cs')), ('en', adresa(id, 'en')), ('x-default', adresa(id, 'cs'))]; Z = list(dict.fromkeys(f['zdroj'] for f in L['fakta'] if f['zdroj'].startswith('https://')))
+    for l in ('cs', 'en'):
+        t = T[l]; P = lambda X: ''.join(f'<p>{e(x[l])}</p>' for x in X)
+        # popisky v obrázcích jsou česky, proto mají obrázky jen české stránky
+        kroky = ''.join(f'''<figure>{f'<img src="/lekce/{id}/krok-{n}.webp" alt="{e(k["popis"][l])}" width="900" height="620" loading="lazy">' if l == 'cs' and (D / f'krok-{n}.webp').exists() else ''}<figcaption>{e(k['popis'][l])}</figcaption></figure>''' for n, k in enumerate(L['nakres']['kroky'], 1))
+        og = f'/lekce/{id}/og.jpg' if l == 'cs' and (D / 'og.jpg').exists() else f'/lekce/{id}/obal.jpg'
+        cta = f'''<p class="jdi"><a class="a" href="/#{id}">{t['cta']}</a><small>{t['cta2']}</small></p>'''
+        telo = f'''<main class="in clanek"><p class="mute">{e(L['obor'][l][0].upper() + L['obor'][l][1:])}, {den(w['datum'], l)}</p><h1>{e(L['titul'][l])}</h1><p class="uvod">{e(L['uvod'][l])}</p>{cta}
+<h2>{e(L['zahada']['otazka'][l])}</h2><p>{e(L['zahada']['odpoved'][l])}</p>
+<h2>{t['krok']}</h2><div class="kroky2">{kroky}</div>
+{''.join(f"<h2>{e(o['h'][l])}</h2>{P(o['p'])}" for o in L['text'] + [L['priklad']])}
+<h2>{t['pohled']}</h2>{P(L.get('pohled', []))}{cta}
+<h2>{t['zdroje']}</h2><p class="mute">{t['ai']}</p><ul class="zdr2">{''.join(f'<li><a href="{e(z)}" rel="noopener">{e(re.sub(r"^https://(www.)?", "", z).rstrip("/")[:90])}</a></li>' for z in Z)}</ul>
+{f'<h2>{t["vic"]}</h2><div class="karty">{"".join(karta(x, l) for x in [x for x in VEN if x["id"] != id][:4])}</div>' if len(VEN) > 1 else ''}<p class="mute lic">{t['lic']}</p></main>'''
+        ld = {'@context': 'https://schema.org', '@type': ['Article', 'LearningResource'], 'headline': L['titul'][l], 'description': L['uvod'][l], 'image': [WEB + og] + [f'{WEB}/lekce/{id}/krok-{n}.webp' for n in range(1, len(L['nakres']['kroky']) + 1) if l == 'cs' and (D / f'krok-{n}.webp').exists()], 'datePublished': w['datum'], 'inLanguage': l, 'isAccessibleForFree': True, 'license': 'https://creativecommons.org/licenses/by/4.0/', 'about': L['obor'][l], 'mainEntityOfPage': WEB + adresa(id, l), 'author': {'@type': 'Organization', 'name': 'Jaktože…?', 'url': WEB}, 'publisher': {'@type': 'Organization', 'name': 'Jaktože…?', 'url': WEB, 'logo': {'@type': 'ImageObject', 'url': WEB + '/ikona-512.png'}}}
+        zapis(D / ('en/index.html' if l == 'en' else 'index.html'), stranka(l, f"{L['titul'][l]} | Jaktože…?", f"{L['zahada']['otazka'][l]} {L['uvod'][l]}", adresa(id, l), telo, og, druha, ld))
+for l in ('cs', 'en'):
+    t = T[l]; druha = [('cs', '/lekce/'), ('en', '/lekce/en/'), ('x-default', '/lekce/')]
+    zapis(K / ('lekce/en/index.html' if l == 'en' else 'lekce/index.html'), stranka(l, f"{t['vse']} | Jaktože…?", t['popis'], druha[0 if l == 'cs' else 1][1], f'''<main class="in" id="temata"><div class="kh"><h1>{t['vse']}</h1><p class="mute">{t['popis']}</p></div><div class="karty">{''.join(karta(w, l) for w in VEN)}</div></main>''', druha=druha, typ='website'))
+nej = VEN[0]['datum'] if VEN else DNES
+U = [('/', nej), ('/lekce/', nej), ('/lekce/en/', nej)] + [(adresa(w['id'], l), w['datum']) for w in VEN for l in ('cs', 'en')]
+zapis(K / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{WEB}{a}</loc><lastmod>{d}</lastmod></url>\n' for a, d in U) + '</urlset>\n')
+zapis(K / 'robots.txt', f'User-agent: *\nAllow: /\nDisallow: /testy/\n\nSitemap: {WEB}/sitemap.xml\n')
+zapis(K / '404.html', stranka('cs', 'Stránka tu není | Jaktože…?', 'Tahle stránka neexistuje.', '/404.html', '<main class="in clanek"><h1>Tady nic není</h1><p class="uvod">Možná lekce ještě nevyšla, nebo je v adrese překlep.</p><p class="jdi"><a class="a" href="/">Dnešní lekce</a></p></main>', typ='website').replace('<link rel="canonical"', '<meta name="robots" content="noindex"><link rel="canonical"'))

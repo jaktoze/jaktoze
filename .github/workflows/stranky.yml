@@ -1,0 +1,19 @@
+# Každý den po půlnoci a po každé změně lekcí vytvoří stránky pro vyhledávače. Žádná AI, nic to nestojí.
+name: Stránky lekcí
+on:
+  schedule: [{cron: '7 22 * * *'}, {cron: '7 23 * * *'}]
+  push: {branches: [main], paths: ['tyden.json', 'lekce/*/lekce.json', 'vyroba/stranky.py', 'vyroba/oznam.py', '.github/workflows/stranky.yml']}
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: stranky}
+jobs:
+  stranky:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "Jaktože"; git config user.email "jaktoze@users.noreply.github.com"
+          uloz() { git add -A; git diff --cached --quiet && return 0; git commit -qm "$1"; for i in 1 2 3; do git pull -q --rebase && git push -q && return 0; sleep 5; done; return 1; }
+          python3 vyroba/stranky.py; uloz "Stránky lekcí pro vyhledávače"
+          python3 vyroba/oznam.py; uloz "Oznámeno vyhledávačům"
