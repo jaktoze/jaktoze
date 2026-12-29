@@ -19,5 +19,8 @@ T=[]
 for f in (K/'lekce').glob('*/lekce.json'):
     id=f.parent.name
     if (f.parent/'obal.jpg').exists(): L=json.load(open(f));T.append({'id':id,'datum':L['datum'],'titul':L['titul'],'obor':L['obor'],'hledat':{j:' '.join([L['uvod'][j],L['zahada']['otazka'][j]]+[o['h'][j] for o in L['text']]+[L['priklad']['h'][j]]) for j in('cs','en')},'styl':L.get('styl','3d'),**L['barvy']})
+# datum a vypnutí lekcí, které už v tyden.json jsou, určuje správa na webu
+STARE={x['id']:x for x in json.load(open(K/'tyden.json'))} if (K/'tyden.json').exists() else {}
+for x in T:x.update({k:STARE[x['id']][k] for k in('datum','vypnuto') if k in STARE.get(x['id'],{})})
 T.sort(key=lambda x:x['datum'])
 json.dump(T,open(K/'tyden.json','w'),ensure_ascii=False);print([x['id'] for x in T])

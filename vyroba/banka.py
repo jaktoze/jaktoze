@@ -11,7 +11,7 @@ ZNAME=set(re.findall(r"^  ([a-z_0-9]+): ",open(K/'modely.js').read()+open(K/'mod
 TYPY=set(re.findall(r"^  (?:async )?([a-z_]+)(?:\(|: )",open(K/'stavebnice.js').read().split('export const TYPY = {')[1],re.M))
 OVERENO=json.load(open(K/'overeno.json'));VL=json.load(open(K/'modely_vlastni.json'))
 DNES=datetime.date.today().isoformat()
-W=[w for w in json.load(open(K/'tyden.json')) if w['datum']>=DNES];dny=[] # co už vyšlo, znovu nekontroluje
+W=[w for w in json.load(open(K/'tyden.json')) if w['datum']>=DNES and not w.get('vypnuto')];dny=[] # co už vyšlo, znovu nekontroluje
 with P() as p:
     b=p.chromium.launch(args=ARG)
     for w in W:
@@ -20,11 +20,11 @@ with P() as p:
         for k,m in (L['nakres'].get('scena') or {}).get('modely',{}).items():
             t=m['typ']
             if m.get('dily') and t not in ZNAME and t not in TYPY:
-                if t not in VL and not E:VL[t]={'dily':m['dily'],'popis':m.get('popis',''),'lekce':id,'den':L['datum']}
+                if t not in VL and not E:VL[t]={'dily':m['dily'],'popis':m.get('popis',''),'lekce':id,'den':w['datum']}
                 nove.append(t)
         for k,m in (L['nakres'].get('kresba') or {}).get('prvky',{}).items(): # nový kreslený model: má vlastní díly a v bance není
             if m.get('dily') and m['typ'] not in PLOCHE:nove.append(m['typ'])
-        dny.append({'id':id,'datum':L['datum'],'text':r.returncode==0,'obraz':not E,'overeno':id in OVERENO,'zdroju':len({f['zdroj'] for f in L['fakta'] if f['zdroj'].startswith('http')}),'fakt':len(L['fakta']),'vady':E+[x for x in r.stdout.split('\n') if x and not re.fullmatch(r'(text|příklad) (cs|en): \d+ slov',x) and x!='V POŘÁDKU'],'nove':nove})
+        dny.append({'id':id,'datum':w['datum'],'text':r.returncode==0,'obraz':not E,'overeno':id in OVERENO,'zdroju':len({f['zdroj'] for f in L['fakta'] if f['zdroj'].startswith('http')}),'fakt':len(L['fakta']),'vady':E+[x for x in r.stdout.split('\n') if x and not re.fullmatch(r'(text|příklad) (cs|en): \d+ slov',x) and x!='V POŘÁDKU'],'nove':nove})
     json.dump(VL,open(K/'modely_vlastni.json','w'),ensure_ascii=False)
     # náhled každého modelu, který si AI vyrobila sama
     (K/'nahledy').mkdir(exist_ok=True)
