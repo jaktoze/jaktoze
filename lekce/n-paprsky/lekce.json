@@ -1,0 +1,3882 @@
+{
+ "id": "n-paprsky",
+ "datum": "2027-01-03",
+ "styl": "skicak",
+ "znak": {
+  "typ": "jmeno",
+  "dily": [
+   [
+    "tvar",
+    "#dfe4f2",
+    [
+     [
+      -0.5,
+      -0.38
+     ],
+     [
+      0.5,
+      -0.38
+     ],
+     [
+      0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "cara",
+    "#a98bf0",
+    [
+     [
+      -0.55,
+      0.12
+     ],
+     [
+      -0.2,
+      0.05
+     ]
+    ],
+    0.1
+   ],
+   [
+    "cara",
+    "#a98bf0",
+    [
+     [
+      0.2,
+      0.05
+     ],
+     [
+      0.58,
+      0.25
+     ]
+    ],
+    0.08
+   ],
+   [
+    "cara",
+    "#a98bf0",
+    [
+     [
+      0.25,
+      -0.08
+     ],
+     [
+      0.58,
+      -0.15
+     ]
+    ],
+    0.08
+   ]
+  ]
+ },
+ "obor": {
+  "cs": "slavné omyly a objevy",
+  "en": "famous mistakes and discoveries"
+ },
+ "barvy": {
+  "pozadi": "#120a24",
+  "pozadi2": "#43307a",
+  "akcent": "#9ff0c0"
+ },
+ "titul": {
+  "cs": "Paprsky, které viděli jen někteří",
+  "en": "The rays only some could see"
+ },
+ "uvod": {
+  "cs": "V roce 1903 oznámil francouzský fyzik René Blondlot nové neviditelné paprsky. Potvrdily je desítky vědců a vyšlo o nich asi 300 článků.",
+  "en": "In 1903 the French physicist René Blondlot announced a new kind of invisible ray. Dozens of scientists confirmed it and about 300 papers were published."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Robert Wood přijel do Blondlotovy laboratoře. Jak během pár hodin zjistil, že paprsky nejsou?",
+   "en": "Robert Wood came to Blondlot’s laboratory. How did he find out within hours that the rays did not exist?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Potají vzal z přístroje důležitý díl",
+     "en": "He secretly took a key part away"
+    }
+   },
+   {
+    "t": {
+     "cs": "Přivezl si citlivější přístroj",
+     "en": "He brought a more sensitive device"
+    },
+    "proc": {
+     "cs": "Žádný přístroj nerozhodoval. Paprsky se poznávaly jen očima, podle slabé změny jasu.",
+     "en": "No device decided the matter. The rays were judged by eye alone, from a faint change in brightness."
+    }
+   },
+   {
+    "t": {
+     "cs": "Našel chybu ve výpočtech",
+     "en": "He found a mistake in the calculations"
+    },
+    "proc": {
+     "cs": "Výpočty nebyly to hlavní. Chyba byla v tom, co lidé ve tmě mysleli, že vidí.",
+     "en": "Calculations were not the point. The error lay in what people thought they saw in the dark."
+    }
+   },
+   {
+    "t": {
+     "cs": "Vyfotil je a snímek byl prázdný",
+     "en": "He photographed them and got nothing"
+    },
+    "proc": {
+     "cs": "Fotky měl naopak Blondlot a vypadaly přesvědčivě. Rozdíly na nich později kritici vysvětlili nestejným osvitem a vyvoláním.",
+     "en": "It was Blondlot who had photographs, and they looked convincing. Critics later put the differences down to uneven exposure and development."
+    }
+   },
+   {
+    "t": {
+     "cs": "Zopakoval pokus doma v Americe",
+     "en": "He repeated the experiment in America"
+    },
+    "proc": {
+     "cs": "To už udělal předtím a nic neviděl. Zastánci paprsků ale tvrdili, že takoví lidé nemají dost citlivé oči.",
+     "en": "He had done that already and saw nothing. But believers said that such people simply lacked sensitive eyes."
+    }
+   },
+   {
+    "t": {
+     "cs": "Přiznal se mu Blondlotův asistent",
+     "en": "Blondlot’s assistant confessed to him"
+    },
+    "proc": {
+     "cs": "Nebylo co přiznat. Asistent i Blondlot paprskům opravdu věřili.",
+     "en": "There was nothing to confess. Both the assistant and Blondlot truly believed in the rays."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Pokusy se dělaly v zatemněné místnosti.",
+    "en": "The experiments were done in a darkened room."
+   },
+   {
+    "cs": "Paprsky měl do pruhů rozkládat hliníkový hranol. Bez něj by žádné pruhy být neměly.",
+    "en": "An aluminium prism was supposed to split the rays into bands. Without it there should be none."
+   },
+   {
+    "cs": "Wood byl známý tím, že rád vyváděl kousky.",
+    "en": "Wood was known for his love of pranks."
+   },
+   {
+    "cs": "Pozorovatelé hlásili totéž, ať byl přístroj celý, nebo ne.",
+    "en": "The observers reported the same thing whether the device was complete or not."
+   }
+  ],
+  "odpoved": {
+   "cs": "Ve tmě vzal hranol a dal si ho do kapsy. Blondlot dál četl stejné výsledky, jako by tam hranol byl. Viděl tedy to, co čekal.",
+   "en": "In the dark he took the prism and put it in his pocket. Blondlot went on reading out the same results as if the prism were there. So he saw what he expected."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Paprsky N popsal v roce 1903 René Blondlot v Nancy. Asi 120 vědců tvrdilo, že je vidí také.",
+   "en": "N-rays were described in 1903 by René Blondlot in Nancy. About 120 scientists claimed to see them too."
+  },
+  {
+   "cs": "Poznávaly se jen okem ve tmě, podle sotva viditelné změny jasu. To dalo prostor přání a očekávání.",
+   "en": "They were judged by eye in the dark, from a barely visible change in brightness. That left room for wishes and expectations."
+  },
+  {
+   "cs": "V roce 1904 vyndal Robert Wood potají hranol z přístroje. Paprsky „byly vidět“ dál, a tím bylo po nich.",
+   "en": "In 1904 Robert Wood secretly removed the prism from the device. The rays were “seen” all the same, and that was the end of them."
+  }
+ ],
+ "nakres": {
+  "kresba": {
+   "prvky": {
+    "n0": {
+     "typ": "pozadi",
+     "barva": "#1c2350",
+     "pos": [
+      0,
+      0
+     ],
+     "videt": 1,
+     "vrstva": 0
+    },
+    "l0": {
+     "typ": "lampicka",
+     "dily": [
+      [
+       "obdelnik",
+       "#c9cfe0",
+       -0.5,
+       -0.55,
+       1.0,
+       1.1,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       0.42,
+       -0.2,
+       0.3,
+       0.4,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#ffd21f",
+       -0.28,
+       -0.3,
+       0.5,
+       0.6,
+       0.1
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       -0.35,
+       0.52,
+       0.7,
+       0.18,
+       0.05
+      ]
+     ],
+     "pos": [
+      -1.55,
+      0.2
+     ],
+     "m": 1.0,
+     "videt": 1,
+     "vrstva": 2,
+     "kolebani": 1
+    },
+    "h0": {
+     "typ": "hranol",
+     "dily": [
+      [
+       "tvar",
+       "#dfe4f2",
+       [
+        [
+         -0.62,
+         -0.5
+        ],
+        [
+         0.62,
+         -0.5
+        ],
+        [
+         0,
+         0.6
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      0,
+      0.05
+     ],
+     "m": 1.0,
+     "videt": 1,
+     "vrstva": 4
+    },
+    "s0": {
+     "typ": "stinitko1",
+     "dily": [
+      [
+       "obdelnik",
+       "#2b3570",
+       -0.42,
+       -1.25,
+       0.84,
+       2.5,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       -1.02,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#b8ffd9",
+       -0.26,
+       -0.5800000000000001,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       -0.14,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#b8ffd9",
+       -0.26,
+       0.30000000000000004,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       0.74,
+       0.52,
+       0.28,
+       0.05
+      ]
+     ],
+     "pos": [
+      1.65,
+      0.15
+     ],
+     "m": 0.95,
+     "videt": 1,
+     "vrstva": 2,
+     "vznaseni": 0.03
+    },
+    "p0": {
+     "typ": "proud",
+     "body": [
+      [
+       -0.85,
+       0.2
+      ],
+      [
+       -0.3,
+       0.15
+      ]
+     ],
+     "tl": 0.07,
+     "barva": "#a98bf0",
+     "rychlost": 0.8,
+     "vrstva": 3
+    },
+    "p0b": {
+     "typ": "proud",
+     "body": [
+      [
+       0.3,
+       0.15
+      ],
+      [
+       1.15,
+       0.5
+      ]
+     ],
+     "tl": 0.07,
+     "barva": "#a98bf0",
+     "rychlost": 0.8,
+     "vrstva": 3
+    },
+    "p0c": {
+     "typ": "proud",
+     "body": [
+      [
+       0.3,
+       0.05
+      ],
+      [
+       1.15,
+       -0.35
+      ]
+     ],
+     "tl": 0.07,
+     "barva": "#a98bf0",
+     "rychlost": 0.8,
+     "vrstva": 3
+    },
+    "o0": {
+     "typ": "oko",
+     "pos": [
+      0,
+      -1.9
+     ],
+     "m": 0.75,
+     "vrstva": 3,
+     "vznaseni": 0.04
+    },
+    "n1": {
+     "typ": "pozadi",
+     "barva": "#1c2350",
+     "pos": [
+      20,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 0
+    },
+    "l1": {
+     "typ": "lampicka",
+     "dily": [
+      [
+       "obdelnik",
+       "#c9cfe0",
+       -0.5,
+       -0.55,
+       1.0,
+       1.1,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       0.42,
+       -0.2,
+       0.3,
+       0.4,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#ffd21f",
+       -0.28,
+       -0.3,
+       0.5,
+       0.6,
+       0.1
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       -0.35,
+       0.52,
+       0.7,
+       0.18,
+       0.05
+      ]
+     ],
+     "pos": [
+      18.15,
+      0.25
+     ],
+     "m": 1.0,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "h1": {
+     "typ": "hranol",
+     "dily": [
+      [
+       "tvar",
+       "#dfe4f2",
+       [
+        [
+         -0.62,
+         -0.5
+        ],
+        [
+         0.62,
+         -0.5
+        ],
+        [
+         0,
+         0.6
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      19.85,
+      0.1
+     ],
+     "m": 1.0,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "s1": {
+     "typ": "stinitko1",
+     "dily": [
+      [
+       "obdelnik",
+       "#2b3570",
+       -0.42,
+       -1.25,
+       0.84,
+       2.5,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       -1.02,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#b8ffd9",
+       -0.26,
+       -0.5800000000000001,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       -0.14,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#b8ffd9",
+       -0.26,
+       0.30000000000000004,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       0.74,
+       0.52,
+       0.28,
+       0.05
+      ]
+     ],
+     "pos": [
+      21.75,
+      0.15
+     ],
+     "m": 1.05,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "q1": {
+     "typ": "proud",
+     "body": [
+      [
+       18.9,
+       0.25
+      ],
+      [
+       19.5,
+       0.2
+      ]
+     ],
+     "tl": 0.08,
+     "barva": "#a98bf0",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "q2": {
+     "typ": "proud",
+     "body": [
+      [
+       20.2,
+       0.2
+      ],
+      [
+       21.25,
+       0.6
+      ]
+     ],
+     "tl": 0.08,
+     "barva": "#a98bf0",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "q3": {
+     "typ": "proud",
+     "body": [
+      [
+       20.2,
+       0.1
+      ],
+      [
+       21.25,
+       -0.35
+      ]
+     ],
+     "tl": 0.08,
+     "barva": "#a98bf0",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "n2": {
+     "typ": "pozadi",
+     "barva": "#1c2350",
+     "pos": [
+      60,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 0
+    },
+    "e2": {
+     "typ": "oko",
+     "pos": [
+      58.75,
+      0.1
+     ],
+     "m": 1.15,
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.03
+    },
+    "t2": {
+     "typ": "prouzek",
+     "dily": [
+      [
+       "obdelnik",
+       "#4a6488",
+       -0.6,
+       -1.1,
+       1.2,
+       2.2,
+       0.12
+      ]
+     ],
+     "pos": [
+      61.4,
+      0.1
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "t2b": {
+     "typ": "prouzekb",
+     "dily": [
+      [
+       "obdelnik",
+       "#628aa8",
+       -0.6,
+       -1.1,
+       1.2,
+       2.2,
+       0.12
+      ]
+     ],
+     "pos": [
+      61.4,
+      0.1
+     ],
+     "m": 1,
+     "a": 0,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "hr3": {
+     "typ": "clanek",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.42,
+       -0.55,
+       0.84,
+       1.1,
+       0.04
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.28,
+         0.32
+        ],
+        [
+         0.28,
+         0.32
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.28,
+         0.12
+        ],
+        [
+         0.28,
+         0.12
+        ]
+       ],
+       0.05
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.28,
+         -0.06
+        ],
+        [
+         0.28,
+         -0.06
+        ]
+       ],
+       0.05
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.28,
+         -0.24
+        ],
+        [
+         0.12,
+         -0.24
+        ]
+       ],
+       0.05
+      ]
+     ],
+     "pos": [
+      41.35,
+      -1.45
+     ],
+     "m": 0.95,
+     "kopie": [
+      [
+       -1.24,
+       0.0,
+       1
+      ],
+      [
+       -0.62,
+       0.0,
+       1
+      ],
+      [
+       0.0,
+       0.0,
+       1
+      ],
+      [
+       0.62,
+       0.0,
+       1
+      ],
+      [
+       1.24,
+       0.0,
+       1
+      ],
+      [
+       -1.14,
+       0.5,
+       1
+      ],
+      [
+       -0.52,
+       0.5,
+       1
+      ],
+      [
+       0.1,
+       0.5,
+       1
+      ],
+      [
+       0.72,
+       0.5,
+       1
+      ],
+      [
+       1.34,
+       0.5,
+       1
+      ],
+      [
+       -1.24,
+       1.0,
+       1
+      ],
+      [
+       -0.62,
+       1.0,
+       1
+      ],
+      [
+       0.0,
+       1.0,
+       1
+      ],
+      [
+       0.62,
+       1.0,
+       1
+      ],
+      [
+       1.24,
+       1.0,
+       1
+      ],
+      [
+       -1.14,
+       1.5,
+       1
+      ],
+      [
+       -0.52,
+       1.5,
+       1
+      ],
+      [
+       0.1,
+       1.5,
+       1
+      ],
+      [
+       0.72,
+       1.5,
+       1
+      ],
+      [
+       1.34,
+       1.5,
+       1
+      ],
+      [
+       -1.24,
+       2.0,
+       1
+      ],
+      [
+       -0.62,
+       2.0,
+       1
+      ],
+      [
+       0.0,
+       2.0,
+       1
+      ],
+      [
+       0.62,
+       2.0,
+       1
+      ],
+      [
+       1.24,
+       2.0,
+       1
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 2,
+     "postup": 0.04
+    },
+    "c3": {
+     "typ": "clovek",
+     "pos": [
+      38.35,
+      -1.95
+     ],
+     "m": 1.25,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.5
+    },
+    "c3b": {
+     "typ": "clovek",
+     "pos": [
+      39.3,
+      -1.95
+     ],
+     "m": 1.25,
+     "barva": "#5fcb6d",
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.5,
+     "faze": 1
+    },
+    "n4": {
+     "typ": "pozadi",
+     "barva": "#1c2350",
+     "pos": [
+      80,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 0
+    },
+    "l4": {
+     "typ": "lampicka",
+     "dily": [
+      [
+       "obdelnik",
+       "#c9cfe0",
+       -0.5,
+       -0.55,
+       1.0,
+       1.1,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       0.42,
+       -0.2,
+       0.3,
+       0.4,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#ffd21f",
+       -0.28,
+       -0.3,
+       0.5,
+       0.6,
+       0.1
+      ],
+      [
+       "obdelnik",
+       "#8d94a8",
+       -0.35,
+       0.52,
+       0.7,
+       0.18,
+       0.05
+      ]
+     ],
+     "pos": [
+      78.1,
+      1.45
+     ],
+     "m": 0.9,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "h4": {
+     "typ": "hranol",
+     "dily": [
+      [
+       "tvar",
+       "#dfe4f2",
+       [
+        [
+         -0.62,
+         -0.5
+        ],
+        [
+         0.62,
+         -0.5
+        ],
+        [
+         0,
+         0.6
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      79.55,
+      1.3
+     ],
+     "m": 0.9,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "s4": {
+     "typ": "stinitko1",
+     "dily": [
+      [
+       "obdelnik",
+       "#2b3570",
+       -0.42,
+       -1.25,
+       0.84,
+       2.5,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       -1.02,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#b8ffd9",
+       -0.26,
+       -0.5800000000000001,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       -0.14,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#b8ffd9",
+       -0.26,
+       0.30000000000000004,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       0.74,
+       0.52,
+       0.28,
+       0.05
+      ]
+     ],
+     "pos": [
+      81.8,
+      1.4
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "s4b": {
+     "typ": "stinitko0",
+     "dily": [
+      [
+       "obdelnik",
+       "#2b3570",
+       -0.42,
+       -1.25,
+       0.84,
+       2.5,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       -1.02,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       -0.5800000000000001,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       -0.14,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       0.30000000000000004,
+       0.52,
+       0.28,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#5f86a8",
+       -0.26,
+       0.74,
+       0.52,
+       0.28,
+       0.05
+      ]
+     ],
+     "pos": [
+      81.8,
+      1.4
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 2.1,
+     "a": 0
+    },
+    "bu4": {
+     "typ": "bublinka",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.05,
+         0.1
+        ],
+        [
+         -0.9,
+         0.5
+        ],
+        [
+         0,
+         0.64
+        ],
+        [
+         0.9,
+         0.5
+        ],
+        [
+         1.05,
+         0.1
+        ],
+        [
+         0.9,
+         -0.3
+        ],
+        [
+         0,
+         -0.44
+        ],
+        [
+         -0.9,
+         -0.3
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.3,
+       -0.64,
+       0.12
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.4,
+       -0.86,
+       0.07
+      ]
+     ],
+     "pos": [
+      81.0,
+      0.2
+     ],
+     "m": 0.62,
+     "a": 0,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "oc4": {
+     "typ": "fajfka",
+     "pos": [
+      81.0,
+      0.27
+     ],
+     "m": 0.42,
+     "a": 0,
+     "videt": 0,
+     "vrstva": 6
+    },
+    "w4": {
+     "typ": "clovek",
+     "pos": [
+      79.55,
+      -2.45
+     ],
+     "m": 1.25,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b4": {
+     "typ": "clovek",
+     "pos": [
+      81.3,
+      -2.45
+     ],
+     "m": 1.25,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "u4": {
+     "typ": "proud",
+     "body": [
+      [
+       78.8,
+       1.45
+      ],
+      [
+       79.25,
+       1.4
+      ]
+     ],
+     "tl": 0.07,
+     "barva": "#a98bf0",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "u5": {
+     "typ": "proud",
+     "body": [
+      [
+       79.85,
+       1.4
+      ],
+      [
+       81.35,
+       1.6
+      ]
+     ],
+     "tl": 0.07,
+     "barva": "#a98bf0",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "n5": {
+     "typ": "pozadi",
+     "barva": "#1c2350",
+     "pos": [
+      100,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 0
+    },
+    "pi": {
+     "typ": "pilnik",
+     "dily": [
+      [
+       "obdelnik",
+       "#8d94a8",
+       -1.0,
+       -0.16,
+       1.55,
+       0.32,
+       0.04
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.8,
+         -0.14
+        ],
+        [
+         -0.6,
+         0.14
+        ]
+       ],
+       0.03
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.5,
+         -0.14
+        ],
+        [
+         -0.3,
+         0.14
+        ]
+       ],
+       0.03
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.2,
+         -0.14
+        ],
+        [
+         0,
+         0.14
+        ]
+       ],
+       0.03
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.1,
+         -0.14
+        ],
+        [
+         0.3,
+         0.14
+        ]
+       ],
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ff9d3c",
+       0.52,
+       -0.2,
+       0.62,
+       0.4,
+       0.12
+      ]
+     ],
+     "pos": [
+      98.75,
+      0.9
+     ],
+     "m": 0.98,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "dr": {
+     "typ": "drevo",
+     "dily": [
+      [
+       "obdelnik",
+       "#c08a52",
+       -1.0,
+       -0.2,
+       2.1,
+       0.4,
+       0.08
+      ],
+      [
+       "cara",
+       "#8a5a34",
+       [
+        [
+         -0.8,
+         0.04
+        ],
+        [
+         -0.1,
+         0.0
+        ],
+        [
+         0.8,
+         0.06
+        ]
+       ],
+       0.04
+      ],
+      [
+       "cara",
+       "#8a5a34",
+       [
+        [
+         -0.6,
+         -0.1
+        ],
+        [
+         0.5,
+         -0.08
+        ]
+       ],
+       0.04
+      ]
+     ],
+     "pos": [
+      98.75,
+      2.9
+     ],
+     "m": 0.98,
+     "a": 0,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b5": {
+     "typ": "clovek",
+     "pos": [
+      101.4,
+      -2.2
+     ],
+     "m": 1.4,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.5
+    },
+    "bu5": {
+     "typ": "bublinka",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.05,
+         0.1
+        ],
+        [
+         -0.9,
+         0.5
+        ],
+        [
+         0,
+         0.64
+        ],
+        [
+         0.9,
+         0.5
+        ],
+        [
+         1.05,
+         0.1
+        ],
+        [
+         0.9,
+         -0.3
+        ],
+        [
+         0,
+         -0.44
+        ],
+        [
+         -0.9,
+         -0.3
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.3,
+       -0.64,
+       0.12
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.4,
+       -0.86,
+       0.07
+      ]
+     ],
+     "pos": [
+      101.3,
+      1.15
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.04
+    },
+    "oc5": {
+     "typ": "fajfka",
+     "pos": [
+      101.3,
+      1.25
+     ],
+     "m": 0.6,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "zd": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       119.92,
+       -1.9
+      ],
+      [
+       120.08,
+       -1.9
+      ],
+      [
+       120.08,
+       1.9
+      ],
+      [
+       119.92,
+       1.9
+      ]
+     ],
+     "barva": "#8d94a8",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "c6": {
+     "typ": "clovek",
+     "pos": [
+      118.6,
+      -1.9
+     ],
+     "m": 1.35,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "c7": {
+     "typ": "clovek",
+     "pos": [
+      121.5,
+      -1.9
+     ],
+     "m": 1.35,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "vy": {
+     "typ": "vypinac",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.4,
+       -0.6,
+       0.8,
+       1.2,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#5fcb6d",
+       -0.18,
+       0,
+       0.36,
+       0.42,
+       0.06
+      ]
+     ],
+     "pos": [
+      118.6,
+      1.15
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "vy2": {
+     "typ": "vypinac2",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.4,
+       -0.6,
+       0.8,
+       1.2,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#ff4a5f",
+       -0.18,
+       -0.42,
+       0.36,
+       0.42,
+       0.06
+      ]
+     ],
+     "pos": [
+      118.6,
+      1.15
+     ],
+     "m": 0.85,
+     "a": 0,
+     "videt": 0,
+     "vrstva": 3.1
+    },
+    "bu6": {
+     "typ": "bublinka",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.05,
+         0.1
+        ],
+        [
+         -0.9,
+         0.5
+        ],
+        [
+         0,
+         0.64
+        ],
+        [
+         0.9,
+         0.5
+        ],
+        [
+         1.05,
+         0.1
+        ],
+        [
+         0.9,
+         -0.3
+        ],
+        [
+         0,
+         -0.44
+        ],
+        [
+         -0.9,
+         -0.3
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.3,
+       -0.64,
+       0.12
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.4,
+       -0.86,
+       0.07
+      ]
+     ],
+     "pos": [
+      121.4,
+      1.25
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.04
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     -0.35,
+     5,
+     5.3
+    ],
+    "noc": 1
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "n0": {
+       "videt": 0
+      },
+      "l0": {
+       "videt": 0
+      },
+      "h0": {
+       "videt": 0
+      },
+      "s0": {
+       "videt": 0
+      },
+      "p0": {
+       "videt": 0
+      },
+      "p0b": {
+       "videt": 0
+      },
+      "p0c": {
+       "videt": 0
+      },
+      "o0": {
+       "videt": 0
+      },
+      "n1": {
+       "videt": 1
+      },
+      "l1": {
+       "videt": 1
+      },
+      "h1": {
+       "videt": 1
+      },
+      "s1": {
+       "videt": 1
+      },
+      "q1": {
+       "videt": 1
+      },
+      "q2": {
+       "videt": 1
+      },
+      "q3": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      0.0,
+      5.4,
+      4.4
+     ]
+    },
+    {
+     "zmeny": {
+      "n1": {
+       "videt": 0
+      },
+      "l1": {
+       "videt": 0
+      },
+      "h1": {
+       "videt": 0
+      },
+      "s1": {
+       "videt": 0
+      },
+      "q1": {
+       "videt": 0
+      },
+      "q2": {
+       "videt": 0
+      },
+      "q3": {
+       "videt": 0
+      },
+      "n2": {
+       "videt": 1
+      },
+      "e2": {
+       "videt": 1
+      },
+      "t2": {
+       "videt": 1
+      },
+      "t2b": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Pusť paprsky",
+       "en": "Switch on the rays"
+      },
+      "zmeny": {
+       "t2b": {
+        "a": 1
+       }
+      },
+      "tempo": 2.4
+     },
+     "kamera": [
+      60,
+      0.05,
+      5.4,
+      4.2
+     ]
+    },
+    {
+     "zmeny": {
+      "n2": {
+       "videt": 0
+      },
+      "e2": {
+       "videt": 0
+      },
+      "t2": {
+       "videt": 0
+      },
+      "t2b": {
+       "videt": 0
+      },
+      "hr3": {
+       "videt": 1
+      },
+      "c3": {
+       "videt": 1
+      },
+      "c3b": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Přidej články",
+       "en": "Add papers"
+      },
+      "zmeny": {
+       "hr3": {
+        "postup": 1
+       }
+      },
+      "tempo": 3
+     },
+     "kamera": [
+      40.4,
+      -0.35,
+      5.7,
+      4.7
+     ]
+    },
+    {
+     "zmeny": {
+      "hr3": {
+       "videt": 0
+      },
+      "c3": {
+       "videt": 0
+      },
+      "c3b": {
+       "videt": 0
+      },
+      "n4": {
+       "videt": 1
+      },
+      "l4": {
+       "videt": 1
+      },
+      "h4": {
+       "videt": 1
+      },
+      "s4": {
+       "videt": 1
+      },
+      "s4b": {
+       "videt": 1
+      },
+      "bu4": {
+       "videt": 1
+      },
+      "oc4": {
+       "videt": 1
+      },
+      "w4": {
+       "videt": 1
+      },
+      "b4": {
+       "videt": 1
+      },
+      "u4": {
+       "videt": 1
+      },
+      "u5": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Vezmi hranol",
+       "en": "Take the prism"
+      },
+      "zmeny": {
+       "h4": {
+        "pos": [
+         79.95,
+         -1.75
+        ],
+        "m": 0.4
+       },
+       "u5": {
+        "a": 0
+       },
+       "s4b": {
+        "a": 1
+       },
+       "bu4": {
+        "a": 1
+       },
+       "oc4": {
+        "a": 1
+       }
+      },
+      "tempo": 1.8
+     },
+     "kamera": [
+      80,
+      -0.15,
+      5.4,
+      5.7
+     ]
+    },
+    {
+     "zmeny": {
+      "n4": {
+       "videt": 0
+      },
+      "l4": {
+       "videt": 0
+      },
+      "h4": {
+       "videt": 0
+      },
+      "s4": {
+       "videt": 0
+      },
+      "s4b": {
+       "videt": 0
+      },
+      "bu4": {
+       "videt": 0
+      },
+      "oc4": {
+       "videt": 0
+      },
+      "w4": {
+       "videt": 0
+      },
+      "b4": {
+       "videt": 0
+      },
+      "u4": {
+       "videt": 0
+      },
+      "u5": {
+       "videt": 0
+      },
+      "n5": {
+       "videt": 1
+      },
+      "pi": {
+       "videt": 1
+      },
+      "dr": {
+       "videt": 1
+      },
+      "b5": {
+       "videt": 1
+      },
+      "bu5": {
+       "videt": 1
+      },
+      "oc5": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Vyměň pilník",
+       "en": "Swap the file"
+      },
+      "zmeny": {
+       "pi": {
+        "pos": [
+         98.75,
+         -1.5
+        ],
+        "a": 0
+       },
+       "dr": {
+        "pos": [
+         98.75,
+         0.9
+        ],
+        "a": 1
+       }
+      },
+      "tempo": 2
+     },
+     "kamera": [
+      100.1,
+      0.05,
+      5.4,
+      4.8
+     ]
+    },
+    {
+     "zmeny": {
+      "n5": {
+       "videt": 0
+      },
+      "pi": {
+       "videt": 0
+      },
+      "dr": {
+       "videt": 0
+      },
+      "b5": {
+       "videt": 0
+      },
+      "bu5": {
+       "videt": 0
+      },
+      "oc5": {
+       "videt": 0
+      },
+      "zd": {
+       "videt": 1
+      },
+      "c6": {
+       "videt": 1
+      },
+      "c7": {
+       "videt": 1
+      },
+      "vy": {
+       "videt": 1
+      },
+      "vy2": {
+       "videt": 1
+      },
+      "bu6": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Přepni",
+       "en": "Switch"
+      },
+      "zmeny": {
+       "vy2": {
+        "a": 1
+       }
+      },
+      "tempo": 1.4
+     },
+     "kamera": [
+      120,
+      0.0,
+      5.4,
+      4.7
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "lampa",
+      "en": "lamp"
+     },
+     "u": [
+      18.15,
+      -0.75
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "hranol z hliníku",
+      "en": "aluminium prism"
+     },
+     "u": [
+      19.85,
+      -0.75
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "svítící proužky",
+      "en": "glowing strips"
+     },
+     "u": [
+      21.6,
+      -1.5
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "paprsky N",
+      "en": "N-rays"
+     },
+     "u": [
+      19.1,
+      0.75
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "svítí víc?",
+      "en": "is it brighter?"
+     },
+     "u": [
+      61.4,
+      -1.35
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "asi 300 článků",
+      "en": "about 300 papers"
+     },
+     "u": [
+      41.35,
+      -2.3
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "Wood",
+      "en": "Wood"
+     },
+     "u": [
+      79.55,
+      -2.75
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "Blondlot",
+      "en": "Blondlot"
+     },
+     "u": [
+      81.3,
+      -2.75
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "„vidím je“",
+      "en": "“I see them”"
+     },
+     "u": [
+      80.0,
+      0.95
+     ],
+     "od": 3,
+     "do": 3,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "pilník",
+      "en": "file"
+     },
+     "u": [
+      98.75,
+      0.25
+     ],
+     "od": 4,
+     "do": 4,
+     "jen": 0
+    },
+    {
+     "text": {
+      "cs": "kus dřeva",
+      "en": "piece of wood"
+     },
+     "u": [
+      98.75,
+      0.25
+     ],
+     "od": 4,
+     "do": 4,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "„vidím je“",
+      "en": "“I see them”"
+     },
+     "u": [
+      101.3,
+      2.05
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "přepíná a zapisuje",
+      "en": "switches and notes"
+     },
+     "u": [
+      118.6,
+      -2.2
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "hádá, nic neví",
+      "en": "guesses, knows nothing"
+     },
+     "u": [
+      121.5,
+      -2.2
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "svítí?",
+      "en": "on?"
+     },
+     "u": [
+      121.4,
+      1.36
+     ],
+     "od": 5,
+     "do": 5
+    }
+   ]
+  },
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Takhle měl pokus fungovat. Lampa vysílá paprsky N, hliníkový hranol je rozdělí a slabě svítící proužek se na některých místech trochu rozjasní.",
+     "en": "This is how it was meant to work. A lamp sends out N-rays, an aluminium prism splits them, and a faintly glowing strip gets slightly brighter in some places."
+    },
+    "lenoch": {
+     "cs": "Paprsky měl rozdělit hranol a rozjasnit slabé proužky.",
+     "en": "A prism was meant to split the rays and brighten faint strips."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Změna jasu byla na hranici toho, co oko vůbec pozná. Dívali se na ni lidé, kteří věděli, kdy mají něco vidět.",
+     "en": "The change in brightness was at the limit of what an eye can tell. And the people watching knew when they were supposed to see something."
+    },
+    "lenoch": {
+     "cs": "Rozdíl byl skoro neviditelný a každý ho hledal jen okem.",
+     "en": "The difference was almost invisible and judged only by eye."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Přesto paprsky hlásilo asi 120 vědců a vyšlo kolem 300 článků. Hlavně ve Francii. Kdo nic neviděl, měl prý málo citlivé oči.",
+     "en": "Even so, about 120 scientists reported the rays and around 300 papers came out, mostly in France. Those who saw nothing were told their eyes were not sensitive enough."
+    },
+    "lenoch": {
+     "cs": "Paprsky potvrdilo přes sto vědců, i když nebyly.",
+     "en": "Over a hundred scientists confirmed rays that did not exist."
+    }
+   },
+   {
+    "popis": {
+     "cs": "V létě 1904 přijel Američan Robert Wood. Ve tmě nenápadně vzal hranol. Blondlot dál hlásil stejné výsledky, i když přístroj nemohl fungovat.",
+     "en": "In summer 1904 the American Robert Wood visited. In the dark he quietly took the prism. Blondlot kept reporting the same results, although the device could not work."
+    },
+    "lenoch": {
+     "cs": "Wood vzal hranol. Blondlot viděl paprsky dál.",
+     "en": "Wood took the prism. Blondlot still saw the rays."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Pak ještě vyměnil velký pilník, který měl paprsky vydávat, za kus dřeva. Ze dřeva podle Blondlota paprsky nešly. Pozorovatelé je přesto viděli.",
+     "en": "Then he also swapped a large file, said to give off the rays, for a piece of wood. According to Blondlot, wood gave none. The observers saw them anyway."
+    },
+    "lenoch": {
+     "cs": "Místo pilníku bylo dřevo. Paprsky „svítily“ i tak.",
+     "en": "Wood replaced the file. The rays “shone” anyway."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Obrana je jednoduchá. Jeden člověk přístroj zapíná a vypíná, druhý hádá a neví, co je právě pravda. Teprve pak se výsledky porovnají.",
+     "en": "The defence is simple. One person switches the device on and off, the other guesses without knowing which it is. Only then are the results compared."
+    },
+    "lenoch": {
+     "cs": "Kdo se dívá, nesmí vědět, co má vidět.",
+     "en": "Whoever is watching must not know what to expect."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Doba nových paprsků",
+    "en": "An age of new rays"
+   },
+   "p": [
+    {
+     "cs": "V roce 1895 objevil Wilhelm Röntgen paprsky X, které ukázaly kosti v ruce. V roce 1901 za ně dostal první Nobelovu cenu za fyziku. Každý čekal, že podobných objevů bude víc.",
+     "en": "In 1895 Wilhelm Röntgen discovered X-rays, which showed the bones in a hand. In 1901 they brought him the first Nobel Prize in Physics. Everybody expected more such discoveries."
+    },
+    {
+     "cs": "Blondlot byl uznávaný fyzik a člen korespondent francouzské Akademie věd. Paprsky pojmenoval N podle svého města Nancy. Pro Francouze to byla i věc hrdosti, protože Röntgen byl Němec.",
+     "en": "Blondlot was a respected physicist and a corresponding member of the French Academy of Sciences. He named the rays N after his city, Nancy. For the French it was also a matter of pride, because Röntgen was German."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "l": {
+      "typ": "lampicka",
+      "dily": [
+       [
+        "obdelnik",
+        "#c9cfe0",
+        -0.5,
+        -0.55,
+        1.0,
+        1.1,
+        0.12
+       ],
+       [
+        "obdelnik",
+        "#8d94a8",
+        0.42,
+        -0.2,
+        0.3,
+        0.4,
+        0.05
+       ],
+       [
+        "obdelnik",
+        "#ffd21f",
+        -0.28,
+        -0.3,
+        0.5,
+        0.6,
+        0.1
+       ],
+       [
+        "obdelnik",
+        "#8d94a8",
+        -0.35,
+        0.52,
+        0.7,
+        0.18,
+        0.05
+       ]
+      ],
+      "pos": [
+       -1.6,
+       0.0
+      ],
+      "m": 1.35,
+      "videt": 1,
+      "vrstva": 2
+     },
+     "p": {
+      "typ": "proud",
+      "body": [
+       [
+        -0.55,
+        0.0
+       ],
+       [
+        0.6,
+        0.0
+       ]
+      ],
+      "tl": 0.09,
+      "barva": "#a98bf0",
+      "rychlost": 0.8
+     },
+     "r": {
+      "typ": "ruka_rtg",
+      "dily": [
+       [
+        "obdelnik",
+        "#1c2350",
+        -0.95,
+        -1.25,
+        1.9,
+        2.5,
+        0.08
+       ],
+       [
+        "cara",
+        "#dfe8ff",
+        [
+         [
+          0,
+          -1.0
+         ],
+         [
+          0,
+          -0.25
+         ]
+        ],
+        0.2
+       ],
+       [
+        "cara",
+        "#dfe8ff",
+        [
+         [
+          -0.02,
+          -0.25
+         ],
+         [
+          -0.55,
+          0.526
+         ]
+        ],
+        0.11
+       ],
+       [
+        "cara",
+        "#dfe8ff",
+        [
+         [
+          0.09999999999999999,
+          -0.25
+         ],
+         [
+          -0.19000000000000006,
+          0.6659999999999999
+         ]
+        ],
+        0.11
+       ],
+       [
+        "cara",
+        "#dfe8ff",
+        [
+         [
+          0.22,
+          -0.25
+         ],
+         [
+          0.16999999999999993,
+          0.694
+         ]
+        ],
+        0.11
+       ],
+       [
+        "cara",
+        "#dfe8ff",
+        [
+         [
+          0.33999999999999997,
+          -0.25
+         ],
+         [
+          0.53,
+          0.554
+         ]
+        ],
+        0.11
+       ],
+       [
+        "cara",
+        "#dfe8ff",
+        [
+         [
+          0.05,
+          -0.45
+         ],
+         [
+          0.68,
+          0.05
+         ]
+        ],
+        0.11
+       ]
+      ],
+      "pos": [
+       1.7,
+       0.05
+      ],
+      "m": 1.2,
+      "vrstva": 2
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "paprsky X, 1895",
+       "en": "X-rays, 1895"
+      },
+      "u": [
+       -1.6,
+       -1.35
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Svítilo skoro všechno",
+    "en": "Almost everything glowed"
+   },
+   "p": [
+    {
+     "cs": "Seznam zdrojů rychle rostl: Slunce, plynové lampy, kovy. Paprsky prý prošly dřevem i kovem, ale zastavila je voda. Daly se prý i uložit do cihly.",
+     "en": "The list of sources grew fast: the Sun, gas lamps, metals. The rays were said to pass through wood and metal but to be stopped by water. They could even be stored in a brick."
+    },
+    {
+     "cs": "Vědec Augustin Charpentier tvrdil, že je vydává lidský mozek, svaly a nervy. Jean Becquerel oznámil, že se dají vést drátem.",
+     "en": "Augustin Charpentier claimed that the human brain, muscles and nerves gave them off. Jean Becquerel announced that they could be sent along a wire."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "s": {
+      "typ": "slunce",
+      "pos": [
+       -1.95,
+       0.6
+      ],
+      "m": 0.8,
+      "kolebani": 4
+     },
+     "m": {
+      "typ": "mozek",
+      "pos": [
+       0,
+       -0.75
+      ],
+      "m": 0.9
+     },
+     "c": {
+      "typ": "cihla",
+      "dily": [
+       [
+        "obdelnik",
+        "#d9654a",
+        -0.75,
+        -0.35,
+        1.5,
+        0.7,
+        0.04
+       ]
+      ],
+      "pos": [
+       1.9,
+       0.55
+      ],
+      "m": 1.1
+     },
+     "p1": {
+      "typ": "proud",
+      "body": [
+       [
+        -1.2,
+        0.6
+       ],
+       [
+        -0.5,
+        0.9
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#a98bf0",
+      "rychlost": 0.7
+     },
+     "p2": {
+      "typ": "proud",
+      "body": [
+       [
+        0,
+        0.1
+       ],
+       [
+        0,
+        0.95
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#a98bf0",
+      "rychlost": 0.7
+     },
+     "p3": {
+      "typ": "proud",
+      "body": [
+       [
+        1.2,
+        0.85
+       ],
+       [
+        0.55,
+        1.15
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#a98bf0",
+      "rychlost": 0.7
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "z tohohle všeho měly svítit",
+       "en": "all of these were said to glow"
+      },
+      "u": [
+       0,
+       -1.75
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Kdo nic neviděl",
+    "en": "Those who saw nothing"
+   },
+   "p": [
+    {
+     "cs": "Slavní fyzici William Thomson (lord Kelvin), William Crookes a Heinrich Rubens pokus zopakovali a neviděli nic. Robert Wood z Baltimoru prý promarnil celé dopoledne. Odpověď zastánců zněla: nemáte dost citlivé oči. Takové tvrzení nejde vyvrátit dalším díváním. Kdo paprsky viděl, měl pravdu, a kdo ne, měl smůlu.",
+     "en": "The famous physicists Lord Kelvin, William Crookes and Heinrich Rubens repeated the experiment and saw nothing. Robert Wood of Baltimore said he had wasted a whole morning. The believers replied: your eyes are not sensitive enough. No amount of further looking can disprove a claim like that. Whoever saw the rays was right, and whoever did not was simply unlucky."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "n": {
+      "typ": "pozadi",
+      "barva": "#1c2350",
+      "pos": [
+       0,
+       0
+      ],
+      "videt": 1,
+      "vrstva": 0
+     },
+     "a": {
+      "typ": "clovek",
+      "pos": [
+       -1.6,
+       -1.6
+      ],
+      "m": 1.55,
+      "barva": "#5ab8ff",
+      "videt": 1,
+      "vrstva": 3
+     },
+     "b": {
+      "typ": "clovek",
+      "pos": [
+       1.5,
+       -1.6
+      ],
+      "m": 1.55,
+      "barva": "#ff9d3c",
+      "videt": 1,
+      "vrstva": 3
+     },
+     "f": {
+      "typ": "fajfka",
+      "pos": [
+       -1.6,
+       1.25
+      ],
+      "m": 0.6,
+      "vrstva": 3
+     },
+     "x": {
+      "typ": "krizek",
+      "pos": [
+       1.5,
+       1.25
+      ],
+      "m": 0.6,
+      "vrstva": 3
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "„vidím“",
+       "en": "“I see it”"
+      },
+      "u": [
+       -1.6,
+       -1.85
+      ]
+     },
+     {
+      "text": {
+       "cs": "„nic“",
+       "en": "“nothing”"
+      },
+      "u": [
+       1.5,
+       -1.85
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Tři hodiny v Nancy",
+    "en": "Three hours in Nancy"
+   },
+   "p": [
+    {
+     "cs": "Wood proto nesledoval paprsky, ale pozorovatele. Strávil v laboratoři přes tři hodiny a po každém triku sledoval, co lidé hlásí. Dopis o tom vyšel v časopise Nature 29. září 1904.",
+     "en": "So Wood did not watch the rays, he watched the observers. He spent over three hours in the laboratory and after each trick noted what people reported. His letter about it appeared in the journal Nature on 29 September 1904."
+    },
+    {
+     "cs": "Během několika měsíců paprskům skoro nikdo nevěřil. Blondlot svůj omyl nikdy nepřiznal. Podle svědectví jim věřil ještě v roce 1926.",
+     "en": "Within months almost nobody believed in the rays. Blondlot never admitted his mistake. He is reported to have believed in them as late as 1926."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "d": {
+      "typ": "dopis",
+      "pos": [
+       -0.9,
+       0
+      ],
+      "m": 1.9,
+      "kolebani": 1.5
+     },
+     "h": {
+      "typ": "hranol",
+      "dily": [
+       [
+        "tvar",
+        "#dfe4f2",
+        [
+         [
+          -0.62,
+          -0.5
+         ],
+         [
+          0.62,
+          -0.5
+         ],
+         [
+          0,
+          0.6
+         ]
+        ]
+       ]
+      ],
+      "pos": [
+       1.75,
+       -0.1
+      ],
+      "m": 1.1,
+      "videt": 1,
+      "vrstva": 4
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "Nature, 29. září 1904",
+       "en": "Nature, 29 September 1904"
+      },
+      "u": [
+       -0.9,
+       -1.2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Trik, který se povedl i naopak",
+    "en": "The trick that worked in reverse too"
+   },
+   "p": [
+    {
+     "cs": "Jedna verze příběhu má ještě dohru. Wood prý hranol vrátil, ale asistent zahlédl jen pohyb a myslel si, že ho zrovna bere. Paprsky pak nebyly vidět, i když byl přístroj v pořádku.",
+     "en": "One version of the story has a sequel. Wood is said to have put the prism back, but the assistant only noticed a movement and thought he was taking it. Then the rays could not be seen, although the device was complete."
+    },
+    {
+     "cs": "Obojí ukazuje totéž. Pozorovatelé nehlásili, co dělá přístroj, ale co si o něm mysleli.",
+     "en": "Both cases show the same thing. The observers did not report what the device was doing, but what they believed about it."
+    }
+   ],
+   "obr": {
+    "krok": 4,
+    "u": 1,
+    "kamera": [
+     100.1,
+     0,
+     7,
+     4.7
+    ],
+    "popisky": []
+   }
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Proč lékaři nevědí, komu dali lék",
+   "en": "Why doctors do not know who got the drug"
+  },
+  "p": [
+   {
+    "cs": "Stejná past číhá na každého, kdo výsledek posuzuje okem nebo dojmem. Při zkoušení léků proto část lidí dostane lék a část stejně vypadající přípravek bez účinku. Kdo výsledky hodnotí, neví, kdo dostal co.",
+    "en": "The same trap awaits anyone who judges a result by eye or by feel. When drugs are tested, some people get the drug and others get an identical-looking preparation without effect. Whoever rates the results does not know who got what."
+   },
+   {
+    "cs": "Dánští vědci porovnali 16 takových studií, kde stejné pacienty hodnotili lidé, kteří to věděli, i ti, kteří ne. Ti první viděli účinek v průměru o 68 procent větší. Nelhali. Jen čekali, že něco uvidí.",
+    "en": "Danish researchers compared 16 studies in which the same patients were rated both by people who knew and by people who did not. The first group saw an effect 68 percent larger on average. They were not lying. They just expected to see something."
+   }
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0,
+    6.4,
+    4.2
+   ],
+   "prvky": {
+    "a": {
+     "typ": "lahvicka",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.5,
+       -0.8,
+       1.0,
+       1.4,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#ff4a5f",
+       -0.42,
+       0.6,
+       0.84,
+       0.3,
+       0.06
+      ],
+      [
+       "obdelnik",
+       "#5ab8ff",
+       -0.5,
+       -0.35,
+       1.0,
+       0.5,
+       0.02
+      ]
+     ],
+     "pos": [
+      -1.6,
+      0
+     ],
+     "m": 1.25
+    },
+    "b": {
+     "typ": "lahvicka",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.5,
+       -0.8,
+       1.0,
+       1.4,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#ff4a5f",
+       -0.42,
+       0.6,
+       0.84,
+       0.3,
+       0.06
+      ],
+      [
+       "obdelnik",
+       "#5ab8ff",
+       -0.5,
+       -0.35,
+       1.0,
+       0.5,
+       0.02
+      ]
+     ],
+     "pos": [
+      1.6,
+      0
+     ],
+     "m": 1.25
+    }
+   },
+   "popisky": [
+    {
+     "text": {
+      "cs": "lék",
+      "en": "drug"
+     },
+     "u": [
+      -1.6,
+      -1.4
+     ]
+    },
+    {
+     "text": {
+      "cs": "nic v tom není",
+      "en": "nothing in it"
+     },
+     "u": [
+      1.6,
+      -1.4
+     ]
+    },
+    {
+     "text": {
+      "cs": "stejný obal",
+      "en": "same bottle"
+     },
+     "u": [
+      0,
+      0.1
+     ]
+    }
+   ]
+  }
+ },
+ "pohled": [
+  {
+   "cs": "Často se vypráví, že Blondlot kvůli ostudě zešílel a umřel. Doklady ukazují, že je to aspoň přehnané. Dožil se roku 1930, tedy dalších 26 let.",
+   "en": "It is often told that the disgrace drove Blondlot mad and killed him. The evidence suggests this is at least exaggerated. He lived until 1930, another 26 years."
+  },
+  {
+   "cs": "Nebyl to ani podvodník. Podváděly ho vlastní oči, slabé světlo a snad i asistent, který mu všechno potvrzoval. Stejně se může splést kdokoli chytrý, kdo si něco moc přeje. Proto věda nespoléhá na poctivost, ale na pokusy, které přání nepustí dovnitř.",
+   "en": "Nor was he a fraud. He was fooled by his own eyes, by the dim light and perhaps by an assistant who confirmed everything. Any clever person who badly wants something can go wrong the same way. That is why science relies not on honesty but on experiments that keep wishes out."
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "Co přesně ukázal Woodův trik s hranolem?",
+    "en": "What exactly did Wood’s prism trick show?"
+   },
+   "a": [
+    {
+     "cs": "Výsledky nezávisely na přístroji",
+     "en": "The results did not depend on the device"
+    },
+    {
+     "cs": "Blondlot si výsledky schválně vymýšlel",
+     "en": "Blondlot was making up results on purpose"
+    },
+    {
+     "cs": "Hranol byl vyrobený ze špatného kovu",
+     "en": "The prism was made of the wrong metal"
+    }
+   ],
+   "proc": {
+    "cs": "Bez hranolu se paprsky neměly rozdělit. Když pozorovatel hlásil totéž, nemohlo to pocházet z přístroje, ale jen z jeho hlavy.",
+    "en": "Without the prism the rays should not have split. If the observer reported the same thing, it could not come from the device, only from his own head."
+   }
+  },
+  {
+   "q": {
+    "cs": "Proč nestačilo, že paprsky potvrdilo přes sto vědců?",
+    "en": "Why was it not enough that over a hundred scientists confirmed the rays?"
+   },
+   "a": [
+    {
+     "cs": "Všichni dělali stejnou chybu",
+     "en": "They all made the same mistake"
+    },
+    {
+     "cs": "Většina z nich nebyli fyzici",
+     "en": "Most of them were not physicists"
+    },
+    {
+     "cs": "Nikdo z nich nic nezveřejnil",
+     "en": "None of them published anything"
+    }
+   ],
+   "proc": {
+    "cs": "Když všichni hledají slabou změnu okem a vědí, co mají vidět, chyba se jen opakuje. Počet lidí ji neopraví.",
+    "en": "If everyone looks for a faint change by eye and knows what to see, the error is merely repeated. More people do not fix it."
+   }
+  },
+  {
+   "q": {
+    "cs": "Čím bylo tvrzení „máte málo citlivé oči“ nebezpečné?",
+    "en": "What was dangerous about saying “your eyes are not sensitive enough”?"
+   },
+   "a": [
+    {
+     "cs": "Žádný neúspěch pak nemohl paprsky vyvrátit",
+     "en": "No failure could then disprove the rays"
+    },
+    {
+     "cs": "Vědci si kvůli němu kazili zrak",
+     "en": "It made scientists ruin their eyesight"
+    },
+    {
+     "cs": "Lékaři pak museli všechny vyšetřit",
+     "en": "Doctors then had to examine everyone"
+    }
+   ],
+   "proc": {
+    "cs": "Kdo paprsky viděl, byl důkaz. Kdo je neviděl, měl špatné oči. Takové tvrzení vyhraje vždycky, a proto nic neříká.",
+    "en": "Whoever saw the rays was proof. Whoever did not had bad eyes. A claim like that always wins, and so it says nothing."
+   }
+  },
+  {
+   "q": {
+    "cs": "Kamarád tvrdí, že pozná dražší kávu. Jak to nejlíp ověříš?",
+    "en": "A friend says she can tell expensive coffee. What is the best way to check?"
+   },
+   "a": [
+    {
+     "cs": "Nalejeme jí kávy v náhodném pořadí a neřekneme jaké",
+     "en": "Serve them in random order without telling her which"
+    },
+    {
+     "cs": "Zeptáme se jí, jestli si je opravdu jistá",
+     "en": "Ask her whether she is really sure about it"
+    },
+    {
+     "cs": "Necháme ji ochutnat a ukážeme jí přitom obal",
+     "en": "Let her taste while showing her the packet"
+    }
+   ],
+   "proc": {
+    "cs": "Dokud ví, co pije, nepoznáš, jestli rozhoduje chuť, nebo očekávání. Pořadí musí být náhodné a pokusů víc.",
+    "en": "As long as she knows what she is drinking, you cannot separate taste from expectation. The order must be random, with several tries."
+   }
+  },
+  {
+   "q": {
+    "cs": "Kamarád uhodl druh vody pětkrát z deseti pokusů. Co z toho plyne?",
+    "en": "A friend guessed the type of water right five times out of ten. What follows?"
+   },
+   "a": [
+    {
+     "cs": "Nejspíš jen hádal",
+     "en": "She was probably just guessing"
+    },
+    {
+     "cs": "Pozná ji spolehlivě napůl",
+     "en": "She can reliably tell half the time"
+    },
+    {
+     "cs": "Je lepší než většina lidí",
+     "en": "She is better than most people"
+    }
+   ],
+   "proc": {
+    "cs": "Ze dvou možností uhodneš polovinu i naslepo. Teprve výrazně víc správných odpovědí něco znamená.",
+    "en": "With two options you get half right by blind guessing. Only clearly more correct answers mean something."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Myslíš, že poznáš balenou vodu od kohoutkové? Nech si od kamaráda desetkrát nalít v náhodném pořadí, se zavřenýma očima. On zapisuje, ty hádáš. Pět správně z deseti je jen náhoda, devět už ne.",
+   "en": "Think you can tell bottled water from tap water? Have a friend pour you ten samples in random order, with your eyes closed. The friend notes them down, you guess. Five right out of ten is just chance, nine is not."
+  },
+  "postup": [
+   {
+    "cs": "Připrav vodu z kohoutku a balenou, obě stejně studené.",
+    "en": "Get tap water and bottled water, both equally cold."
+   },
+   {
+    "cs": "Zavři oči. Kamarád ti dá deset vzorků na přeskáčku.",
+    "en": "Close your eyes. A friend gives you ten samples in mixed order."
+   },
+   {
+    "cs": "Spočítejte správné odpovědi. Kolem pěti je náhoda.",
+    "en": "Count the right answers. Around five is chance."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "t0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -3.6,
+       -1.0
+      ],
+      [
+       3.6,
+       -1.0
+      ],
+      [
+       3.6,
+       -2.3
+      ],
+      [
+       -3.6,
+       -2.3
+      ]
+     ],
+     "barva": "#ecc793",
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "g0": {
+     "typ": "sklenka5ab8ff",
+     "dily": [
+      [
+       "tvar",
+       "#5ab8ff",
+       [
+        [
+         -0.4,
+         -0.7
+        ],
+        [
+         0.4,
+         -0.7
+        ],
+        [
+         0.48,
+         0.42
+        ],
+        [
+         -0.48,
+         0.42
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.55,
+         0.75
+        ],
+        [
+         -0.42,
+         -0.72
+        ],
+        [
+         0.42,
+         -0.72
+        ],
+        [
+         0.55,
+         0.75
+        ]
+       ],
+       0.1
+      ]
+     ],
+     "pos": [
+      -1.15,
+      -0.25
+     ],
+     "m": 1.05,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "g1": {
+     "typ": "sklenka8fd3ff",
+     "dily": [
+      [
+       "tvar",
+       "#8fd3ff",
+       [
+        [
+         -0.4,
+         -0.7
+        ],
+        [
+         0.4,
+         -0.7
+        ],
+        [
+         0.48,
+         0.42
+        ],
+        [
+         -0.48,
+         0.42
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.55,
+         0.75
+        ],
+        [
+         -0.42,
+         -0.72
+        ],
+        [
+         0.42,
+         -0.72
+        ],
+        [
+         0.55,
+         0.75
+        ]
+       ],
+       0.1
+      ]
+     ],
+     "pos": [
+      1.15,
+      -0.25
+     ],
+     "m": 1.05,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "t1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       16.4,
+       -1.0
+      ],
+      [
+       23.6,
+       -1.0
+      ],
+      [
+       23.6,
+       -2.3
+      ],
+      [
+       16.4,
+       -2.3
+      ]
+     ],
+     "barva": "#ecc793",
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "c0": {
+     "typ": "clovek",
+     "pos": [
+      18.7,
+      -2.1
+     ],
+     "m": 1.9,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "sa": {
+     "typ": "satek",
+     "dily": [
+      [
+       "obdelnik",
+       "#1b2559",
+       -0.5,
+       -0.14,
+       1.0,
+       0.28,
+       0.06
+      ]
+     ],
+     "pos": [
+      18.7,
+      0.28
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "g2": {
+     "typ": "sklenka5ab8ff",
+     "dily": [
+      [
+       "tvar",
+       "#5ab8ff",
+       [
+        [
+         -0.4,
+         -0.7
+        ],
+        [
+         0.4,
+         -0.7
+        ],
+        [
+         0.48,
+         0.42
+        ],
+        [
+         -0.48,
+         0.42
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.55,
+         0.75
+        ],
+        [
+         -0.42,
+         -0.72
+        ],
+        [
+         0.42,
+         -0.72
+        ],
+        [
+         0.55,
+         0.75
+        ]
+       ],
+       0.1
+      ]
+     ],
+     "pos": [
+      20.9,
+      -0.25
+     ],
+     "m": 1.05,
+     "videt": 0,
+     "vrstva": 2,
+     "vznaseni": 0.05
+    },
+    "li": {
+     "typ": "listek",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.9,
+       -1.15,
+       1.8,
+       2.3,
+       0.05
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.6,
+         0.8
+        ],
+        [
+         0.05,
+         0.8
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.6,
+         0.38000000000000006
+        ],
+        [
+         0.05,
+         0.38000000000000006
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.6,
+         -0.039999999999999925
+        ],
+        [
+         0.05,
+         -0.039999999999999925
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.6,
+         -0.45999999999999996
+        ],
+        [
+         0.05,
+         -0.45999999999999996
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.6,
+         -0.8799999999999999
+        ],
+        [
+         0.05,
+         -0.8799999999999999
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      40,
+      0.05
+     ],
+     "m": 1.35,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "f1": {
+     "typ": "fajfka",
+     "pos": [
+      40.65,
+      1.13
+     ],
+     "m": 0.4,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "x1": {
+     "typ": "krizek",
+     "pos": [
+      40.65,
+      0.56
+     ],
+     "m": 0.4,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "f2": {
+     "typ": "fajfka",
+     "pos": [
+      40.65,
+      -0.0
+     ],
+     "m": 0.4,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "x2": {
+     "typ": "krizek",
+     "pos": [
+      40.65,
+      -0.57
+     ],
+     "m": 0.4,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "f3": {
+     "typ": "fajfka",
+     "pos": [
+      40.65,
+      -1.14
+     ],
+     "m": 0.4,
+     "videt": 0,
+     "vrstva": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0,
+     5.6,
+     3.7
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "t0": {
+       "videt": 1
+      },
+      "g0": {
+       "videt": 1
+      },
+      "g1": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0,
+      -0.1,
+      5.6,
+      3.7
+     ]
+    },
+    {
+     "zmeny": {
+      "t0": {
+       "videt": 0
+      },
+      "g0": {
+       "videt": 0
+      },
+      "g1": {
+       "videt": 0
+      },
+      "t1": {
+       "videt": 1
+      },
+      "c0": {
+       "videt": 1
+      },
+      "g2": {
+       "videt": 1
+      },
+      "sa": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      -0.1,
+      5.6,
+      3.7
+     ]
+    },
+    {
+     "zmeny": {
+      "t1": {
+       "videt": 0
+      },
+      "c0": {
+       "videt": 0
+      },
+      "g2": {
+       "videt": 0
+      },
+      "sa": {
+       "videt": 0
+      },
+      "li": {
+       "videt": 1
+      },
+      "f1": {
+       "videt": 1
+      },
+      "f2": {
+       "videt": 1
+      },
+      "f3": {
+       "videt": 1
+      },
+      "x1": {
+       "videt": 1
+      },
+      "x2": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40,
+      0.05,
+      5.6,
+      3.7
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "z kohoutku",
+      "en": "tap"
+     },
+     "u": [
+      -1.15,
+      -1.35
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "balená",
+      "en": "bottled"
+     },
+     "u": [
+      1.15,
+      -1.35
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "která to je?",
+      "en": "which one is it?"
+     },
+     "u": [
+      20.9,
+      0.95
+     ],
+     "od": 1,
+     "do": 1
+    }
+   ]
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Proč vidíme ve tmě věci, které tam nejsou?",
+     "en": "Why do we see things in the dark that are not there?"
+    },
+    "hledej": {
+     "cs": "proč vidíme ve tmě světla co nejsou mozek",
+     "en": "why we see lights in total darkness brain"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jaké další paprsky se ukázaly jako omyl?",
+     "en": "Which other discoveries proved to be mistakes?"
+    },
+    "hledej": {
+     "cs": "patologická věda příklady studená fúze",
+     "en": "pathological science examples cold fusion"
+    }
+   },
+   {
+    "q": {
+     "cs": "Co je placebo a proč se používá?",
+     "en": "What is a placebo and why is it used?"
+    },
+    "hledej": {
+     "cs": "placebo dvojitě zaslepený pokus",
+     "en": "placebo double blind trial explained"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Chytrý kůň Hans",
+     "en": "Clever Hans the horse"
+    },
+    "proc": {
+     "cs": "Jak mohl kůň správně počítat, i když počítat neuměl?",
+     "en": "How could a horse give correct sums although it could not count?"
+    },
+    "hledej": {
+     "cs": "chytrý Hans kůň počítání",
+     "en": "Clever Hans horse experiment"
+    }
+   },
+   {
+    "t": {
+     "cs": "Polywater, zvláštní voda",
+     "en": "Polywater, the strange water"
+    },
+    "proc": {
+     "cs": "Proč vědci v šedesátých letech věřili na novou vodu?",
+     "en": "Why did scientists in the 1960s believe in a new kind of water?"
+    },
+    "hledej": {
+     "cs": "polywater omyl vědy",
+     "en": "polywater scientific mistake"
+    }
+   },
+   {
+    "t": {
+     "cs": "Zkoušky hudebníků za plentou",
+     "en": "Musicians behind a screen"
+    },
+    "proc": {
+     "cs": "Co se změní, když porota hráče jen slyší?",
+     "en": "What changes when a jury only hears the player?"
+    },
+    "hledej": {
+     "cs": "konkurz orchestr za plentou",
+     "en": "blind orchestra auditions"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "N-Rays: The Discovery That Never Existed",
+    "url": "https://www.youtube.com/watch?v=z2C_NY-mX28",
+    "jazyk": "en",
+    "kanal": "CAUSALORE",
+    "delka": "7:46",
+    "proc": {
+     "cs": "Příběh paprsků N vyprávěný od začátku.",
+     "en": "The story of N-rays told from the start."
+    }
+   },
+   {
+    "nazev": "Scientists Saw Rays That Didn’t Exist",
+    "url": "https://www.youtube.com/watch?v=DnXv_iINoCg",
+    "jazyk": "en",
+    "kanal": "ZiroHour",
+    "delka": "5:05",
+    "proc": {
+     "cs": "Kratší verze se zaměřením na Woodův trik.",
+     "en": "A shorter version focusing on Wood’s trick."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "September 1904: Robert Wood debunks N-rays (American Physical Society)",
+    "url": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Krátký a spolehlivý přehled od americké fyzikální společnosti.",
+     "en": "A short and reliable overview by the American Physical Society."
+    }
+   },
+   {
+    "nazev": "Rayons N, 1904 (MIT Libraries)",
+    "url": "https://libraries.mit.edu/150books/2011/02/19/1904/",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Knihovna, která vlastní Blondlotovu knihu, popisuje i jeho fotografie.",
+     "en": "A library that owns Blondlot’s book also describes his photographs."
+    }
+   },
+   {
+    "nazev": "The Blondlot Bombshell: the rise and fall of N-rays (The Skeptic)",
+    "url": "https://www.skeptic.org.uk/?p=50127",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Podrobnější článek i s nákresem Blondlotova přístroje.",
+     "en": "A more detailed article with a diagram of Blondlot’s device."
+    }
+   },
+   {
+    "nazev": "Observer bias in randomized clinical trials (CMAJ)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3589328",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Studie o tom, jak očekávání mění hodnocení léků.",
+     "en": "The study on how expectations change drug ratings."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Blondlot oznámil paprsky N na jaře 1903, pojmenoval je podle Nancy; objev byl věcí francouzské hrdosti",
+   "zdroj": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+   "citace": "He called the new rays N-rays, with N standing for Nancy, his hometown"
+  },
+  {
+   "tvrzeni": "Údajné vlastnosti: prošly dřevem a kovem, zastavila je voda, daly se uložit v cihle",
+   "zdroj": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+   "citace": "could be stored in a brick"
+  },
+  {
+   "tvrzeni": "Kdo paprsky neviděl, měl mít málo citlivé oči",
+   "zdroj": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+   "citace": "simply didn’t have sufficiently sensitive eyes to detect the effects of N-rays"
+  },
+  {
+   "tvrzeni": "Charpentier: mozek, svaly a nervy; Becquerel: vedení drátem; Wood rád žertoval; během měsíců paprskům skoro nikdo nevěřil",
+   "zdroj": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+   "citace": "Within months, almost no one believed in N-rays anymore"
+  },
+  {
+   "tvrzeni": "Wood strávil v laboratoři přes tři hodiny, dopis poslal 22. září 1904, vyšel 29. září",
+   "zdroj": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+   "citace": "After spending three hours or more in witnessing various experiments"
+  },
+  {
+   "tvrzeni": "Asi 120 vědců a 300 článků; neviděli je Kelvin, Crookes, Lummer a Rubens; Wood promarnil celé dopoledne",
+   "zdroj": "https://en.wikipedia.org/wiki/N-ray",
+   "citace": "wasting a whole morning"
+  },
+  {
+   "tvrzeni": "Wood vyměnil pilník za dřevo a paprsky byly dál „pozorovány“",
+   "zdroj": "https://en.wikipedia.org/wiki/N-ray",
+   "citace": "swapped a large file that was supposed to be giving off N-rays"
+  },
+  {
+   "tvrzeni": "Blondlota mohl mást asistent, který vše potvrzoval; v roce 1926 paprskům ještě věřil; příběh o šílenství je přehnaný",
+   "zdroj": "https://en.wikipedia.org/wiki/N-ray",
+   "citace": "misled by his laboratory assistant, who confirmed all observations"
+  },
+  {
+   "tvrzeni": "Röntgen objevil paprsky X v roce 1895 a v roce 1901 dostal první Nobelovu cenu za fyziku; Blondlot žil v letech 1849 až 1930; rozdíly na fotkách vysvětlil nestejný osvit a vyvolání",
+   "zdroj": "https://libraries.mit.edu/150books/2011/02/19/1904/",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Dohra s asistentem, který si myslel, že Wood hranol bere",
+   "zdroj": "https://tes.com/magazine/archive/historic-blunders-6",
+   "citace": "was spotted by the assistant, who assumed he was removing it"
+  },
+  {
+   "tvrzeni": "Hranol byl z hliníku a měl paprsky rozdělit na několik svazků",
+   "zdroj": "https://www.skeptic.org.uk/?p=50127",
+   "citace": "with the use of an aluminium prism, a beam of N-rays could be separated"
+  },
+  {
+   "tvrzeni": "Hodnotitelé, kteří věděli, kdo dostal léčbu, nadhodnotili účinek o 68 procent (16 studií, 2 854 pacientů)",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3589328",
+   "citace": "nonblinded assessors exaggerated the pooled effect size by 68%"
+  }
+ ]
+}
