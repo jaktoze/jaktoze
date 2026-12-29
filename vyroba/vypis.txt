@@ -1,0 +1,4 @@
+sada: {'tema': 'claude-haiku-5-5', 'autor': 'claude-haiku-5-5', 'overovatel': 'claude-haiku-5-5', 'kreslir': 'claude-haiku-5-5', 'ctenar': 'claude-haiku-5-5'}
+téma vybráno
+NEPOVEDLO SE: na účtu platform.claude.com došel kredit
+cena celkem 0.00 $
