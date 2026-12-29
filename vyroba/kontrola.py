@@ -36,7 +36,6 @@ for j, mx in (("cs", 20), ("en", 25)):
     for m in z["moznosti"]:
         if slov(m["t"][j]) > (8 if j == "cs" else 10): err(f"záhada {j}: dlouhá možnost „{m['t'][j]}“")
     if slov(L["titul"][j]) > 8: err(f"titul {j}: moc dlouhý")
-if len(z["napovedy"]) != 4: err("záhada: mají být 4 nápovědy")
 if len(L["kratce"]) != 3: err("kratce: mají být 3 věty")
 if not 4 <= len(L["text"]) <= 6: err("text: 4 až 6 oddílů")
 for j in ("cs", "en"):
@@ -56,7 +55,7 @@ if len(L["otazky"]) != 5 or any(len(o["a"]) != 3 for o in L["otazky"]): err("ot�
 # věty musí být krátké, aby lekci zvládl i jedenáctiletý
 for j, prum, nej in (("cs", 11, 20), ("en", 14, 26)):
     vse = []
-    for cast in (L["kratce"], [p for o in L["text"] for p in o["p"]], L["priklad"]["p"], L["pohled"], [q["proc"] for q in L["otazky"]], [m["proc"] for m in z["moznosti"][1:]], z["napovedy"], [z["odpoved"]]):
+    for cast in (L["kratce"], [p for o in L["text"] for p in o["p"]], L["priklad"]["p"], L["pohled"], [q["proc"] for q in L["otazky"]], [m["proc"] for m in z["moznosti"][1:]], z.get("napovedy", []), [z["odpoved"]]):
         for p in cast:
             for v in re.split(r"(?<=[.!?:])\s+(?=[„“\"A-ZÁ-Ž0-9])", p[j]):
                 vse.append(slov(v))

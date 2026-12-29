@@ -30,7 +30,7 @@ Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. 
 
 ## Části lekce
 
-- **zahada:** tip, který čtenář dělá jako úplně první věc, bez jakékoli přípravy. `otazka` má nejvýš 18 slov v jedné nebo dvou větách a dá se pochopit na jedno přečtení. Šest možností po nejvýš 8 slovech, první je správná, ostatní jsou omyly, kterým lidé opravdu věří. U každé špatné `proc`: proč to tak není, aniž by prozradila správnou odpověď. Čtyři nápovědy od nejslabší po nejsilnější, každá učí něco pravdivého. `odpoved` je jedna až dvě věty, které se ukážou hned po uhodnutí a řeknou proč.
+- **zahada:** tip, který čtenář dělá jako úplně první věc, bez jakékoli přípravy. Tipne si jen jednou, nedozví se, jestli to sedí, a jde rovnou do lekce. Stejná otázka přijde znovu na konci před kvízem a teprve tam se ukáže správná odpověď. Lekce proto musí na otázku jasně odpovědět. `otazka` má nejvýš 18 slov v jedné nebo dvou větách a dá se pochopit na jedno přečtení. Šest možností po nejvýš 8 slovech, první je správná, ostatní jsou omyly, kterým lidé opravdu věří. U každé špatné `proc`: proč to tak není, aniž by prozradila správnou odpověď. `odpoved` je jedna až tři věty, které se ukážou po druhém tipu a řeknou proč. Nápovědy se už nepíšou.
 - **kratce:** celá myšlenka ve třech krátkých bodech, každý nejvýš dvě věty. Tohle si má čtenář odnést a říct to dál, takže tak, jak by to řekl nahlas. U vynálezu, objevu nebo události začíná první věta tím, kdo, kdy a proč, a první oddíl `text` to rozvede. Když je autorství sporné, řekni to.
 - **nakres:** 5 nebo 6 kroků, které provází kresba. Každý má `popis` (nejvýš 30 slov, co se právě změnilo a proč) a `lenoch`.
 - **lenoch:** verze pro lidi, kteří nechtějí číst. Jedna věta na krok, nejvýš 14 slov, běžná slova, žádné pojmy. Kdo uvidí jen kresbu a těchto 5 nebo 6 vět, musí pochopit hlavní myšlenku a nesmí si odnést nic nepravdivého.
@@ -54,7 +54,7 @@ Odpověz jen jedním JSON, bez textu okolo. Uvozovky uvnitř textu piš české 
 ```json
 {
  "id":"", "barvy":{"pozadi":"#…","pozadi2":"#…","akcent":"#…"}, "datum":"", "obor":{}, "titul":{}, "uvod":{},
- "zahada":{"otazka":{}, "moznosti":[{"t":{}},{"t":{},"proc":{}}], "napovedy":[{},{},{},{}], "odpoved":{}},
+ "zahada":{"otazka":{}, "moznosti":[{"t":{}},{"t":{},"proc":{}}], "odpoved":{}},
  "kratce":[{},{},{}],
  "nakres":{"kroky":[{"popis":{},"lenoch":{}}]},
  "text":[{"h":{},"p":[{},{}]}],
