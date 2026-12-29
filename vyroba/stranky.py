@@ -16,6 +16,7 @@ try: GC = json.load(open(K / 'nastaveni.json')).get('goatcounter', '')
 except Exception: GC = ''
 GC = GC if re.fullmatch(r'[a-z0-9-]{2,50}', GC or '') else ''
 POCET = f'''<script>(()=>{{const n=navigator;if(n.webdriver||n.globalPrivacyControl||n.doNotTrack==='1')return;try{{if(localStorage.getItem('spravce-klic'))return}}catch{{}}let r='';try{{const u=new URL(document.referrer);if(u.host!==location.host)r=u.origin}}catch{{}}fetch('https://{GC}.goatcounter.com/count?p='+encodeURIComponent(location.pathname)+(r?'&r='+encodeURIComponent(r):'')+'&rnd='+Math.random().toString(36).slice(2),{{mode:'no-cors',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer'}}).catch(()=>{{}})}})()</script>''' if GC else ''
+OBB = dict(re.findall(r"'([^']+)':'(#[0-9a-f]{6})'", re.search(r'const OBB=\{(.*?)\}', open(K / 'index.html', encoding='utf-8').read())[1])) # barvy oborů jako v knihovně
 STYL = re.search(r'href="((?:styl|vzhled)\.css[^"]*)"', open(K / 'index.html', encoding='utf-8').read())[1]
 PISMO = re.search(r'<style>(@font-face.*?)</style>', open(K / 'index.html', encoding='utf-8').read(), re.S)[1].replace('url(pisma/', 'url(/pisma/')
 def stranka(l, titul, popis, cesta, telo, obr='/og.jpg', druha=None, ld=None, typ='article'):
@@ -36,7 +37,7 @@ def zapis(p, x):
     if not p.exists() or p.read_text(encoding='utf-8') != x: p.write_text(x, encoding='utf-8'); print('nové', p.relative_to(K))
 VSE = json.load(open(K / 'tyden.json', encoding='utf-8')); VEN = [w for w in VSE if w['datum'] <= DNES and not w.get('vypnuto')]
 VEN.sort(key=lambda w: w['datum'], reverse=True)
-def karta(w, l): return f'''<a class="karta" href="{adresa(w['id'], l)}"><span class="ob"><img src="/lekce/{w['id']}/obal.jpg" alt="" loading="lazy" width="600" height="600"></span><span class="ka"><small class="obr2">{e(w['obor'][l])}</small><span class="na">{e(w['titul'][l])}</span><span class="uv">{e(w.get('uvod', {}).get(l, ''))}</span><small class="dt">{den(w['datum'], l)}</small></span></a>'''
+def karta(w, l): return f'''<a class="karta" href="{adresa(w['id'], l)}" style="--ob:{OBB.get(w['obor']['cs'], '#d6e9fb')}"><span class="ob"><img src="/lekce/{w['id']}/obal.jpg" alt="" loading="lazy" width="600" height="600"></span><span class="ka"><small class="obr2">{e(w['obor'][l])}</small><span class="na">{e(w['titul'][l])}</span><span class="uv">{e(w.get('uvod', {}).get(l, ''))}</span><small class="dt">{den(w['datum'], l)}</small></span></a>'''
 for w in VSE: # co ještě nevyšlo nebo je vypnuté, stránku nemá
     if w not in VEN:
         for p in (K / f"lekce/{w['id']}/index.html", K / f"lekce/{w['id']}/en/index.html"):
@@ -61,7 +62,7 @@ for w in VEN:
         zapis(D / ('en/index.html' if l == 'en' else 'index.html'), stranka(l, f"{L['titul'][l]} | Jaktože…?", f"{L['zahada']['otazka'][l]} {L['uvod'][l]}", adresa(id, l), telo, og, druha, ld))
 for l in ('cs', 'en'):
     t = T[l]; druha = [('cs', '/lekce/'), ('en', '/lekce/en/'), ('x-default', '/lekce/')]
-    zapis(K / ('lekce/en/index.html' if l == 'en' else 'lekce/index.html'), stranka(l, f"{t['vse']} | Jaktože…?", t['popis'], druha[0 if l == 'cs' else 1][1], f'''<main class="in" id="temata"><div class="kh"><h1>{t['vse']}</h1><p class="mute">{t['popis']}</p></div><div class="karty">{''.join(karta(w, l) for w in VEN)}</div></main>''', druha=druha, typ='website'))
+    zapis(K / ('lekce/en/index.html' if l == 'en' else 'lekce/index.html'), stranka(l, f"{t['vse']} | Jaktože…?", t['popis'], druha[0 if l == 'cs' else 1][1], f'''<main id="temata"><div class="in"><div class="kh"><h1>{t['vse']}</h1><p class="mute">{t['popis']}</p></div><div class="karty">{''.join(karta(w, l) for w in VEN)}</div></div></main>''', druha=druha, typ='website'))
 nej = VEN[0]['datum'] if VEN else DNES
 U = [('/', nej), ('/lekce/', nej), ('/lekce/en/', nej)] + [(adresa(w['id'], l), w['datum']) for w in VEN for l in ('cs', 'en')]
 zapis(K / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{WEB}{a}</loc><lastmod>{d}</lastmod></url>\n' for a, d in U) + '</urlset>\n')
