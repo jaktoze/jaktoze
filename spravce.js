@@ -10,7 +10,7 @@ async function odemkni(h) { const t = JSON.parse(cti('spravce-sejf')), k = await
 /* další zařízení: trezor zamčený heslem se přenese v QR kódu nebo odkazu za #, takže se nikam neposílá a na webu nic neleží */
 const u64 = x => x.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''), z6 = x => { const b = x.replace(/-/g, '+').replace(/_/g, '/'); return b + '='.repeat((4 - b.length % 4) % 4); };
 const odkazZ = () => { const t = JSON.parse(cti('spravce-sejf')); return `${location.origin}${location.pathname}#zarizeni=${[t.s, t.iv, t.d].map(u64).join('.')}`; };
-const novyZ = { cti() { try { return sessionStorage.getItem('spravce-novy') ?? ''; } catch { return ''; } }, pryc() { try { sessionStorage.removeItem('spravce-novy'); } catch {} } };
+const novyZ = { cti() { try { return sessionStorage.getItem('spravce-novy') ?? ''; } catch { return ''; } }, dej(v) { try { sessionStorage.setItem('spravce-novy', v); } catch {} }, pryc() { try { sessionStorage.removeItem('spravce-novy'); } catch {} } };
 const zmenKlic = async (co, v) => { const { k, s, ...kl } = klice(); if (v == null) delete kl[co]; else kl[co] = v; await zamkni(kl, k, s); };
 const gh = (c = '', o = {}) => fetch(REPO + c, { cache: 'no-store', ...o, headers: { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + (o.klic ?? klice().gh ?? '') } }).catch(() => null);
 const b8 = s => { const u = new TextEncoder().encode(s); let x = ''; for (let n = 0; n < u.length; n += 8192) x += String.fromCharCode(...u.subarray(n, n + 8192)); return btoa(x); }, z8 = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g, '')), c => c.charCodeAt(0)));
@@ -45,9 +45,9 @@ function okno(nadpis, telo, tl, hotovo) {
   $('#prih').onsubmit = async v => { v.preventDefault(); const f = v.target, p = $('#hl1'), b = $('button.a', f); b.disabled = true; p.textContent = 'Chvilku…'; const x = await hotovo(f).catch(() => 'Nepovedlo se. Zkus to znovu.'); if (x) { p.textContent = x; b.disabled = false; } };
 }
 function prihlas(proc = '') {
-  if (cti('spravce-sejf')) { okno('Přihlášení', poleH('h', 'Heslo'), 'Přihlásit', async f => { if (!await odemkni(f.h.value)) { f.h.select(); return 'Heslo nesedí.'; } C.adm(true); start(C); }); $('#spr').insertAdjacentHTML('beforeend', '<details><summary>Zapomněl jsem heslo</summary><p>Heslo nejde zjistit, ale můžeš si zvolit nové. Budeš k tomu potřebovat klíč z GitHubu.</p><button class="b" data-a="znovu">Zvolit nové heslo</button></details>'); $('[name=h]').focus(); return; }
+  if (cti('spravce-sejf')) { okno('Přihlášení', poleH('h', 'Heslo'), 'Přihlásit', async f => { if (!await odemkni(f.h.value)) { f.h.select(); return 'Heslo nesedí.'; } C.adm(true); start(C); }); $('#spr').insertAdjacentHTML('beforeend', '<details><summary>Zapomněl jsem heslo</summary><p>Heslo nejde zjistit, ale můžeš si zvolit nové. Budeš k tomu potřebovat klíč z GitHubu.</p><button class="b" data-a="znovu">Zvolit nové heslo</button></details><details><summary>Chci tu heslo z jiného zařízení</summary><p>Na tom zařízení otevři ve správě Nastavení, klepni na „Přidat další zařízení“ a tady kód naskenuj.</p><button class="b" data-a="foto" style="margin-bottom:16px">Naskenovat QR kód</button></details>'); $('[name=h]').focus(); return; }
   okno('První přihlášení', `${proc ? `<p class="ne">${proc}</p>` : ''}<p>Vlož klíč z GitHubu a zvol si heslo. Na tomhle zařízení se pak přihlásíš už jen heslem.</p><input class="pole" type="password" name="k" placeholder="Klíč z GitHubu" aria-label="Klíč z GitHubu" autocomplete="off" required>${poleH('h', 'Nové heslo', 1)}${poleH('h2', 'Nové heslo ještě jednou', 1)}`, 'Přihlásit', async f => { const n = nesedi(f); if (n) return n; const k = f.k.value.trim(), x = await overKlic(k); if (x) return x; await noveHeslo(f.h.value, { gh: k }); C.adm(true); start(C); });
-  $('#spr').insertAdjacentHTML('beforeend', '<details><summary>Správu už mám na jiném zařízení</summary><p>Klíč pak nepotřebuješ. Na tom zařízení otevři ve správě Nastavení a klepni na „Přidat další zařízení“. Ukáže se QR kód, který tady naskenuješ, nebo odkaz, který tady otevřeš.</p></details>');
+  $('#spr').insertAdjacentHTML('beforeend', '<h2 style="margin-top:34px">Správu už máš jinde?</h2><p>Klíč pak nepotřebuješ. Na tom zařízení otevři ve správě Nastavení a klepni na „Přidat další zařízení“. Tady pak naskenuj kód, který se ukáže.</p><button class="b siroke" data-a="foto">Naskenovat QR kód</button>');
 }
 /* otevřený QR kód nebo odkaz z jiného zařízení: stačí stejné heslo */
 function pridejZ() {
@@ -59,10 +59,35 @@ function pridejZ() {
   });
   $('#spr').insertAdjacentHTML('beforeend', '<button class="b" data-a="zarne" style="margin-top:14px">Nepřidávat</button>'); $('[name=h]').focus();
 }
+/* fotoaparát: obraz zůstává v zařízení, z kódu se bere jen část pro správu a žádný jiný odkaz se neotevře */
+async function foto() {
+  const A = $('#app'); A.innerHTML = `${lista()}<main id="spr" class="sp uzky"><h1>Naskenovat QR kód</h1><p id="fst" aria-live="polite">Povol prohlížeči fotoaparát.</p><div class="kamera"><video id="fvid" playsinline muted autoplay></video><i></i></div><button class="b" data-a="fotozpet" style="margin-top:16px">Zpět</button></main>`; scrollTo(0, 0);
+  const V = $('#fvid'), st = x => { const q = $('#fst'); if (q && q.textContent !== x) q.textContent = x; }, zije = () => V.isConnected && C.plati(); let P = null; const stop = () => P?.getTracks().forEach(x => x.stop());
+  if (!navigator.mediaDevices?.getUserMedia) { $('.kamera').remove(); return st('Tenhle prohlížeč fotoaparát neumí. Otevři na prvním zařízení „Zkopírovat odkaz“, pošli si ho a otevři ho tady.'); }
+  try { P = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: 'environment' }, width: { ideal: 1280 }, height: { ideal: 960 } } }); }
+  catch (x) { if (!zije()) return; $('.kamera').remove(); return st(x?.name === 'NotAllowedError' ? 'Prohlížeč nemá k fotoaparátu přístup. Povol ho v nastavení prohlížeče pro jaktoze.cz a zkus to znovu. Nebo si pošli odkaz přes „Zkopírovat odkaz“.' : x?.name === 'NotFoundError' ? 'Tohle zařízení nemá fotoaparát. Na prvním zařízení klepni na „Zkopírovat odkaz“, pošli si ho a otevři ho tady.' : 'Fotoaparát se nepodařilo zapnout. Zavři jiné aplikace, které ho používají, a zkus to znovu.'); }
+  if (!zije()) return stop(); V.srcObject = P; await V.play().catch(() => {}); st('Namiř fotoaparát na kód.');
+  let cti1 = null; try { if ('BarcodeDetector' in window && (await BarcodeDetector.getSupportedFormats()).includes('qr_code')) { const d = new BarcodeDetector({ formats: ['qr_code'] }); cti1 = async c => (await d.detect(c)).map(x => x.rawValue); } } catch {}
+  const m = await import('./ctecka.js').catch(() => null), js = m && (m.default?.default ?? m.default), K = document.createElement('canvas'), x = K.getContext('2d', { willReadFrequently: true });
+  if (!cti1 && !js) { stop(); return st('Čtečku se nepodařilo načíst. Zkontroluj internet a zkus to znovu.'); }
+  /* šum z kamery čtečku mate, proto se obraz lehce rozmaže a střídají se tři velikosti */
+  const cti2 = () => { const i = x.getImageData(0, 0, K.width, K.height), d = i.data, R = K.width, g = new Float32Array(R * R); for (let n = 0; n < g.length; n++) g[n] = d[n * 4] * .3 + d[n * 4 + 1] * .59 + d[n * 4 + 2] * .11;
+    for (let y = 1; y < R - 1; y++) for (let X = 1; X < R - 1; X++) { const o = y * R + X, z = (4 * g[o] + 2 * (g[o - 1] + g[o + 1] + g[o - R] + g[o + R]) + g[o - R - 1] + g[o - R + 1] + g[o + R - 1] + g[o + R + 1]) / 16; d[o * 4] = d[o * 4 + 1] = d[o * 4 + 2] = z; }
+    const q = js?.(i.data, i.width, i.height, { inversionAttempts: 'dontInvert' }); return q?.data ? [q.data] : []; };
+  for (let n = 0; zije(); n++) {
+    const w = V.videoWidth, h = V.videoHeight; if (w && h) {
+      const a = Math.min(w, h), k = Math.min(1, [600, 440, 800][n % 3] / a); K.width = K.height = Math.round(a * k); x.drawImage(V, (w - a) / 2, (h - a) / 2, a, a, 0, 0, K.width, K.height);
+      let T = []; try { if (cti1) T = await cti1(K); } catch { cti1 = null; } if (!T.length && js) T = cti2();
+      if (T.length && zije()) { const z = T.map(q => /#zarizeni=([\w.-]+)$/.exec(q)?.[1]).find(Boolean); if (z) { stop(); novyZ.dej(z); return pridejZ(); } st('Tohle není kód ze správy. Otevři na prvním zařízení Nastavení a „Přidat další zařízení“.'); }
+    }
+    await new Promise(q => setTimeout(q, 60));
+  }
+  stop();
+}
 async function ukazZ() {
   const O = $('#zar'); if (!cti('spravce-sejf')) { O.innerHTML = '<p>Nejdřív se odhlas a znovu přihlas.</p>'; return; }
   const u = odkazZ(), q = (await import('./qr.js')).default(0, 'L'); if (!O.isConnected) return; q.addData(u); q.make(); const n = q.getModuleCount(); let c = ''; for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (q.isDark(y, x)) c += `M${x + 4} ${y + 4}h1v1h-1z`;
-  O.innerHTML = `<ol class="kroky"><li>Na druhém zařízení naskenuj kód foťákem a otevři odkaz.</li><li>Zadej stejné heslo jako tady.</li></ol><svg class="qr" viewBox="0 0 ${n + 8} ${n + 8}" role="img" aria-label="QR kód pro další zařízení" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/><path d="${c}" fill="#000"/></svg><p>Nejde ho naskenovat, třeba na počítači? Zkopíruj odkaz, pošli si ho a na druhém zařízení otevři.</p><div class="tlr"><button class="b" data-a="zarkop">Zkopírovat odkaz</button><button class="b" data-a="zarpryc">Skrýt kód</button></div><input class="pole" id="zarod" readonly hidden aria-label="Odkaz pro další zařízení" style="margin-top:14px"><p class="mute">Kód je zamčený tvým heslem. Nikomu ho neukazuj a zprávu s odkazem po použití smaž.</p>`;
+  O.innerHTML = `<ol class="kroky"><li>Na druhém zařízení otevři jaktoze.cz, klepni 5× na logo a pak na „Naskenovat QR kód“.</li><li>Zadej stejné heslo jako tady.</li></ol><svg class="qr" viewBox="0 0 ${n + 8} ${n + 8}" role="img" aria-label="QR kód pro další zařízení" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/><path d="${c}" fill="#000"/></svg><p>Nejde ho naskenovat, třeba na počítači? Zkopíruj odkaz, pošli si ho a na druhém zařízení otevři.</p><div class="tlr"><button class="b" data-a="zarkop">Zkopírovat odkaz</button><button class="b" data-a="zarpryc">Skrýt kód</button></div><input class="pole" id="zarod" readonly hidden aria-label="Odkaz pro další zařízení" style="margin-top:14px"><p class="mute">Kód je zamčený tvým heslem. Nikomu ho neukazuj a zprávu s odkazem po použití smaž.</p>`;
 }
 /* klíč už tu je z dřívějška, jen se k němu zvolí heslo */
 const zvolHeslo = () => okno('Zvol si heslo', `<p>Klíč z GitHubu už tu máš. Stačí si zvolit heslo a příště se přihlásíš jen jím.</p>${poleH('h', 'Nové heslo', 1)}${poleH('h2', 'Nové heslo ještě jednou', 1)}`, 'Uložit heslo', async f => { const n = nesedi(f); if (n) return n; await noveHeslo(f.h.value, { gh: cti('spravce-klic'), ...(cti('gc-klic') ? { gc: cti('gc-klic') } : {}) }); C.adm(true); start(C); });
@@ -237,7 +262,7 @@ async function klik(v) {
   else if (a === 'gculoz') { v.preventDefault(); gcUloz(b); } else if (a === 'gczmen') { await zmenKlic('gc'); STAT = {}; tab = 'prehled'; kresli(); }
   else if (a === 'gcvyp') { b.disabled = true; const n = { ...CFG, goatcounter: '' }; delete n.sha; const o = await zapis('nastaveni.json', JSON.stringify(n), CFG.sha, 'Statistiky vypnuté ze správy'); if (!o?.ok) { b.disabled = false; $('#hl4').textContent = chybaZ(o); return; } CFG = { ...n, sha: (await o.json()).content.sha }; await zmenKlic('gc'); if (tady()) kresli(); }
   else if (a === 'ven') { SM.dej(null); C.adm(false); SP = ED = null; C.jdi('temata'); }
-  else if (a === 'zar') { b.disabled = true; await ukazZ().catch(() => { if (b.isConnected) { b.disabled = false; b.textContent = 'Nepovedlo se, zkusit znovu'; } }); } else if (a === 'zarpryc') { $('#zar').innerHTML = '<button class="b" data-a="zar">Přidat další zařízení</button>'; } else if (a === 'zarne') { novyZ.pryc(); C.jdi(''); }
+  else if (a === 'foto') foto(); else if (a === 'fotozpet') { prihlas(); } else if (a === 'zar') { b.disabled = true; await ukazZ().catch(() => { if (b.isConnected) { b.disabled = false; b.textContent = 'Nepovedlo se, zkusit znovu'; } }); } else if (a === 'zarpryc') { $('#zar').innerHTML = '<button class="b" data-a="zar">Přidat další zařízení</button>'; } else if (a === 'zarne') { novyZ.pryc(); C.jdi(''); }
   else if (a === 'zarkop') { const u = odkazZ(); try { await navigator.clipboard.writeText(u); b.textContent = 'Zkopírováno'; setTimeout(() => { if (b.isConnected) b.textContent = 'Zkopírovat odkaz'; }, 2500); } catch { const p = $('#zarod'); p.hidden = false; p.value = u; p.select(); } }
   else if (a === 'znovu') { uloz('spravce-sejf', null); SM.dej(null); prihlas(); }
 }
