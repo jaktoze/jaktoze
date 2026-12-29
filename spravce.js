@@ -15,7 +15,7 @@ const sklon = (n, a, b, c) => `${n.toLocaleString('cs')} ${n === 1 ? a : n > 1 &
 let C, e, ik, SP = null, tab = 'prehled', ED = null, CFG = {}, obdobi = 7, STAT = {}, pocet = 1, temata = '', hledat = '';
 const iso = n => C.iso(n), plus = (d, n) => { const x = d12(d); x.setDate(x.getDate() + n); return iso(x); }, dnes = () => iso(new Date());
 const tady = () => C.plati() && $('#app');
-const lista = (zpet = '') => `<header class="lek sprl"><button class="x" ${zpet ? 'data-a="zpet"' : 'data-j="temata"'} aria-label="Zpět">${ik('l')}</button><b>${zpet || 'Správa'}</b></header>`;
+const lista = (zpet = '') => `<header class="lek sprl"><button class="x" ${zpet ? 'data-a="zpet"' : 'data-j="temata"'} aria-label="Zpět">${ik('l')}</button><b>${zpet || 'Správa'}</b><button class="mnb" data-menu aria-haspopup="dialog" aria-label="Menu">${ik('m')}</button></header>`;
 const chybaZ = o => !o ? 'GitHub neodpovídá. Zkus to znovu.' : o.status === 409 || o.status === 422 ? 'Mezitím se to změnilo jinde. Načti stránku znovu a uprav to ještě jednou.' : [401, 403, 404].includes(o.status) ? 'Klíč nesmí zapisovat. Vytvoř nový s právem Contents: Read and write.' : 'Nepovedlo se uložit. Zkus to znovu.';
 const zapis = (cesta, text, sha, zprava) => gh('/contents/' + cesta, { method: 'PUT', body: JSON.stringify({ message: zprava, content: b8(text), ...(sha ? { sha } : {}), branch: 'main' }) });
 

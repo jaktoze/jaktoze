@@ -18,6 +18,7 @@ s = re.sub(r'(<link rel="preload" href="tyden\.json")', lambda m: mapa + m[1], s
 s = re.sub(r'(<link rel="modulepreload" href=")(\w+)(?:-[0-9a-f]{8})?\.js"', lambda m: f'{m[1]}{M[m[2] + ".js"]}"', s)
 s = re.sub(r'<link rel="stylesheet" href="(?:vzhled|styl)[^"]*\.css">', f'<link rel="stylesheet" href="{CSS}">', s)
 assert 'importmap' in s and CSS in s
-(K / 'index.html').write_text(s, encoding='utf-8')
+ZN = hashlib.sha1(re.sub(r"const VERZE='[^']*'", '', s).encode()).hexdigest()[:10]; s, kolik = re.subn(r"const VERZE='[^']*'", f"const VERZE='{ZN}'", s); assert kolik == 1
+(K / 'index.html').write_text(s, encoding='utf-8'); (K / 'web.json').write_text(json.dumps({'v': ZN})) # otevřený web podle něj pozná novou verzi
 w = (K / 'sw.js').read_text(encoding='utf-8'); (K / 'sw.js').write_text(re.sub(r"const V = 'jaktoze-[^']*'", f"const V = 'jaktoze-{time.strftime('%y%m%d%H%M')}'", w), encoding='utf-8')
 print('verze', CSS, len(MOD), 'skriptů')
