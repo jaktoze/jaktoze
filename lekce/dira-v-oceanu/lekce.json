@@ -1,0 +1,4149 @@
+{
+ "id": "dira-v-oceanu",
+ "datum": "2026-12-31",
+ "styl": "skicak",
+ "znak": {
+  "typ": "jmeno",
+  "dily": [
+   [
+    "hladky",
+    "#5ab8ff",
+    [
+     [
+      -0.48,
+      0.3
+     ],
+     [
+      -0.25,
+      0.22
+     ],
+     [
+      0,
+      -0.1
+     ],
+     [
+      0.25,
+      0.22
+     ],
+     [
+      0.48,
+      0.3
+     ],
+     [
+      0.42,
+      -0.4
+     ],
+     [
+      -0.42,
+      -0.4
+     ]
+    ]
+   ]
+  ]
+ },
+ "obor": {
+  "cs": "Země a zeměpis",
+  "en": "Earth and geography"
+ },
+ "barvy": {
+  "pozadi": "#04182b",
+  "pozadi2": "#0e4a86",
+  "akcent": "#7fe0d0"
+ },
+ "titul": {
+  "cs": "Díra v oceánu hluboká sto metrů",
+  "en": "The hundred-metre hole in the ocean"
+ },
+ "uvod": {
+  "cs": "Jižně od Indie je hladina oceánu asi o sto metrů níž, než by odpovídalo hladké Zemi. Lodě tudy plují a nikdo si ničeho nevšimne.",
+  "en": "South of India the ocean surface lies about a hundred metres lower than it would on a smooth Earth. Ships sail through and nobody notices."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Hladina je tam o sto metrů níž než na hladkém modelu Země. Proč tam voda nepřiteče a díru nezaplní?",
+   "en": "The sea there is a hundred metres lower than a smooth Earth would have it. Why does water not flow in and fill the hole?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Okolí ji přitahuje silněji",
+     "en": "The surroundings pull it more strongly"
+    }
+   },
+   {
+    "t": {
+     "cs": "Propadlo se tam mořské dno",
+     "en": "The sea floor has sunk there"
+    },
+    "proc": {
+     "cs": "Hlubší dno by voda prostě zaplnila. Příčina leží mnohem hlouběji pod ním.",
+     "en": "Water would simply fill a deeper sea floor. The cause lies much deeper below it."
+    }
+   },
+   {
+    "t": {
+     "cs": "Odnášejí ji mořské proudy",
+     "en": "Ocean currents carry it away"
+    },
+    "proc": {
+     "cs": "Proudy, vítr a teplota změní výšku hladiny nejvýš o metr nebo dva. Na sto metrů to nestačí.",
+     "en": "Currents, wind and temperature change the height of the sea by a metre or two at most. That is not enough for a hundred metres."
+    }
+   },
+   {
+    "t": {
+     "cs": "Vypařuje se rychleji, než přitéká",
+     "en": "It evaporates faster than it flows in"
+    },
+    "proc": {
+     "cs": "Vypařenou vodu okolní moře hned doplní. Díra tu navíc podle výpočtů drží miliony let.",
+     "en": "The surrounding sea replaces evaporated water at once. And calculations suggest the hole has been there for millions of years."
+    }
+   },
+   {
+    "t": {
+     "cs": "Drží ji tam obří vír",
+     "en": "A giant whirlpool holds it open"
+    },
+    "proc": {
+     "cs": "Vír takové velikosti by poznala každá loď. Na hladině tu ale není nic zvláštního vidět.",
+     "en": "Every ship would notice a whirlpool of that size. But nothing unusual can be seen on the surface."
+    }
+   },
+   {
+    "t": {
+     "cs": "Odstřeďuje ji otáčení Země",
+     "en": "The spin of the Earth flings it out"
+    },
+    "proc": {
+     "cs": "Otáčení Země zvedá hladinu kolem celého rovníku. S tím už hladký model Země počítá.",
+     "en": "The spin raises the sea all around the equator. The smooth model of the Earth already includes that."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Voda teče jen tehdy, když ji něco táhne do strany.",
+    "en": "Water flows only when something pulls it sideways."
+   },
+   {
+    "cs": "Přitahuje každá hmota. I hora pod mořem k sobě stáhne trochu vody navíc.",
+    "en": "All mass attracts. Even an undersea mountain draws a little extra water to itself."
+   },
+   {
+    "cs": "Hluboko pod tímhle místem je méně hmoty než jinde.",
+    "en": "Deep below this place there is less mass than elsewhere."
+   },
+   {
+    "cs": "Když jedna strana přitahuje slaběji, voda se posune ke druhé.",
+    "en": "When one side attracts more weakly, water shifts towards the other."
+   }
+  ],
+  "odpoved": {
+   "cs": "Hluboko pod oceánem je tam méně hmoty, a proto přitahuje slaběji. Okolí vodu přetáhlo k sobě a hladina zůstala níž. Zpátky ji už nic netáhne.",
+   "en": "Deep below the ocean there is less mass, so it attracts more weakly. The surroundings drew the water towards themselves and the surface settled lower. Nothing pulls it back."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Jižně od Indie je hladina až o 106 metrů níž, než odpovídá hladkému modelu Země. Je to největší taková prohlubeň na světě.",
+   "en": "South of India the sea lies up to 106 metres lower than on a smooth model of the Earth. It is the largest such dip in the world."
+  },
+  {
+   "cs": "V hloubi Země tam chybí hmota. Okolí proto vodu přitahuje silněji a hladina se ustálila níž.",
+   "en": "Mass is missing deep inside the Earth there. The surroundings attract the water more strongly, so the surface settled lower."
+  },
+  {
+   "cs": "Podle studie z roku 2023 za to může horká, lehčí hornina, která vystoupala od okraje obří hmoty pod Afrikou.",
+   "en": "A 2023 study blames hot, lighter rock that rose from the edge of a giant mass beneath Africa."
+  }
+ ],
+ "nakres": {
+  "kresba": {
+   "prvky": {
+    "zem1": {
+     "typ": "zeme",
+     "r": 1.95,
+     "lon": 74,
+     "lat": 6,
+     "skvrny": [
+      [
+       [
+        78.5,
+        10.0
+       ],
+       [
+        76.28,
+        9.71
+       ],
+       [
+        74.21,
+        8.85
+       ],
+       [
+        72.45,
+        7.49
+       ],
+       [
+        71.11,
+        5.73
+       ],
+       [
+        70.27,
+        3.68
+       ],
+       [
+        70.0,
+        1.48
+       ],
+       [
+        70.29,
+        -0.71
+       ],
+       [
+        71.14,
+        -2.75
+       ],
+       [
+        72.48,
+        -4.51
+       ],
+       [
+        74.24,
+        -5.86
+       ],
+       [
+        76.29,
+        -6.71
+       ],
+       [
+        78.5,
+        -7.0
+       ],
+       [
+        80.71,
+        -6.71
+       ],
+       [
+        82.76,
+        -5.86
+       ],
+       [
+        84.52,
+        -4.51
+       ],
+       [
+        85.86,
+        -2.75
+       ],
+       [
+        86.71,
+        -0.71
+       ],
+       [
+        87.0,
+        1.48
+       ],
+       [
+        86.73,
+        3.68
+       ],
+       [
+        85.89,
+        5.73
+       ],
+       [
+        84.55,
+        7.49
+       ],
+       [
+        82.79,
+        8.85
+       ],
+       [
+        80.72,
+        9.71
+       ]
+      ]
+     ],
+     "barvaSkvrn": "#1d4f9c",
+     "barva": "#6cc3ff",
+     "vrstva": 1
+    },
+    "mrz": {
+     "typ": "mrak",
+     "m": 0.5,
+     "pos": [
+      0,
+      0
+     ],
+     "kopie": [
+      [
+       -2.6,
+       3.3
+      ],
+      [
+       3.1,
+       -3.0,
+       0.9
+      ],
+      [
+       -3.3,
+       -3.2,
+       0.8
+      ]
+     ],
+     "vznaseni": 0.05,
+     "vrstva": 3
+    },
+    "dr0": {
+     "typ": "druzice",
+     "pos": [
+      1.75,
+      1.95
+     ],
+     "m": 0.7,
+     "kolebani": 3,
+     "vznaseni": 0.07,
+     "vrstva": 4
+    },
+    "v2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       16.6,
+       0.9
+      ],
+      [
+       16.812,
+       0.9
+      ],
+      [
+       17.025,
+       0.9
+      ],
+      [
+       17.238,
+       0.9
+      ],
+      [
+       17.45,
+       0.9
+      ],
+      [
+       17.663,
+       0.9
+      ],
+      [
+       17.875,
+       0.9
+      ],
+      [
+       18.087,
+       0.9
+      ],
+      [
+       18.3,
+       0.9
+      ],
+      [
+       18.512,
+       0.9
+      ],
+      [
+       18.725,
+       0.9
+      ],
+      [
+       18.938,
+       0.9
+      ],
+      [
+       19.15,
+       0.9
+      ],
+      [
+       19.363,
+       0.9
+      ],
+      [
+       19.575,
+       0.9
+      ],
+      [
+       19.788,
+       0.9
+      ],
+      [
+       20.0,
+       0.9
+      ],
+      [
+       20.212,
+       0.9
+      ],
+      [
+       20.425,
+       0.9
+      ],
+      [
+       20.637,
+       0.9
+      ],
+      [
+       20.85,
+       0.9
+      ],
+      [
+       21.062,
+       0.9
+      ],
+      [
+       21.275,
+       0.9
+      ],
+      [
+       21.488,
+       0.9
+      ],
+      [
+       21.7,
+       0.9
+      ],
+      [
+       21.913,
+       0.9
+      ],
+      [
+       22.125,
+       0.9
+      ],
+      [
+       22.337,
+       0.9
+      ],
+      [
+       22.55,
+       0.9
+      ],
+      [
+       22.762,
+       0.9
+      ],
+      [
+       22.975,
+       0.9
+      ],
+      [
+       23.188,
+       0.9
+      ],
+      [
+       23.4,
+       0.9
+      ],
+      [
+       23.4,
+       -0.75
+      ],
+      [
+       16.6,
+       -0.75
+      ]
+     ],
+     "barva": "#5ab8ff",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "z2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       16.6,
+       -3.2
+      ],
+      [
+       16.6,
+       -0.75
+      ],
+      [
+       18.2,
+       -0.69
+      ],
+      [
+       20,
+       -0.8
+      ],
+      [
+       21.6,
+       -0.7
+      ],
+      [
+       23.4,
+       -0.75
+      ],
+      [
+       23.4,
+       -3.2
+      ]
+     ],
+     "barva": "#d8b48a",
+     "videt": 0,
+     "vrstva": 1.2
+    },
+    "h1": {
+     "typ": "kamen",
+     "pos": [
+      18.15,
+      -2.3
+     ],
+     "kolebani": 1.5,
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "h2": {
+     "typ": "kamen",
+     "pos": [
+      20,
+      -2.3
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "h3": {
+     "typ": "kamen",
+     "pos": [
+      21.85,
+      -2.3
+     ],
+     "kolebani": 1.5,
+     "faze": 2,
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "le": {
+     "typ": "ohrata",
+     "dily": [
+      [
+       "hladky",
+       "#ff9d3c",
+       [
+        [
+         -0.85,
+         -0.1
+        ],
+        [
+         -0.4,
+         0.4
+        ],
+        [
+         0.2,
+         0.45
+        ],
+        [
+         0.8,
+         0.1
+        ],
+        [
+         0.55,
+         -0.4
+        ],
+        [
+         -0.35,
+         -0.45
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      20,
+      -1.95
+     ],
+     "m": 0.1,
+     "a": 0,
+     "videt": 0,
+     "vrstva": 2.2
+    },
+    "ka": {
+     "typ": "kapka",
+     "pos": [
+      20,
+      0.02
+     ],
+     "m": 0.62,
+     "barva": "#d9f3ff",
+     "videt": 0,
+     "vrstva": 4,
+     "kolebani": 2
+    },
+    "s2": {
+     "typ": "sipky",
+     "od": [
+      [
+       19.6,
+       0.05
+      ],
+      [
+       20.4,
+       0.05
+      ]
+     ],
+     "do": [
+      [
+       18.65,
+       0.05
+      ],
+      [
+       21.35,
+       0.05
+      ]
+     ],
+     "tl": 0.15,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "s3": {
+     "typ": "sipky",
+     "od": [
+      [
+       19.55,
+       0.1
+      ],
+      [
+       20.45,
+       0.1
+      ]
+     ],
+     "do": [
+      [
+       18.3,
+       0.35
+      ],
+      [
+       21.7,
+       0.35
+      ]
+     ],
+     "tl": 0.15,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "ro3": {
+     "typ": "cara",
+     "body": [
+      [
+       17,
+       0.9
+      ],
+      [
+       23,
+       0.9
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.06,
+     "barva": "#1b2559",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "v4": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       36.6,
+       0.9
+      ],
+      [
+       36.812,
+       0.9
+      ],
+      [
+       37.025,
+       0.9
+      ],
+      [
+       37.237,
+       0.9
+      ],
+      [
+       37.45,
+       0.899
+      ],
+      [
+       37.663,
+       0.873
+      ],
+      [
+       37.875,
+       0.812
+      ],
+      [
+       38.087,
+       0.721
+      ],
+      [
+       38.3,
+       0.606
+      ],
+      [
+       38.513,
+       0.474
+      ],
+      [
+       38.725,
+       0.333
+      ],
+      [
+       38.938,
+       0.194
+      ],
+      [
+       39.15,
+       0.065
+      ],
+      [
+       39.362,
+       -0.045
+      ],
+      [
+       39.575,
+       -0.129
+      ],
+      [
+       39.788,
+       -0.182
+      ],
+      [
+       40.0,
+       -0.2
+      ],
+      [
+       40.212,
+       -0.182
+      ],
+      [
+       40.425,
+       -0.129
+      ],
+      [
+       40.638,
+       -0.045
+      ],
+      [
+       40.85,
+       0.065
+      ],
+      [
+       41.062,
+       0.194
+      ],
+      [
+       41.275,
+       0.333
+      ],
+      [
+       41.487,
+       0.474
+      ],
+      [
+       41.7,
+       0.606
+      ],
+      [
+       41.913,
+       0.721
+      ],
+      [
+       42.125,
+       0.812
+      ],
+      [
+       42.337,
+       0.873
+      ],
+      [
+       42.55,
+       0.899
+      ],
+      [
+       42.763,
+       0.9
+      ],
+      [
+       42.975,
+       0.9
+      ],
+      [
+       43.188,
+       0.9
+      ],
+      [
+       43.4,
+       0.9
+      ],
+      [
+       43.4,
+       -0.75
+      ],
+      [
+       36.6,
+       -0.75
+      ]
+     ],
+     "barva": "#5ab8ff",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "z4": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       36.6,
+       -3.2
+      ],
+      [
+       36.6,
+       -0.75
+      ],
+      [
+       38.2,
+       -0.69
+      ],
+      [
+       40,
+       -0.8
+      ],
+      [
+       41.6,
+       -0.7
+      ],
+      [
+       43.4,
+       -0.75
+      ],
+      [
+       43.4,
+       -3.2
+      ]
+     ],
+     "barva": "#d8b48a",
+     "videt": 0,
+     "vrstva": 1.2
+    },
+    "k4": {
+     "typ": "sipky",
+     "od": [
+      [
+       38.0,
+       0.762
+      ],
+      [
+       38.95,
+       0.186
+      ],
+      [
+       40,
+       -0.2
+      ],
+      [
+       41.05,
+       0.186
+      ],
+      [
+       42.0,
+       0.762
+      ]
+     ],
+     "do": [
+      [
+       37.617,
+       -0.108
+      ],
+      [
+       38.441,
+       -0.616
+      ],
+      [
+       40.0,
+       -1.15
+      ],
+      [
+       41.559,
+       -0.616
+      ],
+      [
+       42.383,
+       -0.108
+      ]
+     ],
+     "tl": 0.13,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "lo4": {
+     "typ": "lod",
+     "pos": [
+      38.15,
+      0.72
+     ],
+     "rot": -26,
+     "kolebani": 2,
+     "m": 0.62,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "v5": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       56.6,
+       0.9
+      ],
+      [
+       56.812,
+       0.9
+      ],
+      [
+       57.025,
+       0.9
+      ],
+      [
+       57.237,
+       0.9
+      ],
+      [
+       57.45,
+       0.899
+      ],
+      [
+       57.663,
+       0.873
+      ],
+      [
+       57.875,
+       0.812
+      ],
+      [
+       58.087,
+       0.721
+      ],
+      [
+       58.3,
+       0.606
+      ],
+      [
+       58.513,
+       0.474
+      ],
+      [
+       58.725,
+       0.333
+      ],
+      [
+       58.938,
+       0.194
+      ],
+      [
+       59.15,
+       0.065
+      ],
+      [
+       59.362,
+       -0.045
+      ],
+      [
+       59.575,
+       -0.129
+      ],
+      [
+       59.788,
+       -0.182
+      ],
+      [
+       60.0,
+       -0.2
+      ],
+      [
+       60.212,
+       -0.182
+      ],
+      [
+       60.425,
+       -0.129
+      ],
+      [
+       60.638,
+       -0.045
+      ],
+      [
+       60.85,
+       0.065
+      ],
+      [
+       61.062,
+       0.194
+      ],
+      [
+       61.275,
+       0.333
+      ],
+      [
+       61.487,
+       0.474
+      ],
+      [
+       61.7,
+       0.606
+      ],
+      [
+       61.913,
+       0.721
+      ],
+      [
+       62.125,
+       0.812
+      ],
+      [
+       62.337,
+       0.873
+      ],
+      [
+       62.55,
+       0.899
+      ],
+      [
+       62.763,
+       0.9
+      ],
+      [
+       62.975,
+       0.9
+      ],
+      [
+       63.188,
+       0.9
+      ],
+      [
+       63.4,
+       0.9
+      ],
+      [
+       63.4,
+       -0.75
+      ],
+      [
+       56.6,
+       -0.75
+      ]
+     ],
+     "barva": "#5ab8ff",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "z5": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       56.6,
+       -3.2
+      ],
+      [
+       56.6,
+       -0.75
+      ],
+      [
+       58.2,
+       -0.69
+      ],
+      [
+       60,
+       -0.8
+      ],
+      [
+       61.6,
+       -0.7
+      ],
+      [
+       63.4,
+       -0.75
+      ],
+      [
+       63.4,
+       -3.2
+      ]
+     ],
+     "barva": "#d8b48a",
+     "videt": 0,
+     "vrstva": 1.2
+    },
+    "ro5": {
+     "typ": "cara",
+     "body": [
+      [
+       56.6,
+       0.9
+      ],
+      [
+       63.4,
+       0.9
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.06,
+     "barva": "#1b2559",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "dra": {
+     "typ": "cara",
+     "body": [
+      [
+       56.6,
+       2.75
+      ],
+      [
+       63.4,
+       2.75
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.05,
+     "barva": "#8f97b3",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "sa": {
+     "typ": "druzice",
+     "pos": [
+      57.9,
+      2.75
+     ],
+     "m": 1.05,
+     "kolebani": 3,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "pa": {
+     "typ": "cara",
+     "body": [
+      [
+       57.9,
+       2.4
+      ],
+      [
+       57.9,
+       0.88
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 4
+    },
+    "pl6": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       76.9,
+       -2.6
+      ],
+      [
+       76.9,
+       0.8
+      ],
+      [
+       83.1,
+       0.8
+      ],
+      [
+       83.1,
+       -2.6
+      ]
+     ],
+     "barva": "#ffe3c4",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "ja6": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       76.9,
+       -3.2
+      ],
+      [
+       76.9,
+       -2.3
+      ],
+      [
+       80,
+       -2.2
+      ],
+      [
+       83.1,
+       -2.3
+      ],
+      [
+       83.1,
+       -3.2
+      ]
+     ],
+     "barva": "#ffd21f",
+     "videt": 0,
+     "vrstva": 1.5
+    },
+    "af6": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       76.9,
+       0.7
+      ],
+      [
+       76.9,
+       1.85
+      ],
+      [
+       78.1,
+       1.9
+      ],
+      [
+       78.75,
+       1.55
+      ],
+      [
+       79.0,
+       0.75
+      ]
+     ],
+     "barva": "#5fcb6d",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "in6": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       81.25,
+       0.75
+      ],
+      [
+       81.5,
+       1.55
+      ],
+      [
+       82.0,
+       1.9
+      ],
+      [
+       83.1,
+       1.85
+      ],
+      [
+       83.1,
+       0.7
+      ]
+     ],
+     "barva": "#5fcb6d",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "mo6": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       78.75,
+       1.55
+      ],
+      [
+       78.888,
+       1.55
+      ],
+      [
+       79.025,
+       1.55
+      ],
+      [
+       79.162,
+       1.55
+      ],
+      [
+       79.3,
+       1.55
+      ],
+      [
+       79.438,
+       1.55
+      ],
+      [
+       79.575,
+       1.55
+      ],
+      [
+       79.713,
+       1.55
+      ],
+      [
+       79.85,
+       1.55
+      ],
+      [
+       79.987,
+       1.55
+      ],
+      [
+       80.125,
+       1.55
+      ],
+      [
+       80.263,
+       1.55
+      ],
+      [
+       80.4,
+       1.55
+      ],
+      [
+       80.537,
+       1.55
+      ],
+      [
+       80.675,
+       1.55
+      ],
+      [
+       80.812,
+       1.55
+      ],
+      [
+       80.95,
+       1.55
+      ],
+      [
+       81.088,
+       1.55
+      ],
+      [
+       81.225,
+       1.55
+      ],
+      [
+       81.362,
+       1.55
+      ],
+      [
+       81.5,
+       1.55
+      ],
+      [
+       81.5,
+       0.85
+      ],
+      [
+       81.1,
+       0.72
+      ],
+      [
+       80.1,
+       0.68
+      ],
+      [
+       79.1,
+       0.72
+      ],
+      [
+       78.75,
+       0.85
+      ]
+     ],
+     "barva": "#5ab8ff",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 1.8
+    },
+    "bl6": {
+     "typ": "mnohouhelnik",
+     "hladky": 1,
+     "body": [
+      [
+       76.6,
+       -2.35
+      ],
+      [
+       76.7,
+       -1.2
+      ],
+      [
+       77.6,
+       -0.85
+      ],
+      [
+       78.7,
+       -1.2
+      ],
+      [
+       79.5,
+       -1.9
+      ],
+      [
+       79.95,
+       -2.3
+      ]
+     ],
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 2.2
+    },
+    "ch6": {
+     "typ": "mnohouhelnik",
+     "hladky": 1,
+     "body": [
+      [
+       78.95,
+       -2.25
+      ],
+      [
+       79.2,
+       -1.95
+      ],
+      [
+       79.3,
+       -1.75
+      ],
+      [
+       79.4,
+       -1.6
+      ],
+      [
+       79.5,
+       -1.55
+      ],
+      [
+       79.6,
+       -1.6
+      ],
+      [
+       79.7,
+       -1.75
+      ],
+      [
+       79.8,
+       -1.95
+      ],
+      [
+       79.95,
+       -2.25
+      ]
+     ],
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 2.1
+    },
+    "de6": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       81.55,
+       0.6
+      ],
+      [
+       82.75,
+       0.05
+      ],
+      [
+       82.65,
+       -0.25
+      ],
+      [
+       81.4,
+       0.3
+      ]
+     ],
+     "barva": "#a98bf0",
+     "videt": 0,
+     "vrstva": 2.3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0.15,
+     5,
+     5.4
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "dr0": {
+       "videt": 0
+      },
+      "mrz": {
+       "videt": 0
+      }
+     },
+     "kamera": [
+      0.08,
+      -0.05,
+      2.9,
+      2.9
+     ]
+    },
+    {
+     "zmeny": {
+      "zem1": {
+       "videt": 0
+      },
+      "v2": {
+       "videt": 1
+      },
+      "z2": {
+       "videt": 1
+      },
+      "h1": {
+       "videt": 1
+      },
+      "h2": {
+       "videt": 1
+      },
+      "h3": {
+       "videt": 1
+      },
+      "ka": {
+       "videt": 1
+      },
+      "s2": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      -0.55,
+      5.4,
+      4.9
+     ]
+    },
+    {
+     "zmeny": {
+      "s2": {
+       "videt": 0
+      },
+      "ka": {
+       "videt": 0
+      },
+      "le": {
+       "videt": 1
+      },
+      "ro3": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Uber hmotu",
+       "en": "Remove mass"
+      },
+      "zmeny": {
+       "h2": {
+        "m": 0.08
+       },
+       "le": {
+        "a": 1,
+        "m": 1
+       },
+       "v2": {
+        "body": [
+         [
+          16.6,
+          0.9
+         ],
+         [
+          16.812,
+          0.9
+         ],
+         [
+          17.025,
+          0.9
+         ],
+         [
+          17.238,
+          0.9
+         ],
+         [
+          17.45,
+          0.899
+         ],
+         [
+          17.663,
+          0.873
+         ],
+         [
+          17.875,
+          0.812
+         ],
+         [
+          18.087,
+          0.721
+         ],
+         [
+          18.3,
+          0.606
+         ],
+         [
+          18.512,
+          0.474
+         ],
+         [
+          18.725,
+          0.333
+         ],
+         [
+          18.938,
+          0.194
+         ],
+         [
+          19.15,
+          0.065
+         ],
+         [
+          19.363,
+          -0.045
+         ],
+         [
+          19.575,
+          -0.129
+         ],
+         [
+          19.788,
+          -0.182
+         ],
+         [
+          20.0,
+          -0.2
+         ],
+         [
+          20.212,
+          -0.182
+         ],
+         [
+          20.425,
+          -0.129
+         ],
+         [
+          20.637,
+          -0.045
+         ],
+         [
+          20.85,
+          0.065
+         ],
+         [
+          21.062,
+          0.194
+         ],
+         [
+          21.275,
+          0.333
+         ],
+         [
+          21.488,
+          0.474
+         ],
+         [
+          21.7,
+          0.606
+         ],
+         [
+          21.913,
+          0.721
+         ],
+         [
+          22.125,
+          0.812
+         ],
+         [
+          22.337,
+          0.873
+         ],
+         [
+          22.55,
+          0.899
+         ],
+         [
+          22.762,
+          0.9
+         ],
+         [
+          22.975,
+          0.9
+         ],
+         [
+          23.188,
+          0.9
+         ],
+         [
+          23.4,
+          0.9
+         ],
+         [
+          23.4,
+          -0.75
+         ],
+         [
+          16.6,
+          -0.75
+         ]
+        ]
+       },
+       "s3": {
+        "videt": 1
+       }
+      },
+      "tempo": 2.6
+     },
+     "kamera": [
+      20,
+      -0.55,
+      5.4,
+      4.9
+     ]
+    },
+    {
+     "zmeny": {
+      "v2": {
+       "videt": 0
+      },
+      "z2": {
+       "videt": 0
+      },
+      "h1": {
+       "videt": 0
+      },
+      "h2": {
+       "videt": 0
+      },
+      "h3": {
+       "videt": 0
+      },
+      "le": {
+       "videt": 0
+      },
+      "ro3": {
+       "videt": 0
+      },
+      "s3": {
+       "videt": 0
+      },
+      "v4": {
+       "videt": 1
+      },
+      "z4": {
+       "videt": 1
+      },
+      "k4": {
+       "videt": 1
+      },
+      "lo4": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Popluj s lodí",
+       "en": "Sail the ship"
+      },
+      "zmeny": {
+       "lo4": {
+        "pos": [
+         39.3,
+         0.08
+        ],
+        "rot": -26
+       }
+      },
+      "tempo": 3
+     },
+     "kamera": [
+      40,
+      -0.05,
+      5.4,
+      4.6
+     ]
+    },
+    {
+     "zmeny": {
+      "v4": {
+       "videt": 0
+      },
+      "z4": {
+       "videt": 0
+      },
+      "k4": {
+       "videt": 0
+      },
+      "lo4": {
+       "videt": 0
+      },
+      "v5": {
+       "videt": 1
+      },
+      "z5": {
+       "videt": 1
+      },
+      "ro5": {
+       "videt": 1
+      },
+      "dra": {
+       "videt": 1
+      },
+      "sa": {
+       "videt": 1
+      },
+      "pa": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Přeleť díru",
+       "en": "Fly over the hole"
+      },
+      "zmeny": {
+       "sa": {
+        "pos": [
+         60,
+         2.75
+        ]
+       },
+       "pa": {
+        "body": [
+         [
+          60,
+          2.4
+         ],
+         [
+          60,
+          -0.16
+         ]
+        ]
+       }
+      },
+      "tempo": 2.8
+     },
+     "kamera": [
+      60,
+      1.0,
+      5.4,
+      5.2
+     ]
+    },
+    {
+     "zmeny": {
+      "v5": {
+       "videt": 0
+      },
+      "z5": {
+       "videt": 0
+      },
+      "ro5": {
+       "videt": 0
+      },
+      "dra": {
+       "videt": 0
+      },
+      "sa": {
+       "videt": 0
+      },
+      "pa": {
+       "videt": 0
+      },
+      "pl6": {
+       "videt": 1
+      },
+      "ja6": {
+       "videt": 1
+      },
+      "af6": {
+       "videt": 1
+      },
+      "in6": {
+       "videt": 1
+      },
+      "mo6": {
+       "videt": 1
+      },
+      "bl6": {
+       "videt": 1
+      },
+      "ch6": {
+       "videt": 1
+      },
+      "de6": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Pusť čas dopředu",
+       "en": "Run time forward"
+      },
+      "zmeny": {
+       "ch6": {
+        "body": [
+         [
+          78.95,
+          -2.25
+         ],
+         [
+          79.45,
+          -1.4
+         ],
+         [
+          79.7,
+          -0.45
+         ],
+         [
+          79.0,
+          0.1
+         ],
+         [
+          80.1,
+          0.42
+         ],
+         [
+          81.35,
+          0.1
+         ],
+         [
+          80.45,
+          -0.45
+         ],
+         [
+          80.2,
+          -1.4
+         ],
+         [
+          79.95,
+          -2.25
+         ]
+        ]
+       },
+       "de6": {
+        "body": [
+         [
+          80.95,
+          -1.75
+         ],
+         [
+          82.55,
+          -1.85
+         ],
+         [
+          82.6,
+          -2.2
+         ],
+         [
+          80.85,
+          -2.15
+         ]
+        ]
+       },
+       "mo6": {
+        "body": [
+         [
+          78.75,
+          1.55
+         ],
+         [
+          78.888,
+          1.539
+         ],
+         [
+          79.025,
+          1.507
+         ],
+         [
+          79.162,
+          1.457
+         ],
+         [
+          79.3,
+          1.395
+         ],
+         [
+          79.438,
+          1.325
+         ],
+         [
+          79.575,
+          1.255
+         ],
+         [
+          79.713,
+          1.193
+         ],
+         [
+          79.85,
+          1.143
+         ],
+         [
+          79.987,
+          1.111
+         ],
+         [
+          80.125,
+          1.1
+         ],
+         [
+          80.263,
+          1.111
+         ],
+         [
+          80.4,
+          1.143
+         ],
+         [
+          80.537,
+          1.193
+         ],
+         [
+          80.675,
+          1.255
+         ],
+         [
+          80.812,
+          1.325
+         ],
+         [
+          80.95,
+          1.395
+         ],
+         [
+          81.088,
+          1.457
+         ],
+         [
+          81.225,
+          1.507
+         ],
+         [
+          81.362,
+          1.539
+         ],
+         [
+          81.5,
+          1.55
+         ],
+         [
+          81.5,
+          0.85
+         ],
+         [
+          81.1,
+          0.72
+         ],
+         [
+          80.1,
+          0.68
+         ],
+         [
+          79.1,
+          0.72
+         ],
+         [
+          78.75,
+          0.85
+         ]
+        ]
+       }
+      },
+      "tempo": 3.4
+     },
+     "kamera": [
+      80,
+      -0.35,
+      5.8,
+      5.5
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "Indie",
+      "en": "India"
+     },
+     "u": [
+      -0.12,
+      0.85
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "hladina níž",
+      "en": "lower sea"
+     },
+     "u": [
+      0.12,
+      -0.78
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "táhne stejně",
+      "en": "equal pull"
+     },
+     "u": [
+      18.1,
+      0.5
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "táhne stejně",
+      "en": "equal pull"
+     },
+     "u": [
+      21.9,
+      0.5
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "všude stejně hmoty",
+      "en": "same mass everywhere"
+     },
+     "u": [
+      20,
+      -1.25
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "lehčí hornina",
+      "en": "lighter rock"
+     },
+     "u": [
+      20,
+      -2.75
+     ],
+     "od": 2,
+     "do": 2,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "hladina bez díry",
+      "en": "sea without the hole"
+     },
+     "u": [
+      20,
+      1.2
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "tudy míří „dolů“",
+      "en": "this way is “down”"
+     },
+     "u": [
+      40,
+      -1.35
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "hladká Země",
+      "en": "smooth Earth"
+     },
+     "u": [
+      62.0,
+      1.2
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "delší cesta",
+      "en": "longer path"
+     },
+     "u": [
+      60.95,
+      1.65
+     ],
+     "od": 4,
+     "do": 4,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "dráha družice",
+      "en": "satellite path"
+     },
+     "u": [
+      62.0,
+      2.35
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "Afrika",
+      "en": "Africa"
+     },
+     "u": [
+      77.7,
+      2.15
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "Indie",
+      "en": "India"
+     },
+     "u": [
+      82.4,
+      2.15
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "oceán",
+      "en": "ocean"
+     },
+     "u": [
+      80.1,
+      2.0
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "horká hmota",
+      "en": "hot mass"
+     },
+     "u": [
+      77.95,
+      -1.8
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "dávné dno",
+      "en": "ancient seabed"
+     },
+     "u": [
+      82.0,
+      -1.15
+     ],
+     "od": 5,
+     "do": 5,
+     "jen": 1
+    }
+   ]
+  },
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Tmavá skvrna ukazuje místo, kde je hladina o hodně níž než na hladkém modelu Země. Má asi tři miliony kilometrů čtverečních, skoro jako celá Indie.",
+     "en": "The dark patch shows where the sea is much lower than on a smooth model of the Earth. It covers about three million square kilometres, almost as much as India."
+    },
+    "lenoch": {
+     "cs": "Jižně od Indie je hladina asi o sto metrů níž.",
+     "en": "South of India the sea is about a hundred metres lower."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Každá hmota přitahuje vodu k sobě. Když je pod mořem všude stejně hmoty, táhne vodu na obě strany stejně. Voda nemá kam téct a hladina je rovná.",
+     "en": "All mass attracts water. With the same mass everywhere below the sea, water is pulled equally to both sides. It has nowhere to flow, so the surface is flat."
+    },
+    "lenoch": {
+     "cs": "Stejná hmota táhne vodu na obě strany stejně. Hladina je rovná.",
+     "en": "Equal mass pulls water equally both ways. The surface is flat."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Uprostřed je teď lehčí hornina. Přitahuje slaběji než okolí, takže se voda posune do stran a hladina klesne. Obrázek prohlubeň silně zvětšuje.",
+     "en": "Now there is lighter rock in the middle. It attracts more weakly, so water shifts to the sides and the surface drops. The picture greatly exaggerates the dip."
+    },
+    "lenoch": {
+     "cs": "Kde je méně hmoty, tam voda odteče do stran a hladina klesne.",
+     "en": "Where there is less mass, water moves aside and the surface drops."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Silnější tah okolí natočí i směr, kterým věci padají. Hladina je na něj všude kolmá. Voda proto nemá kam téct a loď do díry nesklouzne.",
+     "en": "The stronger pull around also tilts the direction in which things fall. The surface is at a right angle to it everywhere. So water stays put and so do ships."
+    },
+    "lenoch": {
+     "cs": "Hladina je všude kolmá na směr „dolů“, a tak nic nesklouzne.",
+     "en": "The surface is always at a right angle to “down”, so nothing slides."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Družice ví, jak vysoko letí. Radarem změří vzdálenost k vodě. Nad prohlubní má signál delší cestu, a tak se vrátí o něco později.",
+     "en": "A satellite knows how high it flies. With radar it measures the distance to the water. Above the dip the signal travels further, so it comes back a little later."
+    },
+    "lenoch": {
+     "cs": "Družice prohlubeň pozná podle delší cesty signálu.",
+     "en": "A satellite spots the dip because its signal travels further."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Možný původ podle studie z roku 2023: dno dávného oceánu Tethys kleslo do hloubky a rozhýbalo horkou hmotu pod Afrikou. Od jejího okraje stoupla lehčí hornina.",
+     "en": "A possible origin from a 2023 study: the floor of the ancient Tethys Ocean sank deep and disturbed a hot mass beneath Africa. Lighter rock rose from its edge."
+    },
+    "lenoch": {
+     "cs": "Dávné dno kleslo, horká lehčí hornina stoupla pod oceán.",
+     "en": "The ancient seabed sank and hot, lighter rock rose under the ocean."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Moře není rovné",
+    "en": "The sea is not level"
+   },
+   "p": [
+    {
+     "cs": "Voda teče, dokud ji něco táhne do strany. Zastaví se, až ji nic netáhne. Hmota je ale v Zemi rozložená nerovnoměrně, a tak má klidné moře hrboly a prohlubně. Tomuhle tvaru se říká geoid (moře bez vln, větru a přílivu).",
+     "en": "Water flows as long as something pulls it sideways. It stops when nothing does. But mass is spread unevenly inside the Earth, so a calm sea has bumps and dips. This shape is called the geoid (the sea without waves, wind and tides)."
+    },
+    {
+     "cs": "Stačí i hora pod mořem. Měří pár kilometrů a hladina se nad ní zvedne o několik metrů. Největší rozdíly proti hladkému modelu Země jsou plus 85 a minus 106 metrů.",
+     "en": "Even an undersea mountain is enough. It is a few kilometres tall and the sea rises a few metres above it. The largest differences from a smooth model of the Earth are plus 85 and minus 106 metres."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     -0.1,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "v": {
+      "typ": "mnohouhelnik",
+      "body": [
+       [
+        -3.6,
+        0.75
+       ],
+       [
+        -3.375,
+        0.75
+       ],
+       [
+        -3.15,
+        0.75
+       ],
+       [
+        -2.925,
+        0.75
+       ],
+       [
+        -2.7,
+        0.75
+       ],
+       [
+        -2.475,
+        0.751
+       ],
+       [
+        -2.25,
+        0.753
+       ],
+       [
+        -2.025,
+        0.757
+       ],
+       [
+        -1.8,
+        0.766
+       ],
+       [
+        -1.575,
+        0.785
+       ],
+       [
+        -1.35,
+        0.818
+       ],
+       [
+        -1.125,
+        0.868
+       ],
+       [
+        -0.9,
+        0.937
+       ],
+       [
+        -0.675,
+        1.016
+       ],
+       [
+        -0.45,
+        1.093
+       ],
+       [
+        -0.225,
+        1.149
+       ],
+       [
+        0.0,
+        1.17
+       ],
+       [
+        0.225,
+        1.149
+       ],
+       [
+        0.45,
+        1.093
+       ],
+       [
+        0.675,
+        1.016
+       ],
+       [
+        0.9,
+        0.937
+       ],
+       [
+        1.125,
+        0.868
+       ],
+       [
+        1.35,
+        0.818
+       ],
+       [
+        1.575,
+        0.785
+       ],
+       [
+        1.8,
+        0.766
+       ],
+       [
+        2.025,
+        0.757
+       ],
+       [
+        2.25,
+        0.753
+       ],
+       [
+        2.475,
+        0.751
+       ],
+       [
+        2.7,
+        0.75
+       ],
+       [
+        2.925,
+        0.75
+       ],
+       [
+        3.15,
+        0.75
+       ],
+       [
+        3.375,
+        0.75
+       ],
+       [
+        3.6,
+        0.75
+       ],
+       [
+        3.6,
+        -1.7
+       ],
+       [
+        -3.6,
+        -1.7
+       ]
+      ],
+      "barva": "#5ab8ff",
+      "rovne": 1,
+      "vrstva": 1
+     },
+     "h": {
+      "typ": "mnohouhelnik",
+      "body": [
+       [
+        -3.6,
+        -2.6
+       ],
+       [
+        -3.6,
+        -1.5
+       ],
+       [
+        -1.5,
+        -1.45
+       ],
+       [
+        -0.55,
+        -0.45
+       ],
+       [
+        -0.15,
+        -0.1
+       ],
+       [
+        0.25,
+        -0.2
+       ],
+       [
+        0.75,
+        -0.75
+       ],
+       [
+        1.5,
+        -1.4
+       ],
+       [
+        3.6,
+        -1.5
+       ],
+       [
+        3.6,
+        -2.6
+       ]
+      ],
+      "barva": "#d8b48a",
+      "vrstva": 2
+     },
+     "s": {
+      "typ": "sipky",
+      "od": [
+       [
+        -2.2,
+        0.1
+       ],
+       [
+        2.2,
+        0.1
+       ]
+      ],
+      "do": [
+       [
+        -1.0,
+        0.1
+       ],
+       [
+        1.0,
+        0.1
+       ]
+      ],
+      "tl": 0.13,
+      "barva": "#ff4a5f",
+      "vrstva": 3
+     },
+     "r": {
+      "typ": "cara",
+      "body": [
+       [
+        -3.6,
+        0.75
+       ],
+       [
+        3.6,
+        0.75
+       ]
+      ],
+      "carkovana": 1,
+      "tl": 0.05,
+      "barva": "#1b2559",
+      "vrstva": 3
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "o pár metrů výš",
+       "en": "a few metres higher"
+      },
+      "u": [
+       0,
+       1.45
+      ]
+     },
+     {
+      "text": {
+       "cs": "hora pod mořem",
+       "en": "undersea mountain"
+      },
+      "u": [
+       0,
+       -1.75
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Kdo díru našel",
+    "en": "Who found the hole"
+   },
+   "p": [
+    {
+     "cs": "Objevil ji v roce 1948 nizozemský geofyzik Felix Vening Meinesz, když z lodi měřil sílu gravitace. Dnes ji mapují družice. Mapa geoidu od NASA stojí na víc než miliardě měření. Za 15 let je nasbíralo 19 družic.",
+     "en": "The Dutch geophysicist Felix Vening Meinesz discovered it in 1948 while measuring the strength of gravity from a ship. Today satellites map it. NASA’s map of the geoid rests on more than a billion measurements, collected by 19 satellites over 15 years."
+    },
+    {
+     "cs": "Jiné družice měří přímo hladinu. Pošlou k ní radarový signál a změří, za jak dlouho se vrátí. Z drobných hrbolů na hladině pak vědci poznají i hory na dně, které ještě žádná loď nezměřila.",
+     "en": "Other satellites measure the surface itself. They send a radar signal down and time how long it takes to return. From small bumps in the sea, scientists can even find mountains on the sea floor that no ship has mapped yet."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0.1,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "m": {
+      "typ": "more",
+      "pos": [
+       0,
+       -0.6
+      ],
+      "vlna": 0.1,
+      "delka": 1.2,
+      "barva": "#5ab8ff",
+      "vrstva": 2
+     },
+     "l": {
+      "typ": "parnik",
+      "pos": [
+       -0.7,
+       -0.55
+      ],
+      "m": 1.05,
+      "kolebani": 2,
+      "vrstva": 1
+     },
+     "d": {
+      "typ": "druzice",
+      "pos": [
+       1.75,
+       1.45
+      ],
+      "m": 0.8,
+      "kolebani": 3,
+      "vrstva": 3
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "1948",
+       "en": "1948"
+      },
+      "u": [
+       -1.7,
+       1.25
+      ]
+     },
+     {
+      "text": {
+       "cs": "dnes",
+       "en": "today"
+      },
+      "u": [
+       1.75,
+       0.65
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Proč si jí lodě nevšimnou",
+    "en": "Why ships do not notice"
+   },
+   "p": [
+    {
+     "cs": "Díra je široká asi dva tisíce kilometrů. Hladina v ní klesá v průměru jen o centimetr na sto metrů. Kdyby byla široká metr, měla by hloubku pět setin milimetru. Takovou prohlubeň okem nepoznáš.",
+     "en": "The hole is about two thousand kilometres wide. Its surface drops by only a centimetre per hundred metres on average. If it were one metre wide, it would be five hundredths of a millimetre deep. No eye could spot that."
+    },
+    {
+     "cs": "Slabší je tam i gravitace, ale jen asi o 0,005 procenta. Člověku, který váží sedmdesát kilo, by váha ukázala asi o 3,5 gramu méně.",
+     "en": "Gravity is weaker there too, but only by about 0.005 percent. A scale would show a seventy-kilo person as about 3.5 grams lighter."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0.1,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "s": {
+      "typ": "stolek",
+      "dily": [
+       [
+        "obdelnik",
+        "#d8a765",
+        -2.6,
+        -0.55,
+        5.2,
+        0.32,
+        0.06
+       ],
+       [
+        "obdelnik",
+        "#b98848",
+        -2.3,
+        -1.9,
+        0.26,
+        1.36,
+        0.03
+       ],
+       [
+        "obdelnik",
+        "#b98848",
+        2.04,
+        -1.9,
+        0.26,
+        1.36,
+        0.03
+       ]
+      ],
+      "vrstva": 1
+     },
+     "l": {
+      "typ": "lupicka",
+      "dily": [
+       [
+        "cara",
+        "#5b6483",
+        [
+         [
+          0.68,
+          -0.68
+         ],
+         [
+          1.35,
+          -1.35
+         ]
+        ],
+        0.24
+       ],
+       [
+        "kruh",
+        "#eaf7ff",
+        0,
+        0,
+        0.95
+       ],
+       [
+        "hladky",
+        "#d8a765",
+        [
+         [
+          -0.8,
+          -0.15
+         ],
+         [
+          -0.4,
+          -0.17
+         ],
+         [
+          0,
+          -0.3
+         ],
+         [
+          0.4,
+          -0.17
+         ],
+         [
+          0.8,
+          -0.15
+         ],
+         [
+          0.55,
+          -0.68
+         ],
+         [
+          0,
+          -0.88
+         ],
+         [
+          -0.55,
+          -0.68
+         ]
+        ]
+       ]
+      ],
+      "pos": [
+       -0.1,
+       0.7
+      ],
+      "vrstva": 3
+     },
+     "k": {
+      "typ": "sipky",
+      "od": [
+       [
+        -0.2,
+        -1.15
+       ],
+       [
+        0.2,
+        -1.15
+       ]
+      ],
+      "do": [
+       [
+        -2.0,
+        -1.15
+       ],
+       [
+        2.0,
+        -1.15
+       ]
+      ],
+      "tl": 0.09,
+      "barva": "#ff4a5f",
+      "vrstva": 2
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "1 metr",
+       "en": "1 metre"
+      },
+      "u": [
+       0,
+       -1.5
+      ]
+     },
+     {
+      "text": {
+       "cs": "0,05 milimetru",
+       "en": "0.05 millimetres"
+      },
+      "u": [
+       2.0,
+       1.3
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Co je pod ní",
+    "en": "What lies beneath"
+   },
+   "p": [
+    {
+     "cs": "Debanjan Pal a Attreyee Ghoshová z Indického vědeckého institutu nechali počítač přehrát posledních 140 milionů let v hloubi Země. Vyzkoušeli 19 variant. Podobná díra vyšla v šesti a ve všech šesti stoupala pod oceán horká hornina.",
+     "en": "Debanjan Pal and Attreyee Ghosh of the Indian Institute of Science had a computer replay the last 140 million years deep inside the Earth. They tried 19 versions. Six produced a similar hole, and in all six hot rock rose beneath the ocean."
+    },
+    {
+     "cs": "Rozhýbalo ji podle nich dno oceánu Tethys. Ten zanikl, když se Indie posouvala k Asii. Díra vznikla podle výpočtu asi před 20 miliony let. Ghoshová čeká, že může vydržet ještě velmi dlouho, dokud ji nezmění pohyb desek.",
+     "en": "They think the floor of the Tethys Ocean set it moving. That ocean vanished as India drifted towards Asia. By their calculation the hole formed about 20 million years ago. Ghosh expects it could last for a very long time yet, until the movement of the plates changes things deep below."
+    }
+   ],
+   "obr": {
+    "krok": 5,
+    "u": 1,
+    "kamera": [
+     80,
+     -0.3,
+     7.2,
+     4.8
+    ],
+    "popisky": [
+     {
+      "text": {
+       "cs": "lehčí hornina",
+       "en": "lighter rock"
+      },
+      "u": [
+       80.15,
+       0.18
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Proč GPS na lodi ukáže minus sto metrů",
+   "en": "Why GPS on a ship can say minus a hundred metres"
+  },
+  "p": [
+   {
+    "cs": "Přijímač GPS nepozná, kde je hladina moře. Výšku počítá od hladkého modelu Země (elipsoidu). Lodi jižně od Srí Lanky by proto vyšlo zhruba minus sto metrů, i když normálně pluje.",
+    "en": "A GPS receiver cannot tell where the sea surface is. It calculates height from a smooth model of the Earth (an ellipsoid). A ship south of Sri Lanka would therefore get roughly minus a hundred metres, even though it is sailing normally."
+   },
+   {
+    "cs": "Aby číslo dávalo smysl, musí se opravit podle mapy geoidu. Ta říká, o kolik je v daném místě geoid výš nebo níž než hladký model. Ve Spojených státech, bez Aljašky a Havaje, vychází oprava na 8 až 53 metrů.",
+    "en": "To make sense, the number has to be corrected with a map of the geoid. The map says how much higher or lower the geoid is than the smooth model at each place. In the United States, without Alaska and Hawaii, the correction is 8 to 53 metres."
+   }
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0,
+    6.4,
+    4.2
+   ],
+   "prvky": {
+    "m": {
+     "typ": "more",
+     "pos": [
+      0,
+      -1.0
+     ],
+     "vlna": 0.1,
+     "delka": 1.2,
+     "barva": "#5ab8ff",
+     "vrstva": 2
+    },
+    "l": {
+     "typ": "lod",
+     "pos": [
+      -1.55,
+      -0.85
+     ],
+     "m": 1.0,
+     "kolebani": 2,
+     "vrstva": 1
+    },
+    "t": {
+     "typ": "telefonek",
+     "dily": [
+      [
+       "obdelnik",
+       "#1b2559",
+       -0.75,
+       -1.3,
+       1.5,
+       2.6,
+       0.2
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.62,
+       -1.08,
+       1.24,
+       2.1,
+       0.08
+      ]
+     ],
+     "pos": [
+      1.6,
+      0.25
+     ],
+     "m": 1.15,
+     "rot": -4,
+     "vrstva": 3
+    }
+   },
+   "popisky": [
+    {
+     "text": {
+      "cs": "−100 m",
+      "en": "−100 m"
+     },
+     "u": [
+      1.6,
+      0.3
+     ]
+    }
+   ]
+  }
+ },
+ "pohled": [
+  {
+   "cs": "Původ díry není uzavřený. Alessandro Forte z Floridské univerzity uznal, že studie je krok dopředu. V modelu mu ale chybí horký proud pod ostrovem Réunion. Vypočtený tvar hladiny se navíc shoduje se skutečným jen asi z 80 procent. Jiní vědci přidávají ještě těžší horniny ve spodní části pláště.",
+   "en": "The origin of the hole is not settled. Alessandro Forte of the University of Florida agreed the study is a step forward. But he objected that the model lacks the hot plume under the island of Réunion. Its sea shape also matches the real one only about 80 percent. Other scientists add denser rock in the lower mantle."
+  },
+  {
+   "cs": "Záleží i na tom, s čím hladinu srovnáš. Petar Glišović a jeho tým použili jiný model Země a nejhlubší prohlubeň jim vyšla u Antarktidy. Gravitace se tím nezměnila, jen měřítko.",
+   "en": "It also depends on what you compare the sea with. Petar Glišović and his team used a different model of the Earth, and the deepest dip came out near Antarctica. Gravity did not change, only the yardstick."
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "Proč hladina v díře nestoupá, i když kolem je voda výš?",
+    "en": "Why does the sea in the hole not rise, although the water around is higher?"
+   },
+   "a": [
+    {
+     "cs": "Nic už vodu netáhne do strany",
+     "en": "Nothing pulls the water sideways any more"
+    },
+    {
+     "cs": "Voda se stihne vypařit dřív, než přiteče",
+     "en": "The water evaporates before it can arrive"
+    },
+    {
+     "cs": "Kolem díry stojí hráz podmořských hor",
+     "en": "A wall of undersea mountains stands around it"
+    }
+   ],
+   "proc": {
+    "cs": "Tah okolí a tah Země pod dírou se vyrovnaly. Hladina je kolmá na směr „dolů“, a tak voda nemá kam téct.",
+    "en": "The pull of the surroundings and the pull from below are balanced. The surface is at a right angle to “down”, so the water has nowhere to flow."
+   }
+  },
+  {
+   "q": {
+    "cs": "Co by udělala hladina, kdyby se pod oceán dostala těžší hornina?",
+    "en": "What would the sea do if denser rock moved in beneath it?"
+   },
+   "a": [
+    {
+     "cs": "Zvedla by se",
+     "en": "It would rise"
+    },
+    {
+     "cs": "Klesla by ještě víc",
+     "en": "It would drop even more"
+    },
+    {
+     "cs": "Zůstala by úplně stejná",
+     "en": "It would stay exactly the same"
+    }
+   ],
+   "proc": {
+    "cs": "Víc hmoty přitahuje silněji a stáhne k sobě vodu z okolí. Proto je hladina výš i nad podmořskou horou.",
+    "en": "More mass attracts more strongly and draws in water from around. That is why the sea is also higher above an undersea mountain."
+   }
+  },
+  {
+   "q": {
+    "cs": "Loď pluje od okraje díry do středu. Co pozná posádka?",
+    "en": "A ship sails from the edge of the hole to its centre. What does the crew notice?"
+   },
+   "a": [
+    {
+     "cs": "Nic, hladina jim připadá vodorovná",
+     "en": "Nothing, the sea looks level to them"
+    },
+    {
+     "cs": "Loď sama zrychluje jako z kopce",
+     "en": "The ship speeds up as if going downhill"
+    },
+    {
+     "cs": "Loď se celou dobu naklání dopředu",
+     "en": "The ship leans forward the whole way"
+    }
+   ],
+   "proc": {
+    "cs": "„Dolů“ je všude kolmo k hladině, a tak loď nemá odkud sjíždět. Sklon je navíc jen centimetr na sto metrů.",
+    "en": "“Down” is at a right angle to the surface everywhere, so there is no slope to slide down. Besides, the tilt is only a centimetre per hundred metres."
+   }
+  },
+  {
+   "q": {
+    "cs": "Díra vyšla v počítači jen tehdy, když pod oceán stoupala horká hornina. Co z toho plyne?",
+    "en": "The hole appeared in the computer only when hot rock rose beneath the ocean. What follows?"
+   },
+   "a": [
+    {
+     "cs": "Hornina je nejspíš důležitá, ale jistota to není",
+     "en": "The rock probably matters, but it is not certain"
+    },
+    {
+     "cs": "Je dokázané, že nic jiného vliv nemá a nemělo",
+     "en": "It is proven that nothing else has any effect"
+    },
+    {
+     "cs": "Počítač změřil teplotu horniny přímo pod oceánem",
+     "en": "The computer measured the temperature of the rock"
+    }
+   ],
+   "proc": {
+    "cs": "Model ukazuje, co by dírou mohlo pohnout. Skutečnost ale nevystihl úplně, a tak další vědci hledají i jiné příčiny.",
+    "en": "The model shows what could have made the hole. But it did not match reality fully, so other scientists look for further causes."
+   }
+  },
+  {
+   "q": {
+    "cs": "Grónský ledovec taje a ubývá mu hmota. Co udělá hladina moře těsně u Grónska?",
+    "en": "The Greenland ice sheet is melting and losing mass. What does the sea right next to Greenland do?"
+   },
+   "a": [
+    {
+     "cs": "Klesne",
+     "en": "It falls"
+    },
+    {
+     "cs": "Stoupne tam nejvíc",
+     "en": "It rises most there"
+    },
+    {
+     "cs": "Nezmění se",
+     "en": "It does not change"
+    }
+   ],
+   "proc": {
+    "cs": "Lehčí ledovec přitahuje moře slaběji a voda se posune pryč. Stoupne o to víc jinde ve světě.",
+    "en": "A lighter ice sheet attracts the sea more weakly and water moves away. It rises all the more elsewhere in the world."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Zamíchej vodu ve sklenici a vytáhni lžičku. Uprostřed zůstane důlek, dokud se voda točí. I tady se hladina srovná podle všech sil, které na ni působí. Ve sklenici důlek udělá točení, v oceánu gravitace.",
+   "en": "Stir the water in a glass and take out the spoon. A dent stays in the middle while the water spins. Here too the surface settles according to all the forces acting on it. In the glass the dent comes from spinning, in the ocean from gravity."
+  },
+  "postup": [
+   {
+    "cs": "Nalij do průhledné sklenice vodu, asi do dvou třetin.",
+    "en": "Fill a clear glass about two thirds full of water."
+   },
+   {
+    "cs": "Rychle zamíchej lžičkou dokola a vytáhni ji.",
+    "en": "Stir quickly round and round, then take the spoon out."
+   },
+   {
+    "cs": "Dívej se z boku. Důlek zmizí, až se voda zastaví.",
+    "en": "Look from the side. The dent goes when the water stops."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "t0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -3.6,
+       -1.42
+      ],
+      [
+       3.6,
+       -1.42
+      ],
+      [
+       3.6,
+       -2.3
+      ],
+      [
+       -3.6,
+       -2.3
+      ]
+     ],
+     "barva": "#ecc793",
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "g0": {
+     "typ": "sklenicka",
+     "dily": [
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.95,
+         1.35
+        ],
+        [
+         -0.8,
+         -1.35
+        ],
+        [
+         0.8,
+         -1.35
+        ],
+        [
+         0.95,
+         1.35
+        ]
+       ],
+       0.12
+      ]
+     ],
+     "pos": [
+      0,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 3
+    },
+    "w0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -0.84,
+       0.55
+      ],
+      [
+       -0.7,
+       0.55
+      ],
+      [
+       -0.56,
+       0.55
+      ],
+      [
+       -0.42,
+       0.55
+      ],
+      [
+       -0.28,
+       0.55
+      ],
+      [
+       -0.14,
+       0.55
+      ],
+      [
+       0.0,
+       0.55
+      ],
+      [
+       0.14,
+       0.55
+      ],
+      [
+       0.28,
+       0.55
+      ],
+      [
+       0.42,
+       0.55
+      ],
+      [
+       0.56,
+       0.55
+      ],
+      [
+       0.7,
+       0.55
+      ],
+      [
+       0.84,
+       0.55
+      ],
+      [
+       0.74,
+       -1.27
+      ],
+      [
+       -0.74,
+       -1.27
+      ]
+     ],
+     "barva": "#5ab8ff",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "kv": {
+     "typ": "konvice",
+     "dily": [
+      [
+       "tvar",
+       "#5fcb6d",
+       [
+        [
+         -0.5,
+         -0.6
+        ],
+        [
+         0.5,
+         -0.6
+        ],
+        [
+         0.42,
+         0.6
+        ],
+        [
+         -0.42,
+         0.6
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#5fcb6d",
+       [
+        [
+         -0.42,
+         0.6
+        ],
+        [
+         -0.75,
+         0.7
+        ],
+        [
+         -0.45,
+         0.3
+        ]
+       ]
+      ],
+      [
+       "krivka",
+       "#5fcb6d",
+       [
+        [
+         0.45,
+         0.35
+        ],
+        [
+         0.9,
+         0.3
+        ],
+        [
+         0.85,
+         -0.25
+        ],
+        [
+         0.48,
+         -0.3
+        ]
+       ],
+       0.13
+      ]
+     ],
+     "pos": [
+      1.25,
+      1.45
+     ],
+     "rot": 48,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "pr": {
+     "typ": "proud",
+     "body": [
+      [
+       0.38,
+       1.22
+      ],
+      [
+       0.18,
+       0.95
+      ],
+      [
+       0.12,
+       0.55
+      ]
+     ],
+     "tl": 0.07,
+     "barva": "#5ab8ff",
+     "rychlost": 1.2,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "t1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       16.4,
+       -1.42
+      ],
+      [
+       23.6,
+       -1.42
+      ],
+      [
+       23.6,
+       -2.3
+      ],
+      [
+       16.4,
+       -2.3
+      ]
+     ],
+     "barva": "#ecc793",
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "g1": {
+     "typ": "sklenicka",
+     "dily": [
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.95,
+         1.35
+        ],
+        [
+         -0.8,
+         -1.35
+        ],
+        [
+         0.8,
+         -1.35
+        ],
+        [
+         0.95,
+         1.35
+        ]
+       ],
+       0.12
+      ]
+     ],
+     "pos": [
+      20,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 3
+    },
+    "w1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       19.16,
+       0.55
+      ],
+      [
+       19.3,
+       0.55
+      ],
+      [
+       19.44,
+       0.55
+      ],
+      [
+       19.58,
+       0.55
+      ],
+      [
+       19.72,
+       0.55
+      ],
+      [
+       19.86,
+       0.55
+      ],
+      [
+       20.0,
+       0.55
+      ],
+      [
+       20.14,
+       0.55
+      ],
+      [
+       20.28,
+       0.55
+      ],
+      [
+       20.42,
+       0.55
+      ],
+      [
+       20.56,
+       0.55
+      ],
+      [
+       20.7,
+       0.55
+      ],
+      [
+       20.84,
+       0.55
+      ],
+      [
+       20.74,
+       -1.27
+      ],
+      [
+       19.26,
+       -1.27
+      ]
+     ],
+     "barva": "#5ab8ff",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "l1": {
+     "typ": "lzicka",
+     "dily": [
+      [
+       "cara",
+       "#aab2c8",
+       [
+        [
+         0,
+         -0.55
+        ],
+        [
+         0,
+         1.75
+        ]
+       ],
+       0.13
+      ],
+      [
+       "hladky",
+       "#c9cfe0",
+       [
+        [
+         -0.2,
+         -0.75
+        ],
+        [
+         0,
+         -1.1
+        ],
+        [
+         0.2,
+         -0.75
+        ],
+        [
+         0,
+         -0.4
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      19.6,
+      0.3
+     ],
+     "rot": 8,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "ob": {
+     "typ": "oblouk",
+     "pos": [
+      20,
+      1.75
+     ],
+     "r": 0.55,
+     "uhly": [
+      200,
+      -60
+     ],
+     "tl": 0.13,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 4
+    },
+    "t2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       36.4,
+       -1.42
+      ],
+      [
+       43.6,
+       -1.42
+      ],
+      [
+       43.6,
+       -2.3
+      ],
+      [
+       36.4,
+       -2.3
+      ]
+     ],
+     "barva": "#ecc793",
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "g2": {
+     "typ": "sklenicka",
+     "dily": [
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.95,
+         1.35
+        ],
+        [
+         -0.8,
+         -1.35
+        ],
+        [
+         0.8,
+         -1.35
+        ],
+        [
+         0.95,
+         1.35
+        ]
+       ],
+       0.12
+      ]
+     ],
+     "pos": [
+      40,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 3
+    },
+    "w2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       39.16,
+       0.925
+      ],
+      [
+       39.3,
+       0.696
+      ],
+      [
+       39.44,
+       0.508
+      ],
+      [
+       39.58,
+       0.363
+      ],
+      [
+       39.72,
+       0.258
+      ],
+      [
+       39.86,
+       0.196
+      ],
+      [
+       40.0,
+       0.175
+      ],
+      [
+       40.14,
+       0.196
+      ],
+      [
+       40.28,
+       0.258
+      ],
+      [
+       40.42,
+       0.363
+      ],
+      [
+       40.56,
+       0.508
+      ],
+      [
+       40.7,
+       0.696
+      ],
+      [
+       40.84,
+       0.925
+      ],
+      [
+       40.74,
+       -1.27
+      ],
+      [
+       39.26,
+       -1.27
+      ]
+     ],
+     "barva": "#5ab8ff",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "oko": {
+     "typ": "oko",
+     "pos": [
+      42.0,
+      0.45
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0.25,
+     5.6,
+     3.9
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "t0": {
+       "videt": 1
+      },
+      "g0": {
+       "videt": 1
+      },
+      "w0": {
+       "videt": 1
+      },
+      "kv": {
+       "videt": 1
+      },
+      "pr": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0,
+      0.35,
+      6,
+      4.1
+     ]
+    },
+    {
+     "zmeny": {
+      "t0": {
+       "videt": 0
+      },
+      "g0": {
+       "videt": 0
+      },
+      "w0": {
+       "videt": 0
+      },
+      "kv": {
+       "videt": 0
+      },
+      "pr": {
+       "videt": 0
+      },
+      "t1": {
+       "videt": 1
+      },
+      "g1": {
+       "videt": 1
+      },
+      "w1": {
+       "videt": 1
+      },
+      "l1": {
+       "videt": 1
+      },
+      "ob": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Míchej",
+       "en": "Stir"
+      },
+      "zmeny": {
+       "l1": {
+        "pos": [
+         20.4,
+         0.3
+        ],
+        "rot": -8
+       },
+       "w1": {
+        "body": [
+         [
+          19.16,
+          0.825
+         ],
+         [
+          19.3,
+          0.657
+         ],
+         [
+          19.44,
+          0.519
+         ],
+         [
+          19.58,
+          0.413
+         ],
+         [
+          19.72,
+          0.336
+         ],
+         [
+          19.86,
+          0.29
+         ],
+         [
+          20.0,
+          0.275
+         ],
+         [
+          20.14,
+          0.29
+         ],
+         [
+          20.28,
+          0.336
+         ],
+         [
+          20.42,
+          0.413
+         ],
+         [
+          20.56,
+          0.519
+         ],
+         [
+          20.7,
+          0.657
+         ],
+         [
+          20.84,
+          0.825
+         ],
+         [
+          20.74,
+          -1.27
+         ],
+         [
+          19.26,
+          -1.27
+         ]
+        ]
+       }
+      },
+      "tempo": 1.2
+     },
+     "kamera": [
+      20,
+      0.35,
+      6,
+      4.1
+     ]
+    },
+    {
+     "zmeny": {
+      "t1": {
+       "videt": 0
+      },
+      "g1": {
+       "videt": 0
+      },
+      "w1": {
+       "videt": 0
+      },
+      "l1": {
+       "videt": 0
+      },
+      "ob": {
+       "videt": 0
+      },
+      "t2": {
+       "videt": 1
+      },
+      "g2": {
+       "videt": 1
+      },
+      "w2": {
+       "videt": 1
+      },
+      "oko": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40.3,
+      0.2,
+      6,
+      4.1
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "důlek",
+      "en": "dent"
+     },
+     "u": [
+      38.1,
+      0.6
+     ],
+     "od": 2,
+     "do": 2
+    }
+   ]
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Odkud se měří nadmořská výška v Česku?",
+     "en": "Where is height above sea level measured from?"
+    },
+    "hledej": {
+     "cs": "výškový systém Balt po vyrovnání Kronštadt",
+     "en": "how is height above sea level defined geoid"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jak vypadá Země podle gravitace?",
+     "en": "What does the Earth look like by gravity?"
+    },
+    "hledej": {
+     "cs": "geoid Země bramboroid",
+     "en": "geoid Earth gravity potato"
+    }
+   },
+   {
+    "q": {
+     "cs": "Co leží v hloubi pod Afrikou?",
+     "en": "What lies deep beneath Africa?"
+    },
+    "hledej": {
+     "cs": "obří hmoty v zemském plášti pod Afrikou",
+     "en": "large low shear velocity province Africa"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Oceán Tethys",
+     "en": "The Tethys Ocean"
+    },
+    "proc": {
+     "cs": "Kam zmizel oceán, který kdysi dělil Afriku a Asii?",
+     "en": "Where did the ocean that once divided Africa and Asia go?"
+    },
+    "hledej": {
+     "cs": "oceán Tethys zánik",
+     "en": "Tethys Ocean closure"
+    }
+   },
+   {
+    "t": {
+     "cs": "Mapování dna z vesmíru",
+     "en": "Mapping the sea floor from space"
+    },
+    "proc": {
+     "cs": "Jak družice najde podmořskou horu, kterou nikdo neviděl?",
+     "en": "How does a satellite find an undersea mountain nobody has seen?"
+    },
+    "hledej": {
+     "cs": "mapování mořského dna družicemi",
+     "en": "satellite altimetry seafloor mapping"
+    }
+   },
+   {
+    "t": {
+     "cs": "Moře kolem tajících ledovců",
+     "en": "Seas around melting ice"
+    },
+    "proc": {
+     "cs": "Proč tání Grónska zvedne hladinu víc na druhé straně světa?",
+     "en": "Why does melting in Greenland raise the sea more on the other side of the world?"
+    },
+    "hledej": {
+     "cs": "tání Grónska hladina moře gravitace",
+     "en": "sea level fingerprints ice melt gravity"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "GOCE: Geoid",
+    "url": "https://www.youtube.com/watch?v=qu-o75pe5GY",
+    "jazyk": "en",
+    "kanal": "European Space Agency, ESA",
+    "delka": "4:33",
+    "proc": {
+     "cs": "Evropská kosmická agentura o družici GOCE, která měřila gravitaci Země.",
+     "en": "The European Space Agency on GOCE, a satellite that measured the Earth’s gravity."
+    }
+   },
+   {
+    "nazev": "What is Sea Level?",
+    "url": "https://www.youtube.com/watch?v=q65O3qA0-n4",
+    "jazyk": "en",
+    "kanal": "minutephysics",
+    "delka": "3:26",
+    "proc": {
+     "cs": "Krátké kreslené video o tom, co vlastně znamená hladina moře.",
+     "en": "A short drawn video on what sea level really means."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "Gravitační díra v Indickém oceánu (Deník.cz)",
+    "url": "https://www.denik.cz/veda/gravitacni-dira-v-indickem-oceanu.html",
+    "jazyk": "cs",
+    "proc": {
+     "cs": "České shrnutí studie z roku 2023. Pozor, propadlá je hladina, ne mořské dno.",
+     "en": "A Czech summary of the 2023 study. Note that it is the sea surface that is lower, not the sea floor."
+    }
+   },
+   {
+    "nazev": "Unraveling the mystery behind the Earth’s lowest geoid anomaly in the Indian Ocean (IISc)",
+    "url": "https://iisc.ac.in/unraveling-the-mystery-behind-the-earths-lowest-geoid-anomaly-in-the-indian-ocean/",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Krátká zpráva institutu, kde studie vznikla.",
+     "en": "A short report from the institute behind the study."
+    }
+   },
+   {
+    "nazev": "There is a ‘gravity hole’ in the Indian Ocean, and scientists now think they know why (CNN, AccuWeather)",
+    "url": "https://www.accuweather.com/en/weather-news/there-is-a-gravity-hole-in-the-indian-ocean-and-scientists-now-think-they-know-why/1564099",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Přehledný článek i s názory vědců, kteří na studii nepracovali.",
+     "en": "A clear article that includes the views of scientists outside the study."
+    }
+   },
+   {
+    "nazev": "Scientists Remap Earth’s Gravity (Eos)",
+    "url": "https://eos.org/articles/scientists-remap-earths-gravity",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Proč v jiném srovnání vyhrává prohlubeň u Antarktidy.",
+     "en": "Why the dip near Antarctica wins in another comparison."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Hladina jižně od Indie je níž o víc než 100 metrů, příčinou je chybějící hmota v hloubi Země",
+   "zdroj": "https://iisc.ac.in/unraveling-the-mystery-behind-the-earths-lowest-geoid-anomaly-in-the-indian-ocean/",
+   "citace": "by more than 100 meters"
+  },
+  {
+   "tvrzeni": "Rozdíl geoidu od hladkého modelu je plus 85 až minus 106 metrů",
+   "zdroj": "https://courses.ems.psu.edu/geog862/node/1820",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Proudy, vítr, teplota a slanost odchýlí hladinu od geoidu nejvýš o 1 až 2 metry",
+   "zdroj": "https://courses.ems.psu.edu/geog862/node/1820",
+   "citace": "deviate up to 1, even 2, meters from the geoid"
+  },
+  {
+   "tvrzeni": "GPS měří výšku od elipsoidu, k převodu je potřeba model geoidu; v USA (souvislé území) minus 8 až minus 53 metrů",
+   "zdroj": "https://courses.ems.psu.edu/geog862/node/1820",
+   "citace": "related directly at least to the ellipsoid"
+  },
+  {
+   "tvrzeni": "Plocha asi 3 miliony km², objevil Vening Meinesz roku 1948 při měření z lodi; 19 simulací od doby před 140 miliony let, šest podobných, všechny se stoupající horkou horninou; vznik asi před 20 miliony let; může vydržet velmi dlouho",
+   "zdroj": "https://www.accuweather.com/en/weather-news/there-is-a-gravity-hole-in-the-indian-ocean-and-scientists-now-think-they-know-why/1564099",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Alessandro Forte: v modelu chybí proud pod Réunionem, shoda asi 80 procent; studie je lepší než předchozí",
+   "zdroj": "https://www.accuweather.com/en/weather-news/there-is-a-gravity-hole-in-the-indian-ocean-and-scientists-now-think-they-know-why/1564099",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Horká hornina stoupala od okraje obří hmoty pod Afrikou, kterou narušilo klesající dno oceánu Tethys",
+   "zdroj": "https://iisc.ac.in/unraveling-the-mystery-behind-the-earths-lowest-geoid-anomaly-in-the-indian-ocean/",
+   "citace": "sank to the bottom of the mantle"
+  },
+  {
+   "tvrzeni": "Šířka přes 2 000 km; příčiny: lehčí hmota ve svrchním a těžší ve spodním plášti",
+   "zdroj": "https://gfzpublic.gfz-potsdam.de/pubman/item/item_5015790_2/component/file_5015844/5015790.pdf",
+   "citace": "negative mass anomalies in the upper mantle"
+  },
+  {
+   "tvrzeni": "Mapa NASA: přes miliardu měření za 15 let z 19 družic",
+   "zdroj": "https://science.nasa.gov/svs/the-geoid/",
+   "citace": "over a billion observations acquired over 15 years from 19 satellites"
+  },
+  {
+   "tvrzeni": "Družice hledají podle hladiny hory na dně; lodě změřily jen několik procent dna",
+   "zdroj": "https://www.star.nesdis.noaa.gov/socd/lsa/AltBathy",
+   "citace": "ships have mapped only a few percent"
+  },
+  {
+   "tvrzeni": "Nad podmořskou horou vysokou několik kilometrů je hladina výš o několik metrů",
+   "zdroj": "https://www.star.nesdis.noaa.gov/socd/lsa/AltBathy",
+   "citace": "the bump in sea level it produces is only a few meters high"
+  },
+  {
+   "tvrzeni": "Voda teče k místům se silnější gravitací, hrboly nejsou vidět, družice měří výšku radarem",
+   "zdroj": "https://topex.ucsd.edu/marine_grav/explore_grav.html",
+   "citace": "minute variations in the earth's gravitational field"
+  },
+  {
+   "tvrzeni": "Gravitace je tam slabší asi o 0,005 procenta",
+   "zdroj": "https://en.wikipedia.org/wiki/Indian_Ocean_Geoid_Low",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Vlastní výpočet: 106 m na 1 000 km je asi 1 cm na 100 m; 106 m na 2 000 km odpovídá 0,05 mm na 1 m; 0,005 procenta ze 70 kg je 3,5 g",
+   "zdroj": "https://en.wikipedia.org/wiki/Indian_Ocean_Geoid_Low",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "V jiném srovnání je nejhlubší prohlubeň u Antarktidy, síla gravitace se tím nemění",
+   "zdroj": "https://eos.org/articles/scientists-remap-earths-gravity",
+   "citace": "no longer the deepest"
+  },
+  {
+   "tvrzeni": "U tajícího ledovce hladina klesá, protože slaběji přitahuje moře",
+   "zdroj": "https://sealevel.nasa.gov/resources/78",
+   "citace": "as they lose mass, their gravitational pull slackens, and sea water migrates away"
+  }
+ ]
+}
