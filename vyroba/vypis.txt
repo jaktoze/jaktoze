@@ -1,0 +1,24 @@
+sada: {'tema': 'deepseek-flash', 'autor': 'deepseek-flash', 'overovatel': 'deepseek-flash', 'kreslir': 'deepseek-flash', 'ctenar': 'deepseek-flash'}
+téma vybráno
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pydantic/main.py:520: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `WebSearchToolResultErrorObject` - serialized value may not be as expected [field_name='content', input_value=[WebSearchResultBlock(enc...de='max_uses_exceeded')], input_type=list])
+  PydanticSerializationUnexpectedValue(Expected `literal['web_search_result']` - serialized value may not be as expected [field_name='type', input_value='web_search_tool_result_error', input_type=str])
+  return self.__pydantic_serializer__.to_python(
+  autor: 0.059 $ (celkem 0.06 $), výstup 39521, hledání 6, end_turn
+  text vrácen: ["lekce má špatný tvar: KeyError: 'cs'"]
+  autor: 0.004 $ (celkem 0.06 $), výstup 2668, hledání 0, end_turn
+  text vrácen: ['záhada cs: dlouhá možnost „Země je v červenci blíž Slunci než v lednu.“', 'záhada cs: dlouhá možnost „Slunce je v létě výkonnější a vydává víc tepla.“', 'otázka 3 cs: správná odpověď je nápadně nejdelší', 'jiný pohled en: 135 slov, má být 40 až 130']
+  autor: 0.008 $ (celkem 0.07 $), výstup 5935, hledání 0, end_turn
+text hotový
+  overovatel: 0.007 $ (celkem 0.08 $), výstup 3623, hledání 0, tool_use
+  overovatel: 0.002 $ (celkem 0.08 $), výstup 385, hledání 2, tool_use
+  overovatel: 0.007 $ (celkem 0.09 $), výstup 2747, hledání 1, tool_use
+  overovatel: 0.026 $ (celkem 0.11 $), výstup 16916, hledání 2, tool_use
+  overovatel: 0.015 $ (celkem 0.13 $), výstup 12100, hledání 0, end_turn
+  oprav: 41, nejisté: ['Obě videa na YouTube se nedala ověřit přímým otevřením stránky (YouTube vrací prázdný text); odkazy jsou doložené jen cizími citacemi (Crash Course Kids b25g4nZTHvM, SciShow Kids UQjT5uKp2hg).', 'Zdrojové stránky unian.info, futurezone, kepuchina, solarwatch a tam.gov.taipei nebyly kvůli limitu otevření ověřeny; u některých byly nahrazeny ověřenými.', 'Teplotní zpoždění je doloženo pro Aljašku a USA; pro Prahu je doloženo jen obecně (nejteplejší měsíc červenec).', 'Datum 3. ledna 2027 platí pro rok 2027; obecně připadá perihélium na 3.–5. ledna.']
+  overovatel: 0.005 $ (celkem 0.13 $), výstup 3382, hledání 0, end_turn
+  oprav: 1, nejisté: []
+ověřeno
+  kreslir: 0.080 $ (celkem 0.21 $), výstup 64000, hledání 0, max_tokens
+NEPOVEDLO SE: odpověď byla moc dlouhá
+cena celkem 0.21 $

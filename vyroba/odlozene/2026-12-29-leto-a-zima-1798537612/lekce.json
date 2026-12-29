@@ -1,0 +1,708 @@
+{
+ "id": "leto-a-zima",
+ "barvy": {
+  "pozadi": "#171310",
+  "pozadi2": "#2A2118",
+  "akcent": "#FFB03A"
+ },
+ "datum": "2027-01-05",
+ "obor": {
+  "cs": "vesmír a matematika",
+  "en": "space and mathematics"
+ },
+ "titul": {
+  "cs": "Proč je v létě tepleji",
+  "en": "Why summer is warmer than winter"
+ },
+ "uvod": {
+  "cs": "Země je v lednu Slunci nejblíž a v červenci nejdál, a přesto je u nás nejtepleji v červenci.",
+  "en": "Earth is closest to the Sun in January and farthest in July, yet our warmest month is July."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "V lednu je Země Slunci nejblíž, v červenci nejdál. Proč je u nás přesto v červenci teplo?",
+   "en": "In January Earth is closest to the Sun. In July it is farthest. Why is July still our warm summer?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Severní polokoule je v létě nakloněná ke Slunci.",
+     "en": "The north leans toward the Sun in summer."
+    }
+   },
+   {
+    "t": {
+     "cs": "V červenci je Země ke Slunci blíž.",
+     "en": "July is closer to the Sun than January."
+    },
+    "proc": {
+     "cs": "Je to naopak. Nejblíž je Země 3. ledna.",
+     "en": "It is the other way round. Earth is closest on 3 January."
+    }
+   },
+   {
+    "t": {
+     "cs": "Sklon Země ji v létě přiblíží ke Slunci.",
+     "en": "The tilt moves Earth closer to the Sun."
+    },
+    "proc": {
+     "cs": "Náklon 23,5 stupně vzdálenost ke Slunci skoro nemění. Dá se to změřit.",
+     "en": "A 23.5-degree lean barely changes the distance. It can be measured."
+    }
+   },
+   {
+    "t": {
+     "cs": "Roční období způsobuje otáčení Země kolem osy.",
+     "en": "Earth's spin on its axis causes the seasons."
+    },
+    "proc": {
+     "cs": "Otáčení kolem osy dělá den a noc. Jedno otočení roční období nezmění.",
+     "en": "The spin makes day and night. One turn does not change the season."
+    }
+   },
+   {
+    "t": {
+     "cs": "Slunce v létě svítí silněji než v zimě.",
+     "en": "The Sun shines harder and hotter in summer."
+    },
+    "proc": {
+     "cs": "Slunce svítí celý rok skoro stejně. Vzdálenost se mění jen asi o 3 %, a v červenci je Země od Slunce dál.",
+     "en": "The Sun shines about the same all year. Distance changes only by about 3 %, and in July Earth is farther from the Sun."
+    }
+   },
+   {
+    "t": {
+     "cs": "Slunce je v létě blíž, protože stojí výš.",
+     "en": "The Sun is nearer because it stands higher."
+    },
+    "proc": {
+     "cs": "Výška na obloze a vzdálenost jsou dvě různé věci. Vzdálenost se počítá v milionech kilometrů.",
+     "en": "Height in the sky and distance are two different things. Distance is counted in millions of kilometres."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Země obíhá Slunce po dráze, která je skoro kruh.",
+    "en": "Earth's path around the Sun is almost a circle."
+   },
+   {
+    "cs": "V lednu je Země Slunci nejblíž, asi 147 milionů kilometrů. V červenci je nejdál.",
+    "en": "In January Earth is closest, about 147 million kilometres away. In July it is farthest."
+   },
+   {
+    "cs": "Bližší vzdálenost přidá v lednu jen asi 7 % energie. V červenci ji zase 7 % ubere.",
+    "en": "The closer distance adds only about 7 % more energy in January. In July it takes 7 % away."
+   },
+   {
+    "cs": "Zemská osa je nakloněná o 23,5 stupně. Celý rok míří stejným směrem.",
+    "en": "Earth's axis is tilted by 23.5 degrees. It points the same way all year."
+   }
+  ],
+  "odpoved": {
+   "cs": "Zemská osa je nakloněná a v červenci míří severní polokoule ke Slunci. Paprsky proto dopadají strměji a den je delší, takže povrch dostane několikrát víc energie než v lednu.",
+   "en": "Earth's axis is tilted, and in July the northern half leans toward the Sun. The rays come in more steeply and the day is longer, so the ground gets several times more energy than in January."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Země je Slunci nejblíž v lednu, ne v červenci. Vzdálenost se mění jen asi o 3 %.",
+   "en": "Earth is closest to the Sun in January, not in July. The distance changes by only about 3 %."
+  },
+  {
+   "cs": "Kolem 21. června se severní polokoule kloní ke Slunci. Paprsky dopadají strměji než jindy a v Praze je den přes 16 hodin.",
+   "en": "Around 21 June the northern half leans toward the Sun. The rays arrive more steeply than at any other time, and in Prague the day lasts over 16 hours."
+  },
+  {
+   "cs": "V lednu je to obráceně: šikmé paprsky a den dlouhý 8 hodin. Proto je u nás v létě teplo a v zimě zima.",
+   "en": "In January it is the other way round: slanted rays and an 8-hour day. That is why summer is warm here and winter cold."
+  }
+ ],
+ "nakres": {
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Doprostřed papíru nakresli Slunce a kolem něj dráhu Země. Dráha je skoro kruh, jen nepatrně protažený do oválu.",
+     "en": "Draw the Sun in the middle and Earth's path around it. The path is almost a circle, only slightly stretched into an oval."
+    },
+    "lenoch": {
+     "cs": "Země obíhá Slunce po dráze, která je skoro kruh.",
+     "en": "Earth goes round the Sun on a path that is almost a circle."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Na dráhu dej Zemi na čtyři místa. Každé Zemi nakresli šikmou osu. Všechny čtyři osy musejí mířit rovnoběžně.",
+     "en": "Put Earth at four places on the path. Give each Earth a slanted axis. All four axes must point the same way."
+    },
+    "lenoch": {
+     "cs": "Zemská osa je nakloněná a pořád míří stejným směrem.",
+     "en": "Earth's axis is tilted and always points the same way."
+    }
+   },
+   {
+    "popis": {
+     "cs": "V červnu se horní polovina Země kloní ke Slunci. V lednu se kloní pryč a ke Slunci míří dolní polovina.",
+     "en": "In June the upper half of Earth leans toward the Sun. In January it leans away and the lower half faces the Sun."
+    },
+    "lenoch": {
+     "cs": "V červnu se k Slunci kloní sever, v lednu jih.",
+     "en": "In June the north leans to the Sun, in January the south."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Vedle nakresli detail půdy. Strmý svazek paprsků pokryje malý čtvereček. Stejně široký šikmý svazek pokryje dlouhý pruh, několikrát větší.",
+     "en": "Next to it draw a patch of ground. A steep bundle of rays covers a small square. An equally wide slanted bundle covers a long strip, several times bigger."
+    },
+    "lenoch": {
+     "cs": "Strmé paprsky ohřejí menší kus půdy než šikmé.",
+     "en": "Steep rays heat a smaller patch of ground than slanted ones."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Nakresli oblouk, po kterém jde Slunce po obloze. Letní oblouk je dlouhý a vysoký, zimní krátký a nízký. Napiš k nim hodiny: 16 a 8.",
+     "en": "Draw the arc the Sun travels across the sky. The summer arc is long and high, the winter one short and low. Write the hours beside them: 16 and 8."
+    },
+    "lenoch": {
+     "cs": "V létě je Slunce nad obzorem déle než v zimě.",
+     "en": "In summer the Sun stays above the horizon longer than in winter."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Dej vedle sebe dvě krabičky. Do letní napiš strmé paprsky a dlouhý den, do zimní šikmé paprsky a krátký den.",
+     "en": "Put two boxes side by side. In the summer box write steep rays and a long day, in the winter box slanted rays and a short day."
+    },
+    "lenoch": {
+     "cs": "Proto je v červenci teplo, i když je Země Slunci nejdál.",
+     "en": "That is why July is warm even though Earth is farthest from the Sun."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Nejdřív vzdálenost",
+    "en": "Start with the distance"
+   },
+   "p": [
+    {
+     "cs": "Země obíhá Slunce po dráze, která připomíná kruh. Je jen maličko protažená do oválu. Proto se vzdálenost ke Slunci během roku mění jen trochu.",
+     "en": "Earth's path around the Sun is almost a circle. It is only slightly stretched into an oval. So the distance to the Sun changes only a little during the year."
+    },
+    {
+     "cs": "Začátkem ledna je Země Slunci nejblíž, asi 147 milionů kilometrů daleko. Začátkem července je nejdál. Rozdíl je jen 3,4 % průměrné vzdálenosti.",
+     "en": "In early January Earth is closest to the Sun, about 147 million kilometres away. In early July it is farthest. The difference is only 3.4 % of the average distance."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Co dokáže sklon",
+    "en": "What the tilt does"
+   },
+   "p": [
+    {
+     "cs": "Zemská osa, pomyslná hřídel, kolem které se Země otáčí, je nakloněná o 23,5 stupně. Celý rok míří stejným směrem. V červnu se severní polokoule kloní ke Slunci. V prosinci se kloní pryč.",
+     "en": "Earth's axis, the imaginary rod it spins around, is tilted by 23.5 degrees. It keeps pointing the same way all year. In June the northern half of Earth leans toward the Sun. In December it leans away."
+    },
+    {
+     "cs": "Severní polokoule se přitom ke Slunci nepřiblíží. Sklon je malý a vzdálenost Země od Slunce obrovská. Měření i výpočty ukazují, že náklon vzdálenost skoro nemění.",
+     "en": "The northern half does not get closer to the Sun because of the lean. The tilt is small and the distance is huge. Measurements and calculations show that the tilt barely changes Earth's distance from the Sun."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Šikmé paprsky",
+    "en": "Slanted rays"
+   },
+   "p": [
+    {
+     "cs": "V červnu u nás Slunce v poledne stojí vysoko. V Praze je 63 stupňů nad obzorem. Přímo nad hlavou by to bylo 90 stupňů.",
+     "en": "In June the Sun stands high at noon here. In Prague it is 63 degrees above the horizon. Straight overhead would be 90 degrees."
+    },
+    {
+     "cs": "V prosinci je to jen 16 stupňů, nízko nad obzorem. Sluneční světlo přichází jako svazek rovnoběžných paprsků. Když dopadá strmě, vejde se na malý kousek půdy.",
+     "en": "In December it reaches only 16 degrees. Sunlight arrives as a bundle of parallel rays. Hitting the ground steeply, the bundle fits on a small patch."
+    },
+    {
+     "cs": "Když dopadá šikmo, stejné světlo se rozprostře na mnohem větší plochu. Na každý metr čtvereční pak zbude méně energie. Šikmé paprsky navíc letí vzduchem delší cestu. Část světla se po cestě ztratí.",
+     "en": "At a slant, the same light spreads over a much larger area. Each square metre then gets less energy. Slanted rays also travel a longer path through the air. Some of the light is lost on the way."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Delší den",
+    "en": "A longer day"
+   },
+   "p": [
+    {
+     "cs": "Druhá věc je čas. V červnu je u nás Slunce nad obzorem přes 16 hodin. V prosinci jen 8 hodin.",
+     "en": "The second thing is time. In June the Sun stays above the horizon for more than 16 hours here. In December only 8 hours."
+    },
+    {
+     "cs": "Delší den znamená víc hodin, kdy půda sbírá teplo. Krátká noc jí nedovolí vychladnout. V zimě je to obráceně.",
+     "en": "A long day gives the ground more hours to soak up heat. A short night gives it less time to cool down. In winter it is the other way round."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Proč to nemůže být vzdálenost",
+    "en": "Why distance cannot be the cause"
+   },
+   "p": [
+    {
+     "cs": "Kdyby o ročních obdobích rozhodovala vzdálenost, měly by obě polokoule léto naráz. To se neděje. Když je u nás leden, v Austrálii je léto.",
+     "en": "If distance decided the seasons, both halves of Earth would have summer at once. That does not happen. When it is January here, Australia has summer."
+    },
+    {
+     "cs": "V lednu dostane celá Země asi o 7 % víc sluneční energie než v červenci. To je měřený rozdíl, ale malý. Velká část z něj dopadne na oceány jižní polokoule. Sklon osy mění denní dávku energie několikrát víc.",
+     "en": "In January the whole planet receives about 7 % more solar energy than in July. That is a real, measured difference, but it is small. Much of it lands on the oceans of the southern half. Tilt, by contrast, changes the daily dose of energy several times over."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Teplo přichází později",
+    "en": "Warmth arrives late"
+   },
+   "p": [
+    {
+     "cs": "Nejdelší den je v červnu, ale nejteplejší dny přicházejí až v červenci. Půda a voda se ohřívají pomalu, jako voda v hrnci na plotně.",
+     "en": "The longest day is in June, but the hottest days come in July. Soil and water warm up slowly, like water in a pot on the stove."
+    },
+    {
+     "cs": "Proto teplota za Sluncem zaostává. V zimě to funguje stejně: půda chladne ještě po nejkratším dni. Nejchladněji bývá v lednu.",
+     "en": "So the temperature lags behind the Sun. The same lag works in winter: the ground keeps losing heat after the shortest day. That is why the coldest days usually come in January."
+    }
+   ]
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Praha: nejdelší a nejkratší den",
+   "en": "Prague: the longest and the shortest day"
+  },
+  "p": [
+   {
+    "cs": "Vezměme Prahu 21. června, v nejdelší den roku. Slunce vyjde před pátou ráno a zapadne po deváté večer. Den trvá 16 hodin a 23 minut.",
+    "en": "Take Prague on 21 June, the longest day of the year. The Sun rises before five in the morning and sets after nine in the evening. The day lasts 16 hours and 23 minutes."
+   },
+   {
+    "cs": "V poledne stojí Slunce 63 stupňů nad obzorem. O půl roku později je to jen 16 stupňů.",
+    "en": "At noon the Sun stands 63 degrees above the horizon. Half a year later it reaches only 16 degrees."
+   },
+   {
+    "cs": "Strmější paprsky přinesou na metr čtvereční asi třikrát víc energie než šikmé. Delší den to znásobí. Dohromady dopadne na rovnou plochu v červnu asi šestkrát víc sluneční energie než v prosinci, počítáno bez vzduchu a mraků. Teplota takový rozdíl nemá. Hodně energie spotřebuje vypařování vody a vzduch teplo roznese.",
+    "en": "Steeper rays bring about three times more energy per square metre than slanted ones. The longer day multiplies that. Together, a flat surface in Prague gets about six times more solar energy in June than in December, counting without air and clouds. Temperature does not follow that ratio. Evaporation of water uses a lot of the energy, and the air carries heat around."
+   }
+  ]
+ },
+ "pohled": [
+  {
+   "cs": "Že roční období dělá sklon osy, není domněnka. Sever a jih mají léto vždy v opačnou dobu, i když jsou od Slunce stejně daleko. Kdyby rozhodovala vzdálenost, byly by letní měsíce na obou polokoulích stejné. To se dá ověřit každým rokem.",
+   "en": "That the tilt makes the seasons is not a guess. North and south always have summer at opposite times, even though both are the same distance from the Sun. If distance decided, both halves would have summer in the same months. You can check that every year."
+  },
+  {
+   "cs": "Vzdálenost ale úplně mlčet nenechá. V lednu dostane Země asi o 7 % víc energie než v červenci. Země je tehdy blíž, a tak obíhá rychleji. Severní zima je proto asi o 4,5 dne kratší než severní léto. Obojí se dá spočítat z tvaru dráhy a změřených vzdáleností. Kolik z toho přídavku se promění v teplo, je méně jisté: část pohltí oceány jižní polokoule. Jisté je, že se to v čase mění. Za zhruba deset tisíc let připadne nejbližší bod dráhy na severní léto.",
+   "en": "Distance is not completely silent, though. In January Earth gets about 7 % more energy than in July. Earth is closer then, so it orbits faster. Northern winter is therefore about 4.5 days shorter than summer. Both follow from the orbit and distances. How much becomes heat is uncertain: southern oceans absorb part of it. What is certain is that this shifts over time. In about ten thousand years the closest point will fall in northern summer."
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "V lednu je u nás zima a v Austrálii léto. Co z toho plyne?",
+    "en": "In January we have winter and Australia has summer. What follows from that?"
+   },
+   "a": [
+    {
+     "cs": "Vzdálenost od Slunce o ročních obdobích rozhodovat nemůže.",
+     "en": "Distance from the Sun cannot decide the seasons."
+    },
+    {
+     "cs": "Austrálie je v lednu Slunci výrazně blíž než Evropa.",
+     "en": "In January Australia is much closer to the Sun than Europe."
+    },
+    {
+     "cs": "Země je v lednu blíž, a proto je v Austrálii léto.",
+     "en": "Earth is closer in January, so Australia has summer."
+    }
+   ],
+   "proc": {
+    "cs": "Obě polokoule jsou od Slunce prakticky stejně daleko, rozdíl je nejvýš několik tisíc kilometrů. Kdyby rozhodovala vzdálenost, měly by obě stejné období. Liší se jen tím, která z nich se kloní ke Slunci. Bližší vzdálenost přidá jen asi 7 % energie, což na vysvětlení nestačí.",
+    "en": "Both halves are practically the same distance from the Sun: the difference is at most a few thousand kilometres. If distance decided, they would have the same season. They differ only in which one leans toward the Sun. The closer distance adds only about 7 % energy, which is not enough to explain anything."
+   }
+  },
+  {
+   "q": {
+    "cs": "Který den dostane v Praze rovná zahrada nejvíc sluneční energie?",
+    "en": "On which day does a flat garden in Prague get the most solar energy?"
+   },
+   "a": [
+    {
+     "cs": "Kolem 21. června, kdy je Slunce nejvýš a den nejdelší.",
+     "en": "Around 21 June, when the Sun is highest and the day longest."
+    },
+    {
+     "cs": "3. ledna, kdy je Země Slunci nejblíž.",
+     "en": "On 3 January, when Earth is closest to the Sun."
+    },
+    {
+     "cs": "Kolem 21. března, protože den a noc jsou stejně dlouhé.",
+     "en": "Around 21 March, because day and night are equally long."
+    }
+   ],
+   "proc": {
+    "cs": "Nejvíc energie přijde, když paprsky dopadají strmě a den je dlouhý. To je v červnu. V lednu je Země blíž, ale přidá to jen asi 7 %. Krátký den a nízké Slunce uberou mnohem víc. Rovnodennost (den a noc jsou stejně dlouhé) je jen na půl cesty. Slunce je tehdy výš než v prosinci, ale níž než v červnu.",
+    "en": "The most energy arrives when the rays are steep and the day is long. That is in June. In January Earth is closer, but that adds only about 7 %. The short day and the low Sun take away much more. The equinox (day and night equally long) is only halfway. The Sun is higher than in December but lower than in June."
+   }
+  },
+  {
+   "q": {
+    "cs": "Co by se stalo, kdyby zemská osa byla kolmá na dráhu?",
+    "en": "What would happen if Earth's axis stood straight up?"
+   },
+   "a": [
+    {
+     "cs": "Roční období by zmizela. Žádné léto, žádná zima.",
+     "en": "The seasons would disappear. No summer, no winter."
+    },
+    {
+     "cs": "Roční období by zůstala, jen by byla o něco teplejší.",
+     "en": "The seasons would stay, just a little warmer."
+    },
+    {
+     "cs": "Země by se přestala otáčet kolem osy.",
+     "en": "Earth would stop spinning on its axis."
+    }
+   ],
+   "proc": {
+    "cs": "Bez náklonu by se neměnil úhel paprsků ani délka dne. Roční období by nevznikla. Otáčení kolem osy s náklonem nesouvisí, to dělá den a noc.",
+    "en": "Without a tilt neither the angle of the rays nor the length of the day would change. No seasons would arise. Spinning on the axis has nothing to do with the tilt; the spin makes day and night."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Vezmi baterku a papír, na který nakreslíš mřížku. Posviť na papír kolmo shora a spočítej, kolik čtverečků je osvětlených. Pak baterku nakloň a nech ji ve stejné výšce nad papírem. Osvětlených čtverečků bude víc a každý z nich bude slabší.",
+   "en": "Take a torch and a sheet of paper with a grid drawn on it. Shine the torch straight down on the paper and count how many squares light up. Now tilt the torch, keeping it at the same height. More squares light up, and each one is dimmer."
+  },
+  "postup": [
+   {
+    "cs": "Polož papír s nakreslenou mřížkou na stůl.",
+    "en": "Put the paper with the grid on a table."
+   },
+   {
+    "cs": "Posviť baterkou kolmo dolů a spočítej osvětlené čtverečky.",
+    "en": "Shine the torch straight down and count the lit squares."
+   },
+   {
+    "cs": "Nakloň baterku ve stejné výšce a spočítej čtverečky znovu.",
+    "en": "Tilt the torch at the same height and count the squares again."
+   }
+  ],
+  "ptej": [
+   {
+    "q": {
+     "cs": "Proč je nejtepleji až koncem července, když nejdelší den byl už 21. června?",
+     "en": "Why is the warmest weather in late July, weeks after the longest day?"
+    },
+    "hledej": {
+     "cs": "proč je nejtepleji po slunovratu",
+     "en": "why hottest after summer solstice"
+    }
+   },
+   {
+    "q": {
+     "cs": "Co by se stalo s ročními obdobími, kdyby dráha Země byla mnohem protáhlejší?",
+     "en": "What would happen to the seasons if Earth's orbit were much more stretched?"
+    },
+    "hledej": {
+     "cs": "tvar dráhy Země a roční období",
+     "en": "orbit shape effect on seasons"
+    }
+   },
+   {
+    "q": {
+     "cs": "Připadne někdy nejbližší bod dráhy na severní léto?",
+     "en": "Will the closest point to the Sun ever fall in northern summer?"
+    },
+    "hledej": {
+     "cs": "změna data perihelion precese",
+     "en": "perihelion date change precession"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Polární den a noc",
+     "en": "Midnight sun"
+    },
+    "proc": {
+     "cs": "Proč na Špicberkách v červnu Slunce vůbec nezapadá?",
+     "en": "Why does the Sun never set in Svalbard in June?"
+    },
+    "hledej": {
+     "cs": "polární den na Špicberkách",
+     "en": "midnight sun Svalbard"
+    }
+   },
+   {
+    "t": {
+     "cs": "Teplo u moře",
+     "en": "Cooler by the sea"
+    },
+    "proc": {
+     "cs": "Proč je v létě u moře chladněji než ve městě?",
+     "en": "Why is summer air cooler at the coast than in the city?"
+    },
+    "hledej": {
+     "cs": "proč je u moře chladněji",
+     "en": "why cooler near the sea"
+    }
+   },
+   {
+    "t": {
+     "cs": "Vzdálenost ke Slunci",
+     "en": "Distance to the Sun"
+    },
+    "proc": {
+     "cs": "Jak se dá změřit, že Slunce je 150 milionů kilometrů daleko?",
+     "en": "How can anyone measure that the Sun is 150 million kilometres away?"
+    },
+    "hledej": {
+     "cs": "jak změřit vzdálenost ke Slunci",
+     "en": "how distance to Sun measured"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "Seasons and the Sun – Crash Course Kids",
+    "url": "https://www.youtube.com/watch?v=b25g4nZTHvM",
+    "jazyk": "en",
+    "kanal": "Crash Course Kids",
+    "delka": "",
+    "proc": {
+     "cs": "Krátká animace o sklonu osy, úhlu paprsků a délce dne.",
+     "en": "A short animation on the tilt, the angle of the rays and day length."
+    }
+   },
+   {
+    "nazev": "Why Are There Seasons? – SciShow Kids",
+    "url": "https://www.youtube.com/watch?v=UQjT5uKp2hg",
+    "jazyk": "en",
+    "kanal": "SciShow Kids",
+    "delka": "",
+    "proc": {
+     "cs": "Vysvětlení pro děti: jak sklon Země v prostoru dělá roční období.",
+     "en": "A kid-level explanation of how Earth's tilt in space makes the seasons."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "What Causes the Seasons?",
+    "url": "https://spaceplace.nasa.gov/seasons/en/",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Krátké vysvětlení pro děti: sklon osy, vzdálenost a původ náklonu.",
+     "en": "A short kid-level explanation of the tilt, the distance and where the tilt came from."
+    }
+   },
+   {
+    "nazev": "Winter Sun Close Encounter",
+    "url": "https://www.earthdate.org/episodes/winter-sun-close-encounter",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Jednostránkové shrnutí s čísly o dráze a o tom, co vzdálenost opravdu udělá.",
+     "en": "A one-page summary with the orbit numbers and what distance really does."
+    }
+   },
+   {
+    "nazev": "Why does Earth have Seasons?",
+    "url": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Vysvětluje mýtus o vzdálenosti a uvádí nejbližší a nejvzdálenější bod dráhy.",
+     "en": "Debunks the distance myth and gives the closest and farthest distances."
+    }
+   },
+   {
+    "nazev": "Seasonal Science: Building Claims from Evidence",
+    "url": "https://mynasadata.larc.nasa.gov/print/pdf/node/86",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Školní lekce o častých omylech a o tom, proč se paprsky na větší ploše rozředí.",
+     "en": "A classroom lesson on common misconceptions and on rays spreading over a wider area."
+    }
+   },
+   {
+    "nazev": "Milankovitch cycles and natural climate changes",
+    "url": "https://nsco.unl.edu/news/milankovitch-cycles-and-natural-climate-changes/",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Co dělá dráha s délkou ročních období a jak se to mění v tisíciletích.",
+     "en": "What the orbit does to season lengths and how it shifts over millennia."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Roční období způsobuje sklon zemské osy, ne vzdálenost od Slunce.",
+   "zdroj": "https://spaceplace.nasa.gov/seasons/en/",
+   "citace": "Earth has seasons because its axis doesn't stand up straight."
+  },
+  {
+   "tvrzeni": "V lednu je Země Slunci nejblíž, v červenci nejdál.",
+   "zdroj": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons",
+   "citace": "aphelion ... occurs in July, and perihelion ... occurs in January"
+  },
+  {
+   "tvrzeni": "Země projde nejbližším bodem dráhy 3. ledna 2027, asi 147,1 milionu km od Slunce.",
+   "zdroj": "https://www.bmkg.go.id/en/berita/utama/bmkg-perihelion-di-awal-tahun-2027-ketika-bumi-dan-matahari-dekat-maksimal",
+   "citace": "closest distance to the Sun ... approximately 147.1 million km"
+  },
+  {
+   "tvrzeni": "Nejvzdálenější bod dráhy připadá na začátek července, asi 152,1 milionu km.",
+   "zdroj": "https://www.bmkg.go.id/en/berita/utama/bmkg-perihelion-di-awal-tahun-2027-ketika-bumi-dan-matahari-dekat-maksimal",
+   "citace": "approximately 152.1 million km ... occurs annually in early July"
+  },
+  {
+   "tvrzeni": "Vzdálenost se mezi lednem a červencem mění jen o 3,4 %.",
+   "zdroj": "https://nsco.unl.edu/news/milankovitch-cycles-and-natural-climate-changes/",
+   "citace": "about 5.1 million kilometers ... a variation of 3.4 percent"
+  },
+  {
+   "tvrzeni": "V lednu dostane Země asi o 6,8 % víc sluneční energie než v červenci.",
+   "zdroj": "https://nsco.unl.edu/news/milankovitch-cycles-and-natural-climate-changes/",
+   "citace": "each January, about 6.8 percent more incoming solar radiation reaches Earth"
+  },
+  {
+   "tvrzeni": "Přepočet: 152,1 / 147,1 = 1,034, a 1,034² = 1,069, tedy o 6,9 % víc energie.",
+   "zdroj": "vypocet: (152,1/147,1)^2",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Zemská osa je skloněná o 23,45 stupně.",
+   "zdroj": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons",
+   "citace": "it is tilted 23.45 degrees from the perpendicular"
+  },
+  {
+   "tvrzeni": "Zemská osa míří celý rok stejným směrem.",
+   "zdroj": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons",
+   "citace": "Earth's axis is always pointed in the same direction"
+  },
+  {
+   "tvrzeni": "Sklon osy Zemi ke Slunci výrazně nepřiblíží.",
+   "zdroj": "vypocet: 6371/150000000",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "V červnu dopadají na severní polokouli paprsky přímoji než kdy jindy.",
+   "zdroj": "https://spaceplace.nasa.gov/seasons/en/",
+   "citace": "the Sun's rays hit that part of Earth more directly"
+  },
+  {
+   "tvrzeni": "Přímojší paprsky se soustředí na menší plochu, a proto hřejí víc.",
+   "zdroj": "https://mynasadata.larc.nasa.gov/print/pdf/node/86",
+   "citace": "solar radiation is concentrated over a smaller surface area, causing warmer temperatures"
+  },
+  {
+   "tvrzeni": "V Praze je 21. června Slunce v poledne 63,3 stupně nad obzorem.",
+   "zdroj": "https://www.timeofsunrise.com/prague/solstice",
+   "citace": "approximately 63.3° above the horizon at solar noon"
+  },
+  {
+   "tvrzeni": "V Praze je 21. prosince Slunce v poledne 16,5 stupně nad obzorem.",
+   "zdroj": "https://www.timeofsunrise.com/prague/solstice",
+   "citace": "approximately 16.5° above the horizon at solar noon in Prague"
+  },
+  {
+   "tvrzeni": "Nejdelší pražský den trvá 16 h 23 min, nejkratší 8 h 4 min.",
+   "zdroj": "https://www.timeofsunrise.com/prague/solstice",
+   "citace": "16h 23m of daylight (summer solstice), while the shortest day has 8h 04m"
+  },
+  {
+   "tvrzeni": "Paprsky 63,4 stupně nad obzorem dají na metr čtvereční asi 3,1krát víc energie než paprsky pod úhlem 16,5 stupně.",
+   "zdroj": "vypocet: sin(63,4°)/sin(16,5°)",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Hrubý odhad: denní dávka nad vzduchem je v červnu asi šestkrát větší (2,03krát delší den a 3,1krát strmější paprsky).",
+   "zdroj": "vypocet: (16,38/8,07) * (sin 63,4° / sin 16,5°)",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "V lednu je na jižní polokouli léto, i když je Země Slunci nejblíž.",
+   "zdroj": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons",
+   "citace": "if you go to South Africa for the winter holidays, bring your swimsuit"
+  },
+  {
+   "tvrzeni": "Velkou část lednového přídavku energie pohltí oceány jižní polokoule.",
+   "zdroj": "https://www.earthdate.org/episodes/winter-sun-close-encounter",
+   "citace": "much of the Sun's added intensity ... is absorbed by the large southern oceans"
+  },
+  {
+   "tvrzeni": "Severní léto je asi o 4,5 dne delší než severní zima.",
+   "zdroj": "https://nsco.unl.edu/news/milankovitch-cycles-and-natural-climate-changes/",
+   "citace": "summers in the Northern Hemisphere currently about 4.5 days longer than winters"
+  },
+  {
+   "tvrzeni": "Šikmé paprsky projdou delší vrstvou vzduchu.",
+   "zdroj": "https://www.timeofsunrise.com/prague/solstice",
+   "citace": "sunlight passes through more atmosphere"
+  },
+  {
+   "tvrzeni": "Nejteplejší dny přicházejí až po slunovratu, protože se půda a voda ohřívají pomalu.",
+   "zdroj": "https://futurezone.at/science/hitzewelle-heiss-temperaturen-sonnenstrahlen-abstand-erde-sommer-winter/402080809",
+   "citace": "dauert es auch eine Weile, bis das Wasser kocht"
+  },
+  {
+   "tvrzeni": "Nejvyšší teploty nepřicházejí přesně na slunovrat, ale až po něm.",
+   "zdroj": "https://www.kepuchina.cn/article/articleinfo?business_type=100&classify=0&ar_id=627706",
+   "citace": "北半球最热的时间并不是在夏至，而是夏至之后"
+  },
+  {
+   "tvrzeni": "Za zhruba deset tisíc let připadne nejbližší bod dráhy na severní léto.",
+   "zdroj": "https://www.earthdate.org/episodes/winter-sun-close-encounter",
+   "citace": "In about 10,000 years, the perihelion will occur during the Northern Hemisphere's summer"
+  },
+  {
+   "tvrzeni": "Hlavní příčinou ročních období je sklon zemské osy; změna vzdálenosti ke Slunci je mnohem menší.",
+   "zdroj": "https://eso.org/public/archives/exhibitions/pdf/es0204_educational.pdf",
+   "citace": "The tilted axis is the main cause of the seasons"
+  },
+  {
+   "tvrzeni": "Teploty vrcholí až několik týdnů po slunovratu a nejnižší bývají v lednu, několik týdnů po zimním slunovratu.",
+   "zdroj": "https://www.gi.alaska.edu/alaska-science-forum/even-lag-alaska-passing-peak-warmth",
+   "citace": "temperatures are coldest in January, a few weeks after winter solstice"
+  },
+  {
+   "tvrzeni": "V lednu je Země blíž, proto obíhá rychleji; severní zima je proto kratší než severní léto.",
+   "zdroj": "https://www.earthdate.org/episodes/winter-sun-close-encounter",
+   "citace": "when Earth is closer to the Sun during perihelion, its orbital velocity is faster"
+  },
+  {
+   "tvrzeni": "Rozdíl vzdálenosti Austrálie a Evropy od Slunce je v lednu nejvýš asi 4 600 km, tedy zanedbatelný.",
+   "zdroj": "vypocet: 6371*(cos 1,6° - cos 73,5°) ≈ 4560 km",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Při rovnodennosti jsou den a noc přibližně stejně dlouhé.",
+   "zdroj": "https://www.timeofsunrise.com/prague/solstice",
+   "citace": "day and night are approximately equal in length everywhere on Earth"
+  }
+ ],
+ "styl": "skicak"
+}

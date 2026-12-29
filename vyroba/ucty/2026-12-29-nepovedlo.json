@@ -2,35 +2,548 @@
  "vysledek": {
   "kdy": "2026-12-29",
   "ok": false,
-  "proc": "RuntimeError: chyba v kontrole: FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/vyvoj/vyroba/lekce/leto-a-zima/lekce.json'",
-  "cena": 0.018
+  "proc": "odpověď byla moc dlouhá",
+  "cena": 0.212
  },
  "modely": {
-  "tema": "deepseek-v4-pro",
-  "autor": "deepseek-v4-pro",
-  "overovatel": "deepseek-v4-pro",
+  "tema": "deepseek-flash",
+  "autor": "deepseek-flash",
+  "overovatel": "deepseek-flash",
   "kreslir": "deepseek-flash",
   "ctenar": "deepseek-flash"
  },
  "volani": [
   {
    "kdo": "autor",
-   "cena": 0.00924,
-   "hledani": 0,
-   "vstup": 1000,
-   "z_pameti": 0,
+   "cena": 0.05942439599999999,
+   "hledani": 6,
+   "vstup": 38853,
+   "z_pameti": 57216,
    "do_pameti": 0,
-   "vystup": 2000
+   "vystup": 39521
   },
   {
    "kdo": "autor",
-   "cena": 0.00924,
+   "cena": 0.00372198,
    "hledani": 0,
-   "vstup": 1000,
+   "vstup": 173,
+   "z_pameti": 78080,
+   "do_pameti": 0,
+   "vystup": 2668
+  },
+  {
+   "kdo": "autor",
+   "cena": 0.007692876,
+   "hledani": 0,
+   "vstup": 285,
+   "z_pameti": 80896,
+   "do_pameti": 0,
+   "vystup": 5935
+  },
+  {
+   "kdo": "overovatel",
+   "cena": 0.007292699999999999,
+   "hledani": 0,
+   "vstup": 9817,
    "z_pameti": 0,
    "do_pameti": 0,
-   "vystup": 2000
+   "vystup": 3623
+  },
+  {
+   "kdo": "overovatel",
+   "cena": 0.00169914,
+   "hledani": 2,
+   "vstup": 3855,
+   "z_pameti": 13440,
+   "do_pameti": 0,
+   "vystup": 385
+  },
+  {
+   "kdo": "overovatel",
+   "cena": 0.006604884,
+   "hledani": 1,
+   "vstup": 10675,
+   "z_pameti": 17664,
+   "do_pameti": 0,
+   "vystup": 2747
+  },
+  {
+   "kdo": "overovatel",
+   "cena": 0.026233956,
+   "hledani": 2,
+   "vstup": 18267,
+   "z_pameti": 75776,
+   "do_pameti": 0,
+   "vystup": 16916
+  },
+  {
+   "kdo": "overovatel",
+   "cena": 0.01496862,
+   "hledani": 0,
+   "vstup": 177,
+   "z_pameti": 65920,
+   "do_pameti": 0,
+   "vystup": 12100
+  },
+  {
+   "kdo": "overovatel",
+   "cena": 0.00457548,
+   "hledani": 0,
+   "vstup": 162,
+   "z_pameti": 78080,
+   "do_pameti": 0,
+   "vystup": 3382
+  },
+  {
+   "kdo": "kreslir",
+   "cena": 0.08004510000000001,
+   "hledani": 0,
+   "vstup": 10817,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 64000
   }
  ],
- "denik": []
+ "denik": [
+  {
+   "overovatel": {
+    "opravy": [
+     {
+      "cesta": [
+       "kratce",
+       1,
+       "cs"
+      ],
+      "hodnota": "Kolem 21. června se severní polokoule kloní ke Slunci. Paprsky dopadají strměji než jindy a v Praze je den přes 16 hodin.",
+      "proc": "V Praze je Slunce v poledne 63° nad obzorem, ne skoro kolmo."
+     },
+     {
+      "cesta": [
+       "kratce",
+       1,
+       "en"
+      ],
+      "hodnota": "Around 21 June the northern half leans toward the Sun. The rays arrive more steeply than at any other time, and in Prague the day lasts over 16 hours.",
+      "proc": "At 63° above the horizon in Prague the rays are not almost straight down."
+     },
+     {
+      "cesta": [
+       "otazky",
+       0,
+       "a",
+       1,
+       "cs"
+      ],
+      "hodnota": "Austrálie je v lednu Slunci výrazně blíž než Evropa.",
+      "proc": "Původní znění bylo technicky pravdivé (rozdíl je pár tisíc km), takže nemohlo být špatnou možností."
+     },
+     {
+      "cesta": [
+       "otazky",
+       0,
+       "a",
+       1,
+       "en"
+      ],
+      "hodnota": "In January Australia is much closer to the Sun than Europe.",
+      "proc": "The original was technically true by a few thousand kilometres, so it was not a wrong option."
+     },
+     {
+      "cesta": [
+       "otazky",
+       0,
+       "proc",
+       "cs"
+      ],
+      "hodnota": "Obě polokoule jsou od Slunce prakticky stejně daleko, rozdíl je nejvýš několik tisíc kilometrů. Kdyby rozhodovala vzdálenost, měly by obě stejné období. Liší se jen tím, která z nich se kloní ke Slunci. Bližší vzdálenost přidá jen asi 7 % energie, což na vysvětlení nestačí.",
+      "proc": "Doplněno, že rozdíl vzdáleností polokoulí je jen několik tisíc km."
+     },
+     {
+      "cesta": [
+       "otazky",
+       0,
+       "proc",
+       "en"
+      ],
+      "hodnota": "Both halves are practically the same distance from the Sun: the difference is at most a few thousand kilometres. If distance decided, they would have the same season. They differ only in which one leans toward the Sun. The closer distance adds only about 7 % energy, which is not enough to explain anything.",
+      "proc": "Added that the difference in distance between the halves is only a few thousand km."
+     },
+     {
+      "cesta": [
+       "zahada",
+       "moznosti",
+       4,
+       "proc",
+       "cs"
+      ],
+      "hodnota": "Slunce svítí celý rok skoro stejně. Vzdálenost se mění jen asi o 3 %, a v červenci je Země od Slunce dál.",
+      "proc": "Původní text tvrdil, že se mění jen vzdálenost, což protiřečí hlavní myšlence lekce."
+     },
+     {
+      "cesta": [
+       "zahada",
+       "moznosti",
+       4,
+       "proc",
+       "en"
+      ],
+      "hodnota": "The Sun shines about the same all year. Distance changes only by about 3 %, and in July Earth is farther from the Sun.",
+      "proc": "The original said only distance changes, contradicting the lesson's main point."
+     },
+     {
+      "cesta": [
+       "text",
+       0,
+       "p",
+       1,
+       "cs"
+      ],
+      "hodnota": "Začátkem ledna je Země Slunci nejblíž, asi 147 milionů kilometrů daleko. Začátkem července je nejdál. Rozdíl je jen 3,4 % průměrné vzdálenosti.",
+      "proc": "Opraveno nejasné '3 % celé cesty' a doplněna přesnější hodnota 3,4 %."
+     },
+     {
+      "cesta": [
+       "text",
+       0,
+       "p",
+       1,
+       "en"
+      ],
+      "hodnota": "In early January Earth is closest to the Sun, about 147 million kilometres away. In early July it is farthest. The difference is only 3.4 % of the average distance.",
+      "proc": "Fixed the unclear '3 % of the whole trip' and added the more precise 3.4 %."
+     },
+     {
+      "cesta": [
+       "text",
+       4,
+       "p",
+       1,
+       "cs"
+      ],
+      "hodnota": "V lednu dostane celá Země asi o 7 % víc sluneční energie než v červenci. To je měřený rozdíl, ale malý. Velká část z něj dopadne na oceány jižní polokoule. Sklon osy mění denní dávku energie několikrát víc.",
+      "proc": "'Většina' přídavku přesně nesedí na zdroj, který říká 'much of'."
+     },
+     {
+      "cesta": [
+       "text",
+       4,
+       "p",
+       1,
+       "en"
+      ],
+      "hodnota": "In January the whole planet receives about 7 % more solar energy than in July. That is a real, measured difference, but it is small. Much of it lands on the oceans of the southern half. Tilt, by contrast, changes the daily dose of energy several times over.",
+      "proc": "'Most of it' overstated the source, which says 'much of'."
+     },
+     {
+      "cesta": [
+       "text",
+       5,
+       "p",
+       1,
+       "cs"
+      ],
+      "hodnota": "Proto teplota za Sluncem zaostává. V zimě to funguje stejně: půda chladne ještě po nejkratším dni. Nejchladněji bývá v lednu.",
+      "proc": "'Až koncem ledna' je příliš úzké; nejchladněji bývá v lednu."
+     },
+     {
+      "cesta": [
+       "text",
+       5,
+       "p",
+       1,
+       "en"
+      ],
+      "hodnota": "So the temperature lags behind the Sun. The same lag works in winter: the ground keeps losing heat after the shortest day. That is why the coldest days usually come in January.",
+      "proc": "'At the end of January' was too narrow; the coldest days usually come in January."
+     },
+     {
+      "cesta": [
+       "pohled",
+       1,
+       "cs"
+      ],
+      "hodnota": "Vzdálenost ale úplně mlčet nenechá. V lednu dostane Země asi o 7 % víc energie než v červenci. Země je tehdy blíž, a tak obíhá rychleji. Severní zima je proto asi o 4,5 dne kratší než severní léto. Obojí se dá spočítat z tvaru dráhy a změřených vzdáleností. Kolik z toho přídavku se promění v teplo, je méně jisté: část pohltí oceány jižní polokoule. Jisté je, že se to v čase mění. Za zhruba deset tisíc let připadne nejbližší bod dráhy na severní léto.",
+      "proc": "Kratší zima vyplývá z rychlejšího oběhu u Slunce, ne přímo z vyšší energie; doplněna příčina."
+     },
+     {
+      "cesta": [
+       "pohled",
+       1,
+       "en"
+      ],
+      "hodnota": "Distance is not completely silent, though. In January Earth gets about 7 % more energy than in July. Earth is closer then, so it moves faster in its orbit. Northern winter is therefore about 4.5 days shorter than northern summer. Both follow from the orbit shape and measured distances. How much of the extra energy becomes heat is less certain: southern oceans soak up part of it. What is certain is that this shifts over time. In about ten thousand years the closest point will fall in northern summer.",
+      "proc": "The shorter winter follows from faster orbital motion near the Sun; added the cause."
+     },
+     {
+      "cesta": [
+       "otazky",
+       1,
+       "proc",
+       "cs"
+      ],
+      "hodnota": "Nejvíc energie přijde, když paprsky dopadají strmě a den je dlouhý. To je v červnu. V lednu je Země blíž, ale přidá to jen asi 7 %. Krátký den a nízké Slunce uberou mnohem víc. Rovnodennost (den a noc jsou stejně dlouhé) je jen na půl cesty. Slunce je tehdy výš než v prosinci, ale níž než v červnu.",
+      "proc": "Doplněno krátké vysvětlení odborného slova rovnodennost."
+     },
+     {
+      "cesta": [
+       "otazky",
+       1,
+       "proc",
+       "en"
+      ],
+      "hodnota": "The most energy arrives when the rays are steep and the day is long. That is in June. In January Earth is closer, but that adds only about 7 %. The short day and the low Sun take away much more. The equinox (day and night equally long) is only halfway. The Sun is higher than in December but lower than in June.",
+      "proc": "Added a short gloss for the technical term equinox."
+     },
+     {
+      "cesta": [
+       "dal",
+       "videa",
+       0,
+       "url"
+      ],
+      "hodnota": "https://www.youtube.com/watch?v=b25g4nZTHvM",
+      "proc": "Původní odkaz byl jen výsledky hledání, ne konkrétní video."
+     },
+     {
+      "cesta": [
+       "dal",
+       "videa",
+       1,
+       "nazev"
+      ],
+      "hodnota": "Why Are There Seasons? – SciShow Kids",
+      "proc": "Skutečný název videa SciShow Kids zní Why Are There Seasons?."
+     },
+     {
+      "cesta": [
+       "dal",
+       "videa",
+       1,
+       "url"
+      ],
+      "hodnota": "https://www.youtube.com/watch?v=UQjT5uKp2hg",
+      "proc": "Původní odkaz byl jen výsledky hledání; nahrazen přímým odkazem na video SciShow Kids."
+     },
+     {
+      "cesta": [
+       "dal",
+       "videa",
+       1,
+       "proc",
+       "cs"
+      ],
+      "hodnota": "Vysvětlení pro děti: jak sklon Země v prostoru dělá roční období.",
+      "proc": "Popis upraven podle toho, co video SciShow Kids opravdu vysvětluje."
+     },
+     {
+      "cesta": [
+       "dal",
+       "videa",
+       1,
+       "proc",
+       "en"
+      ],
+      "hodnota": "A kid-level explanation of how Earth's tilt in space makes the seasons.",
+      "proc": "Description adjusted to what the SciShow Kids video actually covers."
+     },
+     {
+      "cesta": [
+       "fakta",
+       0,
+       "citace"
+      ],
+      "hodnota": "Earth has seasons because its axis doesn't stand up straight.",
+      "proc": "Původní citace na stránce NASA Space Place není doslovně."
+     },
+     {
+      "cesta": [
+       "fakta",
+       3,
+       "zdroj"
+      ],
+      "hodnota": "https://www.bmkg.go.id/en/berita/utama/bmkg-perihelion-di-awal-tahun-2027-ketika-bumi-dan-matahari-dekat-maksimal",
+      "proc": "Ověřený zdroj BMKG uvádí 152,1 milionu km i začátek července."
+     },
+     {
+      "cesta": [
+       "fakta",
+       3,
+       "citace"
+      ],
+      "hodnota": "approximately 152.1 million km ... occurs annually in early July",
+      "proc": "Nová doslovná citace z ověřeného zdroje."
+     },
+     {
+      "cesta": [
+       "fakta",
+       9,
+       "zdroj"
+      ],
+      "hodnota": "vypocet: 6371/150000000",
+      "proc": "Původní citace se ve stránce My NASA Data nevyskytuje; tvrzení doloženo výpočtem (poloměr Země je 0,004 % vzdálenosti)."
+     },
+     {
+      "cesta": [
+       "fakta",
+       9,
+       "citace"
+      ],
+      "hodnota": "",
+      "proc": "U výpočtu není citace."
+     },
+     {
+      "cesta": [
+       "fakta",
+       15,
+       "tvrzeni"
+      ],
+      "hodnota": "Paprsky 63,4 stupně nad obzorem dají na metr čtvereční asi 3,1krát víc energie než paprsky pod úhlem 16,5 stupně.",
+      "proc": "Vzorec počítá se 63,4°, ne s kolmými paprsky (90°)."
+     },
+     {
+      "cesta": [
+       "fakta",
+       16,
+       "tvrzeni"
+      ],
+      "hodnota": "Hrubý odhad: denní dávka nad vzduchem je v červnu asi šestkrát větší (2,03krát delší den a 3,1krát strmější paprsky).",
+      "proc": "Přesný výpočet dává asi 6,0krát, ne 6,4krát; jde o zjednodušený odhad."
+     },
+     {
+      "cesta": [
+       "fakta",
+       17,
+       "zdroj"
+      ],
+      "hodnota": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons",
+      "proc": "Původní zdroj unian.info nebyl ověřen; NOAA stránku jsme ověřili."
+     },
+     {
+      "cesta": [
+       "fakta",
+       17,
+       "citace"
+      ],
+      "hodnota": "if you go to South Africa for the winter holidays, bring your swimsuit",
+      "proc": "Nová doslovná citace z ověřené stránky NOAA."
+     },
+     {
+      "cesta": [
+       "fakta",
+       18,
+       "tvrzeni"
+      ],
+      "hodnota": "Velkou část lednového přídavku energie pohltí oceány jižní polokoule.",
+      "proc": "Upraveno podle zdroje (much of), ne většina."
+     },
+     {
+      "cesta": [
+       "fakta",
+       18,
+       "citace"
+      ],
+      "hodnota": "much of the Sun's added intensity ... is absorbed by the large southern oceans",
+      "proc": "Nová doslovná citace ze stránky EarthDate."
+     },
+     {
+      "cesta": [
+       "fakta",
+       20,
+       "zdroj"
+      ],
+      "hodnota": "https://www.timeofsunrise.com/prague/solstice",
+      "proc": "Nahrazen neověřený čínský web ověřenou stránkou o Praze."
+     },
+     {
+      "cesta": [
+       "fakta",
+       20,
+       "citace"
+      ],
+      "hodnota": "sunlight passes through more atmosphere",
+      "proc": "Doslovná citace z ověřené stránky."
+     },
+     {
+      "cesta": [
+       "fakta",
+       "+"
+      ],
+      "hodnota": {
+       "tvrzeni": "Hlavní příčinou ročních období je sklon zemské osy; změna vzdálenosti ke Slunci je mnohem menší.",
+       "zdroj": "https://eso.org/public/archives/exhibitions/pdf/es0204_educational.pdf",
+       "citace": "The tilted axis is the main cause of the seasons"
+      }
+     },
+     {
+      "cesta": [
+       "fakta",
+       "+"
+      ],
+      "hodnota": {
+       "tvrzeni": "Teploty vrcholí až několik týdnů po slunovratu a nejnižší bývají v lednu, několik týdnů po zimním slunovratu.",
+       "zdroj": "https://www.gi.alaska.edu/alaska-science-forum/even-lag-alaska-passing-peak-warmth",
+       "citace": "temperatures are coldest in January, a few weeks after winter solstice"
+      }
+     },
+     {
+      "cesta": [
+       "fakta",
+       "+"
+      ],
+      "hodnota": {
+       "tvrzeni": "V lednu je Země blíž, proto obíhá rychleji; severní zima je proto kratší než severní léto.",
+       "zdroj": "https://www.earthdate.org/episodes/winter-sun-close-encounter",
+       "citace": "when Earth is closer to the Sun during perihelion, its orbital velocity is faster"
+      }
+     },
+     {
+      "cesta": [
+       "fakta",
+       "+"
+      ],
+      "hodnota": {
+       "tvrzeni": "Rozdíl vzdálenosti Austrálie a Evropy od Slunce je v lednu nejvýš asi 4 600 km, tedy zanedbatelný.",
+       "zdroj": "vypocet: 6371*(cos 1,6° - cos 73,5°) ≈ 4560 km",
+       "citace": ""
+      }
+     },
+     {
+      "cesta": [
+       "fakta",
+       "+"
+      ],
+      "hodnota": {
+       "tvrzeni": "Při rovnodennosti jsou den a noc přibližně stejně dlouhé.",
+       "zdroj": "https://www.timeofsunrise.com/prague/solstice",
+       "citace": "day and night are approximately equal in length everywhere on Earth"
+      }
+     }
+    ],
+    "nejiste": [
+     "Obě videa na YouTube se nedala ověřit přímým otevřením stránky (YouTube vrací prázdný text); odkazy jsou doložené jen cizími citacemi (Crash Course Kids b25g4nZTHvM, SciShow Kids UQjT5uKp2hg).",
+     "Zdrojové stránky unian.info, futurezone, kepuchina, solarwatch a tam.gov.taipei nebyly kvůli limitu otevření ověřeny; u některých byly nahrazeny ověřenými.",
+     "Teplotní zpoždění je doloženo pro Aljašku a USA; pro Prahu je doloženo jen obecně (nejteplejší měsíc červenec).",
+     "Datum 3. ledna 2027 platí pro rok 2027; obecně připadá perihélium na 3.–5. ledna."
+    ],
+    "nevydavat": false
+   }
+  },
+  {
+   "overovatel": {
+    "opravy": [
+     {
+      "cesta": [
+       "pohled",
+       1,
+       "en"
+      ],
+      "hodnota": "Distance is not completely silent, though. In January Earth gets about 7 % more energy than in July. Earth is closer then, so it orbits faster. Northern winter is therefore about 4.5 days shorter than summer. Both follow from the orbit and distances. How much becomes heat is uncertain: southern oceans absorb part of it. What is certain is that this shifts over time. In about ten thousand years the closest point will fall in northern summer.",
+      "proc": "Anglický text pohledu zkrácen, aby se vešel do limitu 130 slov; obsah i příčina (rychlejší oběh u Slunce) zůstávají."
+     }
+    ],
+    "nejiste": [],
+    "nevydavat": false
+   }
+  }
+ ]
 }

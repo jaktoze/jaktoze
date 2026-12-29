@@ -1,1 +1,15 @@
-{"klic": {"plati_do": "2027-01-28", "ok": true}, "historie": []}
+{
+ "klic": {
+  "plati_do": "2027-01-28",
+  "ok": true,
+  "otisk": "6c8959916b"
+ },
+ "historie": [
+  {
+   "kdy": "2026-12-29",
+   "ok": false,
+   "proc": "odpověď byla moc dlouhá",
+   "cena": 0.212
+  }
+ ]
+}
