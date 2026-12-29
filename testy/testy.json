@@ -105,10 +105,49 @@
     "text neprošel kontrolou: lekce má špatný tvar: KeyError: 'cs'"
    ],
    "zobrazit": false
+  },
+  {
+   "sada": "sonnet",
+   "nazev": "Claude Sonnet 5.6",
+   "cena": 1.7931,
+   "doba": 801,
+   "casti": {
+    "autor": {
+     "doba": 260.3,
+     "cena": 0.6604,
+     "volani": 1
+    },
+    "overovatel": {
+     "doba": 93.6,
+     "cena": 0.3266,
+     "volani": 1
+    },
+    "kreslir": {
+     "doba": 284.6,
+     "cena": 0.6963,
+     "volani": 8
+    },
+    "ctenar": {
+     "doba": 49.9,
+     "cena": 0.1099,
+     "volani": 3
+    }
+   },
+   "modely": {
+    "tema": "claude-sonnet-5-6",
+    "autor": "claude-sonnet-5-6",
+    "overovatel": "claude-sonnet-5-6",
+    "kreslir": "claude-sonnet-5-6",
+    "ctenar": "claude-sonnet-5-6"
+   },
+   "ok": false,
+   "vady": [
+    "dvanáctiletý čtenář lekci nepochopil: krok 2: čtenář vidí „Dvě Země s fialovou šipkou skrz. Obě šipky jsou šikmo doprava, takže Země je nakloněná pořád na stejnou stranu, ať je kdekoli. Červená tečka je Česko.“. Chce: Slova „rovně“ a „náklon“ s čárkovanou čárou a fialovou výsečí jsou namačkaná a nevím hned, co je rovně a vůči čemu. Nechat úhel jen u jedné Země s jedním popiskem „nakloněná osa“. „Stejný směr“ spojit s oběma šipkami, te"
+   ],
+   "zobrazit": true
   }
  ],
  "ceka": [
-  "Claude Sonnet 5.6",
   "Claude Opus 5.6"
  ]
 }
