@@ -1,7 +1,14 @@
 // Správa webu. Načítá se jen na #spravce. Klíče zůstávají v tomhle zařízení, posílají se jen na api.github.com a na GoatCounter.
 const REPO = 'https://api.github.com/repos/jaktoze/jaktoze', $ = (q, o = document) => o.querySelector(q), $$ = (q, o = document) => [...o.querySelectorAll(q)];
 const cti = k => { try { return localStorage.getItem(k) ?? ''; } catch { return ''; } }, uloz = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} };
-const gh = (c = '', o = {}) => fetch(REPO + c, { cache: 'no-store', ...o, headers: { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + (o.klic ?? cti('spravce-klic')) } }).catch(() => null);
+/* trezor: klíče leží v zařízení jen zašifrované heslem (PBKDF2 a AES-GCM). Odemčené jsou do zavření panelu prohlížeče. */
+const SM = { cti() { try { return JSON.parse(sessionStorage.getItem('spravce-sm') ?? 'null'); } catch { return null; } }, dej(v) { try { v ? sessionStorage.setItem('spravce-sm', JSON.stringify(v)) : sessionStorage.removeItem('spravce-sm'); } catch {} } }, klice = () => SM.cti() ?? {}, b64 = u => btoa(String.fromCharCode(...new Uint8Array(u))), z64 = x => Uint8Array.from(atob(x), c => c.charCodeAt(0));
+const zHesla = async (h, sul) => b64(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: sul, iterations: 600000 }, await crypto.subtle.importKey('raw', new TextEncoder().encode(h), 'PBKDF2', false, ['deriveBits']), 256)), aes = k => crypto.subtle.importKey('raw', z64(k), 'AES-GCM', false, ['encrypt', 'decrypt']);
+async function zamkni(kl, k, s) { const iv = crypto.getRandomValues(new Uint8Array(12)), d = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await aes(k), new TextEncoder().encode(JSON.stringify(kl))); uloz('spravce-sejf', JSON.stringify({ s, iv: b64(iv), d: b64(d) })); SM.dej({ ...kl, k, s }); uloz('spravce', '1'); }
+async function noveHeslo(h, kl) { const s = crypto.getRandomValues(new Uint8Array(16)); await zamkni(kl, await zHesla(h, s), b64(s)); uloz('spravce-klic', null); uloz('gc-klic', null); }
+async function odemkni(h) { const t = JSON.parse(cti('spravce-sejf')), k = await zHesla(h, z64(t.s)); try { const kl = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: z64(t.iv) }, await aes(k), z64(t.d)))); SM.dej({ ...kl, k, s: t.s }); return true; } catch { return false; } }
+const zmenKlic = async (co, v) => { const { k, s, ...kl } = klice(); if (v == null) delete kl[co]; else kl[co] = v; await zamkni(kl, k, s); };
+const gh = (c = '', o = {}) => fetch(REPO + c, { cache: 'no-store', ...o, headers: { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + (o.klic ?? klice().gh ?? '') } }).catch(() => null);
 const b8 = s => { const u = new TextEncoder().encode(s); let x = ''; for (let n = 0; n < u.length; n += 8192) x += String.fromCharCode(...u.subarray(n, n + 8192)); return btoa(x); }, z8 = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g, '')), c => c.charCodeAt(0)));
 const DNY = ['Ne', 'Po', 'Út', 'St', 'Čt', 'Pá', 'So'], d12 = x => new Date(x + 'T12:00'), den = x => `${DNY[d12(x).getDay()]} ${d12(x).getDate()}. ${d12(x).getMonth() + 1}.`;
 const sklon = (n, a, b, c) => `${n.toLocaleString('cs')} ${n === 1 ? a : n > 1 && n < 5 ? b : c}`;
@@ -15,10 +22,10 @@ const zapis = (cesta, text, sha, zprava) => gh('/contents/' + cesta, { method: '
 export async function start(c) {
   C = c; e = c.e; ik = c.ik; ED = null; const A = $('#app');
   if (!A.dataset.spr) { A.dataset.spr = 1; A.addEventListener('click', klik); }
-  if (!cti('spravce-klic').startsWith('github_pat_')) return prihlas();
+  if (cti('spravce-klic').startsWith('github_pat_')) return zvolHeslo(); if (!klice().gh) return prihlas(); C.adm(true);
   A.innerHTML = `${lista()}<main id="spr" class="sp"><p>Načítám…</p></main>`;
   const [o, n, B] = await Promise.all([gh('/contents/tyden.json?ref=main'), gh('/contents/nastaveni.json?ref=main'), fetch('banka.json').then(r => r.json()).catch(() => null)]); if (!tady()) return;
-  if (o?.status === 401) { uloz('spravce-klic', null); C.adm(false); return prihlas('Klíč už neplatí. Vytvoř si nový.'); }
+  if (o?.status === 401) { C.adm(false); SM.dej(null); uloz('spravce-sejf', null); return prihlas('Klíč z GitHubu už neplatí. Vlož nový.'); }
   if (!o?.ok) { $('#spr').innerHTML = '<p>Lekce se nepodařilo načíst. Zkus stránku obnovit.</p>'; return; }
   const j = await o.json(), X = JSON.parse(z8(j.content)), d = dnes(); if (n?.ok) { const q = await n.json(); CFG = { ...JSON.parse(z8(q.content)), sha: q.sha }; } else CFG = {};
   const F = X.filter(w => !w.vypnuto && w.datum >= d); SP = { sha: j.sha, X, vady: new Set((B?.dny ?? []).filter(x => !(x.text && x.obraz && x.overeno)).map(x => x.id)), od: F[0]?.datum ?? d, pred: F.map(w => w.id), zmena: false };
@@ -26,15 +33,19 @@ export async function start(c) {
 }
 
 /* ---------- přihlášení ---------- */
-function prihlas(proc = '') {
-  $('#app').innerHTML = `${lista()}<main id="spr" class="sp uzky"><h1>Přihlášení</h1>${proc ? `<p class="ne">${proc}</p>` : ''}<p>Přihlašuješ se klíčem z GitHubu. Uděláš ho jednou a tohle zařízení si ho zapamatuje.</p><ol class="kroky"><li>Klepni na <b>Vytvořit klíč</b>. Název i práva už budou vyplněné.</li><li>U <b>Repository access</b> zvol <b>Only select repositories</b> a vyber <b>jaktoze</b>.</li><li>Dole klepni na <b>Generate token</b> a klíč zkopíruj.</li><li>Vlož ho sem.</li></ol><a class="b tl" href="https://github.com/settings/personal-access-tokens/new?name=Jaktoze+spravce&description=Sprava+lekci+na+jaktoze.cz&expires_in=365&contents=write" target="_blank" rel="noopener">Vytvořit klíč</a><form id="prih"><input class="pole" type="password" name="h" placeholder="Klíč začíná github_pat_" aria-label="Klíč z GitHubu" autocomplete="off" required><button class="a siroke">Přihlásit</button><p id="hl1" class="hlaska" aria-live="polite"></p></form><p class="mute">Klíč nikomu neposílej, ani do chatu. Zrušit ho můžeš kdykoli na GitHubu.</p></main>`; scrollTo(0, 0);
-  $('#prih').onsubmit = async v => {
-    v.preventDefault(); const p = $('#hl1'), k = v.target.h.value.trim(); if (!k.startsWith('github_pat_')) { p.textContent = 'Tohle není správný klíč. Má začínat github_pat_.'; return; }
-    p.textContent = 'Chvilku…'; const o = await gh('', { klic: k }); if (!o) { p.textContent = 'GitHub neodpovídá. Zkus to za chvíli.'; return; } const j = o.ok ? await o.json() : null;
-    if (!j?.permissions?.push) { p.textContent = o.status === 401 ? 'Klíč neplatí. Zkopíruj ho celý, nebo vytvoř nový.' : 'Klíč nemá přístup k projektu jaktoze. Zkontroluj krok 2.'; return; }
-    uloz('spravce-klic', k); C.adm(true); start(C);
-  };
+const NOVYK = 'https://github.com/settings/personal-access-tokens/new?name=Jaktoze+spravce&description=Sprava+lekci+na+jaktoze.cz&expires_in=365&contents=write', poleH = (n, t, nove) => `<input class="pole" type="password" name="${n}" placeholder="${t}" aria-label="${t}" autocomplete="${nove ? 'new-password' : 'current-password'}" required>`, jmeno = '<input type="text" name="username" value="spravce" autocomplete="username" hidden>';
+const nesedi = f => f.h.value.length < 8 ? 'Heslo musí mít aspoň 8 znaků.' : f.h.value !== f.h2.value ? 'Hesla se neshodují.' : '';
+async function overKlic(k) { if (!k.startsWith('github_pat_')) return 'Tohle není klíč z GitHubu. Má začínat github_pat_.'; const o = await gh('', { klic: k }); if (!o) return 'GitHub neodpovídá. Zkus to za chvíli.'; const j = o.ok ? await o.json() : null; return j?.permissions?.push ? '' : o.status === 401 ? 'Klíč neplatí. Zkopíruj ho celý.' : 'Klíč nemá přístup k projektu jaktoze.'; }
+function okno(nadpis, telo, tl, hotovo) {
+  $('#app').innerHTML = `${lista()}<main id="spr" class="sp uzky"><h1>${nadpis}</h1><form id="prih">${jmeno}${telo}<button class="a siroke">${tl}</button><p id="hl1" class="hlaska" aria-live="polite"></p></form></main>`; scrollTo(0, 0);
+  $('#prih').onsubmit = async v => { v.preventDefault(); const f = v.target, p = $('#hl1'), b = $('button.a', f); b.disabled = true; p.textContent = 'Chvilku…'; const x = await hotovo(f).catch(() => 'Nepovedlo se. Zkus to znovu.'); if (x) { p.textContent = x; b.disabled = false; } };
 }
+function prihlas(proc = '') {
+  if (cti('spravce-sejf')) { okno('Přihlášení', poleH('h', 'Heslo'), 'Přihlásit', async f => { if (!await odemkni(f.h.value)) { f.h.select(); return 'Heslo nesedí.'; } C.adm(true); start(C); }); $('#spr').insertAdjacentHTML('beforeend', '<details><summary>Zapomněl jsem heslo</summary><p>Heslo nejde zjistit, ale můžeš si zvolit nové. Budeš k tomu potřebovat klíč z GitHubu.</p><button class="b" data-a="znovu">Zvolit nové heslo</button></details>'); $('[name=h]').focus(); return; }
+  okno('První přihlášení', `${proc ? `<p class="ne">${proc}</p>` : ''}<p>Vlož klíč z GitHubu a zvol si heslo. Na tomhle zařízení se pak přihlásíš už jen heslem.</p><input class="pole" type="password" name="k" placeholder="Klíč z GitHubu" aria-label="Klíč z GitHubu" autocomplete="off" required>${poleH('h', 'Nové heslo', 1)}${poleH('h2', 'Nové heslo ještě jednou', 1)}`, 'Přihlásit', async f => { const n = nesedi(f); if (n) return n; const k = f.k.value.trim(), x = await overKlic(k); if (x) return x; await noveHeslo(f.h.value, { gh: k }); C.adm(true); start(C); });
+}
+/* klíč už tu je z dřívějška, jen se k němu zvolí heslo */
+const zvolHeslo = () => okno('Zvol si heslo', `<p>Klíč z GitHubu už tu máš. Stačí si zvolit heslo a příště se přihlásíš jen jím.</p>${poleH('h', 'Nové heslo', 1)}${poleH('h2', 'Nové heslo ještě jednou', 1)}`, 'Uložit heslo', async f => { const n = nesedi(f); if (n) return n; await noveHeslo(f.h.value, { gh: cti('spravce-klic'), ...(cti('gc-klic') ? { gc: cti('gc-klic') } : {}) }); C.adm(true); start(C); });
 
 /* ---------- kostra ---------- */
 const ZAL = [['prehled', 'Přehled'], ['lekce', 'Lekce'], ['nova', 'Nové lekce'], ['nast', 'Nastavení']];
@@ -44,7 +55,7 @@ function kresli() {
 }
 
 /* ---------- statistiky (GoatCounter, jen souhrnná čísla) ---------- */
-const gcAdr = k => `https://${k}.goatcounter.com`, gc = (cesta, k = CFG.goatcounter, t = cti('gc-klic')) => fetch(gcAdr(k) + '/api/v0/' + cesta, { headers: { Authorization: 'Bearer ' + t, 'Content-Type': 'application/json' } });
+const gcAdr = k => `https://${k}.goatcounter.com`, gc = (cesta, k = CFG.goatcounter, t = klice().gc ?? '') => fetch(gcAdr(k) + '/api/v0/' + cesta, { headers: { Authorization: 'Bearer ' + t, 'Content-Type': 'application/json' } });
 const pauza = ms => new Promise(r => setTimeout(r, ms));
 async function nactiStat(n) {
   if (STAT[n] && Date.now() - STAT[n].kdy < 60000) return STAT[n];
@@ -67,7 +78,7 @@ const CASY = [['do 1 min', a => a[0] - a[1]], ['1–3 min', a => a[1] - a[2]], [
 const KAP = ['Stručně', 'Nákres', 'Vysvětlení', 'Příklad', 'Jiný pohled', 'Otázky', 'Bádej dál'], vodor = (P, zaklad) => `<div class="vo">${P.map(([n, v]) => `<div><span>${n}</span><i><u style="width:${zaklad ? Math.min(100, v / zaklad * 100) : 0}%"></u></i><b>${v}</b></div>`).join('')}</div>`;
 async function prehled() {
   const O = $('#ob'), F = budouci(), zas = F.length ? Math.round((d12(F.at(-1).datum) - d12(dnes())) / 864e5) : 0, zaklad = `<section><h2>Zásoba lekcí</h2><div class="dls tri">${dlazdice(zas, 'Dní dopředu', F.length ? `do ${den(F.at(-1).datum)}` : 'nic není připravené')}${dlazdice(SP.X.filter(w => !w.vypnuto && w.datum <= dnes()).length, 'Už vyšlo')}${dlazdice(SP.X.filter(w => w.vypnuto).length, 'Vypnuto')}</div>${zas < 3 ? '<p class="poz"><b>Zásoba dochází.</b> <button data-a="tab" data-v="nova">Vyrobit nové lekce</button></p>' : ''}</section>`;
-  if (!CFG.goatcounter || !cti('gc-klic')) { O.innerHTML = zaklad + zapnoutStat(); return; }
+  if (!CFG.goatcounter || !klice().gc) { O.innerHTML = zaklad + zapnoutStat(); return; }
   O.innerHTML = `${zaklad}<section><div class="nadp"><h2>Návštěvnost</h2><div class="seg">${[[1, 'Dnes'], [7, '7 dní'], [30, '30 dní']].map(([n, t]) => `<button data-a="obd" data-v="${n}" aria-pressed="${n === obdobi}">${t}</button>`).join('')}</div></div><div id="st"><p class="mute">Načítám čísla…</p></div></section>`;
   const n = obdobi; let S; try { S = await nactiStat(n); } catch (x) { if (tady() && $('#st')) $('#st').innerHTML = x.stav === 401 || x.stav === 403 ? '<p class="ne">Klíč ke statistikám neplatí.</p><button class="b" data-a="gczmen">Vložit nový klíč</button>' : `<p>Čísla se nepodařilo načíst. <a href="${gcAdr(CFG.goatcounter)}" target="_blank" rel="noopener">Otevřít je přímo v GoatCounteru</a></p>`; return; }
   if (!tady() || !$('#st') || n !== obdobi) return;
@@ -83,7 +94,7 @@ async function gcUloz(b) {
   const f = $('#gcf'), p = $('#hl3'), k = (CFG.goatcounter || f.k.value.trim().toLowerCase().replace(/^https?:\/\//, '').replace(/\.goatcounter\.com.*$/, '')), t = f.t.value.trim(); if (!/^[a-z0-9-]{2,50}$/.test(k)) { p.textContent = 'Kód webu má mít jen malá písmena, čísla a pomlčky.'; return; } if (!t) { p.textContent = 'Chybí klíč.'; return; }
   b.disabled = true; p.textContent = 'Zkouším klíč…'; const o = await gc('stats/total', k, t).catch(() => null); if (!o?.ok) { b.disabled = false; p.textContent = !o ? 'GoatCounter neodpovídá. Zkontroluj kód webu a jestli máš potvrzený e-mail.' : 'Klíč neplatí, nebo nemá právo číst statistiky.'; return; }
   if (!CFG.goatcounter) { p.textContent = 'Ukládám…'; const n = { ...CFG, goatcounter: k }; delete n.sha; const z = await zapis('nastaveni.json', JSON.stringify(n), CFG.sha, 'Statistiky zapnuté ze správy'); if (!z?.ok) { b.disabled = false; p.textContent = chybaZ(z); return; } CFG = { ...n, sha: (await z.json()).content.sha }; }
-  uloz('gc-klic', t); STAT = {}; if (tady()) kresli();
+  await zmenKlic('gc', t); STAT = {}; if (tady()) kresli();
 }
 
 /* ---------- lekce: pořadí, vypnutí, úpravy ---------- */
@@ -166,8 +177,10 @@ Až projdou všechny kontroly, nahraj ${vic ? 'každou lekci' : 'lekci'} do vět
 
 /* ---------- nastavení ---------- */
 function nast() {
-  $('#ob').innerHTML = `<section><h2>Zobrazení</h2><label class="prep"><input type="checkbox" id="pred" ${C.predem() ? 'checked' : ''}><span>Ukazovat mi na webu i lekce, které ještě nevyšly</span></label></section><section><h2>Statistiky</h2>${CFG.goatcounter ? `<p>Počítá je GoatCounter, kód webu <b>${e(CFG.goatcounter)}</b>.</p><div class="tlr"><a class="b tl" href="${gcAdr(CFG.goatcounter)}" target="_blank" rel="noopener">Otevřít GoatCounter</a><button class="b" data-a="gczmen">Změnit klíč</button><button class="b" data-a="gcvyp">Vypnout počítání</button></div><p id="hl4" class="hlaska" aria-live="polite"></p>` : '<p>Zatím jsou vypnuté. Zapneš je v Přehledu.</p>'}</section><section><h2>Ostatní</h2><div class="tlr"><button class="b" data-j="test">Porovnání modelů</button><button class="b" data-a="ven">Odhlásit</button></div></section>`;
+  $('#ob').innerHTML = `<section><h2>E-mail pro čtenáře</h2><p>Lidé na něj napíšou jedním klepnutím z knihovny, ze stránky O webu a z konce každé lekce. Bude vidět veřejně.</p><form id="mf"><input class="pole" type="email" name="m" placeholder="tvuj@email.cz" aria-label="E-mail" value="${e(CFG.email ?? '')}" autocomplete="email"><button class="b">Uložit e-mail</button><p id="hl5" class="hlaska" aria-live="polite"></p></form></section><section><h2>Změnit heslo</h2><form id="hf">${jmeno}${poleH('s', 'Současné heslo')}${poleH('h', 'Nové heslo', 1)}${poleH('h2', 'Nové heslo ještě jednou', 1)}<button class="b">Změnit heslo</button><p id="hl6" class="hlaska" aria-live="polite"></p></form><p class="mute">Heslo platí jen na tomhle zařízení. Na dalším vložíš jednou klíč z GitHubu a zvolíš si heslo i tam. <a href="${NOVYK}" target="_blank" rel="noopener">Nový klíč</a> budeš potřebovat, až ten současný vyprší.</p></section><section><h2>Zobrazení</h2><label class="prep"><input type="checkbox" id="pred" ${C.predem() ? 'checked' : ''}><span>Ukazovat mi na webu i lekce, které ještě nevyšly</span></label></section><section><h2>Statistiky</h2>${CFG.goatcounter ? `<p>Počítá je GoatCounter, kód webu <b>${e(CFG.goatcounter)}</b>.</p><div class="tlr"><a class="b tl" href="${gcAdr(CFG.goatcounter)}" target="_blank" rel="noopener">Otevřít GoatCounter</a><button class="b" data-a="gczmen">Změnit klíč</button><button class="b" data-a="gcvyp">Vypnout počítání</button></div><p id="hl4" class="hlaska" aria-live="polite"></p>` : '<p>Zatím jsou vypnuté. Zapneš je v Přehledu.</p>'}</section><section><h2>Ostatní</h2><div class="tlr"><button class="b" data-j="test">Porovnání modelů</button><button class="b" data-a="ven">Odhlásit</button></div></section>`;
   $('#pred').onchange = v => C.nastavPredem(v.target.checked);
+  $('#mf').onsubmit = async v => { v.preventDefault(); const p = $('#hl5'), b = $('button', v.target), m = v.target.m.value.trim(); if (m && !/^[^\s@"'<>]+@[^\s@"'<>]+\.[a-z]{2,}$/i.test(m)) { p.textContent = 'E-mail nevypadá správně.'; return; } b.disabled = true; p.textContent = 'Ukládám…'; const n = { ...CFG, email: m }; delete n.sha; const o = await zapis('nastaveni.json', JSON.stringify(n), CFG.sha, 'E-mail pro čtenáře ze správy'); if (!tady()) return; b.disabled = false; if (!o?.ok) { p.textContent = chybaZ(o); return; } CFG = { ...n, sha: (await o.json()).content.sha }; C.nastavMail(m); p.textContent = m ? 'Uloženo. Na webu se ukáže za pár minut.' : 'E-mail je pryč. Na webu zmizí za pár minut.'; };
+  $('#hf').onsubmit = async v => { v.preventDefault(); const f = v.target, p = $('#hl6'), b = $('button', f), x = nesedi(f); if (x) { p.textContent = x; return; } b.disabled = true; p.textContent = 'Chvilku…'; const { k, s, ...kl } = klice(); if (await zHesla(f.s.value, z64(s)) !== k) { p.textContent = 'Současné heslo nesedí.'; b.disabled = false; f.s.select(); return; } await noveHeslo(f.h.value, kl); f.reset(); b.disabled = false; p.textContent = 'Heslo je změněné.'; };
 }
 
 /* ---------- ovládání ---------- */
@@ -178,9 +191,10 @@ async function klik(v) {
   else if (a === 'zpet') { if (ED?.zmena && !confirm('Máš neuložené změny. Opravdu odejít?')) return; ED = null; tab = 'lekce'; kresli(); scrollTo(0, 0); }
   else if (a === 'ejaz') { ED.l = x; editor(); } else if (a === 'smaz') { const p = x.split('.'), n = +p.pop(); kde(ED.L, p.join('.')).splice(n, 1); ED.zmena = true; editor(); } else if (a === 'pridej') { kde(ED.L, x).push(NOVE[b.dataset.d]()); ED.zmena = true; editor(); } else if (a === 'ulozl') ulozLekci(b);
   else if (a === 'poc') { pocet = +x; nova(); } else if (a === 'kop') { const z = $('#zad'), t = zadani(); z.value = t; try { await navigator.clipboard.writeText(t); b.textContent = 'Zkopírováno'; setTimeout(() => { if (b.isConnected) b.textContent = 'Zkopírovat zadání'; }, 2500); } catch { z.closest('details').open = true; z.select(); } }
-  else if (a === 'gculoz') { v.preventDefault(); gcUloz(b); } else if (a === 'gczmen') { uloz('gc-klic', null); STAT = {}; tab = 'prehled'; kresli(); }
-  else if (a === 'gcvyp') { b.disabled = true; const n = { ...CFG, goatcounter: '' }; delete n.sha; const o = await zapis('nastaveni.json', JSON.stringify(n), CFG.sha, 'Statistiky vypnuté ze správy'); if (!o?.ok) { b.disabled = false; $('#hl4').textContent = chybaZ(o); return; } CFG = { ...n, sha: (await o.json()).content.sha }; uloz('gc-klic', null); if (tady()) kresli(); }
-  else if (a === 'ven') { for (const k of ['spravce-klic', 'spravce', 'predem', 'gc-klic']) uloz(k, null); C.adm(false); C.jdi('temata'); }
+  else if (a === 'gculoz') { v.preventDefault(); gcUloz(b); } else if (a === 'gczmen') { await zmenKlic('gc'); STAT = {}; tab = 'prehled'; kresli(); }
+  else if (a === 'gcvyp') { b.disabled = true; const n = { ...CFG, goatcounter: '' }; delete n.sha; const o = await zapis('nastaveni.json', JSON.stringify(n), CFG.sha, 'Statistiky vypnuté ze správy'); if (!o?.ok) { b.disabled = false; $('#hl4').textContent = chybaZ(o); return; } CFG = { ...n, sha: (await o.json()).content.sha }; await zmenKlic('gc'); if (tady()) kresli(); }
+  else if (a === 'ven') { SM.dej(null); C.adm(false); SP = ED = null; C.jdi('temata'); }
+  else if (a === 'znovu') { uloz('spravce-sejf', null); SM.dej(null); prihlas(); }
 }
 /* bublina s přesnou hodnotou u grafu */
 const bub = v => { const d = v.target.closest?.('.gs [data-tip]'); let B = $('#bub'); if (!d) { B?.remove(); return; } B ??= document.body.appendChild(Object.assign(document.createElement('div'), { id: 'bub' })); B.textContent = d.dataset.tip; const r = d.getBoundingClientRect(), u = d.firstElementChild.getBoundingClientRect(); B.style.left = Math.max(B.offsetWidth / 2 + 8, Math.min(innerWidth - B.offsetWidth / 2 - 8, r.left + r.width / 2)) + 'px'; B.style.top = u.top - 10 + 'px'; };

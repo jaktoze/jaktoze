@@ -14,8 +14,10 @@ def kratky(x, n=155): return x if len(x) <= n else x[:n].rsplit(' ', 1)[0].rstri
 def adresa(id, l): return f'/lekce/{id}/' + ('en/' if l == 'en' else '')
 try: GC = json.load(open(K / 'nastaveni.json')).get('goatcounter', '')
 except Exception: GC = ''
+try: MAIL = bool(json.load(open(K / 'nastaveni.json')).get('email'))
+except Exception: MAIL = False
 GC = GC if re.fullmatch(r'[a-z0-9-]{2,50}', GC or '') else ''
-POCET = f'''<script>(()=>{{const n=navigator;if(n.webdriver||n.globalPrivacyControl||n.doNotTrack==='1')return;try{{if(localStorage.getItem('spravce-klic'))return}}catch{{}}let r='';try{{const u=new URL(document.referrer);if(u.host!==location.host)r=u.origin}}catch{{}}fetch('https://{GC}.goatcounter.com/count?p='+encodeURIComponent(location.pathname)+(r?'&r='+encodeURIComponent(r):'')+'&rnd='+Math.random().toString(36).slice(2),{{mode:'no-cors',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer'}}).catch(()=>{{}})}})()</script>''' if GC else ''
+POCET = f'''<script>(()=>{{const n=navigator;if(n.webdriver||n.globalPrivacyControl||n.doNotTrack==='1')return;try{{if(localStorage.getItem('spravce'))return}}catch{{}}let r='';try{{const u=new URL(document.referrer);if(u.host!==location.host)r=u.origin}}catch{{}}fetch('https://{GC}.goatcounter.com/count?p='+encodeURIComponent(location.pathname)+(r?'&r='+encodeURIComponent(r):'')+'&rnd='+Math.random().toString(36).slice(2),{{mode:'no-cors',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer'}}).catch(()=>{{}})}})()</script>''' if GC else ''
 OBB = dict(re.findall(r"'([^']+)':'(#[0-9a-f]{6})'", re.search(r'const OBB=\{(.*?)\}', open(K / 'index.html', encoding='utf-8').read())[1])) # barvy oborů jako v knihovně
 STYL = re.search(r'href="((?:styl|vzhled)\.css[^"]*)"', open(K / 'index.html', encoding='utf-8').read())[1]
 PISMO = re.search(r'<style>(@font-face.*?)</style>', open(K / 'index.html', encoding='utf-8').read(), re.S)[1].replace('url(pisma/', 'url(/pisma/')
@@ -57,7 +59,7 @@ for w in VEN:
 {''.join(f"<h2>{e(o['h'][l])}</h2>{P(o['p'])}" for o in L['text'] + [L['priklad']])}
 <h2>{t['pohled']}</h2>{P(L.get('pohled', []))}{cta}
 <h2>{t['zdroje']}</h2><p class="mute">{t['ai']}</p><ul class="zdr2">{''.join(f'<li><a href="{e(z)}" rel="noopener">{e(re.sub(r"^https://(www.)?", "", z).rstrip("/")[:90])}</a></li>' for z in Z)}</ul>
-{f'<h2>{t["vic"]}</h2><div class="karty">{"".join(karta(x, l) for x in [x for x in VEN if x["id"] != id][:4])}</div>' if len(VEN) > 1 else ''}<p class="mute lic">{t['lic']}</p></main>'''
+{f'<h2>{t["vic"]}</h2><div class="karty">{"".join(karta(x, l) for x in [x for x in VEN if x["id"] != id][:4])}</div>' if len(VEN) > 1 else ''}<p class="mute lic">{t['lic']}{f' <a href="/#o">{"Napiš nám" if l == "cs" else "Write to us"}</a>' if MAIL else ''}</p></main>'''
         ld = {'@context': 'https://schema.org', '@type': ['Article', 'LearningResource'], 'headline': L['titul'][l], 'description': L['uvod'][l], 'image': [WEB + og] + [f'{WEB}/lekce/{id}/krok-{n}.webp' for n in range(1, len(L['nakres']['kroky']) + 1) if l == 'cs' and (D / f'krok-{n}.webp').exists()], 'datePublished': w['datum'], 'inLanguage': l, 'isAccessibleForFree': True, 'license': 'https://creativecommons.org/licenses/by/4.0/', 'about': L['obor'][l], 'mainEntityOfPage': WEB + adresa(id, l), 'author': {'@type': 'Organization', 'name': 'Jaktože…?', 'url': WEB}, 'publisher': {'@type': 'Organization', 'name': 'Jaktože…?', 'url': WEB, 'logo': {'@type': 'ImageObject', 'url': WEB + '/ikona-512.png'}}}
         zapis(D / ('en/index.html' if l == 'en' else 'index.html'), stranka(l, f"{L['titul'][l]} | Jaktože…?", f"{L['zahada']['otazka'][l]} {L['uvod'][l]}", adresa(id, l), telo, og, druha, ld))
 for l in ('cs', 'en'):
