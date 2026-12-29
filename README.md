@@ -1,6 +1,6 @@
 # Jaktože?
 
-Každý den jedna věc, kterou pochopíš a dokážeš vysvětlit dál. Pro každého od 11 let, česky a anglicky, zdarma.
+Každý den jedna věc, kterou pochopíš a dokážeš vysvětlit dál. Pro středoškoláky a dospělé, česky a anglicky, zdarma.
 
 - **Rychle** asi 2 minuty, **Důkladně** asi 10 minut
 - **Vědecká banka** všech lekcí s hledáním
