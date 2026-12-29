@@ -1,0 +1,2087 @@
+{
+ "id": "letadlo",
+ "barvy": {
+  "pozadi": "#0f1822",
+  "pozadi2": "#3a4f63",
+  "akcent": "#ff9f43"
+ },
+ "datum": "2027-01-04",
+ "obor": {
+  "cs": "fyzika a technika",
+  "en": "physics and technology"
+ },
+ "titul": {
+  "cs": "Co drží letadlo ve vzduchu",
+  "en": "What holds a plane up"
+ },
+ "uvod": {
+  "cs": "Dopravní letadlo váží desítky tun a vzduch ho unese, jen jedno rozšířené vysvětlení, proč to tak je, neobstojí.",
+  "en": "An airliner weighs tens of tonnes and the air holds it up, but one widespread explanation of why does not stand up."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Letadlo letí vodorovně vzhůru nohama. Co ho drží ve vzduchu?",
+   "en": "A plane is flying level, upside down. What is keeping it in the air?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Křídlo natočené tak, že ohýbá vzduch dolů",
+     "en": "Its wings, tilted to bend air downwards"
+    }
+   },
+   {
+    "t": {
+     "cs": "Setrvačnost, vydrží to jen chvilku",
+     "en": "Momentum, and only for a moment"
+    },
+    "proc": {
+     "cs": "Setrvačnost udržuje pohyb dopředu, ale váhu nenese. Bez síly vzhůru by letadlo začalo klesat okamžitě.",
+     "en": "Momentum keeps it moving forward but carries no weight. Without an upward force the plane would start to drop at once."
+    }
+   },
+   {
+    "t": {
+     "cs": "Tah motoru, křídla teď nepomáhají",
+     "en": "Engine thrust, as the wings are useless now"
+    },
+    "proc": {
+     "cs": "Při vodorovném letu míří tah motoru hlavně dopředu. Váhu letadla musí nést jiná síla.",
+     "en": "In level flight the engine pushes mainly forwards. Some other force has to carry the weight."
+    }
+   },
+   {
+    "t": {
+     "cs": "Delší cesta vzduchu kolem vypouklé strany křídla",
+     "en": "The longer air path around the wing's bulge"
+    },
+    "proc": {
+     "cs": "Vypouklá strana je teď dole. Kdyby rozhodovala delší cesta, síla by letadlo táhla k zemi.",
+     "en": "The bulging side is now underneath. If the longer path were what mattered, the force would pull the plane to the ground."
+    }
+   },
+   {
+    "t": {
+     "cs": "Vzduch stlačený mezi letadlem a zemí",
+     "en": "Air squashed between plane and ground"
+    },
+    "proc": {
+     "cs": "Letadlo letí i kilometry nad zemí. Tam pod sebou nemá nic, o co by se vzduch mohl stlačit.",
+     "en": "Planes fly kilometres up, where there is nothing below for the air to be squashed against."
+    }
+   },
+   {
+    "t": {
+     "cs": "Pilot přestaví křídlo do opačného tvaru",
+     "en": "The pilot reshapes the wing the other way"
+    },
+    "proc": {
+     "cs": "Tvar křídla se kvůli tomu měnit nemusí. Na zádech může letět i s přesně stejným tvarem jako předtím.",
+     "en": "The wing does not need a new shape. It can fly inverted with exactly the shape it had before."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Váhu letadla musí při vodorovném letu vyrovnat stejně velká síla vzhůru, ať je kabina nahoře, nebo dole.",
+    "en": "In level flight an equal upward force must balance the weight, whichever way up the cockpit is."
+   },
+   {
+    "cs": "Letadlo unese i křídlo, které má horní a spodní stranu úplně stejnou.",
+    "en": "Even a wing with identical top and bottom surfaces can hold a plane up."
+   },
+   {
+    "cs": "Hodně záleží na tom, pod jakým úhlem křídlo proti vzduchu letí.",
+    "en": "A great deal depends on the angle at which the wing meets the air."
+   },
+   {
+    "cs": "Co tlačí vzduch jedním směrem, to vzduch tlačí směrem opačným. Kam musí vzduch, aby letadlo zůstalo nahoře?",
+    "en": "Push air one way and it pushes you the other. Which way must the air go for the plane to stay up?"
+   }
+  ],
+  "odpoved": {
+   "cs": "Pilot křídlo natočí tak, aby vzduch i teď odcházel dolů. Vzduch pak tlačí křídlo nahoru, i když je vypouklá strana dole.",
+   "en": "The pilot tilts the wing so that air still leaves downwards. The air then pushes the wing up, even with the curved side at the bottom."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Křídlo letí trochu natočené, přední hranou výš. Vzduch se drží jeho povrchu a odchází šikmo dolů.",
+   "en": "A wing flies slightly tilted, front edge higher. Air follows its surface and leaves slanting down."
+  },
+  {
+   "cs": "Křídlo tlačí vzduch dolů, a vzduch proto tlačí křídlo nahoru.",
+   "en": "The wing pushes the air down, so the air pushes the wing up."
+  },
+  {
+   "cs": "Horní vzduch letí rychleji, ale ne proto, že by musel dohnat ten spodní. Nic je nenutí se potkat.",
+   "en": "The upper air is faster, but not because it has to catch up with the lower air. Nothing makes them meet."
+  }
+ ],
+ "nakres": {
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Křídlo v řezu letí doleva, vzduch k němu tedy proudí zleva. U přední hrany se rozdělí. Dva sousední balíčky vzduchu se tu rozcházejí.",
+     "en": "This is a slice through a wing flying left, so air streams in from the left. At the front edge two neighbouring parcels of air part ways."
+    },
+    "lenoch": {
+     "cs": "Vzduch se před křídlem rozdělí. Část jde horem, část spodem.",
+     "en": "Air splits at the wing. Some goes over, some goes under."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Často se říká, že se oba proudy vzadu zase potkají. Nepotkají: když je horní za křídlem, spodní je ještě pod ním. Náskok je spočítaný bez tření vzduchu.",
+     "en": "People often say both streams meet again at the back. They do not: the lower one is still under the wing. The lead is calculated without friction."
+    },
+    "lenoch": {
+     "cs": "Horní vzduch letí rychleji a je vzadu dřív. Se spodním se už nesejde.",
+     "en": "The upper air is faster and reaches the back first. They never meet again."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Vzduch sleduje povrch křídla a zadní hranu opouští šikmo dolů. Křídlo ho tedy tlačí dolů a vzduch tlačí křídlo nahoru. Modrá šipka sklon silně zveličuje.",
+     "en": "Air follows the surfaces and leaves slanting down. The wing pushes the air down, so the air pushes the wing up. The blue arrow greatly exaggerates the slope."
+    },
+    "lenoch": {
+     "cs": "Křídlo ohne vzduch dolů. Vzduch přitom tlačí křídlo nahoru.",
+     "en": "The wing bends the air down. In return, the air pushes the wing up."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Kde vzduch zatáčí, mění se jeho tlak. Shora proto tlačí na křídlo méně než zdola. Rozdíl v délce šipek je silně zvětšený.",
+     "en": "Where air bends, its pressure changes. So it pushes less on the wing from above than from below. The difference in arrow length is greatly enlarged."
+    },
+    "lenoch": {
+     "cs": "Shora tlačí vzduch na křídlo méně než zdola. Rozdíl ho zvedá.",
+     "en": "Air presses less from above than from below. The difference lifts the wing."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Přední hrana je výš, vzduch odchází strměji dolů a křídlo zvedá víc. Asi od 15 stupňů se vzduch obvykle od křídla odtrhne a síla, která letadlo zvedá, klesá.",
+     "en": "With the front edge higher, air leaves more steeply and the wing lifts more. From about 15 degrees the air usually breaks away and the lifting force drops."
+    },
+    "lenoch": {
+     "cs": "Víc natočené křídlo ohne vzduch víc a zvedá silněji.",
+     "en": "A wing tilted more bends the air more and lifts harder."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Křídlo je vzhůru nohama, vypouklou stranou dolů. Když má přední hranu dost vysoko, vzduch za ním zase odchází dolů a křídlo letadlo dál zvedá.",
+     "en": "The wing is upside down, bulging side at the bottom. With its front edge high enough, air still leaves downwards and the wing still holds the plane up."
+    },
+    "lenoch": {
+     "cs": "I převrácené křídlo zvedá letadlo, když je natočené tak, aby ohýbalo vzduch dolů.",
+     "en": "An upside-down wing tilted to push air down still holds the plane up."
+    }
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "kopce2": {
+     "typ": "kopce",
+     "pos": [
+      0,
+      -1.75
+     ],
+     "vlna": 0.35,
+     "delka": 1.3,
+     "barva": "#a9dca4",
+     "faze": 1
+    },
+    "kopce": {
+     "typ": "kopce",
+     "pos": [
+      0,
+      -2.3
+     ],
+     "vlna": 0.3,
+     "delka": 1,
+     "barva": "#6cc774"
+    },
+    "smrky": {
+     "typ": "smrk",
+     "m": 0.5,
+     "pos": [
+      0,
+      -2.6
+     ],
+     "kopie": [
+      [
+       -4.6,
+       0.1
+      ],
+      [
+       -3.4,
+       -0.1,
+       1.2
+      ],
+      [
+       1.7,
+       -0.2
+      ],
+      [
+       2.8,
+       0.1,
+       1.3
+      ],
+      [
+       4.2,
+       -0.1
+      ]
+     ]
+    },
+    "mrak1": {
+     "typ": "mrak",
+     "pos": [
+      -1.5,
+      1.75
+     ],
+     "m": 0.62,
+     "vznaseni": 0.05
+    },
+    "mrak2": {
+     "typ": "mrak",
+     "pos": [
+      1.7,
+      -0.95
+     ],
+     "m": 0.75,
+     "vznaseni": 0.05,
+     "faze": 2
+    },
+    "mrak3": {
+     "typ": "mrak",
+     "pos": [
+      1.6,
+      2.3
+     ],
+     "m": 0.42,
+     "vznaseni": 0.04,
+     "faze": 4
+    },
+    "letadlo": {
+     "typ": "letadlo",
+     "pos": [
+      0,
+      0.45
+     ],
+     "rot": 180,
+     "zrcadlo": 1,
+     "m": 1.05,
+     "vznaseni": 0.07,
+     "kolebani": 1.2,
+     "vrstva": 3
+    },
+    "pred": {
+     "typ": "proud",
+     "body": [
+      [
+       -3.75,
+       -0.28
+      ],
+      [
+       -3.4,
+       -0.26
+      ],
+      [
+       -3.15,
+       -0.25
+      ],
+      [
+       -2.9,
+       -0.23
+      ]
+     ],
+     "tl": 0.075,
+     "barva": "#c9d3e6",
+     "rychlost": 0.5,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "horni": {
+     "typ": "proud",
+     "body": [
+      [
+       -2.9,
+       -0.23
+      ],
+      [
+       -2.622,
+       -0.064
+      ],
+      [
+       -2.343,
+       0.074
+      ],
+      [
+       -2.022,
+       0.124
+      ],
+      [
+       -1.703,
+       0.189
+      ],
+      [
+       -1.397,
+       0.3
+      ],
+      [
+       -1.084,
+       0.386
+      ],
+      [
+       -0.763,
+       0.431
+      ],
+      [
+       -0.438,
+       0.435
+      ],
+      [
+       -0.114,
+       0.41
+      ],
+      [
+       0.208,
+       0.361
+      ],
+      [
+       0.528,
+       0.3
+      ],
+      [
+       0.846,
+       0.232
+      ],
+      [
+       1.163,
+       0.162
+      ],
+      [
+       1.483,
+       0.098
+      ],
+      [
+       1.805,
+       0.054
+      ],
+      [
+       2.128,
+       0.017
+      ],
+      [
+       2.452,
+       -0.014
+      ],
+      [
+       2.776,
+       -0.041
+      ],
+      [
+       3.101,
+       -0.065
+      ]
+     ],
+     "tl": 0.075,
+     "barva": "#5ab8ff",
+     "rychlost": 0.55,
+     "postup": 0.17,
+     "hlava": 0.15,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "dolni": {
+     "typ": "proud",
+     "body": [
+      [
+       -2.9,
+       -0.23
+      ],
+      [
+       -2.624,
+       -0.388
+      ],
+      [
+       -2.314,
+       -0.412
+      ],
+      [
+       -1.996,
+       -0.376
+      ],
+      [
+       -1.679,
+       -0.335
+      ],
+      [
+       -1.362,
+       -0.298
+      ],
+      [
+       -1.043,
+       -0.288
+      ],
+      [
+       -0.723,
+       -0.288
+      ],
+      [
+       -0.404,
+       -0.291
+      ],
+      [
+       -0.084,
+       -0.293
+      ],
+      [
+       0.235,
+       -0.298
+      ],
+      [
+       0.554,
+       -0.31
+      ],
+      [
+       0.873,
+       -0.332
+      ],
+      [
+       1.191,
+       -0.363
+      ],
+      [
+       1.508,
+       -0.401
+      ],
+      [
+       1.826,
+       -0.435
+      ],
+      [
+       2.144,
+       -0.465
+      ],
+      [
+       2.463,
+       -0.492
+      ],
+      [
+       2.781,
+       -0.516
+      ],
+      [
+       3.1,
+       -0.538
+      ]
+     ],
+     "tl": 0.075,
+     "barva": "#ffd21f",
+     "rychlost": 0.44,
+     "postup": 0.165,
+     "hlava": 0.15,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "duch": {
+     "typ": "kridlo",
+     "rot": -5,
+     "a": 0.35,
+     "videt": 0,
+     "barva": "#aeb7c9",
+     "vrstva": 2.5
+    },
+    "kridlo": {
+     "typ": "kridlo",
+     "rot": -5,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "kridlo2": {
+     "typ": "kridlo",
+     "obracene": 1,
+     "rot": -13.3,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "zveda": {
+     "typ": "sipka",
+     "od": [
+      -0.35,
+      0.62
+     ],
+     "do": [
+      -0.35,
+      1.45
+     ],
+     "tl": 0.17,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 4
+    },
+    "dolu": {
+     "typ": "sipka",
+     "od": [
+      1.7,
+      -0.6
+     ],
+     "do": [
+      1.82,
+      -1.4
+     ],
+     "tl": 0.13,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 4
+    },
+    "shora": {
+     "typ": "sipky",
+     "od": [
+      [
+       -0.75,
+       1.12
+      ],
+      [
+       0,
+       1.06
+      ],
+      [
+       0.75,
+       0.92
+      ]
+     ],
+     "do": [
+      [
+       -0.75,
+       0.66
+      ],
+      [
+       0,
+       0.6
+      ],
+      [
+       0.75,
+       0.46
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 4
+    },
+    "zdola": {
+     "typ": "sipky",
+     "od": [
+      [
+       -0.75,
+       -1.5
+      ],
+      [
+       0,
+       -1.5
+      ],
+      [
+       0.75,
+       -1.55
+      ]
+     ],
+     "do": [
+      [
+       -0.75,
+       -0.45
+      ],
+      [
+       0,
+       -0.47
+      ],
+      [
+       0.75,
+       -0.52
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 4
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0.1,
+     5,
+     4.9
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "letadlo": {
+       "videt": 0
+      },
+      "mrak1": {
+       "videt": 0
+      },
+      "mrak2": {
+       "videt": 0
+      },
+      "mrak3": {
+       "videt": 0
+      },
+      "kopce": {
+       "videt": 0
+      },
+      "kopce2": {
+       "videt": 0
+      },
+      "smrky": {
+       "videt": 0
+      },
+      "kridlo": {
+       "videt": 1
+      },
+      "pred": {
+       "videt": 1
+      },
+      "horni": {
+       "videt": 1
+      },
+      "dolni": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      -1.25,
+      -0.05,
+      4.7,
+      3.2
+     ]
+    },
+    {
+     "zmeny": {
+      "pred": {
+       "videt": 0
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Posuň vzduch",
+       "en": "Move the air"
+      },
+      "zmeny": {
+       "horni": {
+        "postup": 0.83
+       },
+       "dolni": {
+        "postup": 0.655
+       }
+      },
+      "tempo": 4
+     },
+     "kamera": [
+      -0.1,
+      -0.05,
+      5.1,
+      3.4
+     ]
+    },
+    {
+     "zmeny": {
+      "horni": {
+       "postup": 1,
+       "hlava": 0
+      },
+      "dolni": {
+       "postup": 1,
+       "hlava": 0
+      },
+      "zveda": {
+       "videt": 1
+      },
+      "dolu": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0.1,
+      0.05,
+      4.5,
+      3.6
+     ]
+    },
+    {
+     "zmeny": {
+      "zveda": {
+       "videt": 0
+      },
+      "dolu": {
+       "videt": 0
+      },
+      "shora": {
+       "videt": 1
+      },
+      "zdola": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0,
+      -0.2,
+      3.5,
+      3.8
+     ]
+    },
+    {
+     "zmeny": {
+      "shora": {
+       "videt": 0
+      },
+      "zdola": {
+       "videt": 0
+      },
+      "duch": {
+       "videt": 1
+      },
+      "zveda": {
+       "videt": 1
+      },
+      "dolu": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Nakloň křídlo",
+       "en": "Tilt the wing"
+      },
+      "zmeny": {
+       "kridlo": {
+        "rot": -13
+       },
+       "horni": {
+        "body": [
+         [
+          -2.9,
+          -0.226
+         ],
+         [
+          -2.576,
+          -0.161
+         ],
+         [
+          -2.255,
+          -0.082
+         ],
+         [
+          -1.941,
+          0.018
+         ],
+         [
+          -1.641,
+          0.152
+         ],
+         [
+          -1.378,
+          0.352
+         ],
+         [
+          -1.072,
+          0.473
+         ],
+         [
+          -0.748,
+          0.502
+         ],
+         [
+          -0.419,
+          0.471
+         ],
+         [
+          -0.095,
+          0.408
+         ],
+         [
+          0.223,
+          0.319
+         ],
+         [
+          0.537,
+          0.216
+         ],
+         [
+          0.848,
+          0.105
+         ],
+         [
+          1.16,
+          -0.005
+         ],
+         [
+          1.474,
+          -0.106
+         ],
+         [
+          1.796,
+          -0.183
+         ],
+         [
+          2.12,
+          -0.246
+         ],
+         [
+          2.446,
+          -0.3
+         ],
+         [
+          2.773,
+          -0.347
+         ],
+         [
+          3.101,
+          -0.389
+         ]
+        ]
+       },
+       "dolni": {
+        "body": [
+         [
+          -2.9,
+          -0.706
+         ],
+         [
+          -2.584,
+          -0.651
+         ],
+         [
+          -2.269,
+          -0.591
+         ],
+         [
+          -1.956,
+          -0.522
+         ],
+         [
+          -1.645,
+          -0.445
+         ],
+         [
+          -1.335,
+          -0.362
+         ],
+         [
+          -1.019,
+          -0.307
+         ],
+         [
+          -0.7,
+          -0.292
+         ],
+         [
+          -0.38,
+          -0.305
+         ],
+         [
+          -0.061,
+          -0.333
+         ],
+         [
+          0.258,
+          -0.371
+         ],
+         [
+          0.574,
+          -0.421
+         ],
+         [
+          0.889,
+          -0.48
+         ],
+         [
+          1.203,
+          -0.546
+         ],
+         [
+          1.516,
+          -0.615
+         ],
+         [
+          1.831,
+          -0.675
+         ],
+         [
+          2.148,
+          -0.727
+         ],
+         [
+          2.465,
+          -0.773
+         ],
+         [
+          2.783,
+          -0.815
+         ],
+         [
+          3.101,
+          -0.854
+         ]
+        ]
+       },
+       "zveda": {
+        "do": [
+         -0.35,
+         2.2
+        ],
+        "od": [
+         -0.35,
+         0.72
+        ]
+       },
+       "dolu": {
+        "od": [
+         1.7,
+         -0.82
+        ],
+        "do": [
+         1.82,
+         -2.3
+        ]
+       }
+      },
+      "tempo": 3
+     },
+     "kamera": [
+      0.1,
+      0,
+      4.5,
+      5
+     ]
+    },
+    {
+     "zmeny": {
+      "duch": {
+       "videt": 0
+      },
+      "kridlo": {
+       "videt": 0
+      },
+      "kridlo2": {
+       "videt": 1
+      },
+      "horni": {
+       "body": [
+        [
+         -2.9,
+         -0.041
+        ],
+        [
+         -2.579,
+         0.001
+        ],
+        [
+         -2.26,
+         0.052
+        ],
+        [
+         -1.944,
+         0.122
+        ],
+        [
+         -1.638,
+         0.222
+        ],
+        [
+         -1.357,
+         0.382
+        ],
+        [
+         -1.04,
+         0.44
+        ],
+        [
+         -0.721,
+         0.415
+        ],
+        [
+         -0.405,
+         0.346
+        ],
+        [
+         -0.093,
+         0.263
+        ],
+        [
+         0.219,
+         0.177
+        ],
+        [
+         0.533,
+         0.097
+        ],
+        [
+         0.848,
+         0.026
+        ],
+        [
+         1.166,
+         -0.031
+        ],
+        [
+         1.487,
+         -0.075
+        ],
+        [
+         1.809,
+         -0.106
+        ],
+        [
+         2.132,
+         -0.132
+        ],
+        [
+         2.454,
+         -0.156
+        ],
+        [
+         2.777,
+         -0.177
+        ],
+        [
+         3.1,
+         -0.197
+        ]
+       ]
+      },
+      "dolni": {
+       "body": [
+        [
+         -2.9,
+         -0.521
+        ],
+        [
+         -2.584,
+         -0.488
+        ],
+        [
+         -2.269,
+         -0.449
+        ],
+        [
+         -1.955,
+         -0.405
+        ],
+        [
+         -1.641,
+         -0.358
+        ],
+        [
+         -1.326,
+         -0.315
+        ],
+        [
+         -1.009,
+         -0.321
+        ],
+        [
+         -0.694,
+         -0.357
+        ],
+        [
+         -0.381,
+         -0.405
+        ],
+        [
+         -0.066,
+         -0.448
+        ],
+        [
+         0.25,
+         -0.481
+        ],
+        [
+         0.566,
+         -0.504
+        ],
+        [
+         0.883,
+         -0.524
+        ],
+        [
+         1.2,
+         -0.543
+        ],
+        [
+         1.517,
+         -0.564
+        ],
+        [
+         1.834,
+         -0.586
+        ],
+        [
+         2.15,
+         -0.608
+        ],
+        [
+         2.467,
+         -0.628
+        ],
+        [
+         2.784,
+         -0.647
+        ],
+        [
+         3.101,
+         -0.665
+        ]
+       ]
+      },
+      "zveda": {
+       "od": [
+        -0.75,
+        0.7
+       ],
+       "do": [
+        -0.75,
+        1.5
+       ]
+      },
+      "dolu": {
+       "od": [
+        1.7,
+        -0.76
+       ],
+       "do": [
+        1.82,
+        -1.6
+       ]
+      },
+      "letadlo": {
+       "videt": 1,
+       "pos": [
+        0.72,
+        1.95
+       ],
+       "m": 0.6
+      }
+     },
+     "kamera": [
+      0.1,
+      0.15,
+      4.5,
+      4.6
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "vzduch horem",
+      "en": "air going over"
+     },
+     "u": [
+      -2.75,
+      0.62
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "vzduch spodem",
+      "en": "air going under"
+     },
+     "u": [
+      -2.55,
+      -0.95
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "křídlo z boku",
+      "en": "wing from the side"
+     },
+     "u": [
+      0.35,
+      0.72
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "horem",
+      "en": "over the top"
+     },
+     "u": [
+      -1.2,
+      0.9
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "spodem",
+      "en": "underneath"
+     },
+     "u": [
+      -1.3,
+      -0.85
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "už za křídlem",
+      "en": "already past"
+     },
+     "u": [
+      1.9,
+      0.55
+     ],
+     "od": 1,
+     "do": 1,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "ještě pod křídlem",
+      "en": "still underneath"
+     },
+     "u": [
+      1.2,
+      -0.95
+     ],
+     "od": 1,
+     "do": 1,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "zvedá křídlo",
+      "en": "lifts the wing"
+     },
+     "u": "zveda",
+     "od": 2,
+     "do": 2,
+     "posun": [
+      0,
+      0.24
+     ]
+    },
+    {
+     "text": {
+      "cs": "vzduch míří dolů",
+      "en": "air heads down"
+     },
+     "u": "dolu",
+     "od": 2,
+     "do": 2,
+     "posun": [
+      -0.3,
+      -0.22
+     ]
+    },
+    {
+     "text": {
+      "cs": "tlačí méně",
+      "en": "pushes less"
+     },
+     "u": [
+      0,
+      1.4
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "tlačí víc",
+      "en": "pushes more"
+     },
+     "u": [
+      0,
+      -1.85
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "původní náklon",
+      "en": "earlier tilt"
+     },
+     "u": [
+      1.45,
+      0.42
+     ],
+     "od": 4,
+     "do": 4,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "zvedá",
+      "en": "lifts"
+     },
+     "u": "zveda",
+     "od": 4,
+     "do": 4,
+     "posun": [
+      0,
+      0.24
+     ]
+    },
+    {
+     "text": {
+      "cs": "vzduch míří dolů",
+      "en": "air heads down"
+     },
+     "u": "dolu",
+     "od": 4,
+     "do": 4,
+     "posun": [
+      -0.35,
+      -0.26
+     ]
+    },
+    {
+     "text": {
+      "cs": "totéž křídlo obráceně",
+      "en": "same wing upside down"
+     },
+     "u": [
+      -0.9,
+      -1.15
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "zvedá",
+      "en": "lifts"
+     },
+     "u": "zveda",
+     "od": 5,
+     "do": 5,
+     "posun": [
+      0,
+      0.24
+     ]
+    },
+    {
+     "text": {
+      "cs": "vzduch míří dolů",
+      "en": "air heads down"
+     },
+     "u": "dolu",
+     "od": 5,
+     "do": 5,
+     "posun": [
+      -0.35,
+      -0.26
+     ]
+    }
+   ]
+  }
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Vysvětlení, které nesedí",
+    "en": "An explanation that does not fit"
+   },
+   "p": [
+    {
+     "cs": "Často se učí tohle: křídlo je nahoře vypouklé, takže vzduch má horem delší cestu. Musí proto letět rychleji, aby vzadu dohnal ten spodní.",
+     "en": "People are often taught this: the wing is curved on top, so the air has a longer way over it. So it must fly faster to catch up with the lower air at the back."
+    },
+    {
+     "cs": "Vzduch nahoře opravdu letí rychleji. Nic ho ale nenutí ten spodní dohnat. Vědci to zkusili s kouřem. Před křídlo pustili obláčky ve stejný okamžik. Horní byl za křídlem dřív než spodní.",
+     "en": "The air on top really is faster. But nothing forces it to catch up with the lower air. Scientists tried it with smoke. They released puffs in front of the wing at the same moment. The upper one was past the wing before the lower one."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Křídlo ohýbá vzduch dolů",
+    "en": "The wing bends air down"
+   },
+   "p": [
+    {
+     "cs": "Křídlo má přední hranu o kousek výš než zadní. Spodní vzduch klouže po šikmé spodní straně. Horní vzduch se drží horního povrchu, a ten vede také dolů. Za křídlem proto vzduch odchází šikmo dolů.",
+     "en": "The front edge of the wing is a little higher than the back edge. The lower air slides along the slanting underside. The upper air follows the top surface, which also leads down. So behind the wing the air leaves slanting down."
+    },
+    {
+     "cs": "Když něco tlačíš jedním směrem, tlačí to stejně silně na tebe zpátky. Popsal to Isaac Newton. Křídlo tlačí vzduch dolů, a vzduch proto tlačí křídlo nahoru.",
+     "en": "When you push something one way, it pushes back on you just as hard. Isaac Newton described this. The wing pushes the air down, so the air pushes the wing up."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Totéž podle tlaku",
+    "en": "The same thing by pressure"
+   },
+   "p": [
+    {
+     "cs": "Vzduch kolem nás pořád tlačí ze všech stran. Tam, kde proud zatáčí, se tlak změní. Nad křídlem je nižší, pod křídlem vyšší. Zdola to tedy tlačí víc než shora a rozdíl letadlo nese.",
+     "en": "The air around us pushes from all sides all the time. Where the flow bends, the pressure changes. It is lower above the wing and higher below. So there is more push from below than from above, and the difference carries the plane."
+    },
+    {
+     "cs": "Nejsou to dvě různé síly. Je to jedna síla popsaná dvěma způsoby.",
+     "en": "These are not two different forces. It is one force described in two ways."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Proč letadlo při startu zvedne příď",
+    "en": "Why a plane lifts its nose to take off"
+   },
+   "p": [
+    {
+     "cs": "Víc natočené křídlo ohne víc vzduchu, a tak zvedá silněji. Proto pilot při startu zvedne přední část letadla.",
+     "en": "A wing tilted more bends more air, so it lifts more strongly. That is why the pilot raises the front of the plane at take-off."
+    },
+    {
+     "cs": "Má to ale mez. Obvykle asi při 15 stupních už vzduch nestačí sledovat povrch křídla a odtrhne se od něj. Křídlo pak najednou zvedá mnohem méně.",
+     "en": "But there is a limit. Usually at about 15 degrees the air can no longer follow the surface and breaks away from it. The wing then suddenly lifts much less."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Vzhůru nohama",
+    "en": "Upside down"
+   },
+   "p": [
+    {
+     "cs": "Když letí letadlo na zádech, je vypouklá strana křídla dole. Kdyby platila ta delší cesta, tlačilo by ho to k zemi. Letadla ale na zádech létat umějí.",
+     "en": "When a plane flies upside down, the curved side of the wing is at the bottom. If the longer path were the reason, it would be pushed to the ground. Yet planes can fly upside down."
+    },
+    {
+     "cs": "Pilot musí křídlo víc natočit, aby vzduch zase odcházel dolů. Křídlu z obrázku by normálně stačilo 5 stupňů, na zádech potřebuje asi 13. Letadla, která mají takhle létat dobře, proto mívají křídlo nahoře i dole stejné.",
+     "en": "The pilot has to tilt the wing more so that the air leaves downwards again. The wing in our picture would normally need 5 degrees, upside down about 13. Planes built to fly this way well often have wings with the same shape on top and bottom."
+    }
+   ]
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Cessna 172 v číslech",
+   "en": "The Cessna 172 in numbers"
+  },
+  "p": [
+   {
+    "cs": "Cessna 172 je malé letadlo. Jedna její verze smí při startu vážit 1 043 kilogramů. Každý metr čtvereční křídla tak nese asi 64 kilogramů.",
+    "en": "The Cessna 172 is a small plane. One version may weigh 1,043 kilograms at take-off. So each square metre of wing carries about 64 kilograms."
+   },
+   {
+    "cs": "Zní to jako hodně. Stačí ale, když je tlak pod křídlem vyšší než nad ním asi o 0,6 procenta běžného tlaku vzduchu.",
+    "en": "That sounds like a lot. But it is enough if the pressure under the wing is higher than above it by about 0.6 per cent of normal air pressure."
+   },
+   {
+    "cs": "A kolik vzduchu musí křídlo ohnout dolů? Dva američtí odborníci to odhadli pro rychlost 204 kilometrů za hodinu. Vyšlo jim asi 2,2 tuny každou sekundu, tedy dvakrát víc, než váží celé letadlo. Je to hrubý odhad, podle nich to může být i dvakrát tolik.",
+    "en": "And how much air must the wing bend down? Two American experts estimated it for a speed of 204 kilometres per hour. They got about 2.2 tonnes every second, twice the weight of the whole plane. It is a rough estimate, and they say it could be up to twice as much."
+   }
+  ]
+ },
+ "otazky": [
+  {
+   "q": {
+    "cs": "Papírová vlaštovka má křídla úplně plochá. Může ji vzduch nést?",
+    "en": "A paper plane has completely flat wings. Can the air carry it?"
+   },
+   "a": [
+    {
+     "cs": "Ano, když letí trochu natočená přídí nahoru",
+     "en": "Yes, if it flies tilted slightly nose up"
+    },
+    {
+     "cs": "Ne, vzduch má nahoře i dole stejnou cestu",
+     "en": "No, the air has the same path above and below"
+    },
+    {
+     "cs": "Ne, letí jen díky tomu, že jsi ji hodil",
+     "en": "No, it only flies because you threw it"
+    }
+   ],
+   "proc": {
+    "cs": "I plochá deska ohýbá vzduch dolů, když je natočená. Hod jí dá rychlost, ale váhu nenese.",
+    "en": "Even a flat sheet bends air down when it is tilted. The throw gives it speed but does not carry its weight."
+   }
+  },
+  {
+   "q": {
+    "cs": "Závodní auto má vzadu křídlo, za kterým vzduch odchází šikmo nahoru. Kam tlačí vzduch auto?",
+    "en": "A racing car has a wing at the back, and air leaves it slanting up. Which way does the air push the car?"
+   },
+   "a": [
+    {
+     "cs": "Dolů, k silnici",
+     "en": "Down, onto the road"
+    },
+    {
+     "cs": "Nahoru, stejně jako letadlo",
+     "en": "Up, just like a plane"
+    },
+    {
+     "cs": "Dopředu, auto zrychlí",
+     "en": "Forward, the car speeds up"
+    }
+   ],
+   "proc": {
+    "cs": "Křídlo tlačí vzduch nahoru, vzduch proto tlačí auto dolů. Je to křídlo letadla obráceně. Auto se díky tomu líp drží silnice.",
+    "en": "The wing pushes the air up, so the air pushes the car down. It is a plane wing the other way round. It helps the car grip the road."
+   }
+  },
+  {
+   "q": {
+    "cs": "Pilot zpomalí a chce zůstat stejně vysoko. Co udělá s křídlem?",
+    "en": "A pilot slows down and wants to stay at the same height. What does he do with the wing?"
+   },
+   "a": [
+    {
+     "cs": "Natočí ho víc přední hranou nahoru",
+     "en": "Tilts its front edge up more"
+    },
+    {
+     "cs": "Natočí ho méně, ať nebrzdí",
+     "en": "Tilts it less, so it does not brake"
+    },
+    {
+     "cs": "Nic, stačí tvar křídla",
+     "en": "Nothing, its shape is enough"
+    }
+   ],
+   "proc": {
+    "cs": "Při menší rychlosti křídlo ohne méně vzduchu. Musí ho tedy ohnout víc dolů. Jen nesmí přehnat náklon, jinak se vzduch od křídla odtrhne.",
+    "en": "At lower speed the wing bends less air. So it must bend it down more. But the tilt must not go too far, or the air breaks away from the wing."
+   }
+  }
+ ],
+ "dal": {
+  "videa": [
+   {
+    "nazev": "Airflow across a wing",
+    "url": "https://www.youtube.com/watch?v=UqBmdZ-BNig",
+    "jazyk": "en",
+    "kanal": "Cambridge University",
+    "delka": "1 min",
+    "proc": {
+     "cs": "Minutové video se skutečnými záběry kouře kolem křídla, na kterých je vidět, že horní kouř je na konci dřív.",
+     "en": "A one-minute video with real footage of smoke around a wing, showing the upper smoke reaching the back first."
+    }
+   },
+   {
+    "nazev": "The Most Misunderstood Idea in Flight",
+    "url": "https://www.pbs.org/video/the-most-misunderstood-idea-in-flight-agvvav/",
+    "jazyk": "en",
+    "kanal": "Be Smart (PBS)",
+    "delka": "17 min",
+    "proc": {
+     "cs": "Autor probírá běžná vysvětlení včetně foukání přes papír, přetažení a letu na zádech. Tlak i Newtona označuje za neúplné a spojuje je ve stáčení vzduchu.",
+     "en": "The host works through common explanations, blowing over paper, stalls and inverted flight. He calls pressure and Newton each incomplete and brings them together as wings turning the air."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "How do wings work? (Holger Babinsky, Physics Education, 2003)",
+    "url": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Odvození tlaku ze zakřivení proudu krok za krokem, s obrázky proudění a vysvětlením, proč nic nedokazuje foukání přes papír.",
+     "en": "Derives pressure from flow curvature step by step, with flow pictures, and shows why blowing over a sheet of paper does not prove what people think."
+    }
+   },
+   {
+    "nazev": "How Airplanes Fly: A Physical Description of Lift (David Anderson, Scott Eberhardt)",
+    "url": "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Výklad vztlaku od Newtona, ze kterého pocházejí čísla o Cessně, a navíc výkon potřebný k letu a let těsně nad zemí.",
+     "en": "Lift explained starting from Newton, the source of the Cessna figures here, plus the power needed to fly and flight close to the ground."
+    }
+   },
+   {
+    "nazev": "Bernoulli and Newton (NASA Glenn Research Center)",
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoulli-and-newton",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Krátká stránka o tom, proč výpočet z tlaku i výpočet ze stočení proudu dávají tutéž sílu.",
+     "en": "A short page on why adding up pressure and tracking the turned flow give the same force."
+    }
+   },
+   {
+    "nazev": "Magnusův jev (Pavel Konečný, Masarykova univerzita)",
+    "url": "https://www.physics.muni.cz/media/3278543/magnusuv_jev.pdf",
+    "jazyk": "cs",
+    "proc": {
+     "cs": "Stejná myšlenka na rotujícím válci: proud se stočí na jednu stranu a válec je tlačen na druhou. S pokusy a varováním před ukvapeným použitím Bernoulliho rovnice.",
+     "en": "In Czech. The same idea with a spinning cylinder: the flow is turned one way and the cylinder pushed the other. Includes experiments and a warning about careless use of Bernoulli's equation."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Rozšířené vysvětlení tvrdí, že horní strana je delší a vzduch se musí na konci potkat",
+   "zdroj": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/",
+   "citace": "airfoils are shaped with the upper surface longer than the bottom"
+  },
+  {
+   "tvrzeni": "Předpoklad, že se vzduch za křídlem potká, je chybný",
+   "zdroj": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/",
+   "citace": "the non-physical assumption that the molecules meet at the aft end"
+  },
+  {
+   "tvrzeni": "Balíčky vzduchu se u zadní hrany nepotkají",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "They do not meet up at the trailing edge."
+  },
+  {
+   "tvrzeni": "Kouř nad křídlem je zřetelně napřed před kouřem pod křídlem",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "the particles moving along the upper surface are clearly ahead"
+  },
+  {
+   "tvrzeni": "Záběry z Cambridge: horní kouř je za koncem křídla dřív než spodní",
+   "zdroj": "https://www.cam.ac.uk/research/news/how-wings-really-work",
+   "citace": "has already gone past the end of the wing"
+  },
+  {
+   "tvrzeni": "Horní vzduch je rychlejší, než předpovídá delší cesta",
+   "zdroj": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/",
+   "citace": "The actual velocity over the top of an airfoil is much faster"
+  },
+  {
+   "tvrzeni": "Křídla bratří Wrightů byly tenké prohnuté plochy",
+   "zdroj": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
+   "citace": "we see that they are thin curved plates"
+  },
+  {
+   "tvrzeni": "Horní a spodní strana byly stejně dlouhé, a vztlak vznikal",
+   "zdroj": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
+   "citace": "The distance on the upper and lower surface is exactly the same"
+  },
+  {
+   "tvrzeni": "Vztlak vytvoří i souměrné křídlo",
+   "zdroj": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/",
+   "citace": "The symmetric airfoil in our experiment generates plenty of lift."
+  },
+  {
+   "tvrzeni": "Vzduch sleduje zakřivení povrchu nahoře i dole",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "the flow follows the local surface curvature on the upper and lower surfaces"
+  },
+  {
+   "tvrzeni": "Vzduch přechází přes křídlo a ohýbá se dolů",
+   "zdroj": "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift",
+   "citace": "over the wing and is bent down"
+  },
+  {
+   "tvrzeni": "Proud stáčejí obě strany křídla",
+   "zdroj": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
+   "citace": "both the upper and lower surfaces contribute to the flow turning"
+  },
+  {
+   "tvrzeni": "Na vnější straně zakřiveného proudu je vyšší tlak",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "the pressure increasing in the direction away from the centre of curvature"
+  },
+  {
+   "tvrzeni": "Při zakřiveném proudění existuje rozdíl tlaku kolmo na směr proudu",
+   "zdroj": "https://en.wikipedia.org/wiki/Lift_(force)",
+   "citace": "there is a pressure gradient perpendicular to the flow direction"
+  },
+  {
+   "tvrzeni": "U horního povrchu je tlak nižší než v okolí",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "at B the pressure is noticeably lower than that at A"
+  },
+  {
+   "tvrzeni": "Ohýbání vzduchu dolů snižuje tlak nad křídlem",
+   "zdroj": "https://aviation-history.com/theory/lift.htm",
+   "citace": "This pulling causes the pressure to become lower above the wing."
+  },
+  {
+   "tvrzeni": "Pod tenkým křídlem je zakřivení proudu podobné jako nad ním",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "the amount of flow curvature below the wing is comparable to that above it"
+  },
+  {
+   "tvrzeni": "Podél dráhy vzduchu s poklesem tlaku roste rychlost a naopak",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "if the pressure drops along a streamline, the velocity increases and vice versa"
+  },
+  {
+   "tvrzeni": "Doug McLean popisuje rychlost a tlak jako vzájemné působení",
+   "zdroj": "https://avweb.com/features/theories-of-lift/",
+   "citace": "They support each other in a reciprocal cause-and-effect relationship"
+  },
+  {
+   "tvrzeni": "Rychlost a tlak se ovlivňují navzájem (také podle McLeana)",
+   "zdroj": "https://en.wikipedia.org/wiki/Lift_(force)",
+   "citace": "The relationship is thus a mutual, or reciprocal, interaction"
+  },
+  {
+   "tvrzeni": "Vztlak vzniká, když těleso stočí proud",
+   "zdroj": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
+   "citace": "Lift occurs when a flow of gas is turned by a solid object."
+  },
+  {
+   "tvrzeni": "Síla míří opačně než stočení proudu, podle třetího Newtonova zákona",
+   "zdroj": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
+   "citace": "in the opposite direction, according to Newton's Third Law"
+  },
+  {
+   "tvrzeni": "NASA považuje za správné vysvětlení z tlaku i ze stočení proudu",
+   "zdroj": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoulli-and-newton",
+   "citace": "\"Bernoulli\" and \"Newton\" are correct"
+  },
+  {
+   "tvrzeni": "Anderson a Eberhardt pokládají za srozumitelnější začít od Newtona",
+   "zdroj": "https://aviation-history.com/theory/lift.htm",
+   "citace": "lift is easier to understand if one starts with Newton rather than Bernoulli"
+  },
+  {
+   "tvrzeni": "Úhel náběhu svírá spojnice přední a zadní hrany se směrem letu",
+   "zdroj": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-inclination-on-lift-interactive/",
+   "citace": "The angle between the chord line of the airfoil and the flight direction"
+  },
+  {
+   "tvrzeni": "Zatočení proudu potřebuje rozdíl tlaku, protože zrychlení způsobuje síla",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "applying Newton's second law, which states that force causes acceleration"
+  },
+  {
+   "tvrzeni": "Vztlak roste téměř rovnoměrně zhruba do 10 stupňů",
+   "zdroj": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-inclination-on-lift-interactive/",
+   "citace": "varies almost linearly for small angles of attack (within +/- 10 degrees)"
+  },
+  {
+   "tvrzeni": "Prohnuté křídlo má při nulovém úhlu malý vztlak",
+   "zdroj": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-inclination-on-lift-interactive/",
+   "citace": "a small amount of lift is generated because of the airfoil shape"
+  },
+  {
+   "tvrzeni": "Souměrné křídlo nemá při nulovém úhlu vztlak",
+   "zdroj": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-inclination-on-lift-interactive/",
+   "citace": "If the airfoil had been symmetric, the lift would be zero"
+  },
+  {
+   "tvrzeni": "Vztlak začne klesat obvykle asi při 15 stupních",
+   "zdroj": "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift",
+   "citace": "the lift begins to decrease at an angle of attack of about 15 degrees"
+  },
+  {
+   "tvrzeni": "Při velkém úhlu se proud odtrhne, protože nestačí sledovat ohyb u přední hrany",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "the flow is no longer capable of following the sharp curvature near the nose"
+  },
+  {
+   "tvrzeni": "Odtržení způsobí náhlou ztrátu vztlaku",
+   "zdroj": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-inclination-on-lift-interactive/",
+   "citace": "aircraft wings will abruptly lose lift at high inclination to the flow"
+  },
+  {
+   "tvrzeni": "Při nižší rychlosti se musí úhel náběhu zvětšit",
+   "zdroj": "https://aviation-history.com/theory/lift.htm",
+   "citace": "to compensate the angle of attack must be increased"
+  },
+  {
+   "tvrzeni": "Podle delší cesty by let vzhůru nohama nebyl možný",
+   "zdroj": "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift",
+   "citace": "The popular explanation also implies that inverted flight is impossible."
+  },
+  {
+   "tvrzeni": "Let vzhůru nohama je otázka úhlu náběhu",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "is simply a question of the angle of attack at which the aircraft flies"
+  },
+  {
+   "tvrzeni": "Převrácené křídlo nese díky úhlu náběhu",
+   "zdroj": "https://aviation-history.com/theory/lift.htm",
+   "citace": "The lift of the inverted wing can be explained by its angle of attack."
+  },
+  {
+   "tvrzeni": "Letadla určená k létání na zádech mají souměrný profil",
+   "zdroj": "https://web.mit.edu/13.021/13021_2003/Lifting%20surfaces/lectureB.htm",
+   "citace": "aircraft that are expected to perform well upside-down have symmetric airfoils"
+  },
+  {
+   "tvrzeni": "Vztlak působí proti váze letadla",
+   "zdroj": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/",
+   "citace": "Lift is the force that directly opposes the weight of an airplane"
+  },
+  {
+   "tvrzeni": "Plochá deska má při vhodném úhlu vztlak",
+   "zdroj": "https://web.mit.edu/13.021/13021_2003/Lifting%20surfaces/lectureB.htm",
+   "citace": "Even a thin flat object such as a barn door will produce lift"
+  },
+  {
+   "tvrzeni": "Cessna 172F: vzletová hmotnost 1 043 kg",
+   "zdroj": "https://www.gccports.com/aircraft-technical-data-details/cessna-172-skyhawk-early-models-175-skylark",
+   "citace": "1043kg (2300lb)"
+  },
+  {
+   "tvrzeni": "Cessna 172: plocha křídla 16,2 m2",
+   "zdroj": "https://www.gccports.com/aircraft-technical-data-details/cessna-172-skyhawk-early-models-175-skylark",
+   "citace": "16.2"
+  },
+  {
+   "tvrzeni": "Cessna 172: plocha křídla 174 čtverečních stop, tedy 16,2 m2",
+   "zdroj": "https://www.aopa.org/go-fly/aircraft-and-ownership/aircraft-fact-sheets/cessna-172",
+   "citace": "174 sq ft"
+  },
+  {
+   "tvrzeni": "Cessna 172F: nejvyšší cestovní rychlost 211 km/h",
+   "zdroj": "https://www.gccports.com/aircraft-technical-data-details/cessna-172-skyhawk-early-models-175-skylark",
+   "citace": "211 km/h (114 kt)"
+  },
+  {
+   "tvrzeni": "Cessna 172F: cestovní rychlost 130 mil za hodinu (209 km/h) při 75 % výkonu",
+   "zdroj": "https://172guide.com/models/172F-65.htm",
+   "citace": "130 mph"
+  },
+  {
+   "tvrzeni": "Cessna 172F: vzletová hmotnost 2 300 liber",
+   "zdroj": "https://172guide.com/models/172F-65.htm",
+   "citace": "2300"
+  },
+  {
+   "tvrzeni": "Plocha křídla 172F souhlasí s plošným zatížením 13,2 libry na čtvereční stopu",
+   "zdroj": "vypocet: 2300/13,2 = 174,2 čtvereční stopy = 16,2 m2 (zatížení z 172guide.com)",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Horní strana křídla běžného malého letadla je o 1,5 až 2,5 procenta delší",
+   "zdroj": "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift",
+   "citace": "1.5 - 2.5% longer than the bottom"
+  },
+  {
+   "tvrzeni": "Podle delší cesty by Cessna musela letět přes 400 mil za hodinu",
+   "zdroj": "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift",
+   "citace": "would have to fly at over 400 mph to generate enough lift"
+  },
+  {
+   "tvrzeni": "Průměrná rychlost vzduchu dolů u Cessny při 110 uzlech je asi 9 uzlů",
+   "zdroj": "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift",
+   "citace": "traveling at 110 knots to be about 9 knots"
+  },
+  {
+   "tvrzeni": "Skutečné množství vzduchu může být až dvojnásobek odhadu",
+   "zdroj": "https://aviation-history.com/theory/lift.htm",
+   "citace": "may be as much as a factor of two too low"
+  },
+  {
+   "tvrzeni": "Důvodem je zanedbaný proud stoupající před křídlem",
+   "zdroj": "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift",
+   "citace": "In our calculations we neglected the upwash."
+  },
+  {
+   "tvrzeni": "64 kg na metr čtvereční",
+   "zdroj": "vypocet: 1043/16,2 = 64,4",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Rozdíl tlaku asi 630 Pa a 0,6 procenta",
+   "zdroj": "vypocet: 1043*9,81/16,2 = 632 Pa; 632/101325 = 0,62 %",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "640 km/h",
+   "zdroj": "vypocet: 400*1,609 = 644",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "510 až 670 km/h podle delší cesty",
+   "zdroj": "vypocet: v = sqrt(2*632/(1,225*(k^2-1))), k = 1,025 a 1,015: 514 a 665 km/h",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "9 až 16 procent potřebného vztlaku",
+   "zdroj": "vypocet: 0,5*1,225*56,6^2*(k^2-1)*16,2/10234, k = 1,015 a 1,025: 9,4 % a 15,7 %",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "204 km/h a 17 km/h",
+   "zdroj": "vypocet: 110*1,852 = 203,7; 9*1,852 = 16,7",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "2,2 tuny vzduchu za sekundu, dvojnásobek hmotnosti",
+   "zdroj": "vypocet: 10234 N/(4,63 m/s) = 2210 kg/s; 2210/1043 = 2,1",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Prohnutí ubírá převrácenému křídlu vztlak, potřebuje větší úhel",
+   "zdroj": "vypocet: teorie tenkeho profilu, vztlak ~ (uhel - uhel nuloveho vztlaku); pri prevraceni zmeni uhel nuloveho vztlaku znamenko",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Plachta je křídlo postavené na výšku",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "consider a sail that is nothing but a vertical wing"
+  },
+  {
+   "tvrzeni": "Po obou stranách plachty je cesta téměř stejně dlouhá",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "more or less the same on both sides"
+  },
+  {
+   "tvrzeni": "Vztlak se rovná změně hybnosti vzduchu, který křídlo odkloní dolů",
+   "zdroj": "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift",
+   "citace": "equal to the change in momentum of the air it diverts down"
+  },
+  {
+   "tvrzeni": "Zvednutí papíru foukáním nezpůsobuje samotný rozdíl rychlostí",
+   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "citace": "this is not because air is moving at different speeds on the two sides"
+  },
+  {
+   "tvrzeni": "Při vzletu se zvedá příď, úhel náběhu a vztlak rostou",
+   "zdroj": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-inclination-on-lift-interactive/",
+   "citace": "producing the increased lift needed for takeoff"
+  },
+  {
+   "tvrzeni": "Stejný vztlak při 5 a asi 13 stupních u křídla z nákresu",
+   "zdroj": "vypocet: sin(5+4,16) = sin(13,3-4,16); 4,16 = arcsin(0,08/1,103) uhel nuloveho vztlaku Zukovskeho profilu",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Tvar proudů a náskok horního balíčku v nákresu",
+   "zdroj": "vypocet: potencialni proudeni kolem Zukovskeho profilu s Kuttovou podminkou, prace/letadlo/proud.py",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Vzduch před křídlem stoupá",
+   "zdroj": "https://web.mit.edu/13.021/13021_2003/Lifting%20surfaces/lectureB.htm",
+   "citace": "the air just ahead of the wing is moving not just left to right"
+  },
+  {
+   "tvrzeni": "Tlak a Newtonovy zákony popisují jeden děj, nesčítají se a nevybírá se mezi nimi",
+   "zdroj": "https://www.av8n.com/how/htm/airfoils.html",
+   "citace": "you do not get to choose Bernoulli's principle"
+  },
+  {
+   "tvrzeni": "Video Be Smart: Newton není špatně, jen nestačí",
+   "zdroj": "https://pbswisconsin.org/watch/its-okay-be-smart/the-most-misunderstood-idea-in-flight-agvvav/",
+   "citace": "not technically wrong, it just isn't enough"
+  },
+  {
+   "tvrzeni": "Video Be Smart vykládá vztlak jako stáčení vzduchu",
+   "zdroj": "https://pbswisconsin.org/watch/its-okay-be-smart/the-most-misunderstood-idea-in-flight-agvvav/",
+   "citace": "Lift happens because wings turn the air"
+  },
+  {
+   "tvrzeni": "Video z Cambridge trvá minutu",
+   "zdroj": "https://www.cam.ac.uk/research/news/how-wings-really-work",
+   "citace": "1-minute video"
+  }
+ ],
+ "styl": "skicak",
+ "pohled": [
+  {
+   "cs": "Odborníci se neshodnou, jak létání nejlíp vysvětlit. Jedni začínají tím, že křídlo tlačí vzduch dolů. Druzí začínají tlakem kolem křídla. Americká NASA píše, že správné je obojí.",
+   "en": "Experts disagree on the best way to explain flight. Some start with the wing pushing air down. Others start with the pressure around the wing. NASA says both are right."
+  },
+  {
+   "cs": "Ani to rozšířené vysvětlení není celé špatně. Vzduch nad křídlem opravdu letí rychleji a tlak je tam opravdu nižší. Špatný je jen důvod, proč má vzduch zrychlit.",
+   "en": "Even the widespread explanation is not all wrong. The air above the wing really is faster, and the pressure there really is lower. Only the reason given for the speed is wrong."
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Drž proužek papíru za kratší okraj těsně pod pusou, aby druhý konec visel dolů. Foukni přes jeho horní stranu. Papír se zvedne, protože vzduch sleduje jeho ohyb.",
+   "en": "Hold a strip of paper by its short edge just below your mouth so the other end hangs down. Blow across the top. The paper rises, because the air follows its curve."
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Jak se drží ve vzduchu vrtulník?",
+     "en": "How does a helicopter stay in the air?"
+    },
+    "hledej": {
+     "cs": "jak létá vrtulník",
+     "en": "how does a helicopter fly"
+    }
+   },
+   {
+    "q": {
+     "cs": "Proč má golfový míček důlky?",
+     "en": "Why does a golf ball have dimples?"
+    },
+    "hledej": {
+     "cs": "proč má golfový míček důlky",
+     "en": "why do golf balls have dimples"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jak vysoko může letadlo vyletět a proč ne výš?",
+     "en": "How high can a plane fly, and why not higher?"
+    },
+    "hledej": {
+     "cs": "jak vysoko může letět letadlo a proč",
+     "en": "how high can a plane fly and why"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Jak létají ptáci",
+     "en": "How birds fly"
+    },
+    "proc": {
+     "cs": "Co dělá pták s křídlem, když mává, a co když plachtí?",
+     "en": "What does a bird do with its wing when it flaps, and when it glides?"
+    },
+    "hledej": {
+     "cs": "jak létají ptáci",
+     "en": "how do birds fly"
+    }
+   },
+   {
+    "t": {
+     "cs": "Bratři Wrightové",
+     "en": "The Wright brothers"
+    },
+    "proc": {
+     "cs": "Jak přišli na to, jak letadlo řídit?",
+     "en": "How did they work out how to steer a plane?"
+    },
+    "hledej": {
+     "cs": "bratři Wrightové první let",
+     "en": "wright brothers first flight"
+    }
+   },
+   {
+    "t": {
+     "cs": "Proč zatočí kopnutý míč",
+     "en": "Why a kicked ball curves"
+    },
+    "proc": {
+     "cs": "Co udělá s letem míče to, že se točí?",
+     "en": "What does spin do to a ball in flight?"
+    },
+    "hledej": {
+     "cs": "Magnusův jev míč",
+     "en": "magnus effect football"
+    }
+   }
+  ]
+ }
+}

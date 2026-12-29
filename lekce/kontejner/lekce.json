@@ -1,0 +1,913 @@
+{
+ "id": "2027-01-01-kontejner",
+ "barvy": {
+  "pozadi": "#170b2b",
+  "pozadi2": "#4b2178",
+  "akcent": "#ffb14a"
+ },
+ "datum": "2027-01-01",
+ "obor": {
+  "cs": "peníze a společnost",
+  "en": "money and society"
+ },
+ "titul": {
+  "cs": "Bedna, která změnila obchod",
+  "en": "The box that changed trade"
+ },
+ "uvod": {
+  "cs": "Kontejnerovou dopravu rozjel v roce 1956 Američan Malcom McLean, majitel kamionů, které vázly v zácpách, a tak chtěl náklad posílat po moři.",
+  "en": "Container shipping was started in 1956 by the American Malcom McLean, whose trucks kept getting stuck in traffic, so he wanted to send their loads by sea."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Práci tří běžných lodí zvládnou dvě kontejnerové, i když plují skoro stejně rychle. Jak?",
+   "en": "Two container ships can do the work of three ordinary ones at almost the same speed. How?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Stráví méně dnů v přístavu",
+     "en": "They spend fewer days in port"
+    }
+   },
+   {
+    "t": {
+     "cs": "Naloží na plavbu víc tun",
+     "en": "They load more tonnes per voyage"
+    },
+    "proc": {
+     "cs": "Ve výpočtu vezou obě skupiny lodí stejně nákladu a obě vyplouvají jednou týdně. Na jednu plavbu tak připadá stejně tun.",
+     "en": "In the calculation both groups of ships carry the same cargo and both sail once a week. So each trip carries the same number of tonnes."
+    }
+   },
+   {
+    "t": {
+     "cs": "Mají silnější motory",
+     "en": "They have stronger engines"
+    },
+    "proc": {
+     "cs": "Kontejnerová loď je ve výpočtu jen o kousek rychlejší. Na cestě tam i zpět to ušetří asi půl dne. Na nahrazení celé lodi to nestačí.",
+     "en": "In the calculation the container ship is only slightly faster. There and back that saves about half a day. It is not enough to replace a whole ship."
+    }
+   },
+   {
+    "t": {
+     "cs": "Nevracejí se prázdné",
+     "en": "They don't return empty"
+    },
+    "proc": {
+     "cs": "Výpočet počítá u obou se stejným zaplněním: 85 % jedním směrem a 50 % druhým.",
+     "en": "The calculation assumes the same load for both: 85% full one way and 50% the other."
+    }
+   },
+   {
+    "t": {
+     "cs": "Plují kratší trasou",
+     "en": "They take a shorter route"
+    },
+    "proc": {
+     "cs": "Trasa je pro obě flotily stejná, 3 000 mil jedním směrem.",
+     "en": "The route is the same for both fleets, 3,000 miles each way."
+    }
+   },
+   {
+    "t": {
+     "cs": "Mají větší posádku",
+     "en": "They have a bigger crew"
+    },
+    "proc": {
+     "cs": "Výpočet počítá na obou typech lodí s 55 lidmi. V automatizované variantě jich má kontejnerová loď dokonce jen 35.",
+     "en": "The calculation puts 55 people on both types of ship. In its automated version the container ship has only 35."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Zboží na běžné lodi tvořily pytle, bedny a sudy. Každý kus se ukládal zvlášť a musel se zajistit, aby se na vlnách neposunul.",
+    "en": "Cargo on a conventional ship came as sacks, crates and barrels. Each piece was stowed separately and secured so that it would not shift in heavy seas."
+   },
+   {
+    "cs": "Loď převáží zboží, jen když pluje. Náklady na loď a posádku ale běží každý den.",
+    "en": "A ship moves cargo only while it is sailing. The costs of the ship and its crew run every day."
+   },
+   {
+    "cs": "Na moři stráví běžná loď při jednom okruhu 12,5 dne a kontejnerová 12 dnů. V tom velký rozdíl není.",
+    "en": "On one round trip the conventional ship spends 12.5 days at sea and the container ship 12. There is little difference there."
+   },
+   {
+    "cs": "Celý okruh tam a zpět trvá běžné lodi 21 dnů a kontejnerové 14.",
+    "en": "The full round trip takes the conventional ship 21 days and the container ship 14."
+   }
+  ],
+  "odpoved": {
+   "cs": "Kontejnery se překládají mnohem rychleji, a tak loď méně stojí v přístavu a víc pluje.",
+   "en": "Containers are moved on and off much faster, so the ship waits less in port and sails more."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "V roce 1956 poslal Američan Malcom McLean na moře loď s 58 velkými bednami, protože jeho kamiony stály v zácpách.",
+   "en": "In 1956 the American Malcom McLean sent a ship to sea with 58 big boxes, because his trucks kept getting stuck in traffic."
+  },
+  {
+   "cs": "Jeřáb přesune celou bednu i se zbožím najednou. Loď proto stojí v přístavu mnohem kratší dobu a stihne víc cest.",
+   "en": "A crane moves the whole box with everything in it at once. So the ship spends far less time in port and makes more trips."
+  },
+  {
+   "cs": "Funguje to, jen když stejná bedna sedí na loď, vlak i kamion.",
+   "en": "It works only if the same box fits the ship, the train and the truck."
+  }
+ ],
+ "nakres": {
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Běžná nákladní loď. Dělníci nosí pytle, ráhno zvedá paletu a každý kus se v lodi ukládá zvlášť. Velikosti v celém nákresu nejsou v měřítku.",
+     "en": "A conventional cargo ship. Workers carry sacks, a boom lifts a pallet, and every piece is stowed separately. Sizes throughout this drawing are not to scale."
+    },
+    "lenoch": {
+     "cs": "Dřív se loď nakládala kus po kusu.",
+     "en": "Ships used to be loaded one piece at a time."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Sto mincí je odhadovaná cena cesty jednoho kamionu léků z Chicaga do Nancy bez kontejneru. Skoro polovinu spolkly přístavy, plavba asi čtvrtinu.",
+     "en": "The hundred coins are the estimated price of sending one truckload of medicine from Chicago to Nancy without containers. Ports took almost half, the voyage about a quarter."
+    },
+    "lenoch": {
+     "cs": "Skoro polovinu ceny dopravy spolkly přístavy, víc než cesta po moři.",
+     "en": "Ports took almost half the transport price, more than the sea crossing."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Zboží se naloží do kontejneru jednou. Jeřáb pak zvedá celou bednu a její obsah se v přístavu nepřekládá. Stěna je průhledná jen v nákresu.",
+     "en": "Goods are packed into the container once. The crane then lifts the whole box, and the contents are not unpacked in port. The see-through wall exists only in this drawing."
+    },
+    "lenoch": {
+     "cs": "Jeřáb zvedne celou bednu najednou, i se zbožím.",
+     "en": "A crane lifts the whole box at once, goods and all."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Délka kruhu je čas jednoho okruhu, oranžová část stání v přístavech. Podle výpočtu z roku 1959 klesne z 8,5 dne na 2, takže místo tří lodí stačí dvě.",
+     "en": "A ring's length is the time of one round trip, orange is port time. In a 1959 calculation that falls from 8.5 days to 2, so two ships replace three."
+    },
+    "lenoch": {
+     "cs": "Loď méně stojí v přístavu, a tak stihne víc cest.",
+     "en": "The ship waits less in port, so it can make more trips."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Stejnou bednu převezme kamion i vlak. Musí jim sedět rozměry a rohy, za které ji jeřáb chytá. První dopravci měli každý svou délku.",
+     "en": "A truck or a train can take over the same box. Its size and the corners the crane grips must fit them. Early carriers each used their own length."
+    },
+    "lenoch": {
+     "cs": "Stejná bedna musí sedět na loď, kamion i vlak.",
+     "en": "The same box has to fit the ship, the truck and the train."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Jedna bedna je jedna země. Ze 157 zkoumaných jich 122 zavedlo kontejnery mezi lety 1966 a 1983, 35 je nemělo ani v roce 1990. Pořadí beden nic neznamená.",
+     "en": "One box is one country. Of 157 studied, 122 adopted containers between 1966 and 1983, and 35 had none even in 1990. The order of boxes means nothing."
+    },
+    "lenoch": {
+     "cs": "Od plavby Ideal X uplynulo 27 let, než bedny přijala většina zemí.",
+     "en": "27 years after the Ideal X, most countries had adopted the box."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Kdo, kdy a proč",
+    "en": "Who, when and why"
+   },
+   "p": [
+    {
+     "cs": "Malcom McLean začínal jako řidič a vybudoval velkou kamionovou firmu. Jeho auta ale zdržovaly zácpy. Napadlo ho poslat náklad kus cesty po moři.",
+     "en": "Malcom McLean started as a driver and built a big trucking company. But traffic jams held his trucks up. He had the idea of sending the cargo part of the way by sea."
+    },
+    {
+     "cs": "Nejdřív chtěl na loď najíždět s celými přívěsy. Kola by ale zabrala moc místa. Nechal proto bednu od kol oddělit, aby šly bedny skládat na sebe. Kamionová firma tehdy v Americe nesměla vlastnit lodě, a tak ji prodal a koupil lodní společnost. První loď s bednami vyplula 26. dubna 1956.",
+     "en": "At first he wanted to drive whole trailers onto the ship. But the wheels would have taken up too much room. So he had the box separated from the wheels, and the boxes could be stacked. In America a trucking company was not allowed to own ships, so he sold it and bought a shipping company. The first ship with boxes sailed on 26 April 1956."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Jak to bylo předtím",
+    "en": "How it was before"
+   },
+   "p": [
+    {
+     "cs": "Loď tehdy vezla pytle, bedny a sudy. Každý kus někdo zvedl, uložil a zajistil, aby se ve vlnách nepohnul. V cíli šlo všechno zase po kusech ven. Loď přitom čekala. Podle odhadů strávila v přístavech polovinu až dvě třetiny času.",
+     "en": "Ships then carried sacks, crates and barrels. Someone lifted each piece, stowed it and secured it so it would not move in the waves. At the other end everything came out piece by piece again. Meanwhile the ship waited. By estimates it spent half to two thirds of its time in port."
+    },
+    {
+     "cs": "Asi v roce 1960 někdo odhadl cenu cesty jednoho kamionu léků z Chicaga do Francie. Skoro polovinu spolkly přístavy. Plavba přes celý oceán stála asi čtvrtinu.",
+     "en": "Around 1960 someone estimated the cost of sending one truckload of medicine from Chicago to France. The ports swallowed almost half. Crossing the whole ocean cost about a quarter."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Co bedna změnila",
+    "en": "What the box changed"
+   },
+   "p": [
+    {
+     "cs": "Zboží se naloží jednou u odesílatele a vyloží jednou u příjemce. Mezitím se přesouvá jen bedna. Kdyby ji v přístavu otevřeli a zboží přenesli po kusech, nic by se neušetřilo.",
+     "en": "Goods are loaded once by the sender and unloaded once by the receiver. In between, only the box moves. If they opened it in port and carried the goods piece by piece, nothing would be saved."
+    },
+    {
+     "cs": "V Británii a v Evropě se v roce 1965 v přístavu zvládlo přeložit 1,7 tuny za hodinu práce. O pět až šest let později to bylo 30 tun. Zavřená bedna se navíc hůř vykrádá a zboží se v ní méně rozbije.",
+     "en": "In Britain and Europe in 1965, an hour of work in port moved 1.7 tonnes. Five to six years later it was 30 tonnes. A closed box is also harder to steal from, and goods inside get broken less."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Dvě lodě místo tří",
+    "en": "Two ships instead of three"
+   },
+   "p": [
+    {
+     "cs": "Americký výpočet z roku 1959 porovnal dvě lodě na stejné trase. Obyčejná byla na moři 12 a půl dne a v přístavech 8 a půl. Celkem 21 dnů. Kontejnerová byla na moři 12 dnů a v přístavech 2. Celkem 14.",
+     "en": "An American calculation from 1959 compared two ships on the same route. The ordinary one spent 12 and a half days at sea and 8 and a half in port. That makes 21 days. The container ship spent 12 days at sea and 2 in port. That makes 14."
+    },
+    {
+     "cs": "Aby každý týden jedna loď vyplula, musely být tři obyčejné. Kontejnerové stačily dvě. Nepluly o moc rychleji, jen méně stály.",
+     "en": "To have one ship leave every week you needed three ordinary ones. Two container ships were enough. They did not sail much faster, they just stood still less."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Stejná bedna pro všechny",
+    "en": "The same box for everyone"
+   },
+   "p": [
+    {
+     "cs": "Zpočátku měl každý jinou. McLean používal bedny dlouhé asi 10 metrů, jiná firma asi 7. Jeřáb nebo loď postavené na jednu délku si s druhou neporadily. Firmy se dohadovaly roky. Společné délky přijala mezinárodní organizace v roce 1964.",
+     "en": "At first everyone had a different one. McLean used boxes about 10 metres long, another company about 7. A crane or ship built for one length could not handle the other. The companies argued for years. An international organisation adopted common lengths in 1964."
+    },
+    {
+     "cs": "Přístavy potřebovaly silné jeřáby a hodně místa na bedny. A mnohem méně lidí. Dělníci v přístavech se proto změnám na některých místech bránili.",
+     "en": "Ports needed strong cranes and a lot of space for boxes. And far fewer people. So in some places dock workers fought the changes."
+    }
+   ]
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "31 hodin v Seattlu",
+   "en": "31 hours in Seattle"
+  },
+  "p": [
+   {
+    "cs": "V sobotu 28. ledna 1978 v osm ráno připlula do amerického Seattlu kontejnerová loď z Tokia. V devět začala práce. Během dne pracovaly tři jeřáby, v noci dva.",
+    "en": "At eight in the morning on Saturday 28 January 1978 a container ship from Tokyo reached Seattle in the USA. Work started at nine. Three cranes worked during the day and two at night."
+   },
+   {
+    "cs": "Druhý den ve čtvrt na čtyři odpoledne loď odplula. Za 31 hodin a 15 minut tam přesunuli 1 565 beden. To je asi 50 za každou hodinu.",
+    "en": "At a quarter past three the next afternoon the ship left. In 31 hours and 15 minutes they had moved 1,565 boxes. That is about 50 every hour."
+   },
+   {
+    "cs": "Srovnej to s obyčejnou lodí z výpočtu z roku 1959. Ta by v jednom přístavu stála přes čtyři dny.",
+    "en": "Compare that with the ordinary ship in the 1959 calculation. It would have stayed in one port for more than four days."
+   }
+  ]
+ },
+ "otazky": [
+  {
+   "q": {
+    "cs": "Loď je 12 dnů na moři a 8 dnů v přístavech. Co její cestu zkrátí nejvíc?",
+    "en": "A ship spends 12 days at sea and 8 in port. What shortens its trip most?"
+   },
+   "a": [
+    {
+     "cs": "Stát v přístavech jen polovinu času",
+     "en": "Halving the time in port"
+    },
+    {
+     "cs": "Zkrátit plavbu o čtvrtinu",
+     "en": "Cutting the sailing time by a quarter"
+    },
+    {
+     "cs": "Zkrátit obojí o desetinu",
+     "en": "Cutting both by a tenth"
+    }
+   ],
+   "proc": {
+    "cs": "Polovina z 8 dnů jsou 4 dny. Čtvrtina z 12 dnů jsou 3 dny. Desetina z obojího jsou 2 dny. Rychlejší plavba navíc potřebuje silnější loď.",
+    "en": "Half of 8 days is 4 days. A quarter of 12 days is 3 days. A tenth of both is 2 days. Faster sailing also needs a more powerful ship."
+   }
+  },
+  {
+   "q": {
+    "cs": "Kontejner dorazí do přístavu, kde ho žádný jeřáb nezvedne. Dělníci ho otevřou a zboží odnosí. Co bude s úsporou?",
+    "en": "A container arrives in a port where no crane can lift it. Workers open it and carry the goods out. What happens to the savings?"
+   },
+   "a": [
+    {
+     "cs": "Z velké části zmizí",
+     "en": "Most of them disappear"
+    },
+    {
+     "cs": "Zůstane, zboží přece jelo v kontejneru",
+     "en": "They stay, the goods did travel in a container"
+    },
+    {
+     "cs": "Zvětší se, přístav ušetří za jeřáb",
+     "en": "They grow, the port saves on a crane"
+    }
+   ],
+   "proc": {
+    "cs": "Bedna šetří tím, že se její obsah cestou nepřekládá. Tady se zase nosí kus po kusu a loď u toho čeká.",
+    "en": "The box saves money because its contents are not handled on the way. Here they are carried piece by piece again while the ship waits."
+   }
+  },
+  {
+   "q": {
+    "cs": "Dopravce si nechá vyrobit kontejnery o metr delší, než mají ostatní. Kdy se mu to vyplatí?",
+    "en": "A carrier has containers made a metre longer than everyone else's. When does that pay off?"
+   },
+   "a": [
+    {
+     "cs": "Když má na celé cestě vlastní jeřáby, lodě a auta",
+     "en": "When it owns every crane, ship and truck on the way"
+    },
+    {
+     "cs": "Když je posílá přes hodně cizích přístavů",
+     "en": "When it sends them through many foreign ports"
+    },
+    {
+     "cs": "Když je často předává jiným dopravcům",
+     "en": "When it often hands them over to other carriers"
+    }
+   ],
+   "proc": {
+    "cs": "Vlastní rozměr funguje, dokud bednu veze jen technika postavená pro ni. Jakmile ji má převzít někdo cizí, nemusí mu sedět.",
+    "en": "Your own size works as long as only machines built for it carry the box. Once someone else has to take it, it may not fit."
+   }
+  }
+ ],
+ "dal": {
+  "videa": [
+   {
+    "nazev": "Meet the enormous boats that carry your stuff",
+    "url": "https://www.youtube.com/watch?v=FN3VFgG922A",
+    "jazyk": "en",
+    "kanal": "Vox",
+    "delka": "2:34",
+    "proc": {
+     "cs": "Krátce ukazuje, jak s kontejnery rostly lodě a že se ty největší do některých přístavů nevejdou.",
+     "en": "A short look at how ships grew along with containers and how the largest came to be too big for some ports."
+    }
+   },
+   {
+    "nazev": "Shipping by Container Ships & Intermodal Transportation Promotional Film",
+    "url": "https://youtu.be/TMo1VWEQ_yU",
+    "jazyk": "en",
+    "kanal": "Periscope Film",
+    "delka": "",
+    "proc": {
+     "cs": "Reklamní film amerického ocelářského svazu ze 60. let, původně nazvaný Containerization Today. Ukazuje kontejnery na kamionech, člunech i vlacích a výhody popisuje z pohledu výrobců oceli.",
+     "en": "A 1960s promotional film from the American Iron and Steel Institute, originally titled Containerization Today. It shows containers on trucks, barges and trains and presents the benefits as steelmakers saw them."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "Přepravu lodními kontejnery vymyslel kamioňák",
+    "url": "https://cnn.iprima.cz/prepravu-lodnimi-kontejnery-vymyslel-kamionak-jeho-napad-na-inovaci-zmenil-svet-dopravy-51872",
+    "jazyk": "cs",
+    "proc": {
+     "cs": "Krátký český článek o životě Malcoma McLeana a o tom, jak ho myšlenka na kontejner napadla.",
+     "en": "A short article in Czech on the life of Malcom McLean and how the idea of the container came to him."
+    }
+   },
+   {
+    "nazev": "Setting the standard",
+    "url": "https://sea.museum/2018/04/18/setting-the-standard",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Úryvek z knihy historika Marca Levinsona o tom, jak se inženýři a firmy roky přeli o rozměry a rohy kontejneru.",
+     "en": "An excerpt from historian Marc Levinson's book on the years engineers and companies spent arguing over the container's size and corners."
+    }
+   },
+   {
+    "nazev": "Cargo Handling in the 1950s and 1960s",
+    "url": "https://logbook.hapag-lloyd.com/time-and-tides/cargo-handling",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Lodní společnost popisuje, jak se pytle, bedny a sudy ukládaly do podpalubí a co dělali přístavní dělníci.",
+     "en": "A shipping company describes how sacks, crates and barrels were stowed in the hold and what stevedores did."
+    }
+   },
+   {
+    "nazev": "Estimating the Effects of the Container Revolution on World Trade",
+    "url": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Studie, ze které jsou podíly ceny u zásilky léků a počty zemí. Vysvětluje i to, jak se vliv kontejneru odděluje od jiných příčin.",
+     "en": "The study behind the medicine shipment shares and the country counts. It also explains how the container's effect is separated from other causes."
+    }
+   },
+   {
+    "nazev": "Case Studies in Maritime Innovation",
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Zpráva z roku 1978, která podrobně popisuje první kontejnerové linky i jejich nezdary. Obsahuje i záznam ze Seattlu.",
+     "en": "A 1978 report that describes the first container lines in detail, failures included. It also contains the Seattle log."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Pytle, bedny a sudy se v 50. a 60. letech ukládaly do podpalubí a zajišťovaly prkny a klíny",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "individual items in barrels, sacks and wooden crates"
+  },
+  {
+   "tvrzeni": "Prkna a klíny proti posunu nákladu",
+   "zdroj": "https://logbook.hapag-lloyd.com/time-and-tides/cargo-handling",
+   "citace": "Stowage timber, posts, boards and wedges were also used"
+  },
+  {
+   "tvrzeni": "Průměrná velikost lodi 8,4 na 19,7 tisíce GRT (1965 a 1970/71, Británie a Evropa, McKinsey 1972)",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "by more than doubling the average ship size"
+  },
+  {
+   "tvrzeni": "Seattle: skladiště zbouraná kvůli ploše",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "Warehouses left over from break-bulk shipping days were torn down"
+  },
+  {
+   "tvrzeni": "Seattle: 3 železnice, 33 autodopravců",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "Three railroads, 33 truck lines, and 32 air cargo lines provide feeder service"
+  },
+  {
+   "tvrzeni": "Kusy se ukládaly jednotlivě",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "packages were handled and stowed individually"
+  },
+  {
+   "tvrzeni": "Běžné lodě trávily v přístavu polovinu až dvě třetiny času (odhad UNCTAD u Hummelse)",
+   "zdroj": "https://business.purdue.edu/faculty/hummelsd/papers/hummels%20jep%20rewrite%20final%20with%20tables.pdf",
+   "citace": "one-half to two-thirds of the ship's life"
+  },
+  {
+   "tvrzeni": "Až dvě třetiny času v přístavu, druhý zdroj",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "often two-thirds of a ship's productive time was spent in port"
+  },
+  {
+   "tvrzeni": "Kamion léků Chicago-Nancy: přístavy 48,7 %, oceán 24,4 % (Eyre 1964, data AAPA)",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "ocean shipping amounted only 24.4% of total costs, whereas total port costs constituted 48.7%"
+  },
+  {
+   "tvrzeni": "Pevnina 26,9 %, po zaokrouhlení 49 + 24 + 27 = 100",
+   "zdroj": "vypocet: 14.3 + 8.6 + 4.0 = 26.9; 48.7 + 24.4 + 26.9 = 100",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Zpráva z roku 1959: manipulace 69 % nákladů běžné lodi",
+   "zdroj": "https://nap.nationalacademies.org/read/18522/chapter/6",
+   "citace": "cargo handling costs represent 69 percent of the total transportation costs"
+  },
+  {
+   "tvrzeni": "Zpráva vyšla roku 1959 (Project Walrus)",
+   "zdroj": "https://www.nationalacademies.org/publications/18522",
+   "citace": "Role of the U.S. Merchant Marine in National Security; Project Walrus Report"
+  },
+  {
+   "tvrzeni": "Přístavy 60 % i více podle trasy",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "port costs accounted for 60 percent or more of total systems cost"
+  },
+  {
+   "tvrzeni": "Produktivita 1,7 na 30 tun za hodinu, 1965 a 1970/71, Británie a Evropa (McKinsey 1972, převzato studií)",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "increased the productivity of dock labor from 1.7 to 30 tons per hour"
+  },
+  {
+   "tvrzeni": "Skoro osmnáctkrát",
+   "zdroj": "vypocet: 30 / 1.7 = 17.6",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Pojištění Austrálie-Evropa z 24 na 4 pence za tunu, 1965 až 1970/71",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "£0.24 per ton"
+  },
+  {
+   "tvrzeni": "Menší poškození a krádeže",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "Reduction in pilferage"
+  },
+  {
+   "tvrzeni": "Trasa 3 000 mil, 10 000 tun týdně",
+   "zdroj": "https://nap.nationalacademies.org/read/18522/chapter/6",
+   "citace": "10, 000 tons of cargo per week is to be provided"
+  },
+  {
+   "tvrzeni": "Běžné lodě: tři, 20 uzlů, 12,5 dne na moři, 8,5 v přístavu",
+   "zdroj": "https://nap.nationalacademies.org/read/18522/chapter/6",
+   "citace": "12. 5 days at sea and 8. 5 days in port per round trip"
+  },
+  {
+   "tvrzeni": "Kontejnerové: dvě, 21 uzlů, 12 dnů na moři, 2 v přístavu",
+   "zdroj": "https://nap.nationalacademies.org/read/18522/chapter/6",
+   "citace": "12 days at sea and 2 days in port per round trip"
+  },
+  {
+   "tvrzeni": "Okruh 21 a 14 dnů, v obou případech odjezd jednou za 7 dnů",
+   "zdroj": "vypocet: 12.5 + 8.5 = 21; 12 + 2 = 14; 21/3 = 14/2 = 7",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Rychlost ušetří asi půl dne",
+   "zdroj": "vypocet: 6000/20/24 = 12.5; 6000/21/24 = 11.9",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Zaplnění 85 % a 50 %",
+   "zdroj": "https://nap.nationalacademies.org/read/18522/chapter/6",
+   "citace": "Based on 85% full one direction, 50% the other"
+  },
+  {
+   "tvrzeni": "Posádka 55, v automatizované variantě 35",
+   "zdroj": "https://nap.nationalacademies.org/read/18522/chapter/6",
+   "citace": "a reduction in crew from 55 to 35 is now technologically feasible"
+  },
+  {
+   "tvrzeni": "Cena přepravy tuny asi o 45 % nižší",
+   "zdroj": "https://nap.nationalacademies.org/read/18522/chapter/6",
+   "citace": "the unit transportation cost is reduced by about 45 percent"
+  },
+  {
+   "tvrzeni": "Kontejnerová loď asi o milion dolarů dražší",
+   "zdroj": "https://nap.nationalacademies.org/read/18522/chapter/6",
+   "citace": "about one million dollars more than its conventional counterpart"
+  },
+  {
+   "tvrzeni": "2 100 kontejnerů za 4,2 milionu dolarů",
+   "zdroj": "https://nap.nationalacademies.org/read/18522/chapter/6",
+   "citace": "a total of 2, 100 containers costing about $4, 200, 000"
+  },
+  {
+   "tvrzeni": "Ideal X, 26. dubna 1956, Newark-Houston, 58 kontejnerů, upravený tanker",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "a converted World War II tanker that was redesigned with a reinforced deck"
+  },
+  {
+   "tvrzeni": "Ideal X, druhý zdroj",
+   "zdroj": "https://onlinepubs.trb.org/onlinepubs/trnews/trnews246containerrevolution.pdf",
+   "citace": "set a course for Houston, Texas"
+  },
+  {
+   "tvrzeni": "McLean 33 stop, Matson 24 stop",
+   "zdroj": "https://sea.museum/2018/04/18/setting-the-standard",
+   "citace": "started with boxes 33 feet long, while Matson Navigation"
+  },
+  {
+   "tvrzeni": "33 stop je asi 10 metrů",
+   "zdroj": "vypocet: 33 * 0.3048 = 10.06",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Kontejner nezaručoval, že zboží půjde převézt",
+   "zdroj": "https://sea.museum/2018/04/18/setting-the-standard",
+   "citace": "putting your freight into a container did not assure that it could be transported"
+  },
+  {
+   "tvrzeni": "ISO přijala rozměry v roce 1964",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "formally adopted the 10- ,20- , 30- and 40-foot containers"
+  },
+  {
+   "tvrzeni": "V roce 1967 se o rohových dílech ještě jednalo",
+   "zdroj": "https://ageconsearch.umn.edu/record/318010/files/agecon-trf-0119.pdf",
+   "citace": "vital question of corner fitting or corner structure"
+  },
+  {
+   "tvrzeni": "McLeanova firma uvolnila patent na rohové díly a zámky",
+   "zdroj": "https://sea.museum/2018/04/18/setting-the-standard",
+   "citace": "released his company's patent on corner fittings and locking devices"
+  },
+  {
+   "tvrzeni": "Po normě mohli rejdaři investovat do čistě kontejnerových lodí",
+   "zdroj": "https://sea.museum/2018/04/18/setting-the-standard",
+   "citace": "The way was clear at last for ship lines to invest in ships"
+  },
+  {
+   "tvrzeni": "První náklady nesly hlavně rejdařské firmy",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "The process was extremely expensive"
+  },
+  {
+   "tvrzeni": "122 ze 157 zemí v letech 1966 až 1983, 35 ani v roce 1990",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "122 entered the container age"
+  },
+  {
+   "tvrzeni": "Smlouva 1960: fond 29 milionů dolarů",
+   "zdroj": "https://escholarship.org/content/qt4h6877f9/qt4h6877f9.pdf",
+   "citace": "making the total Mechanization Fund $29 million"
+  },
+  {
+   "tvrzeni": "Záruka týdenního výdělku",
+   "zdroj": "https://escholarship.org/content/qt4h6877f9/qt4h6877f9.pdf",
+   "citace": "if work opportunity fell below 35 hours a week"
+  },
+  {
+   "tvrzeni": "Druhá smlouva bez záruky mzdy",
+   "zdroj": "https://escholarship.org/content/qt4h6877f9/qt4h6877f9.pdf",
+   "citace": "included no wage guarantee"
+  },
+  {
+   "tvrzeni": "Hodiny 26,7 milionu (1966) a 14,8 milionu (1971)",
+   "zdroj": "https://escholarship.org/content/qt4h6877f9/qt4h6877f9.pdf",
+   "citace": "By 1971, longshoremen worked only 14.8 million hours across the coast"
+  },
+  {
+   "tvrzeni": "Smírčí výbor (60. léta, rok ve skenu nečitelný): parta z 21 na 17, odbory proti",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "from 21 men to 17"
+  },
+  {
+   "tvrzeni": "Grace Line: odmítnutí ve Venezuele (zpráva dává přestavbu lodí do roku 1961, ostatní zdroje plavbu do roku 1960)",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "The unions refused to handle the containers"
+  },
+  {
+   "tvrzeni": "Odbory zdržely rozvoj kontejnerů",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "union resistance to changes in work practices at the docks delayed the development"
+  },
+  {
+   "tvrzeni": "Kaučuk, kakao a čaj do Evropy linkovou dopravou: v 70. letech reálně o 67 % dražší",
+   "zdroj": "https://business.purdue.edu/faculty/hummelsd/papers/hummels%20jep%20rewrite%20final%20with%20tables.pdf",
+   "citace": "these liner prices increased by 67 percent in the 1970s"
+  },
+  {
+   "tvrzeni": "Úsporu převážilo palivo a přístavní náklady",
+   "zdroj": "https://business.purdue.edu/faculty/hummelsd/papers/hummels%20jep%20rewrite%20final%20with%20tables.pdf",
+   "citace": "these savings were trumped in the 1970s by sharp increases in fuel"
+  },
+  {
+   "tvrzeni": "22 průmyslových zemí: kumulativně 700 až 790 % za 20 let",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "a staggering 790%"
+  },
+  {
+   "tvrzeni": "Pro celý svět nelze číst příčinně",
+   "zdroj": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+   "citace": "can't be interpreted as causal"
+  },
+  {
+   "tvrzeni": "Seattle: přistání 28. ledna 1978 v 8:00, z Tokia",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "She docked at Pier 18 from Tokyo at 0800, 28 January 1978"
+  },
+  {
+   "tvrzeni": "Seattle: tři jeřáby, 783; dva jeřáby, 353; 429",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "The day shift started at 0900 with three cranes"
+  },
+  {
+   "tvrzeni": "Seattle: 31 h 15 min",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "a total time in port of 31 hours, 15 minutes"
+  },
+  {
+   "tvrzeni": "Součet a průměry",
+   "zdroj": "vypocet: 783+353+429 = 1565; 783/3 = 261; 1565/31.25 = 50.1; 8.5/2 = 4.25; 31.25-24 = 7.25",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "28. 1. 1978 byla sobota",
+   "zdroj": "vypocet: datetime.date(1978,1,28).weekday() = 5",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Seattle: 13 kontejnerových jeřábů",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "Thirteen container cranes"
+  },
+  {
+   "tvrzeni": "Otázka 1",
+   "zdroj": "vypocet: 8/2 = 4; 12/4 = 3; 20/10 = 2",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Trasa do Austrálie: běžné lodě 50 % času v přístavu",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "conventional cargo liners spend 50% of their time in port"
+  },
+  {
+   "tvrzeni": "Trasa do Austrálie: kontejnerové lodě 12 % (druhý nezávislý doklad myšlenky záhady)",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "container ships spend only 12% of their time in port activities"
+  },
+  {
+   "tvrzeni": "Podíl stání ve výpočtu z roku 1959: 40 % a 14 %",
+   "zdroj": "vypocet: 8.5/21 = 0.405; 2/14 = 0.143",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Rozpis Chicago-Nancy, druhý přepis týchž dat (Levinson), odhad asi z roku 1960",
+   "zdroj": "http://assets.press.princeton.edu/chapters/s10724.pdf",
+   "citace": "Total port cost $1,163 48.7%"
+  },
+  {
+   "tvrzeni": "Grace Line: připlutí do La Guairy 2. února 1960, odmítnutí",
+   "zdroj": "https://www.freightwaves.com/news/maritime-history-notes-santa-eliana-a-ship-with-a-story",
+   "citace": "refused to work the ship"
+  },
+  {
+   "tvrzeni": "Grace Line: vyložení po 18 dnech",
+   "zdroj": "https://www.freightwaves.com/news/maritime-history-notes-santa-eliana-a-ship-with-a-story",
+   "citace": "After 18 days of negotiations"
+  },
+  {
+   "tvrzeni": "Grace Line: slib nepoužívat tam kontejnerové lodě",
+   "zdroj": "https://www.freightwaves.com/news/maritime-history-notes-santa-eliana-a-ship-with-a-story",
+   "citace": "under the promise that Grace Line would not employ containerships in the trade"
+  },
+  {
+   "tvrzeni": "Grace Line: rok 1960, další zdroj",
+   "zdroj": "https://onlinepubs.trb.org/onlinepubs/trnews/trnews246containerrevolution.pdf",
+   "citace": "put its first containerships into service between New York and Venezuela in 1960"
+  },
+  {
+   "tvrzeni": "Smlouvy 1960 a 1966 (fond 29 milionů, zrušená záruka), druhý zdroj; tabulka hodin obsahuje 26 701 377 a 14 837 569, roky v ní nejsou čitelné",
+   "zdroj": "https://ageconsearch.umn.edu/record/318821/files/agecon-trf-0951.pdf",
+   "citace": "26 , 701 ,377"
+  },
+  {
+   "tvrzeni": "Fond 29 milionů, třetí zdroj",
+   "zdroj": "https://digitalassets.lib.berkeley.edu/irle/ucb/text/lb000174.pdf",
+   "citace": "$29 million"
+  },
+  {
+   "tvrzeni": "Stávka na západním pobřeží od 1. července 1971",
+   "zdroj": "https://escholarship.org/content/qt4h6877f9/qt4h6877f9.pdf",
+   "citace": "the union 'hit the bricks' on July 1"
+  },
+  {
+   "tvrzeni": "Stávka 1971, druhý zdroj",
+   "zdroj": "https://depts.washington.edu/dock/1971_strike_history.shtml",
+   "citace": "On July 1st, the ILWU began its first strike in twenty-three years"
+  },
+  {
+   "tvrzeni": "Seattle: deník jako typický případ",
+   "zdroj": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "citace": "A typical example is the log for the vessel"
+  },
+  {
+   "tvrzeni": "Video Vox: délka a adresa",
+   "zdroj": "https://rosetta.to/u/vox/meet-the-enormous-boats-that-carry-your-stuff",
+   "citace": "Meet the enormous boats that carry your stuff"
+  },
+  {
+   "tvrzeni": "Video Periscope: název, svaz ocelářů, adresa",
+   "zdroj": "https://stock.periscopefilm.com/57214-shipping-by-container-ships-intermodal-transportation-promotional-film/",
+   "citace": "Containerization Today"
+  },
+  {
+   "tvrzeni": "McLean, řidič ze Severní Karolíny, měl nápad",
+   "zdroj": "https://www.smithsonianmag.com/innovation/shipping-container-idea-before-time-180963730/",
+   "citace": "the mind of a North Carolina truck driver named Malcom McLean"
+  },
+  {
+   "tvrzeni": "Důvod: zácpy zdržovaly jeho kamiony",
+   "zdroj": "https://www.smithsonianmag.com/innovation/shipping-container-idea-before-time-180963730/",
+   "citace": "were delaying his drivers and raising his company’s costs"
+  },
+  {
+   "tvrzeni": "Zácpy jako důvod, druhý zdroj",
+   "zdroj": "https://www.marketplace.org/story/2021/11/23/how-the-shipping-container-revolutionized-freight-and-trade",
+   "citace": "concerned in the first half of the 1950s that traffic congestion was delaying"
+  },
+  {
+   "tvrzeni": "Dálnice ještě nestály",
+   "zdroj": "https://www.smithsonianmag.com/innovation/shipping-container-idea-before-time-180963730/",
+   "citace": "The Interstate Highway system was still years in the future"
+  },
+  {
+   "tvrzeni": "Celé návěsy by zabraly moc místa",
+   "zdroj": "https://www.smithsonianmag.com/innovation/shipping-container-idea-before-time-180963730/",
+   "citace": "take up precious and expensive shipboard space"
+  },
+  {
+   "tvrzeni": "1955 prodal kamionovou firmu, předpisy zakazovaly vlastnit lodě",
+   "zdroj": "https://www.smithsonianmag.com/innovation/shipping-container-idea-before-time-180963730/",
+   "citace": "Federal regulations barred trucking companies from owning ships"
+  }
+ ],
+ "pohled": [
+  {
+   "cs": "Čekal bys, že díky kontejnerům doprava hned zlevnila. Ceny to ale neukazují. V 70. letech lodní doprava do Evropy naopak zdražila. Ve stejné době prudce zdražilo palivo i přístavy. Ekonom David Hummels z toho usuzuje, že kontejnery opravdu šetřily, jen to zdražení bylo větší.",
+   "en": "You would expect containers to make shipping cheaper right away. The prices do not show it. In the 1970s shipping to Europe actually got more expensive. Fuel and port charges shot up at the same time. Economist David Hummels concludes that containers did save money, but the price rises were bigger."
+  },
+  {
+   "cs": "Jisté není ani to, o kolik díky nim vzrostl obchod. Jedna studie spočítala velký růst. Její autoři ale sami varují, že čísla pro celý svět příčinu nedokazují.",
+   "en": "Nor is it certain how much they increased trade. One study calculated a big rise. But its authors warn that their figures for the whole world do not prove the cause."
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Přenes třicet kostek nebo mincí po jedné z jednoho stolu na druhý a změř si čas. Pak je dej do krabice a přenes najednou. Kolikrát rychlejší to bylo? A co když musíš krabici nejdřív naplnit?",
+   "en": "Carry thirty bricks or coins one by one from one table to another and time yourself. Then put them in a box and carry them all at once. How many times faster was it? And what if you have to fill the box first?"
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Kolik kontejnerů uveze největší loď dneška?",
+     "en": "How many containers can the biggest ship carry today?"
+    },
+    "hledej": {
+     "cs": "největší kontejnerová loď kolik kontejnerů",
+     "en": "largest container ship how many containers"
+    }
+   },
+   {
+    "q": {
+     "cs": "Co se stane, když kontejner spadne do moře?",
+     "en": "What happens when a container falls into the sea?"
+    },
+    "hledej": {
+     "cs": "kontejnery ztracené v moři",
+     "en": "containers lost at sea"
+    }
+   },
+   {
+    "q": {
+     "cs": "Odkud připluly věci, které máš doma?",
+     "en": "Where did the things in your home come from?"
+    },
+    "hledej": {
+     "cs": "odkud se dováží zboží do Česka",
+     "en": "where do everyday products come from"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Suezský průplav",
+     "en": "The Suez Canal"
+    },
+    "proc": {
+     "cs": "Co se stalo, když se v něm v roce 2021 zasekla jediná loď?",
+     "en": "What happened when a single ship got stuck in it in 2021?"
+    },
+    "hledej": {
+     "cs": "Suezský průplav loď Ever Given",
+     "en": "suez canal ever given"
+    }
+   },
+   {
+    "t": {
+     "cs": "Čárový kód",
+     "en": "The barcode"
+    },
+    "proc": {
+     "cs": "Další nenápadná věc, na které se musel shodnout celý svět. Jak funguje?",
+     "en": "Another plain thing the whole world had to agree on. How does it work?"
+    },
+    "hledej": {
+     "cs": "jak funguje čárový kód",
+     "en": "how does a barcode work"
+    }
+   },
+   {
+    "t": {
+     "cs": "Hedvábná stezka",
+     "en": "The Silk Road"
+    },
+    "proc": {
+     "cs": "Jak se vozilo zboží přes půl světa, když nebyly lodě s jeřáby?",
+     "en": "How did goods cross half the world before ships and cranes?"
+    },
+    "hledej": {
+     "cs": "hedvábná stezka",
+     "en": "silk road trade history"
+    }
+   }
+  ]
+ }
+}

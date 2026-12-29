@@ -1,0 +1,100 @@
+{
+ "kdy": "2026-12-29T09:40",
+ "modelu": 297,
+ "dny": [
+  {
+   "id": "priliv",
+   "datum": "2026-12-28",
+   "text": true,
+   "obraz": true,
+   "overeno": true,
+   "zdroju": 19,
+   "fakt": 67,
+   "vady": [],
+   "nove": []
+  },
+  {
+   "id": "slepa-skvrna",
+   "datum": "2026-12-29",
+   "text": true,
+   "obraz": true,
+   "overeno": true,
+   "zdroju": 19,
+   "fakt": 70,
+   "vady": [],
+   "nove": [
+    "bunka2",
+    "bunka2",
+    "bunka2",
+    "bunka2"
+   ]
+  },
+  {
+   "id": "vasa",
+   "datum": "2026-12-30",
+   "text": true,
+   "obraz": true,
+   "overeno": true,
+   "zdroju": 27,
+   "fakt": 94,
+   "vady": [],
+   "nove": []
+  },
+  {
+   "id": "pouste",
+   "datum": "2026-12-31",
+   "text": true,
+   "obraz": true,
+   "overeno": true,
+   "zdroju": 39,
+   "fakt": 73,
+   "vady": [],
+   "nove": []
+  },
+  {
+   "id": "kontejner",
+   "datum": "2027-01-01",
+   "text": true,
+   "obraz": true,
+   "overeno": true,
+   "zdroju": 19,
+   "fakt": 77,
+   "vady": [],
+   "nove": []
+  },
+  {
+   "id": "tma",
+   "datum": "2027-01-02",
+   "text": true,
+   "obraz": true,
+   "overeno": true,
+   "zdroju": 15,
+   "fakt": 61,
+   "vady": [],
+   "nove": []
+  },
+  {
+   "id": "vredy",
+   "datum": "2027-01-03",
+   "text": true,
+   "obraz": true,
+   "overeno": true,
+   "zdroju": 16,
+   "fakt": 93,
+   "vady": [],
+   "nove": []
+  },
+  {
+   "id": "letadlo",
+   "datum": "2027-01-04",
+   "text": true,
+   "obraz": true,
+   "overeno": true,
+   "zdroju": 17,
+   "fakt": 71,
+   "vady": [],
+   "nove": []
+  }
+ ],
+ "vlastni": []
+}

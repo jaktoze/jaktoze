@@ -1,0 +1,3465 @@
+{
+ "id": "slepa-skvrna",
+ "barvy": {
+  "pozadi": "#1f0711",
+  "pozadi2": "#6b1b37",
+  "akcent": "#ffb49e"
+ },
+ "datum": "2026-12-29",
+ "obor": {
+  "cs": "tělo a mozek",
+  "en": "body and brain"
+ },
+ "titul": {
+  "cs": "Místo v oku, kde nevidíš nic",
+  "en": "The place in your eye that sees nothing"
+ },
+ "uvod": {
+  "cs": "V roce 1668 popsal francouzský přírodovědec Edme Mariotte místo v oku, kterým nic nevidíme, i když si díry v obraze nevšimneme.",
+  "en": "In 1668 the French naturalist Edme Mariotte described a spot in the eye that sees nothing, although we never notice the hole."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "V každém oku máš místo, které nevidí. Proč si díry nevšimneš, ani když druhé oko zavřeš?",
+   "en": "Each of your eyes has a spot that cannot see. Why don't you notice the hole, even with the other eye shut?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Mozek ji vyplní podle okolí",
+     "en": "The brain fills it in from the surroundings"
+    }
+   },
+   {
+    "t": {
+     "cs": "Vykryje ji druhé oko",
+     "en": "The other eye covers for it"
+    },
+    "proc": {
+     "cs": "Druhé oko je teď zavřené a díra se přesto neobjeví. S oběma očima otevřenýma druhé oko opravdu pomáhá, ale tohle nevysvětluje.",
+     "en": "The other eye is closed now, and still no hole appears. With both eyes open the other eye does help, but it cannot explain this."
+    }
+   },
+   {
+    "t": {
+     "cs": "Je příliš malá",
+     "en": "It is too small"
+    },
+    "proc": {
+     "cs": "Na délku natažené paže zakryje plochu přibližně 5 krát 7 centimetrů. Schová se do ní celá mince.",
+     "en": "At arm's length it covers an area of roughly 5 by 7 centimetres. A whole coin disappears inside it."
+    }
+   },
+   {
+    "t": {
+     "cs": "Oko se hýbe a přejede ji",
+     "en": "The eye moves and sweeps over it"
+    },
+    "proc": {
+     "cs": "V pokusech lidé drží pohled na jednom bodě a pohyb očí se měří. Díru nevidí ani tak.",
+     "en": "In experiments people hold their gaze on one point while their eye movements are measured. They still see no hole."
+    }
+   },
+   {
+    "t": {
+     "cs": "Čočka tam nepošle žádné světlo",
+     "en": "The lens sends no light there"
+    },
+    "proc": {
+     "cs": "Světlo tam dopadá stejně jako jinam. Právě proto zmizí tečka, jejíž světlo skončí zrovna tam.",
+     "en": "Light lands there just as it does elsewhere. That is exactly why a dot disappears when its light ends up there."
+    }
+   },
+   {
+    "t": {
+     "cs": "Mozek si pamatuje, co tam bylo",
+     "en": "The brain remembers what was there"
+    },
+    "proc": {
+     "cs": "Pak by v obrazu nechal i tečku, kterou jsi viděl před chvílí. Ta ale zmizí, jakmile se do toho místa dostane.",
+     "en": "Then it would keep a dot you saw a moment ago. But the dot vanishes as soon as it reaches that place."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "V tom místě odchází z oka do mozku asi milion tenkých vláken. Pro buňky, které vnímají světlo, tam nezbylo místo.",
+    "en": "This is where about a million thin fibres leave the eye on their way to the brain. There is no room left for light-sensitive cells."
+   },
+   {
+    "cs": "Když máš otevřené obě oči, díry se nepřekrývají. Každé oko ji má na vnější straně svého zorného pole.",
+    "en": "With both eyes open the two holes do not overlap. Each eye has its hole on the outer side of its own field of view."
+   },
+   {
+    "cs": "Když v tom místě zmizí černá tečka na bílém papíru, uvidíš tam bílou.",
+    "en": "When a black dot on white paper vanishes in that place, you see white there."
+   },
+   {
+    "cs": "Když to místo obklopí žlutý prstenec, většina lidí vidí plný žlutý kotouč, i když střed prstence žlutý není.",
+    "en": "When a yellow ring surrounds that place, most people see a solid yellow disc, although the middle of the ring is not yellow."
+   }
+  ],
+  "odpoved": {
+   "cs": "Mozek prázdné místo doplní podle toho, co je kolem něj, a neupozorní tě na to.",
+   "en": "The brain fills the empty place from whatever surrounds it, and doesn't tell you."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Buňky, které vnímají světlo, jsou v oku až za svými dráty. Ty musí do mozku, a tak jdou ven dírou.",
+   "en": "The cells that sense light sit behind their own wires. The wires must reach the brain, so they leave through a hole."
+  },
+  {
+   "cs": "V té díře žádné takové buňky nejsou. O tom, co na ni dopadne, se mozek nedozví.",
+   "en": "There are no such cells in that hole. The brain hears nothing about what lands there."
+  },
+  {
+   "cs": "Mozek prázdné místo vyplní podle okolí a neřekne ti to.",
+   "en": "The brain fills the empty spot to match its surroundings and does not tell you."
+  }
+ ],
+ "nakres": {
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Pravé oko v řezu. Díváš se na křížek, mince leží stranou. Čočka pošle světlo z každého místa na jiný bod zadní stěny oka. Předměty jsou ve skutečnosti dál.",
+     "en": "The right eye cut open. You look at the cross; the coin lies to the side. The lens sends light from each place to its own point at the back."
+    },
+    "lenoch": {
+     "cs": "Světlo projde čočkou a dopadne na zadní stěnu oka.",
+     "en": "Light passes through the lens and lands on the back wall of the eye."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Zvětšený kousek zadní stěny oka. Světlo přichází zleva, projde žlutými dráty a teprve za nimi narazí na buňky. Ty jsou zvětšené a je jich méně než ve skutečnosti.",
+     "en": "A magnified piece of the back wall. Light comes from the left, passes the yellow wires and only then meets the cells, shown larger and fewer than in reality."
+    },
+    "lenoch": {
+     "cs": "Buňky, které vnímají světlo, leží až za vlastními dráty.",
+     "en": "The cells that sense light sit behind their own wires."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Dráty musí do mozku, a tak v jednom místě procházejí stěnou oka ven. Buňky tam chybějí. Světlo mince dopadlo přesně sem a žádná zpráva nevznikla.",
+     "en": "The wires must reach the brain, so at one place they pass out through the wall. No cells there. The coin's light landed exactly here, and no message was sent."
+    },
+    "lenoch": {
+     "cs": "Dráty jdou ven dírou. V té díře nic světlo nevnímá.",
+     "en": "The wires leave through a hole. Nothing in that hole senses light."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Nahoře člověk, dole chobotnice. U ní míří buňky ke světlu a dráty odcházejí zezadu mnoha otvory. Řada buněk proto nemá mezeru. Velikosti neodpovídají skutečnosti.",
+     "en": "Human at the top, octopus below. Its cells point towards the light and the wires leave from behind through many openings, so the row has no gap. Not to scale."
+    },
+    "lenoch": {
+     "cs": "Chobotnice má dráty vzadu, a proto díru nemá.",
+     "en": "An octopus has its wires at the back, so it has no hole."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Co hlásí pravé oko. Posuň minci: když dojede do slepé skvrny, zmizí. Černý kruh tu znamená, že o tom místě oko nic neví.",
+     "en": "What the right eye reports. Move the coin: when it slides into the blind spot, it vanishes. The black circle means the eye knows nothing about that place."
+    },
+    "lenoch": {
+     "cs": "Oko pošle obraz s dírou. Mince v ní zmizí.",
+     "en": "The eye sends a picture with a hole. A coin disappears in it."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Mozek protáhne vzor z okolí přes mezeru. Mince leží pořád na stejném místě, ale nic ji neprozradí. Jak se díra zaplňuje, nikdy nevidíš.",
+     "en": "The brain extends the surrounding pattern across the gap. The coin is still in the same place, but nothing gives it away. You never see the hole being filled."
+    },
+    "lenoch": {
+     "cs": "Mozek díru překryje vzorem z okolí a neřekne ti to.",
+     "en": "The brain covers the hole with the pattern around it and doesn't tell you."
+    }
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "velke": {
+     "typ": "oko",
+     "m": 2.05,
+     "pos": [
+      0,
+      0.25
+     ],
+     "barva": "#5aa9f5"
+    },
+    "krizek0": {
+     "typ": "krizek",
+     "pos": [
+      -1.45,
+      -1.75
+     ],
+     "m": 1.1,
+     "rot": 45,
+     "barva": "#1b2559"
+    },
+    "mince0": {
+     "typ": "penize",
+     "pos": [
+      1.35,
+      -1.72
+     ],
+     "m": 0.85
+    },
+    "pohled": {
+     "typ": "cara",
+     "body": [
+      [
+       -0.1,
+       -0.62
+      ],
+      [
+       -1.35,
+       -1.5
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.045,
+     "barva": "#ff4a5f"
+    },
+    "nerv": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       1.18,
+       -0.36
+      ],
+      [
+       1.95,
+       -0.85
+      ],
+      [
+       2.5,
+       -1.5
+      ],
+      [
+       2.15,
+       -1.75
+      ],
+      [
+       1.7,
+       -1.2
+      ],
+      [
+       0.98,
+       -0.86
+      ]
+     ],
+     "hladky": 1,
+     "barva": "#ffcf7a",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "bulva": {
+     "typ": "kruh",
+     "r": 1.5,
+     "barva": "#ffffff",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "vnitrek": {
+     "typ": "kruh",
+     "r": 1.33,
+     "barva": "#ffe9df",
+     "videt": 0,
+     "vrstva": 2.1
+    },
+    "rohovka": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -1.3,
+       0.72
+      ],
+      [
+       -1.72,
+       0.42
+      ],
+      [
+       -1.86,
+       0
+      ],
+      [
+       -1.72,
+       -0.42
+      ],
+      [
+       -1.3,
+       -0.72
+      ],
+      [
+       -1.12,
+       0
+      ]
+     ],
+     "hladky": 1,
+     "barva": "#cfeaff",
+     "videt": 0,
+     "vrstva": 1.9
+    },
+    "cocka": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -1.05,
+       0.55
+      ],
+      [
+       -0.84,
+       0.25
+      ],
+      [
+       -0.8,
+       0
+      ],
+      [
+       -0.84,
+       -0.25
+      ],
+      [
+       -1.05,
+       -0.55
+      ],
+      [
+       -1.27,
+       -0.25
+      ],
+      [
+       -1.32,
+       0
+      ],
+      [
+       -1.27,
+       0.25
+      ]
+     ],
+     "hladky": 1,
+     "barva": "#8fd3ff",
+     "videt": 0,
+     "vrstva": 2.6
+    },
+    "sit1": {
+     "typ": "cara",
+     "body": [
+      [
+       1.264,
+       -0.528
+      ],
+      [
+       1.304,
+       -0.42
+      ],
+      [
+       1.335,
+       -0.309
+      ],
+      [
+       1.356,
+       -0.196
+      ],
+      [
+       1.368,
+       -0.082
+      ],
+      [
+       1.37,
+       0.033
+      ],
+      [
+       1.362,
+       0.148
+      ],
+      [
+       1.345,
+       0.262
+      ],
+      [
+       1.318,
+       0.373
+      ],
+      [
+       1.282,
+       0.483
+      ],
+      [
+       1.237,
+       0.588
+      ],
+      [
+       1.184,
+       0.69
+      ],
+      [
+       1.122,
+       0.787
+      ],
+      [
+       1.052,
+       0.878
+      ],
+      [
+       0.974,
+       0.963
+      ],
+      [
+       0.89,
+       1.041
+      ],
+      [
+       0.8,
+       1.112
+      ],
+      [
+       0.704,
+       1.176
+      ],
+      [
+       0.603,
+       1.23
+      ],
+      [
+       0.497,
+       1.277
+      ],
+      [
+       0.388,
+       1.314
+      ],
+      [
+       0.277,
+       1.342
+      ],
+      [
+       0.164,
+       1.36
+      ],
+      [
+       0.049,
+       1.369
+      ],
+      [
+       -0.066,
+       1.368
+      ],
+      [
+       -0.181,
+       1.358
+      ],
+      [
+       -0.294,
+       1.338
+      ],
+      [
+       -0.405,
+       1.309
+      ],
+      [
+       -0.513,
+       1.27
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#ff8a7a",
+     "videt": 0,
+     "vrstva": 2.4
+    },
+    "sit2": {
+     "typ": "cara",
+     "body": [
+      [
+       -0.513,
+       -1.27
+      ],
+      [
+       -0.453,
+       -1.293
+      ],
+      [
+       -0.392,
+       -1.313
+      ],
+      [
+       -0.33,
+       -1.33
+      ],
+      [
+       -0.267,
+       -1.344
+      ],
+      [
+       -0.204,
+       -1.355
+      ],
+      [
+       -0.14,
+       -1.363
+      ],
+      [
+       -0.076,
+       -1.368
+      ],
+      [
+       -0.011,
+       -1.37
+      ],
+      [
+       0.053,
+       -1.369
+      ],
+      [
+       0.117,
+       -1.365
+      ],
+      [
+       0.181,
+       -1.358
+      ],
+      [
+       0.245,
+       -1.348
+      ],
+      [
+       0.308,
+       -1.335
+      ],
+      [
+       0.37,
+       -1.319
+      ],
+      [
+       0.432,
+       -1.3
+      ],
+      [
+       0.492,
+       -1.279
+      ],
+      [
+       0.552,
+       -1.254
+      ],
+      [
+       0.61,
+       -1.227
+      ],
+      [
+       0.667,
+       -1.197
+      ],
+      [
+       0.722,
+       -1.164
+      ],
+      [
+       0.776,
+       -1.129
+      ],
+      [
+       0.828,
+       -1.091
+      ],
+      [
+       0.879,
+       -1.051
+      ],
+      [
+       0.927,
+       -1.009
+      ],
+      [
+       0.973,
+       -0.964
+      ],
+      [
+       1.018,
+       -0.917
+      ],
+      [
+       1.059,
+       -0.869
+      ],
+      [
+       1.099,
+       -0.818
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#ff8a7a",
+     "videt": 0,
+     "vrstva": 2.4
+    },
+    "pk": {
+     "typ": "cara",
+     "body": [
+      [
+       -3.1,
+       0
+      ],
+      [
+       1.3,
+       0
+      ]
+     ],
+     "hladka": 0,
+     "tl": 0.04,
+     "barva": "#1b2559",
+     "carkovana": 1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "pm1": {
+     "typ": "cara",
+     "body": [
+      [
+       -3.1,
+       1.9299999999999997
+      ],
+      [
+       -0.62,
+       0
+      ]
+     ],
+     "hladka": 0,
+     "tl": 0.05,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "pm2": {
+     "typ": "cara",
+     "body": [
+      [
+       -0.62,
+       0
+      ],
+      [
+       0.822,
+       -1.083
+      ]
+     ],
+     "hladka": 0,
+     "tl": 0.05,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "dopad": {
+     "typ": "bod",
+     "r": 0.1,
+     "barva": "#ff9d3c",
+     "pos": [
+      0.822,
+      -1.083
+     ],
+     "videt": 0,
+     "vrstva": 3.2
+    },
+    "krizek": {
+     "typ": "krizek",
+     "pos": [
+      -3.35,
+      0
+     ],
+     "rot": 45,
+     "barva": "#1b2559",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "mince": {
+     "typ": "penize",
+     "pos": [
+      -3.35,
+      2.05
+     ],
+     "m": 0.5,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "ast0": {
+     "typ": "obdelnik",
+     "w": 0.42,
+     "h": 4.15,
+     "pos": [
+      21.55,
+      -0.275
+     ],
+     "barva": "#f0c3a5",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "abu": {
+     "typ": "bunka2",
+     "dily": [
+      [
+       "obdelnik",
+       "#ff9d3c",
+       -0.42,
+       -0.13,
+       0.62,
+       0.26,
+       0.1
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0.36,
+       0,
+       0.15
+      ]
+     ],
+     "pos": [
+      20.85,
+      0
+     ],
+     "kopie": [
+      [
+       0,
+       -1.9
+      ],
+      [
+       0,
+       -1.48
+      ],
+      [
+       0,
+       -1.06
+      ],
+      [
+       0,
+       -0.64
+      ],
+      [
+       0,
+       -0.22
+      ],
+      [
+       0,
+       0.2
+      ],
+      [
+       0,
+       0.62
+      ],
+      [
+       0,
+       1.04
+      ],
+      [
+       0,
+       1.46
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 2
+    },
+    "ad0": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       -1.9
+      ],
+      [
+       20.22,
+       -1.9
+      ],
+      [
+       20.27,
+       -2.2
+      ],
+      [
+       20.25,
+       -2.5
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "ad1": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       -1.48
+      ],
+      [
+       20.17,
+       -1.48
+      ],
+      [
+       20.22,
+       -1.78
+      ],
+      [
+       20.2,
+       -2.5
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "ad2": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       -1.06
+      ],
+      [
+       20.12,
+       -1.06
+      ],
+      [
+       20.17,
+       -1.36
+      ],
+      [
+       20.15,
+       -2.5
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "ad3": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       -0.64
+      ],
+      [
+       20.22,
+       -0.64
+      ],
+      [
+       20.27,
+       -0.94
+      ],
+      [
+       20.25,
+       -2.5
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "ad4": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       -0.22
+      ],
+      [
+       20.17,
+       -0.22
+      ],
+      [
+       20.22,
+       -0.52
+      ],
+      [
+       20.2,
+       -2.5
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "ad5": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       0.2
+      ],
+      [
+       20.12,
+       0.2
+      ],
+      [
+       20.17,
+       -0.1
+      ],
+      [
+       20.15,
+       -2.5
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "ad6": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       0.62
+      ],
+      [
+       20.22,
+       0.62
+      ],
+      [
+       20.27,
+       0.32
+      ],
+      [
+       20.25,
+       -2.5
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "ad7": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       1.04
+      ],
+      [
+       20.17,
+       1.04
+      ],
+      [
+       20.22,
+       0.74
+      ],
+      [
+       20.2,
+       -2.5
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "ad8": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       1.46
+      ],
+      [
+       20.12,
+       1.46
+      ],
+      [
+       20.17,
+       1.16
+      ],
+      [
+       20.15,
+       -2.5
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "bst0": {
+     "typ": "obdelnik",
+     "w": 0.42,
+     "h": 1.4,
+     "pos": [
+      21.55,
+      -4.65
+     ],
+     "barva": "#f0c3a5",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "bst1": {
+     "typ": "obdelnik",
+     "w": 0.42,
+     "h": 1.25,
+     "pos": [
+      21.55,
+      -2.525
+     ],
+     "barva": "#f0c3a5",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "bbu": {
+     "typ": "bunka2",
+     "dily": [
+      [
+       "obdelnik",
+       "#ff9d3c",
+       -0.42,
+       -0.13,
+       0.62,
+       0.26,
+       0.1
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0.36,
+       0,
+       0.15
+      ]
+     ],
+     "pos": [
+      20.85,
+      0
+     ],
+     "kopie": [
+      [
+       0,
+       -4.9
+      ],
+      [
+       0,
+       -4.48
+      ],
+      [
+       0,
+       -4.06
+      ],
+      [
+       0,
+       -2.8
+      ],
+      [
+       0,
+       -2.38
+      ],
+      [
+       0,
+       -1.96
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 2
+    },
+    "bd0": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       -4.9
+      ],
+      [
+       20.22,
+       -4.9
+      ],
+      [
+       20.17,
+       -4.22
+      ],
+      [
+       20.24,
+       -3.65
+      ],
+      [
+       21.2,
+       -3.55
+      ],
+      [
+       22.35,
+       -3.6
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "bd1": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       -4.48
+      ],
+      [
+       20.17,
+       -4.48
+      ],
+      [
+       20.12,
+       -4.02
+      ],
+      [
+       20.19,
+       -3.62
+      ],
+      [
+       21.2,
+       -3.61
+      ],
+      [
+       22.35,
+       -3.55
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "bd2": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       -4.06
+      ],
+      [
+       20.12,
+       -4.06
+      ],
+      [
+       20.07,
+       -3.8
+      ],
+      [
+       20.14,
+       -3.59
+      ],
+      [
+       21.2,
+       -3.67
+      ],
+      [
+       22.35,
+       -3.5
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "bd3": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       -2.8
+      ],
+      [
+       20.22,
+       -2.8
+      ],
+      [
+       20.17,
+       -3.17
+      ],
+      [
+       20.24,
+       -3.45
+      ],
+      [
+       21.2,
+       -3.55
+      ],
+      [
+       22.35,
+       -3.6
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "bd4": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       -2.38
+      ],
+      [
+       20.17,
+       -2.38
+      ],
+      [
+       20.12,
+       -2.96
+      ],
+      [
+       20.19,
+       -3.42
+      ],
+      [
+       21.2,
+       -3.49
+      ],
+      [
+       22.35,
+       -3.55
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "bd5": {
+     "typ": "cara",
+     "body": [
+      [
+       20.42,
+       -1.96
+      ],
+      [
+       20.12,
+       -1.96
+      ],
+      [
+       20.07,
+       -2.75
+      ],
+      [
+       20.14,
+       -3.39
+      ],
+      [
+       21.2,
+       -3.43
+      ],
+      [
+       22.35,
+       -3.5
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "l0": {
+     "typ": "proud",
+     "body": [
+      [
+       17.7,
+       1.15
+      ],
+      [
+       20.35,
+       1.15
+      ]
+     ],
+     "hladka": 0,
+     "tl": 0.055,
+     "barva": "#ffd21f",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "l1": {
+     "typ": "proud",
+     "body": [
+      [
+       17.7,
+       0.31
+      ],
+      [
+       20.35,
+       0.31
+      ]
+     ],
+     "hladka": 0,
+     "tl": 0.055,
+     "barva": "#ffd21f",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "l2": {
+     "typ": "proud",
+     "body": [
+      [
+       17.7,
+       -0.53
+      ],
+      [
+       20.35,
+       -0.53
+      ]
+     ],
+     "hladka": 0,
+     "tl": 0.055,
+     "barva": "#ffd21f",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "l3": {
+     "typ": "proud",
+     "body": [
+      [
+       17.7,
+       -1.37
+      ],
+      [
+       20.35,
+       -1.37
+      ]
+     ],
+     "hladka": 0,
+     "tl": 0.055,
+     "barva": "#ffd21f",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "ld": {
+     "typ": "proud",
+     "body": [
+      [
+       17.7,
+       -3.35
+      ],
+      [
+       20.75,
+       -3.35
+      ]
+     ],
+     "hladka": 0,
+     "tl": 0.055,
+     "barva": "#ffd21f",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "ld2": {
+     "typ": "proud",
+     "body": [
+      [
+       17.7,
+       -2.37
+      ],
+      [
+       20.35,
+       -2.37
+      ]
+     ],
+     "hladka": 0,
+     "tl": 0.055,
+     "barva": "#ffd21f",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "cst0": {
+     "typ": "obdelnik",
+     "w": 0.42,
+     "h": 1.2,
+     "pos": [
+      41.55,
+      0.6
+     ],
+     "barva": "#f0c3a5",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "cst1": {
+     "typ": "obdelnik",
+     "w": 0.42,
+     "h": 0.65,
+     "pos": [
+      41.55,
+      2.325
+     ],
+     "barva": "#f0c3a5",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "cbu": {
+     "typ": "bunka2",
+     "dily": [
+      [
+       "obdelnik",
+       "#ff9d3c",
+       -0.42,
+       -0.13,
+       0.62,
+       0.26,
+       0.1
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0.36,
+       0,
+       0.15
+      ]
+     ],
+     "pos": [
+      40.85,
+      0
+     ],
+     "kopie": [
+      [
+       0,
+       0.45
+      ],
+      [
+       0,
+       0.87
+      ],
+      [
+       0,
+       2.13
+      ],
+      [
+       0,
+       2.55
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 2
+    },
+    "cd0": {
+     "typ": "cara",
+     "body": [
+      [
+       40.42,
+       0.45
+      ],
+      [
+       40.22,
+       0.45
+      ],
+      [
+       40.17,
+       1.03
+      ],
+      [
+       40.24,
+       1.5
+      ],
+      [
+       41.2,
+       1.6
+      ],
+      [
+       42.35,
+       1.55
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "cd1": {
+     "typ": "cara",
+     "body": [
+      [
+       40.42,
+       0.87
+      ],
+      [
+       40.17,
+       0.87
+      ],
+      [
+       40.12,
+       1.24
+      ],
+      [
+       40.19,
+       1.53
+      ],
+      [
+       41.2,
+       1.54
+      ],
+      [
+       42.35,
+       1.6
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "cd2": {
+     "typ": "cara",
+     "body": [
+      [
+       40.42,
+       2.13
+      ],
+      [
+       40.12,
+       2.13
+      ],
+      [
+       40.07,
+       1.86
+      ],
+      [
+       40.14,
+       1.76
+      ],
+      [
+       41.2,
+       1.72
+      ],
+      [
+       42.35,
+       1.65
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "cd3": {
+     "typ": "cara",
+     "body": [
+      [
+       40.42,
+       2.55
+      ],
+      [
+       40.22,
+       2.55
+      ],
+      [
+       40.17,
+       2.08
+      ],
+      [
+       40.24,
+       1.7
+      ],
+      [
+       41.2,
+       1.6
+      ],
+      [
+       42.35,
+       1.55
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "dst0": {
+     "typ": "obdelnik",
+     "w": 0.42,
+     "h": 2.6,
+     "pos": [
+      41.55,
+      -1.65
+     ],
+     "barva": "#f0c3a5",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "dbu": {
+     "typ": "bunka2",
+     "dily": [
+      [
+       "obdelnik",
+       "#ff9d3c",
+       -0.42,
+       -0.13,
+       0.62,
+       0.26,
+       0.1
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0.36,
+       0,
+       0.15
+      ]
+     ],
+     "pos": [
+      40.35,
+      0
+     ],
+     "kopie": [
+      [
+       0,
+       -2.5
+      ],
+      [
+       0,
+       -2.08
+      ],
+      [
+       0,
+       -1.66
+      ],
+      [
+       0,
+       -1.24
+      ],
+      [
+       0,
+       -0.82
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 2
+    },
+    "dd0": {
+     "typ": "cara",
+     "body": [
+      [
+       40.82,
+       -2.5
+      ],
+      [
+       41.1,
+       -2.5
+      ],
+      [
+       41.15,
+       -2.8
+      ],
+      [
+       41.13,
+       -3.1
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "dd1": {
+     "typ": "cara",
+     "body": [
+      [
+       40.82,
+       -2.08
+      ],
+      [
+       41.05,
+       -2.08
+      ],
+      [
+       41.1,
+       -2.38
+      ],
+      [
+       41.08,
+       -3.1
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "dd2": {
+     "typ": "cara",
+     "body": [
+      [
+       40.82,
+       -1.66
+      ],
+      [
+       41.0,
+       -1.66
+      ],
+      [
+       41.05,
+       -1.96
+      ],
+      [
+       41.03,
+       -3.1
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "dd3": {
+     "typ": "cara",
+     "body": [
+      [
+       40.82,
+       -1.24
+      ],
+      [
+       41.1,
+       -1.24
+      ],
+      [
+       41.15,
+       -1.54
+      ],
+      [
+       41.13,
+       -3.1
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "dd4": {
+     "typ": "cara",
+     "body": [
+      [
+       40.82,
+       -0.82
+      ],
+      [
+       41.05,
+       -0.82
+      ],
+      [
+       41.1,
+       -1.12
+      ],
+      [
+       41.08,
+       -3.1
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#e0a800",
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "o0": {
+     "typ": "proud",
+     "body": [
+      [
+       38.1,
+       -1.66
+      ],
+      [
+       39.85,
+       -1.66
+      ]
+     ],
+     "hladka": 0,
+     "tl": 0.055,
+     "barva": "#ffd21f",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "o1": {
+     "typ": "proud",
+     "body": [
+      [
+       38.1,
+       -0.82
+      ],
+      [
+       39.85,
+       -0.82
+      ]
+     ],
+     "hladka": 0,
+     "tl": 0.055,
+     "barva": "#ffd21f",
+     "rychlost": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "chob": {
+     "typ": "chobotnice",
+     "pos": [
+      38.15,
+      -2.1
+     ],
+     "m": 0.78,
+     "kolebani": 3,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "obraz": {
+     "typ": "mrizka",
+     "n": 11,
+     "m": 0.36,
+     "pos": [
+      58.02,
+      -1.98
+     ],
+     "barvy": [
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072",
+      "#ffb072",
+      "#b7a0ff",
+      "#b7a0ff",
+      "#ffb072"
+     ],
+     "videt": 0,
+     "vrstva": 1
+    },
+    "obkr": {
+     "typ": "krizek",
+     "pos": [
+      58.9,
+      0.1
+     ],
+     "m": 1,
+     "rot": 45,
+     "barva": "#1b2559",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "dira": {
+     "typ": "kruh",
+     "r": 0.52,
+     "barva": "#1b2559",
+     "pos": [
+      61.1,
+      0.1
+     ],
+     "videt": 0,
+     "vrstva": 4
+    },
+    "obmi": {
+     "typ": "penize",
+     "pos": [
+      61.05,
+      1.45
+     ],
+     "m": 0.7,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "kruzek": {
+     "typ": "oblouk",
+     "pos": [
+      61.1,
+      0.1
+     ],
+     "r": 0.55,
+     "uhly": [
+      0,
+      359.9
+     ],
+     "tl": 0.05,
+     "barva": "#ff4a5f",
+     "bezHrotu": 1,
+     "carkovana": 1,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "mozek": {
+     "typ": "mozek",
+     "pos": [
+      60,
+      2.72
+     ],
+     "m": 0.72,
+     "vznaseni": 0.04,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "mz": {
+     "typ": "sipka",
+     "od": [
+      60.45,
+      2.3
+     ],
+     "do": [
+      60.95,
+      0.85
+     ],
+     "tl": 0.13,
+     "barva": "#ff8fa6",
+     "videt": 0,
+     "vrstva": 5
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     -0.35,
+     4.7,
+     4.6
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "velke": {
+       "videt": 0
+      },
+      "krizek0": {
+       "videt": 0
+      },
+      "mince0": {
+       "videt": 0
+      },
+      "pohled": {
+       "videt": 0
+      },
+      "nerv": {
+       "videt": 1
+      },
+      "bulva": {
+       "videt": 1
+      },
+      "vnitrek": {
+       "videt": 1
+      },
+      "rohovka": {
+       "videt": 1
+      },
+      "cocka": {
+       "videt": 1
+      },
+      "sit1": {
+       "videt": 1
+      },
+      "sit2": {
+       "videt": 1
+      },
+      "pk": {
+       "videt": 1
+      },
+      "pm1": {
+       "videt": 1
+      },
+      "pm2": {
+       "videt": 1
+      },
+      "dopad": {
+       "videt": 1
+      },
+      "krizek": {
+       "videt": 1
+      },
+      "mince": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Posuň minci",
+       "en": "Move the coin"
+      },
+      "zmeny": {
+       "mince": {
+        "pos": [
+         -3.35,
+         1.02
+        ]
+       },
+       "pm1": {
+        "body": [
+         [
+          -3.1,
+          0.95
+         ],
+         [
+          -0.62,
+          0
+         ]
+        ]
+       },
+       "pm2": {
+        "body": [
+         [
+          -0.62,
+          0
+         ],
+         [
+          1.182,
+          -0.673
+         ]
+        ]
+       },
+       "dopad": {
+        "pos": [
+         1.182,
+         -0.673
+        ]
+       }
+      },
+      "tempo": 3.4
+     },
+     "kamera": [
+      -0.62,
+      0.1,
+      6.5,
+      4.6
+     ]
+    },
+    {
+     "zmeny": {
+      "nerv": {
+       "videt": 0
+      },
+      "bulva": {
+       "videt": 0
+      },
+      "vnitrek": {
+       "videt": 0
+      },
+      "rohovka": {
+       "videt": 0
+      },
+      "cocka": {
+       "videt": 0
+      },
+      "sit1": {
+       "videt": 0
+      },
+      "sit2": {
+       "videt": 0
+      },
+      "pk": {
+       "videt": 0
+      },
+      "pm1": {
+       "videt": 0
+      },
+      "pm2": {
+       "videt": 0
+      },
+      "dopad": {
+       "videt": 0
+      },
+      "krizek": {
+       "videt": 0
+      },
+      "mince": {
+       "videt": 0
+      },
+      "abu": {
+       "videt": 1
+      },
+      "ast0": {
+       "videt": 1
+      },
+      "ad0": {
+       "videt": 1
+      },
+      "ad1": {
+       "videt": 1
+      },
+      "ad2": {
+       "videt": 1
+      },
+      "ad3": {
+       "videt": 1
+      },
+      "ad4": {
+       "videt": 1
+      },
+      "ad5": {
+       "videt": 1
+      },
+      "ad6": {
+       "videt": 1
+      },
+      "ad7": {
+       "videt": 1
+      },
+      "ad8": {
+       "videt": 1
+      },
+      "l0": {
+       "videt": 1
+      },
+      "l1": {
+       "videt": 1
+      },
+      "l2": {
+       "videt": 1
+      },
+      "l3": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      19.85,
+      -0.1,
+      4.5,
+      4.6
+     ]
+    },
+    {
+     "zmeny": {
+      "abu": {
+       "videt": 0
+      },
+      "ast0": {
+       "videt": 0
+      },
+      "ad0": {
+       "videt": 0
+      },
+      "ad1": {
+       "videt": 0
+      },
+      "ad2": {
+       "videt": 0
+      },
+      "ad3": {
+       "videt": 0
+      },
+      "ad4": {
+       "videt": 0
+      },
+      "ad5": {
+       "videt": 0
+      },
+      "ad6": {
+       "videt": 0
+      },
+      "ad7": {
+       "videt": 0
+      },
+      "ad8": {
+       "videt": 0
+      },
+      "l0": {
+       "videt": 0
+      },
+      "l1": {
+       "videt": 0
+      },
+      "l2": {
+       "videt": 0
+      },
+      "l3": {
+       "videt": 0
+      },
+      "bbu": {
+       "videt": 1
+      },
+      "bst0": {
+       "videt": 1
+      },
+      "bst1": {
+       "videt": 1
+      },
+      "bd0": {
+       "videt": 1
+      },
+      "bd1": {
+       "videt": 1
+      },
+      "bd2": {
+       "videt": 1
+      },
+      "bd3": {
+       "videt": 1
+      },
+      "bd4": {
+       "videt": 1
+      },
+      "bd5": {
+       "videt": 1
+      },
+      "ld": {
+       "videt": 1
+      },
+      "ld2": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20.45,
+      -3.4,
+      5.5,
+      4.2
+     ]
+    },
+    {
+     "zmeny": {
+      "bbu": {
+       "videt": 0
+      },
+      "bst0": {
+       "videt": 0
+      },
+      "bst1": {
+       "videt": 0
+      },
+      "bd0": {
+       "videt": 0
+      },
+      "bd1": {
+       "videt": 0
+      },
+      "bd2": {
+       "videt": 0
+      },
+      "bd3": {
+       "videt": 0
+      },
+      "bd4": {
+       "videt": 0
+      },
+      "bd5": {
+       "videt": 0
+      },
+      "ld": {
+       "videt": 0
+      },
+      "ld2": {
+       "videt": 0
+      },
+      "cbu": {
+       "videt": 1
+      },
+      "cst0": {
+       "videt": 1
+      },
+      "cst1": {
+       "videt": 1
+      },
+      "cd0": {
+       "videt": 1
+      },
+      "cd1": {
+       "videt": 1
+      },
+      "cd2": {
+       "videt": 1
+      },
+      "cd3": {
+       "videt": 1
+      },
+      "dbu": {
+       "videt": 1
+      },
+      "dst0": {
+       "videt": 1
+      },
+      "dd0": {
+       "videt": 1
+      },
+      "dd1": {
+       "videt": 1
+      },
+      "dd2": {
+       "videt": 1
+      },
+      "dd3": {
+       "videt": 1
+      },
+      "dd4": {
+       "videt": 1
+      },
+      "o0": {
+       "videt": 1
+      },
+      "o1": {
+       "videt": 1
+      },
+      "chob": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      39.95,
+      -0.1,
+      5.1,
+      6.4
+     ]
+    },
+    {
+     "zmeny": {
+      "cbu": {
+       "videt": 0
+      },
+      "cst0": {
+       "videt": 0
+      },
+      "cst1": {
+       "videt": 0
+      },
+      "cd0": {
+       "videt": 0
+      },
+      "cd1": {
+       "videt": 0
+      },
+      "cd2": {
+       "videt": 0
+      },
+      "cd3": {
+       "videt": 0
+      },
+      "dbu": {
+       "videt": 0
+      },
+      "dst0": {
+       "videt": 0
+      },
+      "dd0": {
+       "videt": 0
+      },
+      "dd1": {
+       "videt": 0
+      },
+      "dd2": {
+       "videt": 0
+      },
+      "dd3": {
+       "videt": 0
+      },
+      "dd4": {
+       "videt": 0
+      },
+      "o0": {
+       "videt": 0
+      },
+      "o1": {
+       "videt": 0
+      },
+      "chob": {
+       "videt": 0
+      },
+      "dira": {
+       "videt": 1
+      },
+      "obraz": {
+       "videt": 1
+      },
+      "obkr": {
+       "videt": 1
+      },
+      "obmi": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Posuň minci",
+       "en": "Move the coin"
+      },
+      "zmeny": {
+       "obmi": {
+        "pos": [
+         61.1,
+         0.1
+        ]
+       }
+      },
+      "tempo": 3
+     },
+     "kamera": [
+      60,
+      0,
+      4.5,
+      4.6
+     ]
+    },
+    {
+     "zmeny": {
+      "dira": {
+       "videt": 0
+      },
+      "obmi": {
+       "videt": 0
+      },
+      "kruzek": {
+       "videt": 1
+      },
+      "mozek": {
+       "videt": 1
+      },
+      "mz": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      60,
+      0.65,
+      4.6,
+      5.9
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "sem se díváš",
+      "en": "you look here"
+     },
+     "u": [
+      -3.0,
+      -0.5
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "mince",
+      "en": "coin"
+     },
+     "u": "mince",
+     "od": 0,
+     "do": 0,
+     "posun": [
+      0.05,
+      0.44
+     ]
+    },
+    {
+     "text": {
+      "cs": "čočka",
+      "en": "lens"
+     },
+     "u": [
+      -1.05,
+      -0.85
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "do mozku",
+      "en": "to the brain"
+     },
+     "u": [
+      2.05,
+      -1.95
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "tady nic nevidí",
+      "en": "sees nothing here"
+     },
+     "u": [
+      1.35,
+      -1.05
+     ],
+     "od": 0,
+     "do": 0,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "světlo",
+      "en": "light"
+     },
+     "u": [
+      18.2,
+      1.55
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "dráty k mozku",
+      "en": "wires to the brain"
+     },
+     "u": [
+      19.7,
+      -2.2
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "buňky na světlo",
+      "en": "light cells"
+     },
+     "u": [
+      21,
+      2.05
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "tady buňky chybí",
+      "en": "no cells here"
+     },
+     "u": [
+      18.75,
+      -3.9
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "dráty jdou ven",
+      "en": "wires go out"
+     },
+     "u": [
+      22.55,
+      -2.95
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "člověk",
+      "en": "human"
+     },
+     "u": [
+      38.6,
+      2.6
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "chobotnice",
+      "en": "octopus"
+     },
+     "u": [
+      38.5,
+      -0.35
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "dráty vzadu",
+      "en": "wires behind"
+     },
+     "u": [
+      41.55,
+      -2.95
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "díra",
+      "en": "hole"
+     },
+     "u": [
+      42.1,
+      1.98
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "sem se díváš",
+      "en": "you look here"
+     },
+     "u": [
+      58.95,
+      -0.42
+     ],
+     "od": 4,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "slepá skvrna",
+      "en": "blind spot"
+     },
+     "u": [
+      61.1,
+      -0.72
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "mince",
+      "en": "coin"
+     },
+     "u": "obmi",
+     "od": 4,
+     "do": 4,
+     "posun": [
+      0,
+      0.52
+     ],
+     "jen": 0
+    },
+    {
+     "text": {
+      "cs": "mozek díru vyplní",
+      "en": "the brain fills the hole"
+     },
+     "u": [
+      60,
+      3.4
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "mince je tady",
+      "en": "the coin is here"
+     },
+     "u": [
+      61.1,
+      -0.72
+     ],
+     "od": 5,
+     "do": 5
+    }
+   ]
+  }
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Najdi svou slepou skvrnu",
+    "en": "Find your blind spot"
+   },
+   "p": [
+    {
+     "cs": "Nakresli na bílý papír křížek. Osm centimetrů napravo od něj udělej černou tečku širokou asi centimetr. Zavři levé oko a pravým se dívej jen na křížek. Papír pomalu přibližuj a oddaluj. Asi 28 centimetrů od oka tečka zmizí.",
+     "en": "Draw a cross on white paper. Eight centimetres to the right, draw a black dot about a centimetre wide. Close your left eye and look only at the cross with your right. Slowly move the paper closer and farther. About 28 centimetres from your eye the dot disappears."
+    },
+    {
+     "cs": "Všimni si, co je místo ní. Žádná díra, jen bílý papír. Oko přitom z toho místa mozku nic neposlalo, ani o tečce, ani o papíru.",
+     "en": "Notice what is there instead. No hole, just white paper. Yet the eye sent the brain nothing from that place, neither about the dot nor about the paper."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Dráty jsou před buňkami",
+    "en": "The wires are in front of the cells"
+   },
+   "p": [
+    {
+     "cs": "Zadní stěnu oka pokrývá sítnice (vrstva vzadu v oku, která vnímá světlo). Je silná jen asi půl milimetru. Jsou v ní buňky, které reagují na světlo. Zprávu od nich odnášejí do mozku tenká vlákna. Na obrázku jsou to žluté dráty. Z jednoho oka jich vede asi milion.",
+     "en": "The back wall of the eye is covered by the retina (the light-sensing layer at the back of the eye). It is only about half a millimetre thick. It holds cells that react to light. Thin fibres carry their message to the brain. In the picture they are the yellow wires. About a million of them leave each eye."
+    },
+    {
+     "cs": "Čekal bys, že buňky budou vepředu, kudy světlo přichází. V lidském oku je to obráceně. Světlo nejdřív projde mezi dráty a teprve za nimi narazí na buňky.",
+     "en": "You would expect the cells to be in front, where the light comes in. In the human eye it is the other way round. Light first passes the wires and only then reaches the cells."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Jedno místo, kudy vedou ven",
+    "en": "One place where they leave"
+   },
+   "p": [
+    {
+     "cs": "Dráty začínají uvnitř oka, ale mozek je venku. Všechny se proto sejdou na jednom místě a projdou stěnou oka ven. To místo je velké asi 2 krát 1,5 milimetru.",
+     "en": "The wires start inside the eye, but the brain is outside. So they all meet in one place and pass out through the wall. That place is about 2 by 1.5 millimetres."
+    },
+    {
+     "cs": "Kde vedou dráty, nezbylo místo na buňky. Světlo tam dopadá, ale nemá ho co zachytit. Říká se tomu slepá skvrna. V roce 1668 ji popsal francouzský přírodovědec Edme Mariotte. Dělal podobný pokus jako ty, jen s kousky papíru a asi ze tří metrů.",
+     "en": "Where the wires go, there was no room for cells. Light lands there, but nothing catches it. It is called the blind spot. The French naturalist Edme Mariotte described it in 1668. He did an experiment much like yours, only with scraps of paper and from about three metres away."
+    },
+    {
+     "cs": "Na délku natažené ruky zakryje slepá skvrna plochu asi 5 krát 7 centimetrů. Schová se do ní celá mince.",
+     "en": "At arm's length the blind spot covers an area of about 5 by 7 centimetres. A whole coin fits inside."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Proč si ničeho nevšimneš",
+    "en": "Why you notice nothing"
+   },
+   "p": [
+    {
+     "cs": "Když máš otevřené obě oči, pomáhají si. Co nevidí jedno, vidí druhé. Pokus jsi ale dělal s jedním okem a díra se neukázala ani tak.",
+     "en": "With both eyes open, they help each other. What one misses, the other sees. But you did the experiment with one eye, and still no hole appeared."
+    },
+    {
+     "cs": "Postará se o to mozek. Vezme barvu a vzor z okraje díry a protáhne je přes ni. Když přes skvrnu vede čára a na obou stranách pokračuje, uvidíš ji celou. Když ale malá věc leží celá uvnitř, mozek o ní neví. Proto ti tečka zmizela.",
+     "en": "Your brain takes care of it. It takes the colour and pattern from the edge of the hole and stretches them across. If a line crosses the spot and continues on both sides, you see it whole. But if a small thing lies entirely inside, the brain does not know about it. That is why your dot vanished."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Chobotnice ji nemá",
+    "en": "An octopus does not have one"
+   },
+   "p": [
+    {
+     "cs": "Chobotnice má oko s čočkou, na pohled podobné našemu. Její buňky ale míří ke světlu a dráty z nich odcházejí dozadu. Nikde nemusí projít mezi buňkami, a tak díra nevznikne.",
+     "en": "An octopus has an eye with a lens that looks a lot like ours. But its cells point towards the light and the wires leave from the back. They never have to pass between the cells, so there is no hole."
+    },
+    {
+     "cs": "Obě oči totiž vznikají jinak. Naše sítnice roste u nenarozeného dítěte z výběžku mozku. Oko chobotnice začíná jako ztluštělé místo na povrchu těla.",
+     "en": "That is because the two eyes form differently. In an unborn baby our retina grows out of the brain. An octopus eye starts as a thickened patch on the surface of the body."
+    }
+   ]
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Pokus: čemu lidé věří víc",
+   "en": "An experiment: what people trust more"
+  },
+  "p": [
+   {
+    "cs": "V roce 2017 vydali vědci z Německa výsledky pokusu. Lidé se dívali na křížek uprostřed obrazovky. Vedle něj se objevily dva pruhované kruhy. Měli vybrat ten, jehož pruhy nejsou přerušené.",
+    "en": "In 2017 scientists from Germany published an experiment. People looked at a cross in the middle of a screen. Two striped circles appeared beside it. They had to pick the one whose stripes were not broken."
+   },
+   {
+    "cs": "Jeden kruh viděli normálně. Druhý ležel na slepé skvrně, takže jeho střed domyslel mozek. Oba vypadaly stejně. Rozumné bylo věřit tomu, který oko opravdu vidělo celý.",
+    "en": "They saw one circle normally. The other lay on the blind spot, so the brain made up its middle. Both looked the same. The sensible choice was the circle the eye really saw whole."
+   },
+   {
+    "cs": "Lidé dělali opak. Kdyby vybírali náhodně, zvolili by kruh na skvrně v 50 případech ze 100. Vyšlo to zhruba na 65. Proč, to vědci zatím jistě nevědí. Doplněný obraz ale zjevně působí stejně skutečně jako pravý.",
+    "en": "People did the opposite. Choosing at random, they would have picked the circle on the blind spot 50 times out of 100. It came out at roughly 65. The scientists are not yet sure why. But the filled-in picture clearly feels as real as the true one."
+   }
+  ]
+ },
+ "otazky": [
+  {
+   "q": {
+    "cs": "Pravým okem se díváš na křížek. Přes slepou skvrnu vede čára a uvnitř skvrny je v ní malá mezera. Co uvidíš?",
+    "en": "You look at a cross with your right eye. A line crosses your blind spot, with a small gap in it inside the spot. What do you see?"
+   },
+   "a": [
+    {
+     "cs": "Celou čáru bez mezery",
+     "en": "A whole line with no gap"
+    },
+    {
+     "cs": "Čáru s mezerou uprostřed",
+     "en": "A line with a gap in the middle"
+    },
+    {
+     "cs": "Dva konce čáry a mezi nimi tmu",
+     "en": "Two line ends with darkness between"
+    }
+   ],
+   "proc": {
+    "cs": "Mezera leží celá tam, kde chybějí buňky, a tak o ní mozek neví. Vidí jen, že čára na obou stranách pokračuje, a protáhne ji. Tmu by oko muselo nahlásit. Ono nehlásí nic.",
+    "en": "The gap lies entirely where there are no cells, so the brain does not know about it. It only sees the line continue on both sides and stretches it across. The eye would have to report darkness. It reports nothing."
+   }
+  },
+  {
+   "q": {
+    "cs": "Jedno oko máš zavřené. Přesně ve slepé skvrně druhého se rozsvítí malá kontrolka. Co se stane?",
+    "en": "One eye is closed. A tiny light turns on exactly in the blind spot of the other. What happens?"
+   },
+   "a": [
+    {
+     "cs": "Neuvidíš ji a nic tě neupozorní",
+     "en": "You miss it and nothing warns you"
+    },
+    {
+     "cs": "Neuvidíš ji, ale všimneš si díry",
+     "en": "You miss it but notice a hole"
+    },
+    {
+     "cs": "Uvidíš ji, mozek ji doplní",
+     "en": "You see it, the brain fills it in"
+    }
+   ],
+   "proc": {
+    "cs": "Mozek doplňuje jen to, co vidí kolem díry. O malém světle uvnitř neví. Stačí ale pohnout okem a kontrolka se objeví.",
+    "en": "The brain fills in only what it sees around the hole. It knows nothing about a small light inside. But move your eye and the light appears."
+   }
+  },
+  {
+   "q": {
+    "cs": "Zvíře má buňky otočené ke světlu a dráty mu vedou dozadu. Za okem se spojí do jednoho tlustého svazku. Má slepou skvrnu?",
+    "en": "An animal has cells facing the light and wires leading out the back. Behind the eye they join into one thick bundle. Does it have a blind spot?"
+   },
+   "a": [
+    {
+     "cs": "Nemá, dráty nevedou mezi buňkami",
+     "en": "No, the wires do not pass between the cells"
+    },
+    {
+     "cs": "Má, každý svazek dělá v oku díru",
+     "en": "Yes, every bundle makes a hole in the eye"
+    },
+    {
+     "cs": "Má, jeden svazek je moc tlustý",
+     "en": "Yes, a single bundle is too thick"
+    }
+   ],
+   "proc": {
+    "cs": "Díra vznikne jen tam, kde se dráty musí protáhnout mezi buňkami. Tady jsou od začátku za nimi. Co udělají potom, už nevadí.",
+    "en": "A hole forms only where wires have to squeeze between the cells. Here they are behind them from the start. What they do later makes no difference."
+   }
+  }
+ ],
+ "dal": {
+  "videa": [
+   {
+    "nazev": "Why Do We Have Blind Spots?",
+    "url": "https://www.youtube.com/watch?v=zjTCbL2wbRk",
+    "jazyk": "en",
+    "kanal": "SciShow",
+    "delka": "2:28",
+    "proc": {
+     "cs": "Zmíní malou studii, podle které by se slepá skvrna dala cvičením možná trochu zmenšit.",
+     "en": "It mentions a small study suggesting that practice might shrink the blind spot slightly."
+    }
+   },
+   {
+    "nazev": "The evolution of the human eye",
+    "url": "https://www.ted.com/talks/joshua_harvey_the_evolution_of_the_human_eye",
+    "jazyk": "en",
+    "kanal": "TED-Ed, Joshua Harvey",
+    "delka": "4:28",
+    "proc": {
+     "cs": "Animace ukazuje vývoj oka od skvrny citlivé na světlo u jednobuněčných tvorů po oko s čočkou. Zmíní i slepou skvrnu a oči hlavonožců.",
+     "en": "The animation follows the eye from the light-sensitive spot of single-celled organisms to an eye with a lens. It also mentions the blind spot and cephalopod eyes."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "Důkaz slepé skvrny (Masarykova univerzita, návod k pokusu)",
+    "url": "https://sci.muni.cz/botany/rotreklova/pokusy/Zrak_slepa_skvrna.PDF",
+    "jazyk": "cs",
+    "proc": {
+     "cs": "Dva obrázky k vytištění: na jednom mizí kruh a čtverec, na druhém se přerušený pruh spojí.",
+     "en": "Two pictures to print, in Czech: in one a circle and a square vanish, in the other a broken bar joins up."
+    }
+   },
+   {
+    "nazev": "Mind the Gap (Scientific American)",
+    "url": "https://www.scientificamerican.com/article/mind-the-gap/",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Další domácí pokusy, třeba které ze dvou zkřížených čar mozek dá přednost.",
+     "en": "More experiments to try at home, such as which of two crossing lines the brain completes."
+    }
+   },
+   {
+    "nazev": "Humans treat unreliable filled-in percepts as more real than veridical ones (eLife, 2017)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Celá studie z příkladu, včetně všech pěti pokusů a námitek recenzentů.",
+     "en": "The full study from the example, with all five experiments and the reviewers' objections."
+    }
+   },
+   {
+    "nazev": "The Eye of the Common Octopus (Frontiers in Physiology, 2020)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6971404",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Podrobný přehled chobotničího oka: čočka, zornice, ostrost i polarizované světlo.",
+     "en": "A detailed review of the octopus eye: lens, pupil, sharpness and polarised light."
+    }
+   },
+   {
+    "nazev": "Is our retina really upside down? (Current Biology, 2022)",
+    "url": "https://sussex.figshare.com/articles/journal_contribution/Is_our_retina_really_upside_down_/23494625",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Proč obrácená sítnice nemusí být chyba. Na stránce je volně abstrakt a odkaz na rukopis v PDF.",
+     "en": "Why a reversed retina need not be a mistake. The page has a free abstract and a link to the manuscript as a PDF."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Slepá skvrna leží asi 16° stranou a 2° pod vodorovnou osou",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568268",
+   "citace": "typically centered about 16° temporal to the foveola, 2° below the horizontal meridian"
+  },
+  {
+   "tvrzeni": "Střed slepé skvrny je asi 15° v zevní části zorného pole",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103407/",
+   "citace": "located in the temporal visual field with its center at approximately 15°"
+  },
+  {
+   "tvrzeni": "Průměr obvykle 4 až 5°",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+   "citace": "the blind spot typically has a diameter of 4°–5°"
+  },
+  {
+   "tvrzeni": "Jiné měření: 4,1° x 6,5°",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4839707",
+   "citace": "4.1° (SD 1.0°) horizontally and 6.5° (SD 0.8°) vertically"
+  },
+  {
+   "tvrzeni": "Na 60 cm odpovídá 5° x 7° ploše 5,2 x 7,3 cm",
+   "zdroj": "vypocet: 2*60*tan(2,5°)=5,2; 2*60*tan(3,5°)=7,3",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Tečka 8 cm od křížku je v úhlu 16° na vzdálenosti 28 cm",
+   "zdroj": "vypocet: 8/tan(16°)=27,9",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Ve slepé skvrně nejsou světločivné buňky",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568268",
+   "citace": "The optic disc is a photoreceptor-free region that encodes no visual information"
+  },
+  {
+   "tvrzeni": "Nerv nenechává místo pro světločivné buňky",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+   "citace": "the presence of the optic nerve leaves no space for light-sensitive receptors"
+  },
+  {
+   "tvrzeni": "Sítnice je silná asi 0,5 mm",
+   "zdroj": "https://www.ncbi.nlm.nih.gov/books/NBK11533/",
+   "citace": "The retina is approximately 0.5 mm thick"
+  },
+  {
+   "tvrzeni": "Světlo musí projít sítnicí k tyčinkám a čípkům",
+   "zdroj": "https://www.ncbi.nlm.nih.gov/books/NBK11533/",
+   "citace": "Light must, therefore, travel through the thickness of the retina"
+  },
+  {
+   "tvrzeni": "Tyčinky a čípky leží nejdál od čočky",
+   "zdroj": "https://www.ncbi.nlm.nih.gov/books/NBK11533/",
+   "citace": "(the rods and cones) lie outermost in the retina"
+  },
+  {
+   "tvrzeni": "Gangliové buňky leží nejblíž k čočce",
+   "zdroj": "https://www.ncbi.nlm.nih.gov/books/NBK11533/",
+   "citace": "lie innermost in the retina closest to the lens and front of the eye"
+  },
+  {
+   "tvrzeni": "Vlákna gangliových buněk tvoří zrakový nerv",
+   "zdroj": "https://www.ncbi.nlm.nih.gov/books/NBK11533/",
+   "citace": "The optic nerve contains the ganglion cell axons running to the brain"
+  },
+  {
+   "tvrzeni": "Průměrně 1,023 milionu vláken v nervu",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11306597",
+   "citace": "the average number of fibres in each optic nerve was 1.023 million"
+  },
+  {
+   "tvrzeni": "Výstup nervu měří asi 2 x 1,5 mm",
+   "zdroj": "https://www.ncbi.nlm.nih.gov/books/NBK11533/",
+   "citace": "a circular to oval white area measuring about 2 x 1.5 mm across"
+  },
+  {
+   "tvrzeni": "Od středu ostrého vidění 4,5 až 5 mm",
+   "zdroj": "https://www.ncbi.nlm.nih.gov/books/NBK11533/",
+   "citace": "Approximately 17 degrees (4.5-5 mm)"
+  },
+  {
+   "tvrzeni": "S oběma očima doplňuje druhé oko",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568268",
+   "citace": "the missing information is compensated by visual inputs from the fellow eye"
+  },
+  {
+   "tvrzeni": "Druhé oko obvykle nahrazuje",
+   "zdroj": "https://www.scientificamerican.com/article/mind-the-gap/",
+   "citace": "after all, the other eye usually compensates"
+  },
+  {
+   "tvrzeni": "S jedním okem se neobjeví prázdné místo",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3119792",
+   "citace": "monocular viewing does not lead to the appearance of a blank patch"
+  },
+  {
+   "tvrzeni": "Doplňuje se jas, barva, povrch i pohyb",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103407/",
+   "citace": "the brightness, color, texture and even motion from the surround"
+  },
+  {
+   "tvrzeni": "Doplnění z barvy a povrchu okolí",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3119792",
+   "citace": "the blind spot from the surrounding color and texture"
+  },
+  {
+   "tvrzeni": "Stačí proužek 0,05°",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3119792",
+   "citace": "Even an extremely narrow border (0.05 deg) surrounding the blind spot"
+  },
+  {
+   "tvrzeni": "Prstenec kolem skvrny vypadá jako kotouč",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3119792",
+   "citace": "perceived as a disc in a background of rings"
+  },
+  {
+   "tvrzeni": "Žlutý prstenec se vyplní žlutou",
+   "zdroj": "https://www.scientificamerican.com/article/mind-the-gap/",
+   "citace": "you will see a yellow disk instead of a ring"
+  },
+  {
+   "tvrzeni": "Mozek nepoužije pravidelnost celé tapety",
+   "zdroj": "https://www.scientificamerican.com/article/mind-the-gap/",
+   "citace": "your visual system performs a strictly local computation"
+  },
+  {
+   "tvrzeni": "Čára přes skvrnu vypadá celá",
+   "zdroj": "https://www.scientificamerican.com/article/mind-the-gap/",
+   "citace": "The missing segment of the line appears complete"
+  },
+  {
+   "tvrzeni": "Co končí uvnitř, vypadá useknuté",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4839707",
+   "citace": "it is perceived as \"cut off\" at the boundary"
+  },
+  {
+   "tvrzeni": "Doplnění je aktivní děj",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3119792",
+   "citace": "is likely to reflect active processes"
+  },
+  {
+   "tvrzeni": "Doplnění není jen přehlédnutí",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568268",
+   "citace": "rather than a failure to notice that information is missing"
+  },
+  {
+   "tvrzeni": "Makakové, 20 z 82 buněk odpovídalo",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773023",
+   "citace": "20 neurons (24%) were classified as responsive to the surface stimulus"
+  },
+  {
+   "tvrzeni": "Receptivní pole přesahují slepou skvrnu",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773023",
+   "citace": "very large binocular receptive fields that extended outside the blind spot"
+  },
+  {
+   "tvrzeni": "Chobotnice má buňky otočené ke světlu",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6971404",
+   "citace": "everted retinae with the rhabdomeric photoreceptors pointing towards the light"
+  },
+  {
+   "tvrzeni": "Vlákna odcházejí ve svazcích asi po 20",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6971404",
+   "citace": "in bundles of approximately 20 axons, each through holes in the sclera"
+  },
+  {
+   "tvrzeni": "Vlákna vedou přímo do zrakových laloků mozku",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6971404",
+   "citace": "project directly to the large optic lobes"
+  },
+  {
+   "tvrzeni": "Přímá sítnice nemá slepou skvrnu",
+   "zdroj": "https://aes.amegroups.org/article/view/4156/html",
+   "citace": "the absence of blind spot and angioscotomas"
+  },
+  {
+   "tvrzeni": "Oko obratlovců vzniká z výběžku mozku",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578360",
+   "citace": "optic primordia from the diencephalic region of the forebrain"
+  },
+  {
+   "tvrzeni": "Lidské oko vzniká jako výběžek mozku",
+   "zdroj": "https://www.discoverwildlife.com/animal-facts/how-did-eyes-evolve",
+   "citace": "Our eyes originate instead as extensions of the brain"
+  },
+  {
+   "tvrzeni": "U olihně vzniká sítnice z povrchové ztluštěniny",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578360",
+   "citace": "Placodal cells contribute to the retina"
+  },
+  {
+   "tvrzeni": "Ehinger, pokus 1: 24 lidí",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+   "citace": "For the first experiment, 24 subjects entered the analysis"
+  },
+  {
+   "tvrzeni": "Každý kruh vidělo jen jedno oko",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+   "citace": "each stimulus was visible to a single eye only"
+  },
+  {
+   "tvrzeni": "98,8 % správně u jednoznačných případů",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+   "citace": "the continuous stimulus in an average of 98.8% of trials"
+  },
+  {
+   "tvrzeni": "Vložka ve slepé skvrně není vidět",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+   "citace": "shown in the blind spot but rendered invisible by filling-in"
+  },
+  {
+   "tvrzeni": "Autoři čekali jiný výsledek",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+   "citace": "in contrast to our expectations"
+  },
+  {
+   "tvrzeni": "Vysvětlení je předběžné",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+   "citace": "vague and speculative"
+  },
+  {
+   "tvrzeni": "Měření u 12 lidí: šířka 6,28°, výška 7,02°",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568268",
+   "citace": "the blind spot width was 6.28°"
+  },
+  {
+   "tvrzeni": "Jiný údaj: 6 x 8°",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103407/",
+   "citace": "a relatively large (6 × 8°) area in the visual field"
+  },
+  {
+   "tvrzeni": "Průměry šířky zhruba 4 až 6° (4,1; 5,2; 6,0; 6,28) a výšky 6 až 8° (6,2; 6,5; 7,02; 8), střed 5 x 7°",
+   "zdroj": "vypocet: (4+6)/2=5; (6+8)/2=7",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "V bodě nejostřejšího vidění jsou ostatní vrstvy odsunuté",
+   "zdroj": "https://www.ncbi.nlm.nih.gov/books/NBK11533/",
+   "citace": "the other layers of the retina are displaced concentrically"
+  },
+  {
+   "tvrzeni": "Mariotte 1668, původní dopis: papír zmizel asi v deseti stopách",
+   "zdroj": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-101271/",
+   "citace": "being about 10. foot distant, the second paper totally disappear'd"
+  },
+  {
+   "tvrzeni": "Životopis uvádí devět stop, rok 1668 a dvě stopy",
+   "zdroj": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/edme-mariotte",
+   "citace": "backed away about nine feet"
+  },
+  {
+   "tvrzeni": "Mariotte pokládal za orgán vidění cévnatku",
+   "zdroj": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/edme-mariotte",
+   "citace": "the choroid coat behind the retina"
+  },
+  {
+   "tvrzeni": "Mariotte v dopise: vidění je v cévnatce",
+   "zdroj": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-101271/",
+   "citace": "if it be in the Choroides that Vision is made"
+  },
+  {
+   "tvrzeni": "Pecquet v odpovědi hájil sítnici, slepé místo připisoval cévám",
+   "zdroj": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-101271/",
+   "citace": "I see it not cogent, to abandon the Plea of the Retina"
+  },
+  {
+   "tvrzeni": "Nezávislý pokus: prstenec kolem skvrny se vyplní, někdo vidí střed tmavší",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103407/",
+   "citace": "subjects reported uniform and complete filling-in"
+  },
+  {
+   "tvrzeni": "Střed kotouče je pro některé tmavší",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103407/",
+   "citace": "the center of the colored disk appeared darker than the periphery"
+  },
+  {
+   "tvrzeni": "Prstenec na tapetě vidí jako kotouč většina lidí",
+   "zdroj": "https://www.scientificamerican.com/article/mind-the-gap/",
+   "citace": "most people see the yellow disk pop out conspicuously"
+  },
+  {
+   "tvrzeni": "Barva blíž k bodu pohledu (vnitřní půlka) zaplní asi 75 %",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103407/",
+   "citace": "typically filled in about 75% of the blind spot area"
+  },
+  {
+   "tvrzeni": "Barvy nahoře a dole se setkají zhruba uprostřed",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103407/",
+   "citace": "equal filling-in by both colors, meeting approximately in the middle"
+  },
+  {
+   "tvrzeni": "Nerovnost autoři spojují se zvětšením v mozkové kůře",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103407/",
+   "citace": "might be related to retinal eccentricity and the cortical magnification factor"
+  },
+  {
+   "tvrzeni": "Chobotnice a olihně slepou skvrnu nemají",
+   "zdroj": "https://www.nationalgeographic.com/science/article/living-optic-fibres-bypass-the-retinas-incompetent-design",
+   "citace": "they have no blind spot"
+  },
+  {
+   "tvrzeni": "Hlavonožci slepou skvrnu nemají",
+   "zdroj": "https://evolution-outreach.biomedcentral.com/articles/10.1007/s12052-008-0076-1",
+   "citace": "the optic nerve does not pass through the retina in cephalopods"
+  },
+  {
+   "tvrzeni": "Chobotnice obecná: ztluštění, vchlípení oka, uzavřený váček",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7164171",
+   "citace": "Mouth and eye invagination"
+  },
+  {
+   "tvrzeni": "Oko chobotnice vzniká z povrchu těla, který se vchlípí",
+   "zdroj": "https://www.discoverwildlife.com/animal-facts/how-did-eyes-evolve",
+   "citace": "formed by a patch of the external surface pulling in on itself"
+  },
+  {
+   "tvrzeni": "Müllerovy buňky vedou světlo sítnicí, měřeno hlavně na morčatech",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/1895942",
+   "citace": "individual Müller cells act as optical fibers"
+  },
+  {
+   "tvrzeni": "Přenos světla má malé ztráty",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/1895942",
+   "citace": "with minimal distortion and low loss"
+  },
+  {
+   "tvrzeni": "Müllerovy buňky vedou světlo k světločivným buňkám",
+   "zdroj": "https://www.nationalgeographic.com/science/article/living-optic-fibres-bypass-the-retinas-incompetent-design",
+   "citace": "channel it to the light sensors as a tight beam"
+  },
+  {
+   "tvrzeni": "Poloha na slepé skvrně zvedá šanci na výběr o 15,01 procentního bodu (odhad modelu)",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+   "citace": "with a 15.01% preference for stimuli presented in the temporal visual field"
+  },
+  {
+   "tvrzeni": "Co hodnota znamená",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+   "citace": "These transformed values represent the additive probability (in %)"
+  },
+  {
+   "tvrzeni": "Zhruba 65 ze 100 místo 50, když jinak rozhoduje náhoda",
+   "zdroj": "vypocet: 50 + 15,01",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Slabší přednost i nad slepou skvrnou (6,63 proti 12,5)",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845",
+   "citace": "The bias was nevertheless stronger inside the blind spot"
+  }
+ ],
+ "styl": "skicak",
+ "pohled": [
+  {
+   "cs": "Vědci se přeli, jestli mozek díru opravdu vyplní, nebo jen přehlíží, že něco chybí. Pokusy mluví spíš pro vyplnění. U opic našli v mozku buňky patřící ke slepé skvrně, které reagovaly, když ji zakryla velká barevná plocha. Bylo jich ale jen 20 z 82.",
+   "en": "Scientists have argued over whether the brain really fills the hole or just ignores that something is missing. Experiments point to filling in. In monkeys they found brain cells belonging to the blind spot that reacted when a large coloured area covered it. But that was only 20 out of 82."
+  },
+  {
+   "cs": "Někdo také říká, že je naše oko postavené špatně. Pokusy hlavně na očích morčat ale ukázaly, že některé buňky vedou světlo mezi dráty skoro beze ztrát.",
+   "en": "Some people also say our eye is badly built. But experiments, mostly on guinea pig eyes, showed that certain cells guide light past the wires with very little loss."
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Nakresli přes papír dlouhou čáru a místo tečky v ní nech malou mezeru. Dívej se jedním okem na křížek a najdi vzdálenost, ve které mezera zmizí a čára je celá.",
+   "en": "Draw a long line across the paper and leave a small gap where the dot was. Look at the cross with one eye and find the distance where the gap disappears and the line looks whole."
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Jak vidí zvířata, která mají oči po stranách hlavy?",
+     "en": "How do animals with eyes on the sides of their heads see?"
+    },
+    "hledej": {
+     "cs": "jak vidí zvířata s očima po stranách hlavy",
+     "en": "how do animals with eyes on the side see"
+    }
+   },
+   {
+    "q": {
+     "cs": "Proč někdo nerozezná červenou a zelenou?",
+     "en": "Why can some people not tell red from green?"
+    },
+    "hledej": {
+     "cs": "barvoslepost proč vzniká",
+     "en": "what causes colour blindness"
+    }
+   },
+   {
+    "q": {
+     "cs": "Co ještě si mozek domýšlí?",
+     "en": "What else does the brain make up?"
+    },
+    "hledej": {
+     "cs": "co si mozek domýšlí vnímání",
+     "en": "how the brain fills in missing information"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Optické klamy",
+     "en": "Optical illusions"
+    },
+    "proc": {
+     "cs": "Proč oklamou i toho, kdo ví, jak fungují?",
+     "en": "Why do they fool even people who know how they work?"
+    },
+    "hledej": {
+     "cs": "optické klamy jak fungují",
+     "en": "how do optical illusions work"
+    }
+   },
+   {
+    "t": {
+     "cs": "Jak vidíme barvy",
+     "en": "How we see colours"
+    },
+    "proc": {
+     "cs": "Je barva ve věci, nebo až v hlavě?",
+     "en": "Is colour in the thing, or in your head?"
+    },
+    "hledej": {
+     "cs": "jak oko vidí barvy",
+     "en": "how do eyes see colour"
+    }
+   },
+   {
+    "t": {
+     "cs": "Oči zvířat",
+     "en": "Animal eyes"
+    },
+    "proc": {
+     "cs": "Co vidí včela, kočka a orel, a ty ne?",
+     "en": "What can a bee, a cat and an eagle see that you cannot?"
+    },
+    "hledej": {
+     "cs": "jak vidí zvířata svět",
+     "en": "how animals see the world"
+    }
+   }
+  ]
+ }
+}

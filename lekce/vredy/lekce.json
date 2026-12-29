@@ -1,0 +1,1001 @@
+{
+ "id": "2027-01-03-vredy",
+ "barvy": {
+  "pozadi": "#04201f",
+  "pozadi2": "#0e5a55",
+  "akcent": "#ffb978"
+ },
+ "datum": "2027-01-03",
+ "obor": {
+  "cs": "slavné omyly a objevy",
+  "en": "famous mistakes and discoveries"
+ },
+ "titul": {
+  "cs": "Kdo opravdu může za vředy",
+  "en": "What really causes ulcers"
+ },
+ "uvod": {
+  "cs": "V roce 1979 uviděl australský lékař Robin Warren v kousku žaludku něco, co tam být nemělo. Začalo pátrání, co způsobuje vředy, tedy otevřené rány v žaludku a střevě.",
+  "en": "In 1979 the Australian doctor Robin Warren saw something in a piece of stomach that should not have been there. So began the search for what causes ulcers, open sores in the stomach and gut."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Co nejlíp ukázalo, že za vředy často může bakterie?",
+   "en": "What best showed that a bacterium is often behind ulcers?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Po její léčbě se vředy vracely méně",
+     "en": "After treating it, ulcers came back less"
+    }
+   },
+   {
+    "t": {
+     "cs": "Lékař ji vypil a dostal vřed",
+     "en": "A doctor drank it and got an ulcer"
+    },
+    "proc": {
+     "cs": "Lékař, který bakterii vypil, dostal zánět žaludku. Vřed u něj nevznikl.",
+     "en": "The doctor who drank the bacterium got an inflamed stomach. He did not develop an ulcer."
+    }
+   },
+   {
+    "t": {
+     "cs": "Našla se u pacientů s vředem",
+     "en": "It was found in patients with ulcers"
+    },
+    "proc": {
+     "cs": "Společný výskyt neřekne, co bylo dřív. Bakterie se mohla usadit až v nemocném žaludku.",
+     "en": "Finding two things together does not tell you which came first. The bacterium might have settled in a stomach that was already ill."
+    }
+   },
+   {
+    "t": {
+     "cs": "Zdraví lidé ji v žaludku nemají",
+     "en": "Healthy people don't carry it"
+    },
+    "proc": {
+     "cs": "Mají ji i zdraví lidé. V australském přístavu Fremantle ji v roce 1984 ukázal jednoduchý krevní test u 43 % zdravých dárců krve.",
+     "en": "Healthy people have it too. In 1984 a simple blood test found signs of it in 43% of healthy blood donors in the Australian port of Fremantle."
+    }
+   },
+   {
+    "t": {
+     "cs": "Léky proti kyselině vřed zahojily",
+     "en": "Drugs against acid healed the ulcer"
+    },
+    "proc": {
+     "cs": "Hojení po potlačení kyseliny ukazuje, že kyselina brání vředu, aby se zacelil. O bakterii tenhle výsledek nic neříká.",
+     "en": "Healing after acid is suppressed shows that acid keeps an ulcer from closing. It says nothing about the bacterium."
+    }
+   },
+   {
+    "t": {
+     "cs": "V laboratoři zředila hlen",
+     "en": "It thinned mucus in the laboratory"
+    },
+    "proc": {
+     "cs": "Pokus s hlenem vysvětluje, jak se bakterie dostane ke stěně žaludku. Neukazuje, jestli tam pak vznikne vřed.",
+     "en": "The mucus experiment explains how the bacterium reaches the stomach wall. It does not show whether an ulcer then forms there."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Ze 100 pacientů vyšetřených v roce 1982 mělo bakterii 58. Vřed na začátku střeva mělo jen 13 z nich.",
+    "en": "Of the 100 patients examined in 1982, 58 had the bacterium. Only 13 of them had an ulcer at the start of the gut."
+   },
+   {
+    "cs": "Když se dvě věci vyskytují spolu, může první způsobovat druhou, druhá první, nebo může mít obojí společnou příčinu.",
+    "en": "When two things occur together, the first may cause the second, the second may cause the first, or something else may cause both."
+   },
+   {
+    "cs": "Pokus na jednom zdravém člověku ověřil jen to, co se stane během dvou týdnů. Na otázku, jestli později vznikne vřed, odpovědět nemohl.",
+    "en": "An experiment on one healthy person tested only what happens within two weeks. It could not answer whether an ulcer forms later."
+   },
+   {
+    "cs": "Když odstraníš skutečnou příčinu, měl by ubýt i následek. Ověří se to na dvou skupinách pacientů, které se liší jen v tom, co dostaly.",
+    "en": "If you remove a real cause, the effect should decline too. You test this on two groups of patients who differ only in what they were given."
+   }
+  ],
+  "odpoved": {
+   "cs": "Když se bakterie odstranila, zahojené vředy se vracely mnohem méně než bez toho.",
+   "en": "When the bacterium was removed, healed ulcers came back far less often than without it."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "V žaludku umí žít bakterie Helicobacter pylori. Kyselinu kolem sebe zneškodní a stěna žaludku se kvůli ní zanítí.",
+   "en": "A bacterium called Helicobacter pylori can live in the stomach. It makes the acid around it harmless and inflames the stomach wall."
+  },
+  {
+   "cs": "Lidé s vředy ji často měli, ale to ještě nic nedokázalo. Nedokázal to ani lékař, který ji vypil: dostal zánět, vřed ne.",
+   "en": "People with ulcers often had it, but that proved nothing yet. Nor did the doctor who drank it: he got inflammation, not an ulcer."
+  },
+  {
+   "cs": "Rozhodly pokusy s léčbou. Když se bakterie odstranila, vředy se vracely mnohem méně.",
+   "en": "Treatment trials settled it. When the bacterium was removed, ulcers came back far less often."
+  }
+ ],
+ "nakres": {
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Stěnu žaludku kryje hlen a nad ním je kyselina. Většině bakterií takové prostředí nevyhovuje. Velikosti nejsou v měřítku, bakterie jsou proti stěně zvětšené.",
+     "en": "Mucus covers the stomach wall, with acid above it. Most bacteria cannot cope with this environment. Sizes are not to scale; the bacteria are enlarged relative to the wall."
+    },
+    "lenoch": {
+     "cs": "V žaludku je kyselina. Většina bakterií v ní nevydrží.",
+     "en": "The stomach is full of acid. Most bacteria can't last in it."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Spirálová bakterie rozkládá močovinu (odpadní látku, kterou tělo běžně vyrábí). Vzniká amoniak (látka, která ruší kyselinu) a okolí bakterie přestane být kyselé. Dosah v nákresu je jen přibližný.",
+     "en": "The spiral bacterium breaks down urea (a waste substance the body makes). This releases ammonia (a substance that cancels acid), so its surroundings stop being acidic. Reach is approximate."
+    },
+    "lenoch": {
+     "cs": "Tahle bakterie si kyselinu kolem sebe zneškodní.",
+     "en": "This bacterium neutralises the acid around itself."
+    }
+   },
+   {
+    "popis": {
+     "cs": "V kyselém hlenu bakterie uvázne, protože je to tuhý gel. Když kyselost klesne, hlen zřídne a bakterie propluje ke stěně. Ukázal to pokus s prasečím hlenem.",
+     "en": "Acidic mucus is a stiff gel, and the bacterium gets stuck in it. When acidity falls, the mucus thins and it swims to the wall. Tests used pig mucus."
+    },
+    "lenoch": {
+     "cs": "Hlen před ní zřídne a ona propluje až ke stěně.",
+     "en": "The mucus thins, and it swims through to the wall."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Stěna odpoví zánětem a pronikají do ní bílé krvinky. Až sem došel pokus, při kterém bakterii vypil lékař, který ji předtím v žaludku neměl. Vřed u něj nevznikl.",
+     "en": "The wall responds with inflammation, and white blood cells move in. This is as far as it got when a previously uninfected doctor drank the bacterium. He developed no ulcer."
+    },
+    "lenoch": {
+     "cs": "Stěna se zanítí. Lékař bakterii vypil: dostal zánět, vřed ne.",
+     "en": "The wall becomes inflamed. A doctor drank the bacterium: inflammation, but no ulcer."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Asi 10 až 15 % nakažených dostane za život vřed: kyselina poškodí zanícenou stěnu a vznikne otevřená jáma. Tady je v žaludku, vzniká ale i na začátku střeva.",
+     "en": "About 10 to 15% of infected people get an ulcer: acid leaves an open pit in the wall. Here it is in the stomach; it also forms in the gut."
+    },
+    "lenoch": {
+     "cs": "U některých lidí pak kyselina udělá ve stěně jámu, vřed.",
+     "en": "In some people, acid then makes a pit in the wall: an ulcer."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Každá postavička je člověk, kterému se zahojil vřed na začátku střeva. Červeným se vrátil: 64 ze 100 bez léčby proti bakterii, 13 ze 100 po ní. Přesná čísla jsou nejistá.",
+     "en": "Each figure is a person whose gut ulcer had healed. Red means it returned: 64 in 100 without treatment against the bacterium, 13 after it. Figures are uncertain."
+    },
+    "lenoch": {
+     "cs": "Červeným se vřed vrátil. Po léčbě proti bakterii jich bylo mnohem méně.",
+     "en": "Red means the ulcer returned. Treating the bacterium made that far rarer."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Co je vřed",
+    "en": "What an ulcer is"
+   },
+   "p": [
+    {
+     "cs": "Vřed je otevřená rána ve stěně žaludku nebo na začátku střeva. Poškozuje ji kyselina ze žaludku. Lékaři si proto dlouho mysleli, že viníkem je jen kyselina. Že jí má někdo moc, vysvětlovali stresem, povahou nebo kouřením.",
+     "en": "An ulcer is an open sore in the wall of the stomach or at the start of the gut. Stomach acid damages it. So for a long time doctors thought acid alone was to blame. They put having too much of it down to stress, personality or smoking."
+    },
+    {
+     "cs": "Léky proti kyselině vředy opravdu hojily. Jenže vředy se vracely. V jedné studii měli do dvou let nový vřed asi devět z deseti pacientů.",
+     "en": "Medicines against acid really did heal ulcers. But the ulcers came back. In one study about nine in ten patients had a new ulcer within two years."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Bakterie, která tam neměla být",
+    "en": "The bacterium that should not have been there"
+   },
+   "p": [
+    {
+     "cs": "V roce 1979 si lékař Robin Warren v australském Perthu prohlížel pod mikroskopem kousek žaludku. Uviděl malé zahnuté bakterie. Kolegové mu říkali, že v žaludku přece žádné bakterie nejsou.",
+     "en": "In 1979 the doctor Robin Warren in Perth, Australia, was looking at a piece of stomach under a microscope. He saw small curved bacteria. His colleagues told him there are no bacteria in the stomach."
+    },
+    {
+     "cs": "Tahle bakterie ale vyrábí látku, díky které kolem sebe kyselinu zruší. Hlen, který chrání stěnu žaludku, pak zřídne. Bakterie jím propluje až ke stěně a vyvolá tam zánět.",
+     "en": "But this bacterium makes a substance that cancels the acid around it. The mucus that protects the stomach wall then turns runny. The bacterium swims through it to the wall and causes inflammation there."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Spolu ještě neznamená kvůli",
+    "en": "Together does not mean because of"
+   },
+   "p": [
+    {
+     "cs": "V roce 1982 vyšetřil Warren s mladým lékařem Barrym Marshallem 100 pacientů. Všech 13 lidí s vředem na začátku střeva bakterii mělo. Vypadá to jako důkaz, ale není. Bakterie se mohla usadit až v žaludku, který už byl nemocný. A 45 lidí ji mělo, i když tenhle vřed neměli.",
+     "en": "In 1982 Warren and a young doctor, Barry Marshall, examined 100 patients. All 13 people with an ulcer at the start of the gut had the bacterium. It looks like proof, but it is not. The bacterium might have settled in a stomach that was already ill. And 45 people had it without having this kind of ulcer."
+    },
+    {
+     "cs": "Podobný příklad: v létě se prodá víc zmrzliny a víc lidí se spálí na slunci. Zmrzlina za to nemůže. Obojí přinese slunečné počasí.",
+     "en": "A similar case: in summer more ice cream is sold and more people get sunburnt. Ice cream is not to blame. Sunny weather brings both."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Co ukázal vypitý vzorek",
+    "en": "What the drink showed"
+   },
+   "p": [
+    {
+     "cs": "V roce 1984 Marshall bakterii sám vypil. Předtím mu v žaludku žádnou nenašli. Do deseti dnů tam byla a s ní zánět. Vřed ale nedostal a po dvou týdnech pokus skončil. Ukázal tedy, že bakterie dělá zánět. Že dělá i vředy, neukázal.",
+     "en": "In 1984 Marshall drank the bacterium himself. Doctors had checked beforehand and found none in his stomach. Within ten days it was there, and so was inflammation. But he did not get an ulcer, and after two weeks the experiment ended. So he showed that the bacterium causes inflammation. He did not show that it causes ulcers."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Co rozhodlo",
+    "en": "What settled it"
+   },
+   "p": [
+    {
+     "cs": "Když odstraníš skutečnou příčinu, má ubýt i následek. Vědci proto rozdělili pacienty losem. Jedni dostali léčbu proti bakterii, druzí ne. Los je důležitý, aby si byly obě skupiny podobné.",
+     "en": "If you remove the real cause, the effect should shrink too. So scientists split patients by lot. Some got treatment against the bacterium, others did not. The lot matters because it makes the two groups alike."
+    },
+    {
+     "cs": "Souhrn 27 takových pokusů vyšel jasně. Po léčbě se vřed na začátku střeva vrátil asi 13 lidem ze 100. Bez ní asi 64 ze 100. V roce 2005 dostali Warren a Marshall Nobelovu cenu.",
+     "en": "A summary of 27 such trials gave a clear picture. After treatment an ulcer at the start of the gut came back in about 13 people out of 100. Without it, in about 64 out of 100. In 2005 Warren and Marshall received the Nobel Prize."
+    },
+    {
+     "cs": "Příčina tu neznamená, že onemocní každý. Vřed za život dostane asi 10 až 15 % lidí s touto bakterií.",
+     "en": "Being a cause does not mean everyone falls ill. About 10 to 15% of people with this bacterium get an ulcer in their lifetime."
+    }
+   ]
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Čtrnáct dní Barryho Marshalla",
+   "en": "Barry Marshall's fourteen days"
+  },
+  "p": [
+   {
+    "cs": "Marshall nejdřív zkusil nakazit selata, ale bakterie se v nich neuchytila. Rozhodl se tedy pro sebe. Komisi, která pokusy na lidech schvaluje, předem nepožádal.",
+    "en": "Marshall first tried to infect piglets, but the bacterium did not settle in them. So he chose himself. He did not ask the committee that approves experiments on people."
+   },
+   {
+    "cs": "Vypil tekutinu asi s miliardou bakterií. První dny se nic nedělo. Potom se budil s nevolností a zvracel. Desátý den našli v jeho žaludku silný zánět a bakterie.",
+    "en": "He drank a liquid with about a billion bacteria. For the first days nothing happened. Then he began waking up feeling sick, and he vomited. On day ten they found strong inflammation and bacteria in his stomach."
+   },
+   {
+    "cs": "Čtrnáctý den se zánět už hojil a bakterie byla pryč. Některé texty píšou, že ho vyléčily léky. Podle své přednášky si je ale vzal až potom, takže si tělo nejspíš poradilo samo.",
+    "en": "On day fourteen the inflammation was already healing and the bacterium was gone. Some texts say medicine cured him. But according to his own lecture he took it only afterwards, so his body probably managed alone."
+   },
+   {
+    "cs": "Nikdy nic takového nezkoušej. Marshall byl lékař, a přesto hodně riskoval.",
+    "en": "Never try anything like this. Marshall was a doctor, and he still took a big risk."
+   }
+  ]
+ },
+ "otazky": [
+  {
+   "q": {
+    "cs": "Skoro všichni lidé s jednou vyrážkou mají v kůži stejnou houbu. Jak nejlíp ověříš, že ji houba způsobuje?",
+    "en": "Almost everyone with a certain rash has the same fungus in their skin. How do you best check that the fungus causes it?"
+   },
+   "a": [
+    {
+     "cs": "Polovině vybrané losem houbu odstranit a porovnat je",
+     "en": "Remove the fungus in half, chosen by lot, and compare"
+    },
+    {
+     "cs": "Vyšetřit dalších tisíc lidí s vyrážkou, jestli ji mají",
+     "en": "Test another thousand people with the rash for it"
+    },
+    {
+     "cs": "Zkusit mast proti svědění a sledovat, jestli pomůže",
+     "en": "Try an anti-itch cream and see whether it helps"
+    }
+   ],
+   "proc": {
+    "cs": "Když houbu odstraníš a vyrážka ubude, je to silný důkaz. Dalších tisíc nemocných jen znovu ukáže, že jsou spolu. A mast proti svědění o příčině neřekne nic.",
+    "en": "If you remove the fungus and the rash shrinks, that is strong evidence. Another thousand patients only show again that the two go together. And an anti-itch cream says nothing about the cause."
+   }
+  },
+  {
+   "q": {
+    "cs": "Někdo má tuhle bakterii třicet let a vřed nikdy neměl. Co z toho plyne?",
+    "en": "Someone has had this bacterium for thirty years and never had an ulcer. What follows?"
+   },
+   "a": [
+    {
+     "cs": "Nic divného, vřed dostane jen menšina nakažených",
+     "en": "Nothing odd, only a minority of carriers get one"
+    },
+    {
+     "cs": "Bakterie vředy nezpůsobuje, jinak by ho měl taky",
+     "en": "The bacterium does not cause ulcers, or he would have one"
+    },
+    {
+     "cs": "Jeho žaludek nejspíš nevyrábí žádnou kyselinu",
+     "en": "His stomach probably makes no acid"
+    }
+   ],
+   "proc": {
+    "cs": "Vřed dostane asi 10 až 15 % nakažených. Příčina tu znamená, že s bakterií je vředů víc a bez ní méně.",
+    "en": "About 10 to 15% of carriers get an ulcer. Here a cause means there are more ulcers with the bacterium and fewer without it."
+   }
+  },
+  {
+   "q": {
+    "cs": "Bakterie by neuměla zrušit kyselinu, ale plavat by uměla dobře. Co by se s ní v žaludku stalo?",
+    "en": "Suppose the bacterium could swim well but could not cancel acid. What would happen to it in the stomach?"
+   },
+   "a": [
+    {
+     "cs": "Neusadila by se tam",
+     "en": "It would not settle there"
+    },
+    {
+     "cs": "Usadila by se jako obvykle",
+     "en": "It would settle as usual"
+    },
+    {
+     "cs": "Žila by v kyselině nad hlenem",
+     "en": "It would live in the acid above the mucus"
+    }
+   ],
+   "proc": {
+    "cs": "Nic by ji nechránilo a hlen by zůstal tuhý, takže by se jím neprotáhla. Ověřily to pokusy na selatech.",
+    "en": "Nothing would protect it, and the mucus would stay stiff, so it could not get through. Experiments on piglets confirmed this."
+   }
+  }
+ ],
+ "dal": {
+  "videa": [
+   {
+    "nazev": "The surprising cause of stomach ulcers",
+    "url": "https://www.youtube.com/watch?v=V_U6czbDHLE",
+    "jazyk": "en",
+    "kanal": "TED-Ed, Rusha Modi",
+    "delka": "",
+    "proc": {
+     "cs": "Animovaná lekce rozebírá, proč se vředy svádějí na stres a kořeněná jídla, a dostane se k nebezpečnému pokusu jednoho lékaře.",
+     "en": "An animated lesson on why ulcers get blamed on stress and spicy food, leading to one doctor's dangerous experiment."
+    }
+   },
+   {
+    "nazev": "The Man Who Tried to Give Himself An Ulcer... For Science",
+    "url": "https://www.youtube.com/watch?v=HP6Zf1ff7Sw",
+    "jazyk": "en",
+    "kanal": "SciShow",
+    "delka": "4:16",
+    "proc": {
+     "cs": "Vypráví Marshallův pokus, správně říká, že skončil zánětem a ne vředem, a přidává souvislost bakterie s rakovinou žaludku.",
+     "en": "Tells the story of Marshall's experiment, correctly says it ended in inflammation and not an ulcer, and adds the bacterium's link to stomach cancer."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "Barry J. Marshall: Nobel Lecture (PDF)",
+    "url": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Marshall sám popisuje celý příběh včetně omylů, plotny zapomenuté přes Velikonoce a hádek s kritiky.",
+     "en": "Marshall's own account of the whole story, including mistakes, the plates left over Easter and arguments with critics."
+    }
+   },
+   {
+    "nazev": "Ulcers and Bacteria II: Instruments, Experiments, and Social Interactions",
+    "url": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Filozof vědy Paul Thagard rozebírá, jak se názor lékařů měnil a které pokusy ho změnily.",
+     "en": "The philosopher of science Paul Thagard examines how medical opinion shifted and which experiments shifted it."
+    }
+   },
+   {
+    "nazev": "Helicobacter pylori moves through mucus by reducing mucin viscoelasticity",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Studie z roku 2009 s fotografiemi bakterií uvázlých v hlenu a s měřením, kdy se uvolní.",
+     "en": "The 2009 study with images of bacteria trapped in mucus and measurements of when they break free."
+    }
+   },
+   {
+    "nazev": "Antibiotics for people with peptic ulcers caused by Helicobacter pylori infection",
+    "url": "https://www.cochrane.org/evidence/CD003840_antibiotics-people-peptic-ulcers-caused-helicobacter-pylori-infection",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Stručné shrnutí 55 pokusů, včetně toho, jak nejisté jejich výsledky jsou. Odtud jsou čísla 13 a 64 %.",
+     "en": "A short summary of 55 trials, including how uncertain their results are. The 13% and 64% figures come from here."
+    }
+   },
+   {
+    "nazev": "Vředová choroba gastroduodenální",
+    "url": "https://www.solen.cz/artkey/med-201704-0005_Vredova_choroba_gastroduodenalni.php",
+    "jazyk": "cs",
+    "proc": {
+     "cs": "Český přehled Michala Konečného z roku 2017, psaný pro lékaře: příčiny, vznik a komplikace vředů a proč nejde jen o bakterii.",
+     "en": "A 2017 overview in Czech by Michal Konečný, written for doctors: causes, development and complications of ulcers, and why it is not only the bacterium."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Vřed je poškození stěny žaludku nebo dvanáctníku kyselinou",
+   "zdroj": "https://www.cochrane.org/evidence/CD003840_antibiotics-people-peptic-ulcers-caused-helicobacter-pylori-infection",
+   "citace": "caused by acidic stomach juices damaging the lining of the stomach"
+  },
+  {
+   "tvrzeni": "Poučka bez kyseliny není vřed",
+   "zdroj": "https://www.mja.com.au/journal/2005/183/11/2005-nobel-prize-physiology-or-medicine",
+   "citace": "no acid — no ulcer"
+  },
+  {
+   "tvrzeni": "Léčba tlumením kyseliny",
+   "zdroj": "https://www.mja.com.au/journal/2005/183/11/2005-nobel-prize-physiology-or-medicine",
+   "citace": "neutralisation of gastric acid"
+  },
+  {
+   "tvrzeni": "Nadbytek kyseliny se vysvětloval stresem a povahou",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "Ulcers were caused by excessive amounts of acid secondary to personality"
+  },
+  {
+   "tvrzeni": "V roce 1982 se za hlavní příčiny považoval stres a způsob života",
+   "zdroj": "https://www.nobelprize.org/prizes/medicine/2005/press-release/",
+   "citace": "stress and lifestyle were considered the major causes"
+  },
+  {
+   "tvrzeni": "Vředy se po lécích proti kyselině často vracely",
+   "zdroj": "https://www.nobelprize.org/prizes/medicine/2005/press-release/",
+   "citace": "they frequently relapsed"
+  },
+  {
+   "tvrzeni": "Studie z roku 1981: asi 90 % návratů do dvou let po cimetidinu",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "At two years, about 90% of patients had suffered an ulcer recurrence"
+  },
+  {
+   "tvrzeni": "Warren, červen 1979",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/warren-lecture.pdf",
+   "citace": "My adventure with Helicobacter began in June 1979."
+  },
+  {
+   "tvrzeni": "Tenká modrá linka",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/warren-lecture.pdf",
+   "citace": "A thin blue line was visible on the surface."
+  },
+  {
+   "tvrzeni": "Žaludek se považoval za sterilní",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/warren-lecture.pdf",
+   "citace": "Everybody knows the stomach is sterile."
+  },
+  {
+   "tvrzeni": "Palmer: přes 1000 pacientů bez bakterií",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "had performed blind suction biopsies on more than 1000 patients"
+  },
+  {
+   "tvrzeni": "Zahnuté bakterie popsány už koncem 19. století",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1246068",
+   "citace": "date back to the late 19th century"
+  },
+  {
+   "tvrzeni": "V tkáni z operací a pitev bakterie mizí",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/warren-lecture.pdf",
+   "citace": "the mucosa autolyzes and any organisms disappear"
+  },
+  {
+   "tvrzeni": "Ureáza štěpí močovinu na amoniak a snižuje kyselost",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "producing urease, which catalyzes hydrolysis of urea to yield ammonia"
+  },
+  {
+   "tvrzeni": "Marshall: bakterie vyrábí velké množství ureázy",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "Helicobacter produced massive quantities of urease enzyme"
+  },
+  {
+   "tvrzeni": "Kyselé prostředí žaludku většině bakterií nevyhovuje",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "a highly acidic environment that is not suitable for any other known microorganism"
+  },
+  {
+   "tvrzeni": "Hlen je v kyselém prostředí gel, v neutrálním roztok",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "transitioning from a viscous solution at neutral pH to a gel"
+  },
+  {
+   "tvrzeni": "Hlen pocházel z prasečích žaludků",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "PGM was obtained from pig stomachs"
+  },
+  {
+   "tvrzeni": "V gelu se bakterie posunou jen o stovky nanometrů, bičíky se točí",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "undergoing displacements on the order of hundreds of nanometers only"
+  },
+  {
+   "tvrzeni": "Po 27 minutách klesla kyselost a bakterie plavaly",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "after 27 min"
+  },
+  {
+   "tvrzeni": "Rychlost 27 mikrometrů za sekundu",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "to be 27 ± 5 μm/s"
+  },
+  {
+   "tvrzeni": "Asi šest délek těla za sekundu",
+   "zdroj": "vypocet: 27 / (2 * 2,15) = 6,3 (poloviční délka těla 2,15 mikrometru z PNAS)",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Bakterie se neprovrtává jako vývrtka",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "does not bore its way through the mucus gel like a screw"
+  },
+  {
+   "tvrzeni": "U stěny je kyselosti málo díky hydrogenuhličitanu",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "bicarbonate secretion maintains a gradient from pH 2 in the gastric lumen"
+  },
+  {
+   "tvrzeni": "Poměry modelu: poloviční šířka 0,45, délka bičíků 3,2, svazek 4 až 6",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "the bundle of 4–6 filaments is clearly discernible"
+  },
+  {
+   "tvrzeni": "Bez ureázy nebo bez pohybu bakterie žaludek neosídlí",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "are able to successfully colonize the stomach"
+  },
+  {
+   "tvrzeni": "Studie 100 pacientů",
+   "zdroj": "https://www.nobelprize.org/prizes/medicine/2005/press-release/",
+   "citace": "a study of biopsies from 100 patients"
+  },
+  {
+   "tvrzeni": "58 ze 100 pacientů mělo bakterii",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "Total 100 58 (58%)"
+  },
+  {
+   "tvrzeni": "Všech 13 pacientů s vředem na dvanáctníku",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "all patients with duodenal ulcer had bacteria; 13 out of 13."
+  },
+  {
+   "tvrzeni": "Totéž podle Warrena",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/warren-lecture.pdf",
+   "citace": "every patient with a duodenal ulcer was infected"
+  },
+  {
+   "tvrzeni": "18 z 22 s vředem v žaludku",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "18 out of 22 patients with gastric ulcer had the bacteria."
+  },
+  {
+   "tvrzeni": "Náhodná shoda asi 4 z 10 000",
+   "zdroj": "vypocet: C(87,45)/C(100,58) = 0,00044",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "45 nakažených bez vředu na dvanáctníku",
+   "zdroj": "vypocet: 58 - 13 = 45",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Většina odborníků považovala bakterii za neškodnou",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "Most experts believed that Helicobacter was a harmless commensal"
+  },
+  {
+   "tvrzeni": "Autoři: studie tohoto druhu příčinu nedokáže",
+   "zdroj": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+   "citace": "Although cause-and-effect cannot be proved in a study of this kind"
+  },
+  {
+   "tvrzeni": "43 % zdravých dárců krve ve Fremantle",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "43% of “healthy blood-donors” in the port of Fremantle"
+  },
+  {
+   "tvrzeni": "Čtyři selata se nenakazila",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "experiments on four piglets"
+  },
+  {
+   "tvrzeni": "Dobrovolník bakterii předtím v žaludku neměl",
+   "zdroj": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+   "citace": "After gastroscopy found no bacteria present in his stomach"
+  },
+  {
+   "tvrzeni": "Asi miliarda bakterií",
+   "zdroj": "https://www.mja.com.au/journal/2005/183/11/2005-nobel-prize-physiology-or-medicine",
+   "citace": "(109 organisms)"
+  },
+  {
+   "tvrzeni": "První dny bez příznaků, třetí den pocit plnosti",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "On the third day I felt over-full after a modest evening meal"
+  },
+  {
+   "tvrzeni": "Zvracení",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "I vomited mostly clear slimy liquid, without any acid present"
+  },
+  {
+   "tvrzeni": "Desátý den silný zánět",
+   "zdroj": "https://www.mja.com.au/journal/2005/183/11/2005-nobel-prize-physiology-or-medicine",
+   "citace": "A gastric biopsy on Day 10 showed severe acute gastritis"
+  },
+  {
+   "tvrzeni": "Čtrnáctý den se zánět hojil",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "healing gastritis"
+  },
+  {
+   "tvrzeni": "Bakterie čtrnáctý den v osmi vzorcích nebyla",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "any of the eight samples which were taken"
+  },
+  {
+   "tvrzeni": "Antibiotikum až po vyšetření čtrnáctého dne",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "until after my endoscopy on the 14th day"
+  },
+  {
+   "tvrzeni": "Vyléčil se sám",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "I had apparently eradicated the Helicobacter myself, without antibiotics."
+  },
+  {
+   "tvrzeni": "Zánět, ne vřed: Marshall i Morris",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4124396",
+   "citace": "Both developed signs of an acute gastric 'flu'-like illness"
+  },
+  {
+   "tvrzeni": "Vřed nestihl vzniknout",
+   "zdroj": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+   "citace": "since Marshall was cured before an ulcer could develop"
+  },
+  {
+   "tvrzeni": "Kochovy postuláty 3 a 4 splněny pro zánět",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1246068",
+   "citace": "requirements of Koch's third and fourth postulates had been met"
+  },
+  {
+   "tvrzeni": "Domněnka k pokusu: nákaza v dětství, dlouhá infekce bez obtíží, vřed v dospělosti",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "settled into a lifelong asymptomatic phase"
+  },
+  {
+   "tvrzeni": "Pokus s léčbou: náhodné rozdělení",
+   "zdroj": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+   "citace": "Patients were randomly assigned to receive either the antacid cimetidine or"
+  },
+  {
+   "tvrzeni": "Pokus s léčbou: dvojitě zaslepený",
+   "zdroj": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+   "citace": "This experiment was double-blind, in that histology and microbiology findings were"
+  },
+  {
+   "tvrzeni": "Vřed vzniká snáz, když je stěna poškozená zánětem",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/warren-lecture.pdf",
+   "citace": "especially when the epithelium is damaged by infection and active inflammation"
+  },
+  {
+   "tvrzeni": "Laboratoř misky po 48 hodinách vyhazovala",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "they had been discarding the specimens!"
+  },
+  {
+   "tvrzeni": "První úspěšné vypěstování přes Velikonoce 1982",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "biopsied on the Thursday before Easter 1982"
+  },
+  {
+   "tvrzeni": "Od čtvrtka do úterý je pět dní",
+   "zdroj": "vypocet: 8. 4. až 13. 4. 1982 = 5 dní",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Zahojeno 92 % bez bakterie",
+   "zdroj": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+   "citace": "healing of ulcers had taken place in 92% of patients in whom"
+  },
+  {
+   "tvrzeni": "Zahojeno 61 % s bakterií",
+   "zdroj": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+   "citace": "compared to only 61% of patients with persistent H. pylori"
+  },
+  {
+   "tvrzeni": "Návrat vředu na dvanáctníku 12,9 % po léčbě (215 z 1501, upraveno)",
+   "zdroj": "https://www.cochrane.org/evidence/CD003840_antibiotics-people-peptic-ulcers-caused-helicobacter-pylori-infection",
+   "citace": "215/1501 (adjusted proportion: 12.9%)"
+  },
+  {
+   "tvrzeni": "Návrat vředu 64,4 % bez léčby",
+   "zdroj": "https://www.cochrane.org/evidence/CD003840_antibiotics-people-peptic-ulcers-caused-helicobacter-pylori-infection",
+   "citace": "649/1008 (64.4%) in no treatment"
+  },
+  {
+   "tvrzeni": "27 pokusů, 2 509 lidí",
+   "zdroj": "https://www.cochrane.org/evidence/CD003840_antibiotics-people-peptic-ulcers-caused-helicobacter-pylori-infection",
+   "citace": "27 trials 2509 participants"
+  },
+  {
+   "tvrzeni": "Nízká kvalita důkazů",
+   "zdroj": "https://www.cochrane.org/evidence/CD003840_antibiotics-people-peptic-ulcers-caused-helicobacter-pylori-infection",
+   "citace": "The quality of evidence was low or very low"
+  },
+  {
+   "tvrzeni": "Vyléčení až po odstranění bakterie, druhý zdroj",
+   "zdroj": "https://www.nobelprize.org/prizes/medicine/2005/press-release/",
+   "citace": "only when the bacteria were eradicated from the stomach"
+  },
+  {
+   "tvrzeni": "Bakterie u víc než poloviny vředů na dvanáctníku, údaj z roku 2025",
+   "zdroj": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease",
+   "citace": "H. pylori infection is present in over 50% of patients with duodenal ulcers"
+  },
+  {
+   "tvrzeni": "Mikrobiologové přijali myšlenku vstřícněji",
+   "zdroj": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+   "citace": "a much more positive initial reception from medical microbiologists than from gastroenterologists"
+  },
+  {
+   "tvrzeni": "Porada NIH v únoru 1994",
+   "zdroj": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+   "citace": "In February, 1994, the U.S. National Institutes of Health (NIH) convened"
+  },
+  {
+   "tvrzeni": "Vřed dostane 10 až 15 % nakažených",
+   "zdroj": "https://www.nobelprize.org/prizes/medicine/2005/press-release/",
+   "citace": "about 10-15% of infected individuals will some time experience"
+  },
+  {
+   "tvrzeni": "Zánět zvyšuje výrobu kyseliny",
+   "zdroj": "https://www.nobelprize.org/prizes/medicine/2005/press-release/",
+   "citace": "results in an increased acid production"
+  },
+  {
+   "tvrzeni": "Přes 90 % vředů na dvanáctníku, až 80 % v žaludku",
+   "zdroj": "https://www.nobelprize.org/prizes/medicine/2005/press-release/",
+   "citace": "causes more than 90% of duodenal ulcers"
+  },
+  {
+   "tvrzeni": "Bakterie a protizánětlivé léky jsou hlavní příčiny",
+   "zdroj": "https://www.solen.cz/pdfs/med/2017/04/05.pdf",
+   "citace": "Jejich celkový podíl na vzniku VGD je více jak 95%."
+  },
+  {
+   "tvrzeni": "Dánská studie: 17 525 lidí",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126869",
+   "citace": "This left a total sample of 17,525 individuals."
+  },
+  {
+   "tvrzeni": "Dánská studie: 33 měsíců",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126869",
+   "citace": "within 33 months of follow-up"
+  },
+  {
+   "tvrzeni": "Dánská studie: 1,2 % proti 0,4 %",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126869",
+   "citace": "a cumulative incidence proportion of approximately 1.2%"
+  },
+  {
+   "tvrzeni": "Dánská studie: po započtení dalších vlivů 2,24krát vyšší riziko",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126869",
+   "citace": "HR 2.24; CI 95% 1.16:4.35"
+  },
+  {
+   "tvrzeni": "Cochrane, plný text: 14 % proti 64 % u vředu na dvanáctníku",
+   "zdroj": "https://discovery-pp.ucl.ac.uk/id/eprint/1493370/1/Ford_et_al-2016-The_Cochrane_library.pdf",
+   "citace": "compared with 64% in the no treatment group"
+  },
+  {
+   "tvrzeni": "Cochrane: sledování dva měsíce až pět let",
+   "zdroj": "https://discovery-pp.ucl.ac.uk/id/eprint/1493370/1/Ford_et_al-2016-The_Cochrane_library.pdf",
+   "citace": "between two months and five years"
+  },
+  {
+   "tvrzeni": "Cochrane: počítají se vředy, které se napřed zahojily",
+   "zdroj": "https://discovery-pp.ucl.ac.uk/id/eprint/1493370/1/Ford_et_al-2016-The_Cochrane_library.pdf",
+   "citace": "after initial ulcer had been healed"
+  },
+  {
+   "tvrzeni": "Cochrane: kdo z pokusu vypadl, počítal se jako neúspěch",
+   "zdroj": "https://discovery-pp.ucl.ac.uk/id/eprint/1493370/1/Ford_et_al-2016-The_Cochrane_library.pdf",
+   "citace": "the treatment had failed in all participants who were excluded from analysis"
+  },
+  {
+   "tvrzeni": "Cochrane: důkazy o návratu vředů velmi nízké kvality, většina pokusů s chybami",
+   "zdroj": "https://discovery-pp.ucl.ac.uk/id/eprint/1493370/1/Ford_et_al-2016-The_Cochrane_library.pdf",
+   "citace": "most of the studies had errors in study design"
+  },
+  {
+   "tvrzeni": "Vřed v žaludku: návrat 16,3 % proti 52,4 %",
+   "zdroj": "vypocet: 356 / 679 = 52,4 % bez léčby; 116 / 797 = 14,6 %, po úpravě v přehledu 16,3 % (Cochrane CD003840, analýza 8.1)",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Perth 1988, plný text: do 12 měsíců 84 % návratů s bakterií, 21 % bez ní",
+   "zdroj": "https://digital.library.adelaide.edu.au/dspace/bitstream/2440/38453/2/Warren1999_MD.pdf",
+   "citace": "occurred in 84% of CP+ patients (37/44) but in only 21%"
+  },
+  {
+   "tvrzeni": "Perth 1988: zahojení 92 % a 61 %",
+   "zdroj": "https://digital.library.adelaide.edu.au/dspace/bitstream/2440/38453/2/Warren1999_MD.pdf",
+   "citace": "Healing occurred in 92% of patients in whom C pylori was not detected"
+  },
+  {
+   "tvrzeni": "Menší návratnost po odstranění bakterie, nezávislý zdroj",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "recurrence less common if Helicobacter was eradicated"
+  },
+  {
+   "tvrzeni": "Porada NIH 1994: po odstranění bakterie návrat pod 10 % za rok",
+   "zdroj": "https://corpora.tika.apache.org/base/docs/govdocs1/218/218352.html",
+   "citace": "to <10 percent in 1 year"
+  },
+  {
+   "tvrzeni": "Bakterie u 30 až 50 % vředů v žaludku",
+   "zdroj": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease",
+   "citace": "in 30 to 50% of patients with gastric ulcers"
+  },
+  {
+   "tvrzeni": "Kouření je rizikový faktor",
+   "zdroj": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease",
+   "citace": "Cigarette smoking is a risk factor for the development of ulcers"
+  },
+  {
+   "tvrzeni": "Podíl bakterie klesá, podíl léků roste",
+   "zdroj": "https://www.solen.cz/pdfs/med/2017/04/05.pdf",
+   "citace": "Význam HP jako etiologického agens v posledních desetiletích klesá"
+  },
+  {
+   "tvrzeni": "Palmer 1954: 1 180 lidí, bakterie nenalezeny; čtyři ze 162 článků z let 1943 až 1953 zmiňují bakterie",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568761",
+   "citace": "Out of 162 analyzed papers, only four mention bacteria as a possible cause"
+  },
+  {
+   "tvrzeni": "Pokus s hlenem je model mimo tělo",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822",
+   "citace": "does not reflect the full dynamics of the mucus layer in vivo"
+  },
+  {
+   "tvrzeni": "Etická komise: provedl by to i po zamítnutí",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "had it rejected I probably would have performed the experiment anyway"
+  },
+  {
+   "tvrzeni": "Obava ze ztráty místa",
+   "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+   "citace": "Perhaps I would have been sacked"
+  },
+  {
+   "tvrzeni": "Důkazů bylo v polovině 80. let málo",
+   "zdroj": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+   "citace": "the evidence for the claim that H. pylori causes peptic ulcers was meager"
+  },
+  {
+   "tvrzeni": "Dánská studie: jen diagnostikované vředy, HR 2,54, interval 1,00 až 6,45, neprůkazné",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126869",
+   "citace": "2.54 (CI 95% 1.00;6.45) in the multivariate model"
+  }
+ ],
+ "pohled": [
+  {
+   "cs": "Bakterie nestojí za každým vředem. Lékařská příručka MSD z roku 2025 uvádí, že u vředu na začátku střeva ji má víc než polovina lidí. U vředu v žaludku je to 30 až 50 %. Další častou příčinou jsou některé léky proti bolesti.",
+   "en": "The bacterium is not behind every ulcer. The MSD medical manual of 2025 says more than half of people with an ulcer at the start of the gut have it. With stomach ulcers it is 30 to 50%. Another common cause is certain painkillers."
+  },
+  {
+   "cs": "Ani stres není úplně ze hry. V dánské studii dostalo vřed asi 1,2 % lidí s největším stresem a 0,4 % s nejmenším. Studie ale lidi jen pozorovala, takže příčinu nedokazuje.",
+   "en": "Stress is not entirely out of the picture either. In a Danish study about 1.2% of the most stressed people got an ulcer, and 0.4% of the least stressed. But the study only observed people, so it does not prove a cause."
+  },
+  {
+   "cs": "Pozor i na přesná čísla. Autoři souhrnu 27 pokusů sami píšou, že většina měla chyby. Rozdíl je ale velký.",
+   "en": "Be careful with exact numbers too. The authors of the summary of 27 trials say themselves that most had flaws. But the difference is large."
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Najdi ve zprávách titulek, že něco „způsobuje“ nebo „léčí“ nějakou nemoc. Zjisti, jestli vědci lidi jen pozorovali, nebo je rozdělili losem do dvou skupin. Komu bys věřil víc?",
+   "en": "Find a news headline saying that something \"causes\" or \"cures\" an illness. Find out whether the scientists only watched people or split them into two groups by lot. Which would you trust more?"
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Proč žaludek nestráví sám sebe?",
+     "en": "Why does the stomach not digest itself?"
+    },
+    "hledej": {
+     "cs": "proč žaludek nestráví sám sebe",
+     "en": "why does the stomach not digest itself"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jaké bakterie ti v těle pomáhají?",
+     "en": "Which bacteria in your body help you?"
+    },
+    "hledej": {
+     "cs": "prospěšné bakterie ve střevech",
+     "en": "good bacteria in the gut"
+    }
+   },
+   {
+    "q": {
+     "cs": "Proč se antibiotika nemají brát zbytečně?",
+     "en": "Why should antibiotics not be taken needlessly?"
+    },
+    "hledej": {
+     "cs": "odolnost bakterií vůči antibiotikům jednoduše",
+     "en": "antibiotic resistance explained simply"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Placebo",
+     "en": "The placebo effect"
+    },
+    "proc": {
+     "cs": "Proč se někomu uleví i po prášku, ve kterém nic není?",
+     "en": "Why do some people feel better after a pill with nothing in it?"
+    },
+    "hledej": {
+     "cs": "placebo efekt jak funguje",
+     "en": "how does the placebo effect work"
+    }
+   },
+   {
+    "t": {
+     "cs": "Jak objevili penicilin",
+     "en": "How penicillin was found"
+    },
+    "proc": {
+     "cs": "Co udělala plíseň na zapomenuté misce?",
+     "en": "What did mould do on a forgotten dish?"
+    },
+    "hledej": {
+     "cs": "objev penicilinu Fleming",
+     "en": "discovery of penicillin fleming"
+    }
+   },
+   {
+    "t": {
+     "cs": "Jak funguje trávení",
+     "en": "How digestion works"
+    },
+    "proc": {
+     "cs": "Co se děje s rohlíkem od pusy až do střeva?",
+     "en": "What happens to bread from your mouth to your gut?"
+    },
+    "hledej": {
+     "cs": "jak funguje trávení",
+     "en": "how does digestion work"
+    }
+   }
+  ]
+ }
+}

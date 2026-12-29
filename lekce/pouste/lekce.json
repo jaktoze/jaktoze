@@ -1,0 +1,3010 @@
+{
+ "id": "pouste",
+ "barvy": {
+  "pozadi": "#26100a",
+  "pozadi2": "#8c4324",
+  "akcent": "#ffc98a"
+ },
+ "datum": "2026-12-31",
+ "obor": {
+  "cs": "Země a zeměpis",
+  "en": "Earth and geography"
+ },
+ "titul": {
+  "cs": "Proč leží velké pouště ve dvou pásech",
+  "en": "Why the great deserts lie in two belts"
+ },
+ "uvod": {
+  "cs": "Sahara, Kalahari i pouště Austrálie leží zhruba stejně daleko od rovníku, jedna na severu, ostatní na jihu.",
+  "en": "The Sahara, the Kalahari and Australia's deserts lie at roughly the same distance from the equator, one to the north and the others to the south."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "U rovníku rostou pralesy, kolem 30. stupně leží pouště. Proč tam skoro neprší?",
+   "en": "Rainforests grow at the equator, deserts lie around 30 degrees. Why does it hardly rain there?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Vzduch tam klesá a ohřívá se",
+     "en": "Air sinks there and warms up"
+    }
+   },
+   {
+    "t": {
+     "cs": "Slunce tam pálí nejvíc",
+     "en": "The Sun is fiercest there"
+    },
+    "proc": {
+     "cs": "V ročním průměru svítí slunce nejpříměji u rovníku a tam prší hodně. Vypařování navíc vodu do vzduchu dodává, takže samo déšť nezastaví.",
+     "en": "Averaged over the year, sunlight is most direct at the equator, where it rains a lot. Evaporation also adds water to the air, so on its own it does not stop rain."
+    }
+   },
+   {
+    "t": {
+     "cs": "Jsou daleko od moře",
+     "en": "They are far from the sea"
+    },
+    "proc": {
+     "cs": "Pro některé pouště vzdálenost od moře platí. Atacama a Namib ale začínají přímo na pobřeží oceánu, takže oba pásy to nevysvětlí.",
+     "en": "Distance from the sea matters for some deserts. But the Atacama and the Namib begin right on the ocean shore, so it cannot explain the two belts."
+    }
+   },
+   {
+    "t": {
+     "cs": "Mraky zastaví hory",
+     "en": "Mountains stop the clouds"
+    },
+    "proc": {
+     "cs": "Hory umějí vysušit krajinu za sebou. Jenže pohoří neleží v pravidelných pásech na obou polokoulích.",
+     "en": "Mountains can dry out the land behind them. But mountain ranges do not lie in regular belts in both hemispheres."
+    }
+   },
+   {
+    "t": {
+     "cs": "Písek neudrží vodu",
+     "en": "Sand cannot hold water"
+    },
+    "proc": {
+     "cs": "Asi 60 % deště nad pevninou pochází z vody vypařené z oceánů, ne z půdy. Pobřežní pouště mají k vypařování celé moře, a přesto jsou suché.",
+     "en": "About 60% of the rain on land comes from water evaporated from the oceans, not from soil. Coastal deserts have a whole sea to evaporate from, and they are still dry."
+    }
+   },
+   {
+    "t": {
+     "cs": "Lidé tam vykáceli lesy",
+     "en": "People cut down the forests"
+    },
+    "proc": {
+     "cs": "Velké pouště leží v podobné vzdálenosti od rovníku na severu i na jihu. Kácení by takový pravidelný vzor nevytvořilo.",
+     "en": "Great deserts lie at a similar distance from the equator in both north and south. Cutting down trees would not create such a regular pattern."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Pouště Atacama a Namib sahají až k oceánu. Vody je tam na dohled dost, a stejně tam skoro neprší.",
+    "en": "The Atacama and Namib deserts reach the ocean. There is plenty of water in sight, and still it hardly rains."
+   },
+   {
+    "cs": "Aby pršelo, musí vlhký vzduch stoupat. Výš je menší tlak, vzduch se rozepne, ochladí se a pára se srazí na kapky.",
+    "en": "For rain, moist air has to rise. Pressure is lower higher up, so the air expands, cools, and its vapour condenses into drops."
+   },
+   {
+    "cs": "Teplejší vzduch pojme víc páry, asi o 7 % na každý stupeň. Když se vzduch ohřeje a voda nepřibude, je v poměru sušší.",
+    "en": "Warmer air can hold more vapour, about 7% more per degree Celsius. If air warms and gains no water, it becomes relatively drier."
+   },
+   {
+    "cs": "Vzduch, který u rovníku vystoupal a přišel v deštích o vodu, musí někde zase dolů.",
+    "en": "Air that rose at the equator and lost its water as rain has to come down again somewhere."
+   }
+  ],
+  "odpoved": {
+   "cs": "Vzduch u rovníku vystoupá, vyprší se a kolem 30. stupně klesá. Přitom se ohřívá a mraky v něm mizí.",
+   "en": "Air rises at the equator, loses its rain and sinks around 30 degrees. On the way down it warms and its clouds vanish."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "U rovníku teplý vzduch stoupá, ochladí se a prší z něj.",
+   "en": "At the equator warm air rises, cools down and rains out."
+  },
+  {
+   "cs": "Nahoře odteče pryč. Země se otáčí a stočí ho na východ, a tak klesne už kolem 30. stupně.",
+   "en": "Up high it flows away. The spinning Earth bends it east, so it sinks at around 30 degrees."
+  },
+  {
+   "cs": "Klesající vzduch se ohřívá a mraky v něm zmizí. Proto jsou pod ním pouště.",
+   "en": "Sinking air warms up and clouds in it vanish. That is why there are deserts below."
+  }
+ ],
+ "nakres": {
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Oranžově jsou zhruba vyznačené velké pouště. Většina leží blízko 30. stupně, tedy třetinu cesty od rovníku k pólu, na severu i na jihu.",
+     "en": "Large deserts are marked roughly in orange. Most lie near 30 degrees, a third of the way from the equator to the pole, both north and south."
+    },
+    "lenoch": {
+     "cs": "Velké pouště leží hlavně ve dvou pásech, na sever a na jih od rovníku.",
+     "en": "The great deserts lie mostly in two belts, north and south of the equator."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Řez krajinou od rovníku k 30. stupni, 3 300 km. Výška je silně zvětšená. Teplý vlhký vzduch stoupá, chladne a voda z něj vyprší.",
+     "en": "A slice from the equator to 30 degrees, 3,300 km. Height is greatly exaggerated. Warm, moist air rises, cools, and its water falls as rain."
+    },
+    "lenoch": {
+     "cs": "U rovníku teplý vzduch stoupá, ochladí se a prší z něj.",
+     "en": "At the equator warm air rises, cools down and drops its rain."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Suchý vzduch teče ve výšce pryč od rovníku a kolem 30. stupně klesá. Při zemi se část vrací a nad oceánem sbírá novou páru.",
+     "en": "Dry air flows away from the equator high up and sinks around 30 degrees. Part of it returns near the ground, picking up new vapour over the ocean."
+    },
+    "lenoch": {
+     "cs": "Nahoře odteče pryč, už skoro bez vody, a nad pouští klesne.",
+     "en": "High up it flows away, almost without water, and sinks over the desert."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Klesající vzduch okolí stlačuje, a tím ho ohřívá. Vody v něm zůstává stejně, ale teplejší vzduch by jí pojmul víc. Mráček proto zmizí. Zmenšení je v obrázku přehnané.",
+     "en": "Surrounding air squeezes the sinking air and so heats it. Its water stays the same, but warmer air could hold more, so the cloud vanishes. The shrinking is exaggerated."
+    },
+    "lenoch": {
+     "cs": "Cestou dolů se vzduch stlačí a ohřeje. Mraky v něm zmizí.",
+     "en": "On the way down the air is squeezed and warms up. Its clouds vanish."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Čárkovaně je cesta k pólu, kdyby se Země neotáčela. Na otáčející se Zemi se vzduch stáčí na východ a k pólu téměř nepostupuje. Stočení je zjednodušené.",
+     "en": "The dashed line is the way to the pole if Earth did not rotate. On the rotating Earth the air turns east and hardly gets closer. The curve is simplified."
+    },
+    "lenoch": {
+     "cs": "Země se otáčí a stočí vzduch na východ. Klesne proto už kolem 30. stupně.",
+     "en": "Earth spins and bends the air east, so it sinks around 30 degrees."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Gobi leží daleko od moře a za horami. U Atacamy vzduch chladí studené moře a teplý vzduch nad ním ho nepustí výš. Vzdálenosti jsou v obrázku zkrácené.",
+     "en": "The Gobi lies far from the sea, behind mountains. At the Atacama a cold sea chills the air, and warm air above keeps it down. Distances are shortened."
+    },
+    "lenoch": {
+     "cs": "Některé pouště mají jiný důvod: Gobi hory a dálku, Atacama studené moře.",
+     "en": "Some deserts have other reasons: Gobi mountains and distance, Atacama a cold sea."
+    }
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "zeme": {
+     "typ": "zeme",
+     "r": 1.85,
+     "lon": 18,
+     "lat": 8,
+     "toceni": 5,
+     "skvrny": [
+      [
+       [
+        -16,
+        17
+       ],
+       [
+        -15,
+        27
+       ],
+       [
+        -9,
+        30
+       ],
+       [
+        2,
+        33
+       ],
+       [
+        10,
+        33
+       ],
+       [
+        20,
+        31
+       ],
+       [
+        32,
+        30
+       ],
+       [
+        35,
+        24
+       ],
+       [
+        37,
+        19
+       ],
+       [
+        25,
+        16
+       ],
+       [
+        10,
+        16
+       ],
+       [
+        -5,
+        17
+       ]
+      ],
+      [
+       [
+        36,
+        29
+       ],
+       [
+        47,
+        29
+       ],
+       [
+        55,
+        23
+       ],
+       [
+        52,
+        17
+       ],
+       [
+        44,
+        17
+       ],
+       [
+        38,
+        22
+       ]
+      ],
+      [
+       [
+        53,
+        34
+       ],
+       [
+        60,
+        34
+       ],
+       [
+        62,
+        28
+       ],
+       [
+        56,
+        28
+       ]
+      ],
+      [
+       [
+        69,
+        25
+       ],
+       [
+        75,
+        29
+       ],
+       [
+        74,
+        25
+       ]
+      ],
+      [
+       [
+        13,
+        -17
+       ],
+       [
+        16,
+        -27
+       ],
+       [
+        21,
+        -29
+       ],
+       [
+        24,
+        -24
+       ],
+       [
+        19,
+        -20
+       ]
+      ],
+      [
+       [
+        116,
+        -22
+       ],
+       [
+        116,
+        -28
+       ],
+       [
+        128,
+        -31
+       ],
+       [
+        140,
+        -29
+       ],
+       [
+        141,
+        -23
+       ],
+       [
+        128,
+        -20
+       ]
+      ],
+      [
+       [
+        -115,
+        35
+       ],
+       [
+        -112,
+        29
+       ],
+       [
+        -104,
+        28
+       ],
+       [
+        -106,
+        33
+       ]
+      ],
+      [
+       [
+        94,
+        43
+       ],
+       [
+        104,
+        40
+       ],
+       [
+        112,
+        43
+       ],
+       [
+        104,
+        46
+       ]
+      ],
+      [
+       [
+        -70.5,
+        -18
+       ],
+       [
+        -70.5,
+        -27
+       ],
+       [
+        -68,
+        -27
+       ],
+       [
+        -68,
+        -19
+       ]
+      ]
+     ],
+     "vrstva": 1
+    },
+    "mrz": {
+     "typ": "mrak",
+     "m": 0.5,
+     "pos": [
+      0,
+      0
+     ],
+     "kopie": [
+      [
+       -2.5,
+       2.6
+      ],
+      [
+       2.9,
+       -1.4,
+       0.9
+      ],
+      [
+       -3.2,
+       -2.9,
+       0.8
+      ]
+     ],
+     "vrstva": 3
+    },
+    "zeme1": {
+     "typ": "zeme",
+     "r": 1.85,
+     "lon": 18,
+     "lat": 4,
+     "skvrny": [
+      [
+       [
+        -16,
+        17
+       ],
+       [
+        -15,
+        27
+       ],
+       [
+        -9,
+        30
+       ],
+       [
+        2,
+        33
+       ],
+       [
+        10,
+        33
+       ],
+       [
+        20,
+        31
+       ],
+       [
+        32,
+        30
+       ],
+       [
+        35,
+        24
+       ],
+       [
+        37,
+        19
+       ],
+       [
+        25,
+        16
+       ],
+       [
+        10,
+        16
+       ],
+       [
+        -5,
+        17
+       ]
+      ],
+      [
+       [
+        36,
+        29
+       ],
+       [
+        47,
+        29
+       ],
+       [
+        55,
+        23
+       ],
+       [
+        52,
+        17
+       ],
+       [
+        44,
+        17
+       ],
+       [
+        38,
+        22
+       ]
+      ],
+      [
+       [
+        53,
+        34
+       ],
+       [
+        60,
+        34
+       ],
+       [
+        62,
+        28
+       ],
+       [
+        56,
+        28
+       ]
+      ],
+      [
+       [
+        69,
+        25
+       ],
+       [
+        75,
+        29
+       ],
+       [
+        74,
+        25
+       ]
+      ],
+      [
+       [
+        13,
+        -17
+       ],
+       [
+        16,
+        -27
+       ],
+       [
+        21,
+        -29
+       ],
+       [
+        24,
+        -24
+       ],
+       [
+        19,
+        -20
+       ]
+      ],
+      [
+       [
+        116,
+        -22
+       ],
+       [
+        116,
+        -28
+       ],
+       [
+        128,
+        -31
+       ],
+       [
+        140,
+        -29
+       ],
+       [
+        141,
+        -23
+       ],
+       [
+        128,
+        -20
+       ]
+      ],
+      [
+       [
+        -115,
+        35
+       ],
+       [
+        -112,
+        29
+       ],
+       [
+        -104,
+        28
+       ],
+       [
+        -106,
+        33
+       ]
+      ],
+      [
+       [
+        94,
+        43
+       ],
+       [
+        104,
+        40
+       ],
+       [
+        112,
+        43
+       ],
+       [
+        104,
+        46
+       ]
+      ],
+      [
+       [
+        -70.5,
+        -18
+       ],
+       [
+        -70.5,
+        -27
+       ],
+       [
+        -68,
+        -27
+       ],
+       [
+        -68,
+        -19
+       ]
+      ]
+     ],
+     "rovnobezky": [
+      30,
+      0,
+      -30
+     ],
+     "videt": 0,
+     "vrstva": 1
+    },
+    "pudaL": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       17.25,
+       -1.55
+      ],
+      [
+       17.25,
+       -0.95
+      ],
+      [
+       19.9,
+       -0.95
+      ],
+      [
+       19.9,
+       -1.55
+      ]
+     ],
+     "barva": "#6cc774",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "pudaP": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       19.9,
+       -1.55
+      ],
+      [
+       19.9,
+       -0.95
+      ],
+      [
+       22.75,
+       -0.95
+      ],
+      [
+       22.75,
+       -1.55
+      ]
+     ],
+     "barva": "#f5c469",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "duny": {
+     "typ": "duna",
+     "m": 0.5,
+     "pos": [
+      20,
+      -0.97
+     ],
+     "kopie": [
+      [
+       2.1,
+       0
+      ],
+      [
+       4.3,
+       0,
+       1.2
+      ],
+      [
+       3.2,
+       -0.1,
+       0.8
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 1.4
+    },
+    "kaktus": {
+     "typ": "kaktus",
+     "m": 0.42,
+     "pos": [
+      21.55,
+      -0.9
+     ],
+     "videt": 0,
+     "vrstva": 1.6
+    },
+    "prales": {
+     "typ": "strom",
+     "m": 0.52,
+     "pos": [
+      20,
+      -1
+     ],
+     "kopie": [
+      [
+       -5,
+       0.05
+      ],
+      [
+       -4.3,
+       0.1,
+       1.15
+      ],
+      [
+       -3.5,
+       0.02
+      ],
+      [
+       -2.8,
+       0.1,
+       1.1
+      ],
+      [
+       -2,
+       0
+      ],
+      [
+       -4.7,
+       -0.25,
+       0.9
+      ],
+      [
+       -3.9,
+       -0.28
+      ],
+      [
+       -3.1,
+       -0.25,
+       1.1
+      ],
+      [
+       -2.3,
+       -0.28,
+       0.9
+      ],
+      [
+       -1.3,
+       -0.1,
+       0.8
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 1.5
+    },
+    "vez": {
+     "typ": "mrak",
+     "pos": [
+      18.25,
+      1.5
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "vez2": {
+     "typ": "mrak",
+     "pos": [
+      18.2,
+      0.95
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 3.1
+    },
+    "dest": {
+     "typ": "dest",
+     "n": 9,
+     "pos": [
+      18.2,
+      0.85
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "nahoru": {
+     "typ": "sipka",
+     "od": [
+      18.25,
+      -0.1
+     ],
+     "do": [
+      18.25,
+      2.75
+     ],
+     "tl": 0.17,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 4
+    },
+    "okruh1": {
+     "typ": "proud",
+     "body": [
+      [
+       18.25,
+       2.75
+      ],
+      [
+       18.8,
+       3.05
+      ],
+      [
+       20,
+       3.12
+      ],
+      [
+       21.2,
+       3.05
+      ],
+      [
+       21.75,
+       2.7
+      ]
+     ],
+     "tl": 0.075,
+     "barva": "#5ab8ff",
+     "rychlost": 0.7,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "dolu": {
+     "typ": "sipka",
+     "od": [
+      21.85,
+      2.6
+     ],
+     "do": [
+      21.85,
+      0
+     ],
+     "tl": 0.17,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 4
+    },
+    "okruh2": {
+     "typ": "proud",
+     "body": [
+      [
+       21.5,
+       -0.45
+      ],
+      [
+       20.5,
+       -0.6
+      ],
+      [
+       19.5,
+       -0.55
+      ],
+      [
+       18.7,
+       -0.4
+      ]
+     ],
+     "tl": 0.075,
+     "barva": "#ff4a5f",
+     "rychlost": 0.6,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "sluncep": {
+     "typ": "slunce",
+     "pos": [
+      20.35,
+      1.75
+     ],
+     "m": 0.62,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "zem4": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       37,
+       -3
+      ],
+      [
+       37,
+       -2.15
+      ],
+      [
+       38.8,
+       -2
+      ],
+      [
+       40.6,
+       -2.2
+      ],
+      [
+       43,
+       -2.05
+      ],
+      [
+       43,
+       -3
+      ]
+     ],
+     "barva": "#f5c469",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "kakt4": {
+     "typ": "kaktus",
+     "m": 0.55,
+     "pos": [
+      41.9,
+      -2.15
+     ],
+     "videt": 0,
+     "vrstva": 1.2
+    },
+    "bub1": {
+     "typ": "kruh",
+     "r": 1.05,
+     "pos": [
+      39.65,
+      1.5
+     ],
+     "barva": "#8fd3ff",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "bub2": {
+     "typ": "kruh",
+     "r": 1.05,
+     "pos": [
+      39.65,
+      1.5
+     ],
+     "barva": "#ff8a6b",
+     "a": 0,
+     "videt": 0,
+     "vrstva": 2.1
+    },
+    "mr4": {
+     "typ": "mrak",
+     "pos": [
+      39.65,
+      1.35
+     ],
+     "m": 0.6,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "tlak4": {
+     "typ": "sipky",
+     "od": [
+      [
+       37.9,
+       1.5
+      ],
+      [
+       41.4,
+       1.5
+      ],
+      [
+       39.65,
+       3.2
+      ]
+     ],
+     "do": [
+      [
+       38.45,
+       1.5
+      ],
+      [
+       40.85,
+       1.5
+      ],
+      [
+       39.65,
+       2.68
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#ffd21f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "sip4": {
+     "typ": "sipka",
+     "od": [
+      37.65,
+      2.6
+     ],
+     "do": [
+      37.65,
+      -1.5
+     ],
+     "tl": 0.15,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 1.5
+    },
+    "zeme5": {
+     "typ": "zeme",
+     "pos": [
+      60,
+      0
+     ],
+     "r": 1.75,
+     "lon": 20,
+     "lat": 22,
+     "rovnobezky": [
+      30,
+      0
+     ],
+     "skvrny": [
+      [
+       [
+        -16,
+        17
+       ],
+       [
+        -15,
+        27
+       ],
+       [
+        -9,
+        30
+       ],
+       [
+        2,
+        33
+       ],
+       [
+        10,
+        33
+       ],
+       [
+        20,
+        31
+       ],
+       [
+        32,
+        30
+       ],
+       [
+        35,
+        24
+       ],
+       [
+        37,
+        19
+       ],
+       [
+        25,
+        16
+       ],
+       [
+        10,
+        16
+       ],
+       [
+        -5,
+        17
+       ]
+      ],
+      [
+       [
+        36,
+        29
+       ],
+       [
+        47,
+        29
+       ],
+       [
+        55,
+        23
+       ],
+       [
+        52,
+        17
+       ],
+       [
+        44,
+        17
+       ],
+       [
+        38,
+        22
+       ]
+      ],
+      [
+       [
+        53,
+        34
+       ],
+       [
+        60,
+        34
+       ],
+       [
+        62,
+        28
+       ],
+       [
+        56,
+        28
+       ]
+      ],
+      [
+       [
+        69,
+        25
+       ],
+       [
+        75,
+        29
+       ],
+       [
+        74,
+        25
+       ]
+      ],
+      [
+       [
+        13,
+        -17
+       ],
+       [
+        16,
+        -27
+       ],
+       [
+        21,
+        -29
+       ],
+       [
+        24,
+        -24
+       ],
+       [
+        19,
+        -20
+       ]
+      ],
+      [
+       [
+        116,
+        -22
+       ],
+       [
+        116,
+        -28
+       ],
+       [
+        128,
+        -31
+       ],
+       [
+        140,
+        -29
+       ],
+       [
+        141,
+        -23
+       ],
+       [
+        128,
+        -20
+       ]
+      ],
+      [
+       [
+        -115,
+        35
+       ],
+       [
+        -112,
+        29
+       ],
+       [
+        -104,
+        28
+       ],
+       [
+        -106,
+        33
+       ]
+      ],
+      [
+       [
+        94,
+        43
+       ],
+       [
+        104,
+        40
+       ],
+       [
+        112,
+        43
+       ],
+       [
+        104,
+        46
+       ]
+      ],
+      [
+       [
+        -70.5,
+        -18
+       ],
+       [
+        -70.5,
+        -27
+       ],
+       [
+        -68,
+        -27
+       ],
+       [
+        -68,
+        -19
+       ]
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 1
+    },
+    "rovne5": {
+     "typ": "cara",
+     "body": [
+      [
+       58.699,
+       -0.439
+      ],
+      [
+       58.874,
+       0.431
+      ],
+      [
+       59.35,
+       1.186
+      ],
+      [
+       59.864,
+       1.568
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.07,
+     "barva": "#1b2559",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "stoc5": {
+     "typ": "proud",
+     "body": [
+      [
+       58.699,
+       -0.439
+      ],
+      [
+       58.781,
+       -0.175
+      ],
+      [
+       59.08,
+       0.044
+      ],
+      [
+       59.623,
+       0.17
+      ],
+      [
+       60.388,
+       0.293
+      ],
+      [
+       60.954,
+       0.434
+      ]
+     ],
+     "tl": 0.09,
+     "barva": "#5ab8ff",
+     "rychlost": 0.7,
+     "hlava": 0.15,
+     "videt": 0,
+     "vrstva": 3.5
+    },
+    "otac5": {
+     "typ": "oblouk",
+     "pos": [
+      60,
+      1.55
+     ],
+     "r": 3.9,
+     "uhly": [
+      -112,
+      -68
+     ],
+     "tl": 0.09,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "g_mo": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       77.3,
+       0.55
+      ],
+      [
+       77.3,
+       1.02
+      ],
+      [
+       78.15,
+       1.02
+      ],
+      [
+       78.15,
+       0.55
+      ]
+     ],
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "g_ze": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       78.1,
+       0.55
+      ],
+      [
+       78.1,
+       1.1
+      ],
+      [
+       80.6,
+       1.18
+      ],
+      [
+       80.6,
+       0.55
+      ]
+     ],
+     "barva": "#6cc774",
+     "videt": 0,
+     "vrstva": 1.1
+    },
+    "g_po": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       80.6,
+       0.55
+      ],
+      [
+       80.6,
+       1.18
+      ],
+      [
+       82.7,
+       1.15
+      ],
+      [
+       82.7,
+       0.55
+      ]
+     ],
+     "barva": "#f5c469",
+     "videt": 0,
+     "vrstva": 1.1
+    },
+    "g_ho": {
+     "typ": "hora",
+     "pos": [
+      80.55,
+      1.12
+     ],
+     "m": 0.92,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "g_mr": {
+     "typ": "mrak",
+     "pos": [
+      79.25,
+      2.35
+     ],
+     "m": 0.6,
+     "barva": "#c5d2e6",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "g_de": {
+     "typ": "dest",
+     "n": 6,
+     "pos": [
+      79.28,
+      2.28
+     ],
+     "m": 0.7,
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "g_v1": {
+     "typ": "proud",
+     "body": [
+      [
+       77.4,
+       1.7
+      ],
+      [
+       78.1,
+       1.75
+      ],
+      [
+       78.65,
+       1.95
+      ]
+     ],
+     "tl": 0.07,
+     "barva": "#5ab8ff",
+     "rychlost": 0.6,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "g_v2": {
+     "typ": "proud",
+     "body": [
+      [
+       80.4,
+       2.95
+      ],
+      [
+       81.1,
+       2.6
+      ],
+      [
+       81.8,
+       1.9
+      ],
+      [
+       82.5,
+       1.6
+      ]
+     ],
+     "tl": 0.07,
+     "barva": "#ff9d3c",
+     "rychlost": 0.6,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "g_da": {
+     "typ": "sipky",
+     "od": [
+      [
+       79.6,
+       0.3
+      ],
+      [
+       79.6,
+       0.3
+      ]
+     ],
+     "do": [
+      [
+       78.15,
+       0.3
+      ],
+      [
+       81.2,
+       0.3
+      ]
+     ],
+     "tl": 0.06,
+     "barva": "#1b2559",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "a_mo": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       77.3,
+       -2.95
+      ],
+      [
+       77.3,
+       -2.25
+      ],
+      [
+       79.9,
+       -2.25
+      ],
+      [
+       79.9,
+       -2.95
+      ]
+     ],
+     "barva": "#2f7fe0",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "a_po": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       79.9,
+       -2.95
+      ],
+      [
+       79.9,
+       -2.2
+      ],
+      [
+       80.5,
+       -1.95
+      ],
+      [
+       82.7,
+       -1.75
+      ],
+      [
+       82.7,
+       -2.95
+      ]
+     ],
+     "barva": "#f5c469",
+     "videt": 0,
+     "vrstva": 1.1
+    },
+    "a_ka": {
+     "typ": "kaktus",
+     "m": 0.36,
+     "pos": [
+      82.1,
+      -1.87
+     ],
+     "videt": 0,
+     "vrstva": 2
+    },
+    "a_mr": {
+     "typ": "mrak",
+     "m": 0.5,
+     "pos": [
+      80,
+      0
+     ],
+     "kopie": [
+      [
+       -4.1,
+       -3.8
+      ],
+      [
+       -2.2,
+       -3.78,
+       1.05
+      ]
+     ],
+     "vznaseni": 0.02,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "a_tv": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       77.3,
+       -1.3
+      ],
+      [
+       77.3,
+       -0.75
+      ],
+      [
+       82.7,
+       -0.6
+      ],
+      [
+       82.7,
+       -1.1
+      ]
+     ],
+     "barva": "#ffb59a",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 2.5
+    },
+    "a_si": {
+     "typ": "sipky",
+     "od": [
+      [
+       78.1,
+       -0.2
+      ],
+      [
+       79.4,
+       -0.18
+      ],
+      [
+       80.7,
+       -0.14
+      ],
+      [
+       81.9,
+       -0.1
+      ]
+     ],
+     "do": [
+      [
+       78.1,
+       -0.72
+      ],
+      [
+       79.4,
+       -0.7
+      ],
+      [
+       80.7,
+       -0.66
+      ],
+      [
+       81.9,
+       -0.62
+      ]
+     ],
+     "tl": 0.1,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0,
+     4.6,
+     4.9
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "zeme": {
+       "videt": 0
+      },
+      "mrz": {
+       "videt": 0
+      },
+      "zeme1": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0.2,
+      0,
+      4.7,
+      4.5
+     ]
+    },
+    {
+     "zmeny": {
+      "zeme1": {
+       "videt": 0
+      },
+      "pudaL": {
+       "videt": 1
+      },
+      "pudaP": {
+       "videt": 1
+      },
+      "duny": {
+       "videt": 1
+      },
+      "kaktus": {
+       "videt": 1
+      },
+      "prales": {
+       "videt": 1
+      },
+      "vez": {
+       "videt": 1
+      },
+      "vez2": {
+       "videt": 1
+      },
+      "dest": {
+       "videt": 1
+      },
+      "nahoru": {
+       "videt": 1
+      },
+      "sluncep": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      0.75,
+      5.6,
+      5.2
+     ]
+    },
+    {
+     "zmeny": {
+      "okruh1": {
+       "videt": 1
+      },
+      "dolu": {
+       "videt": 1
+      },
+      "okruh2": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      0.85,
+      5.6,
+      5.4
+     ]
+    },
+    {
+     "zmeny": {
+      "pudaL": {
+       "videt": 0
+      },
+      "pudaP": {
+       "videt": 0
+      },
+      "duny": {
+       "videt": 0
+      },
+      "kaktus": {
+       "videt": 0
+      },
+      "prales": {
+       "videt": 0
+      },
+      "vez": {
+       "videt": 0
+      },
+      "vez2": {
+       "videt": 0
+      },
+      "dest": {
+       "videt": 0
+      },
+      "nahoru": {
+       "videt": 0
+      },
+      "sluncep": {
+       "videt": 0
+      },
+      "okruh1": {
+       "videt": 0
+      },
+      "dolu": {
+       "videt": 0
+      },
+      "okruh2": {
+       "videt": 0
+      },
+      "zem4": {
+       "videt": 1
+      },
+      "kakt4": {
+       "videt": 1
+      },
+      "bub1": {
+       "videt": 1
+      },
+      "bub2": {
+       "videt": 1
+      },
+      "mr4": {
+       "videt": 1
+      },
+      "tlak4": {
+       "videt": 1
+      },
+      "sip4": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Nech vzduch klesnout",
+       "en": "Let the air sink"
+      },
+      "zmeny": {
+       "bub1": {
+        "pos": [
+         39.65,
+         -1.35
+        ],
+        "m": 0.6
+       },
+       "bub2": {
+        "pos": [
+         39.65,
+         -1.35
+        ],
+        "m": 0.6,
+        "a": 1
+       },
+       "mr4": {
+        "pos": [
+         39.65,
+         -1.4
+        ],
+        "m": 0.12
+       },
+       "tlak4": {
+        "od": [
+         [
+          38.25,
+          -1.35
+         ],
+         [
+          41.05,
+          -1.35
+         ],
+         [
+          39.65,
+          0.05
+         ]
+        ],
+        "do": [
+         [
+          38.85,
+          -1.35
+         ],
+         [
+          40.45,
+          -1.35
+         ],
+         [
+          39.65,
+          -0.55
+         ]
+        ]
+       }
+      },
+      "tempo": 3.4
+     },
+     "kamera": [
+      40,
+      0.2,
+      5.4,
+      6.2
+     ]
+    },
+    {
+     "zmeny": {
+      "zem4": {
+       "videt": 0
+      },
+      "kakt4": {
+       "videt": 0
+      },
+      "bub1": {
+       "videt": 0
+      },
+      "bub2": {
+       "videt": 0
+      },
+      "mr4": {
+       "videt": 0
+      },
+      "tlak4": {
+       "videt": 0
+      },
+      "sip4": {
+       "videt": 0
+      },
+      "zeme5": {
+       "videt": 1
+      },
+      "rovne5": {
+       "videt": 1
+      },
+      "stoc5": {
+       "videt": 1
+      },
+      "otac5": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      60,
+      -0.15,
+      4.6,
+      5.2
+     ]
+    },
+    {
+     "zmeny": {
+      "zeme5": {
+       "videt": 0
+      },
+      "rovne5": {
+       "videt": 0
+      },
+      "stoc5": {
+       "videt": 0
+      },
+      "otac5": {
+       "videt": 0
+      },
+      "g_mo": {
+       "videt": 1
+      },
+      "g_ze": {
+       "videt": 1
+      },
+      "g_po": {
+       "videt": 1
+      },
+      "g_ho": {
+       "videt": 1
+      },
+      "g_mr": {
+       "videt": 1
+      },
+      "g_de": {
+       "videt": 1
+      },
+      "g_v1": {
+       "videt": 1
+      },
+      "g_v2": {
+       "videt": 1
+      },
+      "g_da": {
+       "videt": 1
+      },
+      "a_mo": {
+       "videt": 1
+      },
+      "a_po": {
+       "videt": 1
+      },
+      "a_ka": {
+       "videt": 1
+      },
+      "a_mr": {
+       "videt": 1
+      },
+      "a_tv": {
+       "videt": 1
+      },
+      "a_si": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      80,
+      0,
+      5.6,
+      6.4
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "30° severně",
+      "en": "30° north"
+     },
+     "u": [
+      2.05,
+      1.2
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "rovník",
+      "en": "equator"
+     },
+     "u": [
+      2.1,
+      0.18
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "30° jižně",
+      "en": "30° south"
+     },
+     "u": [
+      2.05,
+      -0.75
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "teplý vzduch stoupá",
+      "en": "warm air rises"
+     },
+     "u": [
+      18.5,
+      3.05
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "prší",
+      "en": "rain"
+     },
+     "u": [
+      19.45,
+      0.35
+     ],
+     "od": 1,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "rovník",
+      "en": "equator"
+     },
+     "u": [
+      18.25,
+      -1.78
+     ],
+     "od": 1,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "poušť, 30°",
+      "en": "desert, 30°"
+     },
+     "u": [
+      21.6,
+      -1.78
+     ],
+     "od": 1,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "stoupá",
+      "en": "rises"
+     },
+     "u": [
+      17.8,
+      3.05
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "klesá",
+      "en": "sinks"
+     },
+     "u": [
+      21.95,
+      3.0
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "suchý vzduch",
+      "en": "dry air"
+     },
+     "u": [
+      20,
+      3.42
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "nahoře 5 °C",
+      "en": "up high 5 °C"
+     },
+     "u": [
+      41.65,
+      2.5
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "u země 34 °C",
+      "en": "at ground 34 °C"
+     },
+     "u": [
+      41.6,
+      -0.75
+     ],
+     "od": 3,
+     "do": 3,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "okolní vzduch tlačí",
+      "en": "surrounding air squeezes"
+     },
+     "u": [
+      40.2,
+      3.35
+     ],
+     "od": 3,
+     "do": 3,
+     "jen": 0
+    },
+    {
+     "text": {
+      "cs": "bez otáčení",
+      "en": "without spin"
+     },
+     "u": [
+      58.25,
+      1.3
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "pól",
+      "en": "pole"
+     },
+     "u": [
+      60.1,
+      1.98
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "30°",
+      "en": "30°"
+     },
+     "u": [
+      58.0,
+      0.42
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "stočí se na východ",
+      "en": "bends east"
+     },
+     "u": [
+      61.75,
+      1.35
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "Země se otáčí",
+      "en": "Earth rotates"
+     },
+     "u": [
+      60,
+      -2.6
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "poušť Gobi",
+      "en": "Gobi desert"
+     },
+     "u": [
+      82.0,
+      0.86
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "daleko od moře",
+      "en": "far from the sea"
+     },
+     "u": [
+      79.65,
+      0.3
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "teplý vzduch nepustí mraky",
+      "en": "warm air blocks clouds"
+     },
+     "u": [
+      79.6,
+      -1.0
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "studené moře",
+      "en": "cold sea"
+     },
+     "u": [
+      78.4,
+      -2.62
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "poušť Atacama",
+      "en": "Atacama desert"
+     },
+     "u": [
+      81.6,
+      -2.45
+     ],
+     "od": 5,
+     "do": 5
+    }
+   ]
+  }
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Dva suché pásy",
+    "en": "Two dry belts"
+   },
+   "p": [
+    {
+     "cs": "Vzdálenost od rovníku se měří ve stupních. Rovník má nulu, póly devadesát. Sahara, Kalahari i pouště Austrálie a Mexika leží kolem třicátého stupně, některé na severu a jiné na jihu.",
+     "en": "Distance from the equator is measured in degrees. The equator is zero, the poles are ninety. The Sahara, the Kalahari and the deserts of Australia and Mexico lie around thirty degrees, some north and some south."
+    },
+    {
+     "cs": "U rovníku přitom rostou pralesy, i když tam slunce svítí nejpříměji. Samotné horko tedy sucho nedělá. Nestačí ani vzdálenost od moře: pouště Atacama a Namib začínají hned na pobřeží.",
+     "en": "Yet rainforests grow at the equator, where the sun shines most directly. So heat alone does not make a place dry. Distance from the sea is not enough either: the Atacama and Namib deserts start right on the coast."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "U rovníku vzduch stoupá",
+    "en": "At the equator air rises"
+   },
+   "p": [
+    {
+     "cs": "Slunce tam silně ohřeje zem, moře i vzduch. Teplý vlhký vzduch stoupá. Ve výšce je menší tlak, a tak se vzduch rozepne a ochladí. Studený vzduch udrží méně páry. Pára se srazí na kapky a prší.",
+     "en": "The sun strongly heats the ground, the sea and the air. Warm moist air rises. Up high the pressure is lower, so the air expands and cools. Cold air can hold less vapour. The vapour turns into drops and it rains."
+    },
+    {
+     "cs": "Kolem 12 kilometrů je asi −53 °C a ve vzduchu tam nezbude skoro žádná voda.",
+     "en": "At about 12 kilometres it is around −53 °C, and there is almost no water left in the air."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Kolem 30. stupně vzduch klesá",
+    "en": "Around 30 degrees air sinks"
+   },
+   "p": [
+    {
+     "cs": "Suchý vzduch odteče ve výšce na sever a na jih a pak klesá. Dole je větší tlak. Okolní vzduch ten klesající stlačí, a tím ho ohřeje. Když cestou neztrácí teplo, je to asi o 10 °C na každý kilometr.",
+     "en": "Up high the dry air flows north and south, then sinks. The pressure is higher lower down. The surrounding air squeezes the sinking air and so heats it. If it loses no heat on the way, that is about 10 °C for every kilometre."
+    },
+    {
+     "cs": "Teplejší vzduch udrží víc páry, jenže žádná nová nepřibyla. Vzduch je proto čím dál sušší a mraky v něm zmizí. Bez mraků pak slunce celý den ohřívá zem.",
+     "en": "Warmer air can hold more vapour, but no new vapour has been added. So the air gets drier and drier, and the clouds in it vanish. With no clouds, the sun heats the ground all day."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Proč vzduch nedojde až k pólu",
+    "en": "Why the air does not reach the pole"
+   },
+   "p": [
+    {
+     "cs": "Kdyby se Země neotáčela, doputoval by vzduch až k pólům. Země se ale točí na východ. Zem na rovníku uhání asi 465 metrů za sekundu, na 30. stupni jen 403.",
+     "en": "If the Earth did not spin, the air would travel all the way to the poles. But the Earth spins eastward. Ground at the equator races along at about 465 metres per second, at 30 degrees only 403."
+    },
+    {
+     "cs": "Vzduch si rychlost od rovníku nese s sebou, a tak zem pod sebou předbíhá. Stáčí se na východ a k pólu se skoro neposouvá. Dole se pak část vzduchu vrací k rovníku a nad mořem nabere novou vodu.",
+     "en": "The air carries its speed from the equator with it, so it overtakes the ground below. It bends east and barely moves towards the pole. Near the ground, part of the air then flows back to the equator and picks up new water over the sea."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Pouště z jiných důvodů",
+    "en": "Deserts with other causes"
+   },
+   "p": [
+    {
+     "cs": "Gobi leží daleko od moře a za vysokými horami. Když vzduch stoupá přes hory, vyprší na jejich přední straně. Za hory přijde suchý. Za poušť se počítá i Antarktida. Také nad ní vzduch klesá.",
+     "en": "The Gobi lies far from the sea and behind high mountains. Air climbing over mountains rains out on the front side. It arrives dry on the other. Antarctica counts as a desert too. Air sinks above it as well."
+    },
+    {
+     "cs": "Pouště tu nejsou odjakživa. Sahara má dnešní podobu asi 5 000 let. Předtím tam víc pršelo a byla zelenější.",
+     "en": "Deserts have not always been there. The Sahara has looked the way it does for about 5,000 years. Before that it rained more and it was greener."
+    }
+   ]
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Antofagasta: poušť na břehu oceánu",
+   "en": "Antofagasta: a desert on the ocean shore"
+  },
+  "p": [
+   {
+    "cs": "Město Antofagasta v Chile leží přímo u Tichého oceánu. Kolem něj je poušť Atacama. Na jejích nejsušších místech naprší v průměru asi 10 milimetrů za deset let.",
+    "en": "The city of Antofagasta in Chile lies right on the Pacific Ocean. Around it is the Atacama desert. Its driest places get on average about 10 millimetres of rain in ten years."
+   },
+   {
+    "cs": "Shora na ni klesá teplý suchý vzduch, stejně jako na Saharu. Zdola vzduch chladí studené moře. Studený vlhký vzduch je těžší a zůstane ležet dole, asi do výšky 800 metrů. Teplý vzduch nad ním funguje jako poklička.",
+    "en": "Warm dry air sinks onto it from above, just as over the Sahara. From below, a cold sea chills the air. Cold moist air is heavier and stays at the bottom, up to about 800 metres. The warm air above acts like a lid."
+   },
+   {
+    "cs": "Pod pokličkou vzniknou jen tenké nízké mraky. Aby pořádně pršelo, musel by vzduch vystoupat o kilometry výš. Skrz teplou vrstvu se ale nedostane.",
+    "en": "Under the lid only thin, low clouds form. For proper rain the air would have to rise kilometres higher. But it cannot get through the warm layer."
+   }
+  ]
+ },
+ "otazky": [
+  {
+   "q": {
+    "cs": "Země by se otáčela mnohem pomaleji. Kde by nejspíš ležely suché pásy?",
+    "en": "Suppose the Earth spun much more slowly. Where would the dry belts probably be?"
+   },
+   "a": [
+    {
+     "cs": "Dál od rovníku než dnes",
+     "en": "Farther from the equator"
+    },
+    {
+     "cs": "Blíž k rovníku než dnes",
+     "en": "Closer to the equator"
+    },
+    {
+     "cs": "Pořád kolem 30. stupně",
+     "en": "Still around 30 degrees"
+    }
+   ],
+   "proc": {
+    "cs": "Pomalé otáčení by vzduch stáčelo slaběji, a tak by došel blíž k pólům. Podobá se tomu Saturnův měsíc Titan, který se točí pomalu. Vzduch tam koluje skoro přes celý měsíc.",
+    "en": "A slow spin would bend the air less, so it would get closer to the poles. Saturn's moon Titan, which spins slowly, is like that. Its air loops across almost the whole moon."
+   }
+  },
+  {
+   "q": {
+    "cs": "Na horách je mlha a 10 °C. Vítr odtud žene vzduch o 2 kilometry níž do údolí. Co ucítíš dole?",
+    "en": "In the mountains there is fog and 10 °C. Wind drives that air 2 kilometres down into a valley. What do you feel there?"
+   },
+   "a": [
+    {
+     "cs": "Teplý a suchý vítr",
+     "en": "A warm, dry wind"
+    },
+    {
+     "cs": "Chladný a vlhký vítr",
+     "en": "A cool, damp wind"
+    },
+    {
+     "cs": "Mrazivý a suchý vítr",
+     "en": "A freezing, dry wind"
+    }
+   ],
+   "proc": {
+    "cs": "Cestou dolů se vzduch stlačí a ohřeje, za 2 kilometry skoro o 20 °C. Mlha zmizí a vzduch je suchý. Je to stejné jako nad pouští.",
+    "en": "On the way down the air is squeezed and warms by almost 20 °C over 2 kilometres. The fog vanishes and the air is dry. It is the same as above a desert."
+   }
+  },
+  {
+   "q": {
+    "cs": "Uprostřed oceánu kolem 30. stupně je vody dost. Prší tam v průměru víc, nebo méně než u rovníku?",
+    "en": "In mid-ocean at around 30 degrees there is plenty of water. Does it rain more or less there than at the equator?"
+   },
+   "a": [
+    {
+     "cs": "Méně, vzduch tam klesá",
+     "en": "Less, the air sinks there"
+    },
+    {
+     "cs": "Stejně, páry je tam dost",
+     "en": "The same, there is enough vapour"
+    },
+    {
+     "cs": "Víc, nad mořem prší pořád",
+     "en": "More, it always rains at sea"
+    }
+   ],
+   "proc": {
+    "cs": "Pára sama nestačí. Vzduch s ní musí vystoupat a ochladit se. Tady většinou klesá, a tak se víc vody vypaří, než naprší. Páru odnese vítr jinam.",
+    "en": "Vapour alone is not enough. The air has to rise with it and cool. Here it mostly sinks, so more water evaporates than falls. The wind carries the vapour elsewhere."
+   }
+  }
+ ],
+ "dal": {
+  "videa": [
+   {
+    "nazev": "What is global circulation? Part Two: The three cells",
+    "url": "https://www.youtube.com/watch?v=xqM83_og1Fc",
+    "jazyk": "en",
+    "kanal": "Met Office - Learn About Weather",
+    "delka": "3:35",
+    "proc": {
+     "cs": "Britská meteorologická služba ukazuje i zbylé dva okruhy mezi 30. stupněm a pólem a jak spolu s Hadleyovou buňkou rozmísťují pralesy a pouště.",
+     "en": "The UK weather service also covers the other two loops between 30 degrees and the pole, and how all three decide where rainforests and deserts form."
+    }
+   },
+   {
+    "nazev": "Why Does Earth Have Deserts?",
+    "url": "https://www.youtube.com/watch?v=T6Us1sPXBfA",
+    "jazyk": "en",
+    "kanal": "MinuteEarth",
+    "delka": "2:13",
+    "proc": {
+     "cs": "Začíná u námořníků uvázlých v bezvětří u rovníku a u George Hadleyho, který roku 1735 navrhl vysvětlení pasátů.",
+     "en": "It starts with sailors becalmed near the equator and with George Hadley, who proposed his account of the trade winds in 1735."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "Od pasátů po brízu: za vším hledej Slunce (Miloslav Müller, Živa 5/2024)",
+    "url": "https://www.ziva.avcr.cz/files/ziva/pdf/od-pasatu-po-brizu-za-vsim-hledej-slunce.pdf",
+    "jazyk": "cs",
+    "proc": {
+     "cs": "Přehled větrů od planetárních okruhů po místní vánek a tornáda, s vysvětlením, proč vzduch vůbec proudí.",
+     "en": "An overview in Czech of winds from planetary loops to sea breezes and tornadoes, and of why air moves at all."
+    }
+   },
+   {
+    "nazev": "Cesty saharského prachu (Petr Pokorný, Živa 5/2024)",
+    "url": "https://ziva.avcr.cz/files/ziva/pdf/cesty-saharskeho-prachu.pdf",
+    "jazyk": "cs",
+    "proc": {
+     "cs": "Kdy byla Sahara zelená, proč vyschla a kam dnes pasáty odnášejí její prach.",
+     "en": "In Czech: when the Sahara was green, why it dried out and where the trade winds carry its dust today."
+    }
+   },
+   {
+    "nazev": "Why do we get deserts? Heat, work, and energy (University of Oxford)",
+    "url": "https://physicsinaction.site.ox.ac.uk/why-do-we-get-deserts",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Krátké vysvětlení z Oxfordu, vhodné na zopakování základního okruhu.",
+     "en": "A short explainer from Oxford, good for going over the basic loop again."
+    }
+   },
+   {
+    "nazev": "The Climate of Northern Chile: Mean State, Variability and Trends (René Garreaud)",
+    "url": "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Odborný přehled o tom, proč je Atacama tak suchá a jak se tamní počasí mění s ročním obdobím a mezi roky.",
+     "en": "A scientific review of why the Atacama is so dry and how its weather varies with the seasons and from year to year."
+    }
+   },
+   {
+    "nazev": "Multi-scale forcing and the formation of subtropical desert and monsoon (Wu a kol., Annales Geophysicae)",
+    "url": "https://angeo.copernicus.org/articles/27/3631/2009/angeo-27-3631-2009.pdf",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Studie, která ukazuje, proč samotná Hadleyova buňka letní sucho nevysvětlí a jak pouště souvisejí s monzuny.",
+     "en": "A study of why the Hadley cell alone cannot explain summer dryness, and how deserts are linked to monsoons."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Pouště leží kolem 30° s. i j. š.; jmenuje jihozápad USA, Mexiko, severní Afriku a Austrálii",
+   "zdroj": "https://www.noaa.gov/jetstream/global-circulations",
+   "citace": "Look at the number of deserts located along the 30°N/S latitude"
+  },
+  {
+   "tvrzeni": "Sahara, Namib a Kalahari jsou výsledkem subtropické výše",
+   "zdroj": "https://pimaopen.pressbooks.pub/weatherandclimate/?p=685",
+   "citace": "The Sahara, Namib and Kalahari Deserts are all a result of this"
+  },
+  {
+   "tvrzeni": "Většina pouští leží v subtropickém pásu a okolo obratníků",
+   "zdroj": "https://ziva.avcr.cz/files/ziva/pdf/cesty-saharskeho-prachu.pdf",
+   "citace": "Většina pouští na světě se rozkládá v subtropickém pásu a okolo obratníků."
+  },
+  {
+   "tvrzeni": "Horké pouště leží v pásech sestupu",
+   "zdroj": "https://courses.ems.psu.edu/meteo3/node/2048",
+   "citace": "the hot land deserts of the world primarily lie within the persistent belts"
+  },
+  {
+   "tvrzeni": "Lagos přes 1 500 mm ročně (zdroj uvádí asi 75 palců = 1 905 mm, jiné údaje jsou nižší, proto spodní mez)",
+   "zdroj": "https://courseware.e-education.psu.edu/courses/earth105new/content/lesson09/02.html",
+   "citace": "close to 75 inches of rain annually"
+  },
+  {
+   "tvrzeni": "Některé části Sahary dostávají jen desítky mm ročně",
+   "zdroj": "https://science.nasa.gov/earth/earth-observatory/a-deluge-for-the-sahara-153320/",
+   "citace": "just a few inches (tens of millimeters) of rain per year"
+  },
+  {
+   "tvrzeni": "Atacama sousedí s oceánem",
+   "zdroj": "https://www.livescience.com/planet-earth/why-are-deserts-dry",
+   "citace": "This can create deserts that abut the ocean, such as the Atacama"
+  },
+  {
+   "tvrzeni": "Nenasycený vzduch se mění o 9,8 °C na km, nasycený v průměru asi o 6 °C na km",
+   "zdroj": "https://meted.ucar.edu/ams/wim_2014/6b.html",
+   "citace": "9.8 C° per 1000 m"
+  },
+  {
+   "tvrzeni": "Vzduch stoupá zhruba do 12 až 15 km",
+   "zdroj": "https://en.wikipedia.org/wiki/Hadley_cell",
+   "citace": "12–15 km"
+  },
+  {
+   "tvrzeni": "Stratosféra funguje jako strop",
+   "zdroj": "https://rosetta.to/u/minuteearth/why-does-earth-have-deserts",
+   "citace": "hits the stratosphere, which acts kind of like a ceiling"
+  },
+  {
+   "tvrzeni": "Vodní pára při 27 °C a 80 %: 18,1 g/kg; nasycení nad ledem při −53 °C a 200 hPa: 0,08 g/kg",
+   "zdroj": "vypocet: w=622e/(p-e), e z Magnusova vzorce",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Vzduch ve výšce vyzařuje teplo a klesá",
+   "zdroj": "https://en.wikipedia.org/wiki/Hadley_cell",
+   "citace": "by radiating heat to space at infrared wavelengths and descend in response"
+  },
+  {
+   "tvrzeni": "Sestup řízený vyzařováním snižuje relativní vlhkost",
+   "zdroj": "https://atmos.uw.edu/~salathe/papers/subtropwv/subtropwv.html",
+   "citace": "radiatively driven subsidence appears to control the decrease in relative humidity"
+  },
+  {
+   "tvrzeni": "Vzduch se směrem k pólu tísní",
+   "zdroj": "https://hogback.atmos.colostate.edu/cmmap/learn/climate/circ4.html",
+   "citace": "circumference of the Earth gets smaller at higher latitudes"
+  },
+  {
+   "tvrzeni": "Obvod na 30° je o 13 % menší",
+   "zdroj": "vypocet: 1-cos(30°)=0,134",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Klesající vzduch se stlačením ohřívá",
+   "zdroj": "https://courses.ems.psu.edu/meteo3/node/2048",
+   "citace": "causes air parcels to warm as they compress because of increasing air pressure"
+  },
+  {
+   "tvrzeni": "Klesající vzduch se stlačením ohřívá (druhý zdroj)",
+   "zdroj": "https://pimaopen.pressbooks.pub/weatherandclimate/?p=685",
+   "citace": "As the air descends in altitude, it compresses and warms."
+  },
+  {
+   "tvrzeni": "3 km (700 hPa), 5 °C, 100 % -> zem (1000 hPa) 34,4 °C, 23 %",
+   "zdroj": "vypocet: 5+3*9,8; e*1000/700/es(34,4)",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Obsah páry roste asi o 7 % na 1 °C",
+   "zdroj": "https://courses.ems.psu.edu/earth103/node/558",
+   "citace": "And warmer air can hold more moisture than can colder air."
+  },
+  {
+   "tvrzeni": "Sestup trvá dny: vzduchu z 200 na 500 hPa asi 8 dní",
+   "zdroj": "https://atmos.uw.edu/~salathe/papers/subtropwv/subtropwv.html",
+   "citace": "required for air to descend from 200 mb to 500 mb"
+  },
+  {
+   "tvrzeni": "Klesající teplý vzduch zvyšuje stabilitu",
+   "zdroj": "https://courses.ems.psu.edu/meteo3/node/2048",
+   "citace": "The gently sinking and warming air also leads to increased stability"
+  },
+  {
+   "tvrzeni": "Bez rotace by vzduch došel k pólům, rotace mu v tom brání a klesá v subtropech",
+   "zdroj": "https://weathertank.mit.edu/?p=399",
+   "citace": "because earth rotates, poleward motion aloft is impeded"
+  },
+  {
+   "tvrzeni": "Rotace brání buňce pokrýt celou polokouli",
+   "zdroj": "https://courses.ems.psu.edu/meteo7/node/1993",
+   "citace": "this deflection prevents the Hadley cell from spanning the entire hemisphere"
+  },
+  {
+   "tvrzeni": "Rychlost povrchu 465 m/s na rovníku, 403 m/s na 30° (elipsoid); teoretický předstih vzduchu 134 m/s",
+   "zdroj": "vypocet: Omega*N*cos(f), N poloměr křivosti elipsoidu; Omega*a*(1/cos f - cos f)",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "V zimě u Japonska může průměrná rychlost překročit 70 m/s",
+   "zdroj": "https://courses.ems.psu.edu/meteo3/node/2160",
+   "citace": "can exceed 70 meters per second (about 157 miles per hour)"
+  },
+  {
+   "tvrzeni": "Krasobruslař jako přirovnání",
+   "zdroj": "https://courses.ems.psu.edu/meteo3/node/2160",
+   "citace": "explains how figure skaters spin so much faster"
+  },
+  {
+   "tvrzeni": "Skutečný proud je slabší kvůli tření a ztrátě momentu hybnosti do vírů",
+   "zdroj": "https://clarkevanswx.github.io/files/2023/02/TropMet-HadleyCell.pdf",
+   "citace": "Solving for ufinal, we obtain 134 m s-1!"
+  },
+  {
+   "tvrzeni": "Nestabilita proudu ukončuje buňku; existují tři různá vysvětlení",
+   "zdroj": "https://gfd.whoi.edu/wp-content/uploads/sites/18/2018/03/Lecture_10a_Vallis_218264.pdf",
+   "citace": "the shear will become baroclinically unstable"
+  },
+  {
+   "tvrzeni": "Pasáty nabírají páru nad oceánem",
+   "zdroj": "https://courses.ems.psu.edu/meteo3/print/l11_p7.html",
+   "citace": "evaporation of ocean water occurs over the vast ocean expanse"
+  },
+  {
+   "tvrzeni": "Hadleyova buňka je v létě nejslabší, a přesto je subtropické sucho v létě výrazné",
+   "zdroj": "https://angeo.copernicus.org/articles/27/3631/2009/angeo-27-3631-2009.pdf",
+   "citace": "severe subtropical arid climates occur during summer when the Hadley Cell is weakest"
+  },
+  {
+   "tvrzeni": "Hadleyova buňka je v létě slabá (druhý zdroj); vlny z monzunu vyvolají sestup na západ",
+   "zdroj": "https://en.wikipedia.org/wiki/Rodwell%E2%80%93Hoskins_mechanism",
+   "citace": "ascending air in the monsoon region induces atmospheric circulation features named Rossby waves."
+  },
+  {
+   "tvrzeni": "Sestup nad východní Saharou a Středomořím",
+   "zdroj": "https://angeo.copernicus.org/articles/27/3631/2009/angeo-27-3631-2009.pdf",
+   "citace": "descent over the eastern Sahara, Mediterranean, and Kyzylkum Desert"
+  },
+  {
+   "tvrzeni": "Dnešní Sahara je stará asi 5 000 let; předtím ji zavlažoval letní monzun",
+   "zdroj": "https://ziva.avcr.cz/files/ziva/pdf/cesty-saharskeho-prachu.pdf",
+   "citace": "Sahara v dnešní podobě vznikla před pouhými pěti tisíci let."
+  },
+  {
+   "tvrzeni": "Stratus nad Antofagastou častější v zimě",
+   "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
+   "citace": "The stratus clouds over Antofagasta are more prevalent in winter"
+  },
+  {
+   "tvrzeni": "Klesající vzduch dává čisté nebe a pouštní podnebí",
+   "zdroj": "https://courses.ems.psu.edu/earth111/book/export/html/752",
+   "citace": "high pressure sinking air which creates areas of clear skies and desert climates"
+  },
+  {
+   "tvrzeni": "Západ kontinentů suchý, východ vlhký",
+   "zdroj": "https://angeo.copernicus.org/articles/27/3631/2009/angeo-27-3631-2009.pdf",
+   "citace": "dry climate over the western parts of continents and a wet climate"
+  },
+  {
+   "tvrzeni": "Gobi: daleko od oceánu, stíněná Himálajem",
+   "zdroj": "https://www.livescience.com/planet-earth/why-are-deserts-dry",
+   "citace": "the Gobi Desert in Central Asia, which is also shielded by the Himalayas"
+  },
+  {
+   "tvrzeni": "Gobi: vzdálené zdroje vlhkosti",
+   "zdroj": "https://cales.arizona.edu/~lmilich/dry.html",
+   "citace": "Distant moisture sources (e.g., Gobi);"
+  },
+  {
+   "tvrzeni": "Pohoří severně od Tibetu, hlavně Changaj a Altaj, výrazně přispěla k suchu (recenzovaná studie)",
+   "zdroj": "https://core.ac.uk/download/72850951.pdf",
+   "citace": "ranges well north of the Tibetan Plateau have had a marked influence"
+  },
+  {
+   "tvrzeni": "Antarktida pod klesající větví polární buňky je poušť",
+   "zdroj": "https://courses.ems.psu.edu/meteo7/node/1993",
+   "citace": "Antarctica sits under the descending branch of the polar cell"
+  },
+  {
+   "tvrzeni": "Atacama až 10 mm za desetiletí",
+   "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
+   "citace": "with mean precipitation as low as 10 mm per decade"
+  },
+  {
+   "tvrzeni": "Jádro Atacamy pod 2 mm ročně (druhý zdroj)",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6141514",
+   "citace": "less than 2 mm/yr modern precipitation"
+  },
+  {
+   "tvrzeni": "Hlavní příčinou je sestup v subtropech",
+   "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
+   "citace": "large-scale subsidence at subtropical latitudes is the primary cause of aridity"
+  },
+  {
+   "tvrzeni": "Vlhkost vzduchu nad mořskou vrstvou pod 15 %",
+   "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
+   "citace": "extremely dry air (relative humdity <15%"
+  },
+  {
+   "tvrzeni": "Mořská vrstva asi 800 m",
+   "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
+   "citace": "the atmospheric marine boundary layer (AMBL), about 800 m deep"
+  },
+  {
+   "tvrzeni": "Studená voda a teplý vzduch nad ní tvoří inverzi",
+   "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
+   "citace": "The adiabatically warmed air aloft and the cold air in contact"
+  },
+  {
+   "tvrzeni": "Terén stoupá asi do 1 000 m",
+   "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
+   "citace": "terrain elevation rising from sea level to about 1000 m ASL"
+  },
+  {
+   "tvrzeni": "Vlhký vzduch zůstává u pobřeží",
+   "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
+   "citace": "laterally restricted also, and FT dry air prevails inland"
+  },
+  {
+   "tvrzeni": "Podle Garreauda Andy nejsou hlavní příčina",
+   "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
+   "citace": "the arid conditions in northern Chile are not primarily caused by the Andes"
+  },
+  {
+   "tvrzeni": "Jiní autoři řadí stín And mezi příčiny",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6141514",
+   "citace": "cast a rainshadow over the Atacama Desert as moisture originating from the Atlantic"
+  },
+  {
+   "tvrzeni": "Pomalejší rotace = širší Hadleyova buňka",
+   "zdroj": "https://arxiv.org/pdf/1407.6349",
+   "citace": "At slow rotation rates, the Hadley cells are nearly global"
+  },
+  {
+   "tvrzeni": "Titan: buňka přes skoro celý měsíc",
+   "zdroj": "https://arxiv.org/pdf/1903.00393",
+   "citace": "Hadley cell that spans nearly the entire moon"
+  },
+  {
+   "tvrzeni": "Hřeben 10 °C, sestup 2 km: 29,6 °C, vlhkost 37 %",
+   "zdroj": "vypocet: 10+2*9,8; tlak 800 -> 1000 hPa",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Subtropy: víc výparu než srážek",
+   "zdroj": "https://clarkevanswx.github.io/files/2023/02/TropMet-HadleyCell.pdf",
+   "citace": "from evaporation-dominant regions (subtropics) to precipitation-dominant regions (tropics)"
+  },
+  {
+   "tvrzeni": "Tlakové výše nad subtropickými oceány",
+   "zdroj": "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere/global-circulation-patterns",
+   "citace": "high-pressure regions over the subtropical oceans and the world's hot deserts"
+  },
+  {
+   "tvrzeni": "Vzdálenost rovník až 30° je 3 336 km",
+   "zdroj": "vypocet: 6371*pi/6",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Hadley 1735; délka videa 2:13",
+   "zdroj": "https://rosetta.to/u/minuteearth/why-does-earth-have-deserts",
+   "citace": "Hadley figured that since the sun warms the Earth most at the equator"
+  },
+  {
+   "tvrzeni": "Délka videa Met Office 3:35",
+   "zdroj": "https://courses.ems.psu.edu/meteo7/node/1993",
+   "citace": "What is global circulation? | Part Two | The three cells"
+  },
+  {
+   "tvrzeni": "Konvekce v tropech většinou nedosáhne tropopauzy v 16 až 17 km, výtok je kolem 10 až 12 km",
+   "zdroj": "https://www2.cgd.ucar.edu/staff/andrew/papers/gettelman2002_jmsj.pdf",
+   "citace": "convection is rarely found significantly above the LRM"
+  },
+  {
+   "tvrzeni": "Výtok z konvekce rychle slábne mezi 350 a 360 K, tedy asi 13 až 15 km",
+   "zdroj": "https://www.mathstat.dal.ca/~folkins/papers/convoutflow.pdf",
+   "citace": "decreases rapidly with height between the 350 K and 360 K potential temperature surfaces"
+  },
+  {
+   "tvrzeni": "Tropopauza je nad rovníkem asi v 17 km",
+   "zdroj": "https://en.wikipedia.org/wiki/Tropopause",
+   "citace": "approximately 17 kilometres (11 mi) above the equatorial regions"
+  },
+  {
+   "tvrzeni": "40 % srážek nad pevninou pochází z výparu z pevniny, zbytek (60 %) z oceánů",
+   "zdroj": "https://infoscience.epfl.ch/record/162492?ln=en",
+   "citace": "40% of the terrestrial precipitation originates from land evaporation"
+  },
+  {
+   "tvrzeni": "Atacama i Namib leží na pobřeží oceánu",
+   "zdroj": "https://www.livescience.com/planet-earth/how-can-deserts-form-next-to-oceans",
+   "citace": "Both the Atacama, in Chile, and the Namib, in southern Africa, stretch along coastlines."
+  },
+  {
+   "tvrzeni": "Monzun vyvolá vlnu šířící se na západ a sestup nad východní Saharou a Středomořím (nezávislá studie)",
+   "zdroj": "https://link.springer.com/article/10.1007/s00382-019-04846-6",
+   "citace": "causes descent over the eastern Sahara and the Mediterranean"
+  },
+  {
+   "tvrzeni": "Vlna z monzunu a západní větry vyvolají sestup nad Středomořím (další studie)",
+   "zdroj": "https://link.springer.com/article/10.1007/s00382-012-1528-4",
+   "citace": "The interaction of this structure with the midlatitude westerlies triggers subsidence over the Mediterranean"
+  },
+  {
+   "tvrzeni": "Námitka proti vlnám: pouště leží daleko od monzunu",
+   "zdroj": "https://angeo.copernicus.org/articles/27/3631/2009/angeo-27-3631-2009.pdf",
+   "citace": "are located far from the monsoon region on the eastern continent"
+  },
+  {
+   "tvrzeni": "Vlhké období Sahary končilo před 7 000 až 5 000 lety, ne všude naráz",
+   "zdroj": "https://www.nature.com/scitable/knowledge/library/green-sahara-african-humid-periods-paced-by-82884405/",
+   "citace": "Towards the end of the African Humid Period between 7,000 and 5,000 years ago"
+  },
+  {
+   "tvrzeni": "Cyklus osy, který řídí letní slunce a africký monzun, má asi 20 000 let",
+   "zdroj": "https://www.nature.com/scitable/knowledge/library/green-sahara-african-humid-periods-paced-by-82884405/",
+   "citace": "each paced by the characteristic orbital precession beat of 20,000 years"
+  },
+  {
+   "tvrzeni": "Himálaj a Tibet mohly bránit vlhkosti z jihu",
+   "zdroj": "https://core.ac.uk/download/72850951.pdf",
+   "citace": "the Himalayas and much of Tibet have been high since the Eocene"
+  },
+  {
+   "tvrzeni": "V modelu snížení And nezvýšilo srážky nad Atacamou",
+   "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/atacama_plasim_final.pdf",
+   "citace": "Decreasing the height of the Andes did not increase precipitation over the Atacama region"
+  },
+  {
+   "tvrzeni": "Starší práce mají výzdvih And za jednu z hlavních příčin sucha",
+   "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/atacama_plasim_final.pdf",
+   "citace": "such regional surface uplift was a major factor in the onset"
+  },
+  {
+   "tvrzeni": "Tropopauzou projde jen malá část konvekce",
+   "zdroj": "https://www2.cgd.ucar.edu/staff/andrew/papers/gettelman2002_jmsj.pdf",
+   "citace": "convection does penetrate through the tropopause layer"
+  },
+  {
+   "tvrzeni": "Konec pumpičky se zahřeje hlavně stlačením vzduchu, část dělá tření",
+   "zdroj": "https://indianapublicmedia.org/amomentofscience/flat-tires-and-diesel-engines.php",
+   "citace": "nowhere near as hot as the pump gets when the air is being compressed"
+  }
+ ],
+ "styl": "skicak",
+ "pohled": [
+  {
+   "cs": "Dva pásy jsou zjednodušení. Severní pouště zůstávají suché i v létě, kdy tenhle koloběh vzduchu slábne. Někteří vědci to vysvětlují silnými letními dešti v Asii, které ovlivní vzduch daleko na západ. Jiní dávají větší váhu tomu, že se pevnina a moře ohřívají různě.",
+   "en": "The two belts are a simplification. The northern deserts stay dry even in summer, when this air loop weakens. Some scientists explain it by the heavy summer rains in Asia, which affect the air far to the west. Others give more weight to land and sea heating up differently."
+  },
+  {
+   "cs": "Vědci se neshodnou ani na Atacamě. Podle některých ji vysušily hlavně hory Andy. Když ale jiný tým hory v počítači zmenšil, víc tam pršet nezačalo.",
+   "en": "Scientists disagree about the Atacama too. Some say it was dried out mainly by the Andes mountains. But when another team shrank the mountains in a computer, it did not start raining more."
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Nahusti kolo ruční pumpičkou a potom opatrně sáhni na její konec u hadičky. Je teplý. Trochu za to může tření, ale hlavně to, že se stlačený vzduch ohřívá.",
+   "en": "Pump up a bike tyre with a hand pump, then carefully touch the end near the hose. It is warm. Friction does a little of that, but most of it is because squeezed air heats up."
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Proč je v poušti v noci zima?",
+     "en": "Why are deserts cold at night?"
+    },
+    "hledej": {
+     "cs": "proč je v poušti v noci zima",
+     "en": "why are deserts cold at night"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jak přežijí velbloud a kaktus bez vody?",
+     "en": "How do camels and cacti survive without water?"
+    },
+    "hledej": {
+     "cs": "jak přežívají zvířata a rostliny v poušti",
+     "en": "how do animals and plants survive in the desert"
+    }
+   },
+   {
+    "q": {
+     "cs": "Proč byla Sahara kdysi zelená?",
+     "en": "Why was the Sahara once green?"
+    },
+    "hledej": {
+     "cs": "zelená Sahara",
+     "en": "why was the sahara green"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Monzun",
+     "en": "The monsoon"
+    },
+    "proc": {
+     "cs": "Proč v Indii půl roku skoro neprší a pak leje?",
+     "en": "Why does India have months with hardly any rain, and then downpours?"
+    },
+    "hledej": {
+     "cs": "jak vzniká monzun",
+     "en": "what causes a monsoon"
+    }
+   },
+   {
+    "t": {
+     "cs": "Jak vzniká déšť",
+     "en": "How rain forms"
+    },
+    "proc": {
+     "cs": "Co se musí stát, aby z mraku začaly padat kapky?",
+     "en": "What has to happen before drops fall from a cloud?"
+    },
+    "hledej": {
+     "cs": "jak vzniká déšť",
+     "en": "how does rain form"
+    }
+   },
+   {
+    "t": {
+     "cs": "Tryskové proudění",
+     "en": "The jet stream"
+    },
+    "proc": {
+     "cs": "Proč letadlo z Ameriky do Evropy letí kratší dobu než zpátky?",
+     "en": "Why is a flight from America to Europe shorter than the flight back?"
+    },
+    "hledej": {
+     "cs": "jet stream tryskové proudění letadla",
+     "en": "what is the jet stream"
+    }
+   }
+  ]
+ }
+}
