@@ -106,24 +106,24 @@
  },
  "kratce": [
   {
-   "cs": "V žaludku umí žít bakterie Helicobacter pylori. Kyselinu kolem sebe zneškodní a stěna žaludku se kvůli ní zanítí.",
-   "en": "A bacterium called Helicobacter pylori can live in the stomach. It makes the acid around it harmless and inflames the stomach wall."
+   "cs": "V žaludku umí žít bakterie Helicobacter pylori a stěna se kvůli ní zanítí.",
+   "en": "The bacterium Helicobacter pylori can live in the stomach and inflames its wall."
   },
   {
-   "cs": "Lidé s vředy ji často měli, ale to ještě nic nedokázalo. Nedokázal to ani lékař, který ji vypil: dostal zánět, vřed ne.",
-   "en": "People with ulcers often had it, but that proved nothing yet. Nor did the doctor who drank it: he got inflammation, not an ulcer."
+   "cs": "Lidé s vředy ji často měli, to ale ještě nic nedokázalo.",
+   "en": "People with ulcers often had it, but that alone proved nothing."
   },
   {
-   "cs": "Rozhodly pokusy s léčbou. Když se bakterie odstranila, vředy se vracely mnohem méně.",
-   "en": "Treatment trials settled it. When the bacterium was removed, ulcers came back far less often."
+   "cs": "Rozhodla léčba: bez bakterie se vředy vracely mnohem méně.",
+   "en": "Treatment settled it: without the bacterium, ulcers came back far less often."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Stěnu žaludku kryje hlen a nad ním je kyselina. Většině bakterií takové prostředí nevyhovuje. Velikosti nejsou v měřítku, bakterie jsou proti stěně zvětšené.",
-     "en": "Mucus covers the stomach wall, with acid above it. Most bacteria cannot cope with this environment. Sizes are not to scale; the bacteria are enlarged relative to the wall."
+     "cs": "Stěnu žaludku kryje hlen a nad ním je kyselina. Většině bakterií to tu nevyhovuje. Velikosti nejsou v měřítku.",
+     "en": "Mucus covers the stomach wall, with acid above it. Most bacteria do badly here. Not to scale."
     },
     "lenoch": {
      "cs": "V žaludku je kyselina. Většina bakterií v ní nevydrží.",
@@ -132,8 +132,8 @@
    },
    {
     "popis": {
-     "cs": "Spirálová bakterie rozkládá močovinu (odpadní látku, kterou tělo běžně vyrábí). Vzniká amoniak (látka, která ruší kyselinu) a okolí bakterie přestane být kyselé. Dosah v nákresu je jen přibližný.",
-     "en": "The spiral bacterium breaks down urea (a waste substance the body makes). This releases ammonia (a substance that cancels acid), so its surroundings stop being acidic. Reach is approximate."
+     "cs": "Tahle bakterie vyrábí amoniak (látku, která ruší kyselinu). Okolo ní přestane být kyselo.",
+     "en": "This bacterium makes ammonia (a substance that cancels acid). The area around it stops being acidic."
     },
     "lenoch": {
      "cs": "Tahle bakterie si kyselinu kolem sebe zneškodní.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "V kyselém hlenu bakterie uvázne, protože je to tuhý gel. Když kyselost klesne, hlen zřídne a bakterie propluje ke stěně. Ukázal to pokus s prasečím hlenem.",
-     "en": "Acidic mucus is a stiff gel, and the bacterium gets stuck in it. When acidity falls, the mucus thins and it swims to the wall. Tests used pig mucus."
+     "cs": "V kyselém hlenu by uvázla. Bez kyseliny hlen zřídne a bakterie propluje ke stěně.",
+     "en": "In acidic mucus it would get stuck. Without acid the mucus thins and the bacterium swims to the wall."
     },
     "lenoch": {
      "cs": "Hlen před ní zřídne a ona propluje až ke stěně.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Stěna odpoví zánětem a pronikají do ní bílé krvinky. Až sem došel pokus, při kterém bakterii vypil lékař, který ji předtím v žaludku neměl. Vřed u něj nevznikl.",
-     "en": "The wall responds with inflammation, and white blood cells move in. This is as far as it got when a previously uninfected doctor drank the bacterium. He developed no ulcer."
+     "cs": "Stěna odpoví zánětem a pronikají do ní bílé krvinky.",
+     "en": "The wall responds with inflammation and white blood cells move in."
     },
     "lenoch": {
      "cs": "Stěna se zanítí. Lékař bakterii vypil: dostal zánět, vřed ne.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Asi 10 až 15 % nakažených dostane za život vřed: kyselina poškodí zanícenou stěnu a vznikne otevřená jáma. Tady je v žaludku, vzniká ale i na začátku střeva.",
-     "en": "About 10 to 15% of infected people get an ulcer: acid leaves an open pit in the wall. Here it is in the stomach; it also forms in the gut."
+     "cs": "Asi 10 až 15 % nakažených dostane za život vřed: kyselina poškodí zanícenou stěnu a vznikne otevřená rána.",
+     "en": "About 10 to 15% of infected people get an ulcer in their lifetime: acid damages the inflamed wall and an open sore forms."
     },
     "lenoch": {
      "cs": "U některých lidí pak kyselina udělá ve stěně jámu, vřed.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Každá postavička je člověk, kterému se zahojil vřed na začátku střeva. Červeným se vrátil: 64 ze 100 bez léčby proti bakterii, 13 ze 100 po ní. Přesná čísla jsou nejistá.",
-     "en": "Each figure is a person whose gut ulcer had healed. Red means it returned: 64 in 100 without treatment against the bacterium, 13 after it. Figures are uncertain."
+     "cs": "Sto lidí, kterým se zahojil vřed. Bez léčby proti bakterii se vrátil 64 z nich, po ní 13. Čísla jsou přibližná.",
+     "en": "A hundred people whose ulcer had healed. Without treatment against the bacterium it came back in 64, after it in 13. The numbers are approximate."
     },
     "lenoch": {
      "cs": "Červeným se vřed vrátil. Po léčbě proti bakterii jich bylo mnohem méně.",
@@ -4285,30 +4285,15 @@
  "text": [
   {
    "h": {
-    "cs": "Co je vřed",
-    "en": "What an ulcer is"
+    "cs": "Dřív za to mohl stres",
+    "en": "Stress used to get the blame"
    },
    "p": [
     {
-     "cs": "Vřed je otevřená rána ve stěně žaludku nebo na začátku střeva. Poškozuje ji kyselina ze žaludku. Lékaři si proto dlouho mysleli, že viníkem je jen kyselina. Že jí má někdo moc, vysvětlovali stresem, povahou nebo kouřením.",
-     "en": "An ulcer is an open sore in the wall of the stomach or at the start of the gut. Stomach acid damages it. So for a long time doctors thought acid alone was to blame. They put having too much of it down to stress, personality or smoking."
-    },
-    {
-     "cs": "Léky proti kyselině vředy opravdu hojily. Jenže vředy se vracely. V jedné studii měli do dvou let nový vřed asi devět z deseti pacientů.",
-     "en": "Medicines against acid really did heal ulcers. But the ulcers came back. In one study about nine in ten patients had a new ulcer within two years."
+     "cs": "Lékaři si dlouho mysleli, že za vředy může stres a moc kyseliny. Léky proti kyselině je hojily, jenže vředy se vracely.",
+     "en": "Doctors long blamed stress and too much acid. Drugs against acid healed ulcers, but the ulcers kept coming back."
     }
-   ],
-   "obr": {
-    "krok": 4,
-    "u": 1,
-    "kamera": [
-     20,
-     -0.75,
-     6,
-     4
-    ],
-    "kraj": 1
-   }
+   ]
   },
   {
    "h": {
@@ -4317,12 +4302,8 @@
    },
    "p": [
     {
-     "cs": "V roce 1979 si lékař Robin Warren v australském Perthu prohlížel pod mikroskopem kousek žaludku. Uviděl malé zahnuté bakterie. Kolegové mu říkali, že v žaludku přece žádné bakterie nejsou.",
-     "en": "In 1979 the doctor Robin Warren in Perth, Australia, was looking at a piece of stomach under a microscope. He saw small curved bacteria. His colleagues told him there are no bacteria in the stomach."
-    },
-    {
-     "cs": "Tahle bakterie ale vyrábí látku, díky které kolem sebe kyselinu zruší. Hlen, který chrání stěnu žaludku, pak zřídne. Bakterie jím propluje až ke stěně a vyvolá tam zánět.",
-     "en": "But this bacterium makes a substance that cancels the acid around it. The mucus that protects the stomach wall then turns runny. The bacterium swims through it to the wall and causes inflammation there."
+     "cs": "V roce 1979 uviděl australský lékař Robin Warren pod mikroskopem v kousku žaludku zahnuté bakterie. Kolegové mu říkali, že tam žádné nejsou.",
+     "en": "In 1979 the Australian doctor Robin Warren saw curved bacteria under the microscope in a piece of stomach. Colleagues told him there were none there."
     }
    ],
    "obr": {
@@ -5126,952 +5107,10 @@
    },
    "p": [
     {
-     "cs": "V roce 1982 vyšetřil Warren s mladým lékařem Barrym Marshallem 100 pacientů. Všech 13 lidí s vředem na začátku střeva bakterii mělo. Vypadá to jako důkaz, ale není. Bakterie se mohla usadit až v žaludku, který už byl nemocný. A 45 lidí ji mělo, i když tenhle vřed neměli.",
-     "en": "In 1982 Warren and a young doctor, Barry Marshall, examined 100 patients. All 13 people with an ulcer at the start of the gut had the bacterium. It looks like proof, but it is not. The bacterium might have settled in a stomach that was already ill. And 45 people had it without having this kind of ulcer."
-    },
-    {
-     "cs": "Podobný příklad: v létě se prodá víc zmrzliny a víc lidí se spálí na slunci. Zmrzlina za to nemůže. Obojí přinese slunečné počasí.",
-     "en": "A similar case: in summer more ice cream is sold and more people get sunburnt. Ice cream is not to blame. Sunny weather brings both."
+     "cs": "V roce 1982 ji s Barrym Marshallem našel u všech 13 lidí s vředem na začátku střeva. Jenže mohla přijít až do nemocného žaludku. A mělo ji i 45 lidí bez tohohle vředu.",
+     "en": "In 1982 he and Barry Marshall found it in all 13 people with an ulcer at the start of the gut. But it might have moved into a stomach that was already ill. And 45 people without this ulcer had it too."
     }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0.1,
-     6,
-     4
-    ],
-    "prvky": {
-     "sl": {
-      "typ": "slunce",
-      "pos": [
-       0,
-       1.25
-      ],
-      "m": 0.8
-     },
-     "zm": {
-      "typ": "zmrzlina",
-      "dily": [
-       [
-        "tvar",
-        "#e3a864",
-        [
-         [
-          -0.42,
-          0.2
-         ],
-         [
-          0.42,
-          0.2
-         ],
-         [
-          0,
-          -1.05
-         ]
-        ]
-       ],
-       [
-        "hladky",
-        "#ff8fa6",
-        [
-         [
-          -0.5,
-          0.15
-         ],
-         [
-          -0.45,
-          0.7
-         ],
-         [
-          0,
-          0.95
-         ],
-         [
-          0.45,
-          0.7
-         ],
-         [
-          0.5,
-          0.15
-         ],
-         [
-          0,
-          0.08
-         ]
-        ]
-       ],
-       [
-        "cara",
-        "#c98a55",
-        [
-         [
-          -0.25,
-          0.1
-         ],
-         [
-          0.05,
-          -0.6
-         ]
-        ],
-        0.04
-       ],
-       [
-        "cara",
-        "#c98a55",
-        [
-         [
-          0.25,
-          0.1
-         ],
-         [
-          -0.05,
-          -0.6
-         ]
-        ],
-        0.04
-       ]
-      ],
-      "pos": [
-       -1.95,
-       -0.6
-      ],
-      "m": 1.1
-     },
-     "cl": {
-      "typ": "spaleny",
-      "dily": [
-       [
-        "obdelnik",
-        "#3a4a8c",
-        -0.17,
-        0,
-        0.14,
-        0.5,
-        0.05
-       ],
-       [
-        "obdelnik",
-        "#3a4a8c",
-        0.03,
-        0,
-        0.14,
-        0.5,
-        0.05
-       ],
-       [
-        "cara",
-        "#ff8a7a",
-        [
-         [
-          -0.2,
-          0.92
-         ],
-         [
-          -0.34,
-          0.5
-         ]
-        ],
-        0.11
-       ],
-       [
-        "cara",
-        "#ff8a7a",
-        [
-         [
-          0.2,
-          0.92
-         ],
-         [
-          0.34,
-          0.5
-         ]
-        ],
-        0.11
-       ],
-       [
-        "hladky",
-        "#ffffff",
-        [
-         [
-          -0.2,
-          0.45
-         ],
-         [
-          -0.23,
-          0.95
-         ],
-         [
-          0,
-          1.02
-         ],
-         [
-          0.23,
-          0.95
-         ],
-         [
-          0.2,
-          0.45
-         ],
-         [
-          0,
-          0.42
-         ]
-        ]
-       ],
-       [
-        "kruh",
-        "#ff8a7a",
-        0,
-        1.26,
-        0.22
-       ]
-      ],
-      "pos": [
-       1.95,
-       -1.7
-      ],
-      "m": 1.35
-     },
-     "s1": {
-      "typ": "sipka",
-      "od": [
-       -0.75,
-       0.75
-      ],
-      "do": [
-       -1.4,
-       0.2
-      ],
-      "tl": 0.13,
-      "barva": "#ff9d3c",
-      "vrstva": 4
-     },
-     "s2": {
-      "typ": "sipka",
-      "od": [
-       0.75,
-       0.75
-      ],
-      "do": [
-       1.45,
-       0.3
-      ],
-      "tl": 0.13,
-      "barva": "#ff9d3c",
-      "vrstva": 4
-     },
-     "x": {
-      "typ": "krizek",
-      "pos": [
-       0,
-       -0.75
-      ],
-      "m": 1.1
-     },
-     "sx": {
-      "typ": "cara",
-      "hladka": 0,
-      "body": [
-       [
-        -1.2,
-        -0.75
-       ],
-       [
-        1.3,
-        -0.75
-       ]
-      ],
-      "carkovana": 1,
-      "tl": 0.05,
-      "barva": "#aeb7c9",
-      "vrstva": -1
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "zmrzlina nepálí",
-       "en": "ice cream burns no one"
-      },
-      "u": [
-       0,
-       -1.45
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "Co ukázal vypitý vzorek",
-    "en": "What the drink showed"
-   },
-   "p": [
-    {
-     "cs": "V roce 1984 Marshall bakterii sám vypil. Předtím mu v žaludku žádnou nenašli. Do deseti dnů tam byla a s ní zánět. Vřed ale nedostal a po dvou týdnech pokus skončil. Ukázal tedy, že bakterie dělá zánět. Že dělá i vředy, neukázal.",
-     "en": "In 1984 Marshall drank the bacterium himself. Doctors had checked beforehand and found none in his stomach. Within ten days it was there, and so was inflammation. But he did not get an ulcer, and after two weeks the experiment ended. So he showed that the bacterium causes inflammation. He did not show that it causes ulcers."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     1.0,
-     6,
-     4
-    ],
-    "prvky": {
-     "ze": {
-      "typ": "cara",
-      "hladka": 0,
-      "body": [
-       [
-        -2.8,
-        -0.05
-       ],
-       [
-        2.8,
-        -0.05
-       ]
-      ],
-      "tl": 0.09,
-      "barva": "#c9cfe6",
-      "vrstva": -1
-     },
-     "cl": {
-      "typ": "lekar",
-      "dily": [
-       [
-        "obdelnik",
-        "#3a4a8c",
-        -0.17,
-        0,
-        0.14,
-        0.5,
-        0.05
-       ],
-       [
-        "obdelnik",
-        "#3a4a8c",
-        0.03,
-        0,
-        0.14,
-        0.5,
-        0.05
-       ],
-       [
-        "cara",
-        "#e3e8f3",
-        [
-         [
-          0.2,
-          0.92
-         ],
-         [
-          0.48,
-          0.88
-         ],
-         [
-          0.38,
-          1.18
-         ]
-        ],
-        0.11
-       ],
-       [
-        "cara",
-        "#e3e8f3",
-        [
-         [
-          -0.2,
-          0.92
-         ],
-         [
-          -0.32,
-          0.52
-         ]
-        ],
-        0.11
-       ],
-       [
-        "hladky",
-        "#ffffff",
-        [
-         [
-          -0.24,
-          0.36
-         ],
-         [
-          -0.24,
-          0.95
-         ],
-         [
-          0,
-          1.02
-         ],
-         [
-          0.24,
-          0.95
-         ],
-         [
-          0.24,
-          0.36
-         ],
-         [
-          0,
-          0.33
-         ]
-        ]
-       ],
-       [
-        "kruh",
-        "#ffd9b8",
-        0,
-        1.24,
-        0.21
-       ],
-       [
-        "hladky",
-        "#7a4a2c",
-        [
-         [
-          -0.22,
-          1.24
-         ],
-         [
-          -0.2,
-          1.46
-         ],
-         [
-          0,
-          1.52
-         ],
-         [
-          0.2,
-          1.46
-         ],
-         [
-          0.22,
-          1.24
-         ],
-         [
-          0,
-          1.36
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#cfeaff",
-        [
-         [
-          0.28,
-          1.16
-         ],
-         [
-          0.5,
-          1.2
-         ],
-         [
-          0.44,
-          1.46
-         ],
-         [
-          0.26,
-          1.42
-         ]
-        ]
-       ]
-      ],
-      "pos": [
-       -1.55,
-       0
-      ],
-      "m": 1.7
-     },
-     "sk": {
-      "typ": "kadinka",
-      "dily": [
-       [
-        "tvar",
-        "#eef6ff",
-        [
-         [
-          -0.62,
-          1.5
-         ],
-         [
-          -0.5,
-          0
-         ],
-         [
-          0.5,
-          0
-         ],
-         [
-          0.62,
-          1.5
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#f4e6a0",
-        [
-         [
-          -0.57,
-          0.95
-         ],
-         [
-          -0.49,
-          0.06
-         ],
-         [
-          0.49,
-          0.06
-         ],
-         [
-          0.57,
-          0.95
-         ]
-        ]
-       ]
-      ],
-      "pos": [
-       1.35,
-       0
-      ],
-      "m": 1.25
-     },
-     "b1": {
-      "typ": "spir_a",
-      "dily": [
-       [
-        "krivka",
-        "#3fae72",
-        [
-         [
-          -0.3024,
-          0
-         ],
-         [
-          -0.42,
-          0.058800000000000005
-         ],
-         [
-          -0.546,
-          -0.025199999999999997
-         ]
-        ],
-        0.05
-       ],
-       [
-        "krivka",
-        "#1b2559",
-        [
-         [
-          -0.315,
-          0.0
-         ],
-         [
-          -0.284,
-          0.026
-         ],
-         [
-          -0.252,
-          0.046
-         ],
-         [
-          -0.221,
-          0.054
-         ],
-         [
-          -0.189,
-          0.05
-         ],
-         [
-          -0.158,
-          0.034
-         ],
-         [
-          -0.126,
-          0.009
-         ],
-         [
-          -0.094,
-          -0.017
-         ],
-         [
-          -0.063,
-          -0.04
-         ],
-         [
-          -0.032,
-          -0.053
-         ],
-         [
-          0.0,
-          -0.053
-         ],
-         [
-          0.031,
-          -0.041
-         ],
-         [
-          0.063,
-          -0.018
-         ],
-         [
-          0.094,
-          0.008
-         ],
-         [
-          0.126,
-          0.033
-         ],
-         [
-          0.158,
-          0.05
-         ],
-         [
-          0.189,
-          0.054
-         ],
-         [
-          0.22,
-          0.046
-         ],
-         [
-          0.252,
-          0.027
-         ],
-         [
-          0.284,
-          0.001
-         ],
-         [
-          0.315,
-          -0.025
-         ]
-        ],
-        0.15539999999999998
-       ],
-       [
-        "krivka",
-        "#7bd68c",
-        [
-         [
-          -0.315,
-          0.0
-         ],
-         [
-          -0.284,
-          0.026
-         ],
-         [
-          -0.252,
-          0.046
-         ],
-         [
-          -0.221,
-          0.054
-         ],
-         [
-          -0.189,
-          0.05
-         ],
-         [
-          -0.158,
-          0.034
-         ],
-         [
-          -0.126,
-          0.009
-         ],
-         [
-          -0.094,
-          -0.017
-         ],
-         [
-          -0.063,
-          -0.04
-         ],
-         [
-          -0.032,
-          -0.053
-         ],
-         [
-          0.0,
-          -0.053
-         ],
-         [
-          0.031,
-          -0.041
-         ],
-         [
-          0.063,
-          -0.018
-         ],
-         [
-          0.094,
-          0.008
-         ],
-         [
-          0.126,
-          0.033
-         ],
-         [
-          0.158,
-          0.05
-         ],
-         [
-          0.189,
-          0.054
-         ],
-         [
-          0.22,
-          0.046
-         ],
-         [
-          0.252,
-          0.027
-         ],
-         [
-          0.284,
-          0.001
-         ],
-         [
-          0.315,
-          -0.025
-         ]
-        ],
-        0.12179999999999999
-       ]
-      ],
-      "pos": [
-       1.2,
-       0.8
-      ],
-      "rot": 20,
-      "vrstva": 2,
-      "kolebani": 8
-     },
-     "b2": {
-      "typ": "spir_a",
-      "dily": [
-       [
-        "krivka",
-        "#3fae72",
-        [
-         [
-          -0.3024,
-          0
-         ],
-         [
-          -0.42,
-          0.058800000000000005
-         ],
-         [
-          -0.546,
-          -0.025199999999999997
-         ]
-        ],
-        0.05
-       ],
-       [
-        "krivka",
-        "#1b2559",
-        [
-         [
-          -0.315,
-          0.0
-         ],
-         [
-          -0.284,
-          0.026
-         ],
-         [
-          -0.252,
-          0.046
-         ],
-         [
-          -0.221,
-          0.054
-         ],
-         [
-          -0.189,
-          0.05
-         ],
-         [
-          -0.158,
-          0.034
-         ],
-         [
-          -0.126,
-          0.009
-         ],
-         [
-          -0.094,
-          -0.017
-         ],
-         [
-          -0.063,
-          -0.04
-         ],
-         [
-          -0.032,
-          -0.053
-         ],
-         [
-          0.0,
-          -0.053
-         ],
-         [
-          0.031,
-          -0.041
-         ],
-         [
-          0.063,
-          -0.018
-         ],
-         [
-          0.094,
-          0.008
-         ],
-         [
-          0.126,
-          0.033
-         ],
-         [
-          0.158,
-          0.05
-         ],
-         [
-          0.189,
-          0.054
-         ],
-         [
-          0.22,
-          0.046
-         ],
-         [
-          0.252,
-          0.027
-         ],
-         [
-          0.284,
-          0.001
-         ],
-         [
-          0.315,
-          -0.025
-         ]
-        ],
-        0.15539999999999998
-       ],
-       [
-        "krivka",
-        "#7bd68c",
-        [
-         [
-          -0.315,
-          0.0
-         ],
-         [
-          -0.284,
-          0.026
-         ],
-         [
-          -0.252,
-          0.046
-         ],
-         [
-          -0.221,
-          0.054
-         ],
-         [
-          -0.189,
-          0.05
-         ],
-         [
-          -0.158,
-          0.034
-         ],
-         [
-          -0.126,
-          0.009
-         ],
-         [
-          -0.094,
-          -0.017
-         ],
-         [
-          -0.063,
-          -0.04
-         ],
-         [
-          -0.032,
-          -0.053
-         ],
-         [
-          0.0,
-          -0.053
-         ],
-         [
-          0.031,
-          -0.041
-         ],
-         [
-          0.063,
-          -0.018
-         ],
-         [
-          0.094,
-          0.008
-         ],
-         [
-          0.126,
-          0.033
-         ],
-         [
-          0.158,
-          0.05
-         ],
-         [
-          0.189,
-          0.054
-         ],
-         [
-          0.22,
-          0.046
-         ],
-         [
-          0.252,
-          0.027
-         ],
-         [
-          0.284,
-          0.001
-         ],
-         [
-          0.315,
-          -0.025
-         ]
-        ],
-        0.12179999999999999
-       ]
-      ],
-      "pos": [
-       1.55,
-       0.4
-      ],
-      "rot": -25,
-      "vrstva": 2,
-      "kolebani": 8,
-      "faze": 2
-     }
-    }
-   }
+   ]
   },
   {
    "h": {
@@ -6080,51 +5119,14 @@
    },
    "p": [
     {
-     "cs": "Když odstraníš skutečnou příčinu, má ubýt i následek. Vědci proto rozdělili pacienty losem. Jedni dostali léčbu proti bakterii, druzí ne. Los je důležitý, aby si byly obě skupiny podobné.",
-     "en": "If you remove the real cause, the effect should shrink too. So scientists split patients by lot. Some got treatment against the bacterium, others did not. The lot matters because it makes the two groups alike."
+     "cs": "Důkaz přinesl los. Jedna skupina pacientů dostala léčbu proti bakterii, druhá ne. Los zajistí, že si jsou skupiny podobné.",
+     "en": "A draw brought the proof. One group of patients got treatment against the bacterium, the other did not. Drawing lots keeps the groups alike."
     },
     {
-     "cs": "Souhrn 27 takových pokusů vyšel jasně. Po léčbě se vřed na začátku střeva vrátil asi 13 lidem ze 100. Bez ní asi 64 ze 100. V roce 2005 dostali Warren a Marshall Nobelovu cenu.",
-     "en": "A summary of 27 such trials gave a clear picture. After treatment an ulcer at the start of the gut came back in about 13 people out of 100. Without it, in about 64 out of 100. In 2005 Warren and Marshall received the Nobel Prize."
-    },
-    {
-     "cs": "Příčina tu neznamená, že onemocní každý. Vřed za život dostane asi 10 až 15 % lidí s touto bakterií.",
-     "en": "Being a cause does not mean everyone falls ill. About 10 to 15% of people with this bacterium get an ulcer in their lifetime."
+     "cs": "V roce 2005 dostali Warren a Marshall Nobelovu cenu.",
+     "en": "In 2005 Warren and Marshall received the Nobel Prize."
     }
-   ],
-   "graf": {
-    "typ": "slo",
-    "nadpis": {
-     "cs": "Komu ze 100 lidí se vřed vrátil",
-     "en": "How many of 100 people had the ulcer again"
-    },
-    "casti": [
-     {
-      "t": {
-       "cs": "64",
-       "en": "64"
-      },
-      "p": {
-       "cs": "bez léčby proti bakterii",
-       "en": "without treatment against the bacterium"
-      },
-      "k": 64,
-      "barva": "#ff4a5f"
-     },
-     {
-      "t": {
-       "cs": "13",
-       "en": "13"
-      },
-      "p": {
-       "cs": "po léčbě proti bakterii",
-       "en": "after the treatment"
-      },
-      "k": 13,
-      "barva": "#5fcb6d"
-     }
-    ]
-   }
+   ]
   }
  ],
  "priklad": {
@@ -6134,20 +5136,12 @@
   },
   "p": [
    {
-    "cs": "Marshall nejdřív zkusil nakazit selata, ale bakterie se v nich neuchytila. Rozhodl se tedy pro sebe. Komisi, která pokusy na lidech schvaluje, předem nepožádal.",
-    "en": "Marshall first tried to infect piglets, but the bacterium did not settle in them. So he chose himself. He did not ask the committee that approves experiments on people."
+    "cs": "V roce 1984 Marshall bakterii sám vypil. Zvracel a desátý den mu našli silný zánět. Čtrnáctý den se už hojil.",
+    "en": "In 1984 Marshall drank the bacterium himself. He vomited, and on day ten they found severe inflammation. By day fourteen it was already healing."
    },
    {
-    "cs": "Vypil tekutinu asi s miliardou bakterií. První dny se nic nedělo. Potom se budil s nevolností a zvracel. Desátý den našli v jeho žaludku silný zánět a bakterie.",
-    "en": "He drank a liquid with about a billion bacteria. For the first days nothing happened. Then he began waking up feeling sick, and he vomited. On day ten they found strong inflammation and bacteria in his stomach."
-   },
-   {
-    "cs": "Čtrnáctý den se zánět už hojil a bakterie byla pryč. Některé texty píšou, že ho vyléčily léky. Podle své přednášky si je ale vzal až potom, takže si tělo nejspíš poradilo samo.",
-    "en": "On day fourteen the inflammation was already healing and the bacterium was gone. Some texts say medicine cured him. But according to his own lecture he took it only afterwards, so his body probably managed alone."
-   },
-   {
-    "cs": "Nikdy nic takového nezkoušej. Marshall byl lékař, a přesto hodně riskoval.",
-    "en": "Never try anything like this. Marshall was a doctor, and he still took a big risk."
+    "cs": "Vřed nedostal, takže ukázal jen to, že bakterie dělá zánět. Nikdy nic takového nezkoušej. Byl lékař, a přesto hodně riskoval.",
+    "en": "He got no ulcer, so he only showed that the bacterium causes inflammation. Never try anything like this. He was a doctor, and he still took a big risk."
    }
   ],
   "obr": {
@@ -6291,8 +5285,8 @@
     }
    ],
    "proc": {
-    "cs": "Když houbu odstraníš a vyrážka ubude, je to silný důkaz. Dalších tisíc nemocných jen znovu ukáže, že jsou spolu. A mast proti svědění o příčině neřekne nic.",
-    "en": "If you remove the fungus and the rash shrinks, that is strong evidence. Another thousand patients only show again that the two go together. And an anti-itch cream says nothing about the cause."
+    "cs": "Když houbu odstraníš a vyrážka ubude, je to silný důkaz. Dalších tisíc nemocných jen znovu ukáže, že jsou spolu.",
+    "en": "If you remove the fungus and the rash shrinks, that is strong evidence. Another thousand patients only show again that the two go together."
    }
   },
   {
@@ -6934,16 +5928,8 @@
  ],
  "pohled": [
   {
-   "cs": "Bakterie nestojí za každým vředem. Lékařská příručka MSD z roku 2025 uvádí, že u vředu na začátku střeva ji má víc než polovina lidí. U vředu v žaludku je to 30 až 50 %. Další častou příčinou jsou některé léky proti bolesti.",
-   "en": "The bacterium is not behind every ulcer. The MSD medical manual of 2025 says more than half of people with an ulcer at the start of the gut have it. With stomach ulcers it is 30 to 50%. Another common cause is certain painkillers."
-  },
-  {
-   "cs": "Ani stres není úplně ze hry. V dánské studii dostalo vřed asi 1,2 % lidí s největším stresem a 0,4 % s nejmenším. Studie ale lidi jen pozorovala, takže příčinu nedokazuje.",
-   "en": "Stress is not entirely out of the picture either. In a Danish study about 1.2% of the most stressed people got an ulcer, and 0.4% of the least stressed. But the study only observed people, so it does not prove a cause."
-  },
-  {
-   "cs": "Pozor i na přesná čísla. Autoři souhrnu 27 pokusů sami píšou, že většina měla chyby. Rozdíl je ale velký.",
-   "en": "Be careful with exact numbers too. The authors of the summary of 27 trials say themselves that most had flaws. But the difference is large."
+   "cs": "Bakterie nestojí za každým vředem. U vředu v žaludku ji má podle příručky MSD 30 až 50 % lidí. Další častou příčinou jsou některé léky proti bolesti a roli může hrát i stres.",
+   "en": "The bacterium is not behind every ulcer. According to the MSD Manual, 30 to 50% of people with a stomach ulcer have it. Some painkillers are another common cause, and stress may play a part too."
   }
  ],
  "badej": {

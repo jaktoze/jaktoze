@@ -106,24 +106,24 @@
  },
  "kratce": [
   {
-   "cs": "Buňky, které vnímají světlo, jsou v oku až za svými dráty. Ty musí do mozku, a tak jdou ven dírou.",
-   "en": "The cells that sense light sit behind their own wires. The wires must reach the brain, so they leave through a hole."
+   "cs": "Dráty z očních buněk vedou do mozku dírou v zadní stěně oka.",
+   "en": "The wires from the cells in your eye reach the brain through a hole in the back of the eye."
   },
   {
-   "cs": "V té díře žádné takové buňky nejsou. O tom, co na ni dopadne, se mozek nedozví.",
-   "en": "There are no such cells in that hole. The brain hears nothing about what lands there."
+   "cs": "V té díře žádné buňky na světlo nejsou.",
+   "en": "There are no light-sensing cells in that hole."
   },
   {
    "cs": "Mozek prázdné místo vyplní podle okolí a neřekne ti to.",
-   "en": "The brain fills the empty spot to match its surroundings and does not tell you."
+   "en": "The brain fills the empty spot from its surroundings and does not tell you."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Pravé oko v řezu. Díváš se na křížek, mince leží stranou. Čočka pošle světlo z každého místa na jiný bod zadní stěny oka. Předměty jsou ve skutečnosti dál.",
-     "en": "The right eye cut open. You look at the cross; the coin lies to the side. The lens sends light from each place to its own point at the back."
+     "cs": "Pravé oko v řezu. Díváš se na křížek a čočka pošle každé místo obrazu jinam na zadní stěnu oka.",
+     "en": "The right eye cut open. You look at the cross, and the lens sends each part of the scene to a different spot at the back."
     },
     "lenoch": {
      "cs": "Světlo projde čočkou a dopadne na zadní stěnu oka.",
@@ -132,8 +132,8 @@
    },
    {
     "popis": {
-     "cs": "Zvětšený kousek zadní stěny oka. Světlo přichází zleva, projde žlutými dráty a teprve za nimi narazí na buňky. Ty jsou zvětšené a je jich méně než ve skutečnosti.",
-     "en": "A magnified piece of the back wall. Light comes from the left, passes the yellow wires and only then meets the cells, shown larger and fewer than in reality."
+     "cs": "Zvětšená zadní stěna oka. Světlo projde žlutými dráty a teprve za nimi narazí na buňky.",
+     "en": "The back of the eye, enlarged. Light passes through the yellow wires and only then meets the cells."
     },
     "lenoch": {
      "cs": "Buňky, které vnímají světlo, leží až za vlastními dráty.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Dráty musí do mozku, a tak v jednom místě procházejí stěnou oka ven. Buňky tam chybějí. Světlo mince dopadlo přesně sem a žádná zpráva nevznikla.",
-     "en": "The wires must reach the brain, so at one place they pass out through the wall. No cells there. The coin's light landed exactly here, and no message was sent."
+     "cs": "Tady dráty procházejí stěnou ven, a tak tu buňky chybějí. Světlo mince dopadlo přesně sem a žádná zpráva nevznikla.",
+     "en": "Here the wires go out through the wall, so there are no cells. The coin's light landed exactly here and no message was sent."
     },
     "lenoch": {
      "cs": "Dráty jdou ven dírou. V té díře nic světlo nevnímá.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Nahoře člověk, dole chobotnice. U ní míří buňky ke světlu a dráty odcházejí zezadu mnoha otvory. Řada buněk proto nemá mezeru. Velikosti neodpovídají skutečnosti.",
-     "en": "Human at the top, octopus below. Its cells point towards the light and the wires leave from behind through many openings, so the row has no gap. Not to scale."
+     "cs": "Nahoře člověk, dole chobotnice. Její dráty odcházejí zezadu, a proto díru nemá.",
+     "en": "Human on top, octopus below. Her wires leave from behind, so she has no hole."
     },
     "lenoch": {
      "cs": "Chobotnice má dráty vzadu, a proto díru nemá.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Co hlásí pravé oko. Posuň minci: když dojede do slepé skvrny, zmizí. Černý kruh tu znamená, že o tom místě oko nic neví.",
-     "en": "What the right eye reports. Move the coin: when it slides into the blind spot, it vanishes. The black circle means the eye knows nothing about that place."
+     "cs": "Posuň minci. Když dojede do slepé skvrny, zmizí. Černý kruh znamená, že oko odsud nic nehlásí.",
+     "en": "Move the coin. When it reaches the blind spot, it vanishes. The black circle means the eye reports nothing from here."
     },
     "lenoch": {
      "cs": "Oko pošle obraz s dírou. Mince v ní zmizí.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Mozek protáhne vzor z okolí přes mezeru. Mince leží pořád na stejném místě, ale nic ji neprozradí. Jak se díra zaplňuje, nikdy nevidíš.",
-     "en": "The brain extends the surrounding pattern across the gap. The coin is still in the same place, but nothing gives it away. You never see the hole being filled."
+     "cs": "Mozek protáhne vzor z okolí přes mezeru. Mince tam pořád leží, ale nic ji neprozradí.",
+     "en": "The brain stretches the surrounding pattern across the gap. The coin is still there, but nothing gives it away."
     },
     "lenoch": {
      "cs": "Mozek díru překryje vzorem z okolí a neřekne ti to.",
@@ -2767,172 +2767,19 @@
  "text": [
   {
    "h": {
-    "cs": "Najdi svou slepou skvrnu",
-    "en": "Find your blind spot"
-   },
-   "p": [
-    {
-     "cs": "Nakresli na bílý papír křížek. Osm centimetrů napravo od něj udělej černou tečku širokou asi centimetr. Zavři levé oko a pravým se dívej jen na křížek. Papír pomalu přibližuj a oddaluj. Asi 28 centimetrů od oka tečka zmizí.",
-     "en": "Draw a cross on white paper. Eight centimetres to the right, draw a black dot about a centimetre wide. Close your left eye and look only at the cross with your right. Slowly move the paper closer and farther. About 28 centimetres from your eye the dot disappears."
-    },
-    {
-     "cs": "Všimni si, co je místo ní. Žádná díra, jen bílý papír. Oko přitom z toho místa mozku nic neposlalo, ani o tečce, ani o papíru.",
-     "en": "Notice what is there instead. No hole, just white paper. Yet the eye sent the brain nothing from that place, neither about the dot nor about the paper."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0,
-     6,
-     4
-    ],
-    "prvky": {
-     "pa": {
-      "typ": "list_p",
-      "dily": [
-       [
-        "obdelnik",
-        "#ffffff",
-        -2.5,
-        -1.45,
-        5,
-        2.9,
-        0.05
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          -1.75,
-          -0.05
-         ],
-         [
-          -1.25,
-          0.45
-         ]
-        ],
-        0.11
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          -1.75,
-          0.45
-         ],
-         [
-          -1.25,
-          -0.05
-         ]
-        ],
-        0.11
-       ],
-       [
-        "kruh",
-        "#1b2559",
-        1.5,
-        0.2,
-        0.24
-       ]
-      ]
-     },
-     "si": {
-      "typ": "sipky",
-      "od": [
-       [
-        0,
-        -0.65
-       ],
-       [
-        0,
-        -0.65
-       ]
-      ],
-      "do": [
-       [
-        -1.5,
-        -0.65
-       ],
-       [
-        1.5,
-        -0.65
-       ]
-      ],
-      "tl": 0.06,
-      "barva": "#5ab8ff",
-      "vrstva": 2
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "8 cm",
-       "en": "8 cm"
-      },
-      "u": [
-       0,
-       -1.0
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "Dráty jsou před buňkami",
-    "en": "The wires are in front of the cells"
-   },
-   "p": [
-    {
-     "cs": "Zadní stěnu oka pokrývá sítnice (vrstva vzadu v oku, která vnímá světlo). Je silná jen asi půl milimetru. Jsou v ní buňky, které reagují na světlo. Zprávu od nich odnášejí do mozku tenká vlákna. Na obrázku jsou to žluté dráty. Z jednoho oka jich vede asi milion.",
-     "en": "The back wall of the eye is covered by the retina (the light-sensing layer at the back of the eye). It is only about half a millimetre thick. It holds cells that react to light. Thin fibres carry their message to the brain. In the picture they are the yellow wires. About a million of them leave each eye."
-    },
-    {
-     "cs": "Čekal bys, že buňky budou vepředu, kudy světlo přichází. V lidském oku je to obráceně. Světlo nejdřív projde mezi dráty a teprve za nimi narazí na buňky.",
-     "en": "You would expect the cells to be in front, where the light comes in. In the human eye it is the other way round. Light first passes the wires and only then reaches the cells."
-    }
-   ],
-   "obr": {
-    "krok": 1,
-    "kamera": [
-     19.95,
-     -0.15,
-     6.4,
-     4.27
-    ]
-   }
-  },
-  {
-   "h": {
     "cs": "Jedno místo, kudy vedou ven",
     "en": "One place where they leave"
    },
    "p": [
     {
-     "cs": "Dráty začínají uvnitř oka, ale mozek je venku. Všechny se proto sejdou na jednom místě a projdou stěnou oka ven. To místo je velké asi 2 krát 1,5 milimetru.",
-     "en": "The wires start inside the eye, but the brain is outside. So they all meet in one place and pass out through the wall. That place is about 2 by 1.5 millimetres."
+     "cs": "Z jednoho oka vede asi milion drátů. Místo, kudy odcházejí, měří asi 2 krát 1,5 milimetru. Popsal ho v roce 1668 francouzský přírodovědec Edme Mariotte.",
+     "en": "About a million wires leave each eye. The place where they exit measures about 2 by 1.5 millimetres. The French naturalist Edme Mariotte described it in 1668."
     },
     {
-     "cs": "Kde vedou dráty, nezbylo místo na buňky. Světlo tam dopadá, ale nemá ho co zachytit. Říká se tomu slepá skvrna. V roce 1668 ji popsal francouzský přírodovědec Edme Mariotte. Dělal podobný pokus jako ty, jen s kousky papíru a asi ze tří metrů.",
-     "en": "Where the wires go, there was no room for cells. Light lands there, but nothing catches it. It is called the blind spot. The French naturalist Edme Mariotte described it in 1668. He did an experiment much like yours, only with scraps of paper and from about three metres away."
-    },
-    {
-     "cs": "Na délku natažené ruky zakryje slepá skvrna plochu asi 5 krát 7 centimetrů. Schová se do ní celá mince.",
-     "en": "At arm's length the blind spot covers an area of about 5 by 7 centimetres. A whole coin fits inside."
+     "cs": "Na délku natažené ruky zakryje plochu asi 5 krát 7 centimetrů. Schová se do ní celá mince.",
+     "en": "At arm's length it covers an area of about 5 by 7 centimetres. A whole coin can hide in it."
     }
-   ],
-   "obr": {
-    "krok": 2,
-    "kamera": [
-     20.4,
-     -3.45,
-     6,
-     4
-    ]
-   }
+   ]
   },
   {
    "h": {
@@ -2941,104 +2788,14 @@
    },
    "p": [
     {
-     "cs": "Když máš otevřené obě oči, pomáhají si. Co nevidí jedno, vidí druhé. Pokus jsi ale dělal s jedním okem a díra se neukázala ani tak.",
-     "en": "With both eyes open, they help each other. What one misses, the other sees. But you did the experiment with one eye, and still no hole appeared."
+     "cs": "S oběma očima si díry nevšimneš, protože co nevidí jedno, vidí druhé. S jedním okem zaskočí mozek.",
+     "en": "With both eyes open you never notice, because one eye sees what the other misses. With one eye, the brain steps in."
     },
     {
-     "cs": "Postará se o to mozek. Vezme barvu a vzor z okraje díry a protáhne je přes ni. Když přes skvrnu vede čára a na obou stranách pokračuje, uvidíš ji celou. Když ale malá věc leží celá uvnitř, mozek o ní neví. Proto ti tečka zmizela.",
-     "en": "Your brain takes care of it. It takes the colour and pattern from the edge of the hole and stretches them across. If a line crosses the spot and continues on both sides, you see it whole. But if a small thing lies entirely inside, the brain does not know about it. That is why your dot vanished."
+     "cs": "Čáru, která na obou stranách pokračuje, ti ukáže celou. O malé věci, která leží celá uvnitř, ale neví.",
+     "en": "It shows you a line as whole if it continues on both sides. But it knows nothing about a small thing lying entirely inside."
     }
-   ],
-   "obr": {
-    "krok": 5,
-    "kamera": [
-     60.5,
-     0.85,
-     9.0,
-     6.0
-    ],
-    "popisky": [
-     {
-      "text": {
-       "cs": "sem se díváš",
-       "en": "you look here"
-      },
-      "u": [
-       58.95,
-       -0.42
-      ]
-     },
-     {
-      "text": {
-       "cs": "mozek díru vyplní",
-       "en": "the brain fills the hole"
-      },
-      "u": [
-       62.6,
-       2.75
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "Chobotnice ji nemá",
-    "en": "An octopus does not have one"
-   },
-   "p": [
-    {
-     "cs": "Chobotnice má oko s čočkou, na pohled podobné našemu. Její buňky ale míří ke světlu a dráty z nich odcházejí dozadu. Nikde nemusí projít mezi buňkami, a tak díra nevznikne.",
-     "en": "An octopus has an eye with a lens that looks a lot like ours. But its cells point towards the light and the wires leave from the back. They never have to pass between the cells, so there is no hole."
-    },
-    {
-     "cs": "Obě oči totiž vznikají jinak. Naše sítnice roste u nenarozeného dítěte z výběžku mozku. Oko chobotnice začíná jako ztluštělé místo na povrchu těla.",
-     "en": "That is because the two eyes form differently. In an unborn baby our retina grows out of the brain. An octopus eye starts as a thickened patch on the surface of the body."
-    }
-   ],
-   "obr": {
-    "krok": 3,
-    "z": [
-     "chob",
-     "dbu",
-     "dst0",
-     "dd0",
-     "dd1",
-     "dd2",
-     "dd3",
-     "dd4",
-     "o0",
-     "o1"
-    ],
-    "kamera": [
-     39.95,
-     -1.6,
-     5.4,
-     3.6
-    ],
-    "popisky": [
-     {
-      "text": {
-       "cs": "chobotnice",
-       "en": "octopus"
-      },
-      "u": [
-       38.5,
-       -0.35
-      ]
-     },
-     {
-      "text": {
-       "cs": "dráty vzadu",
-       "en": "wires behind"
-      },
-      "u": [
-       41.7,
-       -2.95
-      ]
-     }
-    ]
-   }
+   ]
   }
  ],
  "priklad": {
@@ -3048,16 +2805,12 @@
   },
   "p": [
    {
-    "cs": "V roce 2017 vydali vědci z Německa výsledky pokusu. Lidé se dívali na křížek uprostřed obrazovky. Vedle něj se objevily dva pruhované kruhy. Měli vybrat ten, jehož pruhy nejsou přerušené.",
-    "en": "In 2017 scientists from Germany published an experiment. People looked at a cross in the middle of a screen. Two striped circles appeared beside it. They had to pick the one whose stripes were not broken."
+    "cs": "V roce 2017 ukazovali vědci z Německa lidem dva stejné pruhované kruhy. Jeden viděli celý, druhému domyslel střed mozek.",
+    "en": "In 2017 scientists in Germany showed people two identical striped circles. One they saw whole, the other had its centre filled in by the brain."
    },
    {
-    "cs": "Jeden kruh viděli normálně. Druhý ležel na slepé skvrně, takže jeho střed domyslel mozek. Oba vypadaly stejně. Rozumné bylo věřit tomu, který oko opravdu vidělo celý.",
-    "en": "They saw one circle normally. The other lay on the blind spot, so the brain made up its middle. Both looked the same. The sensible choice was the circle the eye really saw whole."
-   },
-   {
-    "cs": "Lidé dělali opak. Kdyby vybírali náhodně, zvolili by kruh na skvrně v 50 případech ze 100. Vyšlo to zhruba na 65. Proč, to vědci zatím jistě nevědí. Doplněný obraz ale zjevně působí stejně skutečně jako pravý.",
-    "en": "People did the opposite. Choosing at random, they would have picked the circle on the blind spot 50 times out of 100. It came out at roughly 65. The scientists are not yet sure why. But the filled-in picture clearly feels as real as the true one."
+    "cs": "Měli vybrat ten, který je určitě celý. Domyšlený zvolili asi v 65 případech ze 100. Proč mu věří víc, se zatím neví.",
+    "en": "They had to pick the one that was certainly whole. They chose the filled-in one about 65 times out of 100. Why they trust it more is not yet known."
    }
   ],
   "obr": {
@@ -3322,8 +3075,8 @@
     }
    ],
    "proc": {
-    "cs": "Mezera leží celá tam, kde chybějí buňky, a tak o ní mozek neví. Vidí jen, že čára na obou stranách pokračuje, a protáhne ji. Tmu by oko muselo nahlásit. Ono nehlásí nic.",
-    "en": "The gap lies entirely where there are no cells, so the brain does not know about it. It only sees the line continue on both sides and stretches it across. The eye would have to report darkness. It reports nothing."
+    "cs": "Mezera leží celá tam, kde chybějí buňky, a tak o ní mozek neví. Vidí jen, že čára na obou stranách pokračuje, a protáhne ji.",
+    "en": "The gap lies entirely where there are no cells, so the brain does not know about it. It only sees the line continue on both sides and stretches it across."
    }
   },
   {
@@ -3346,8 +3099,8 @@
     }
    ],
    "proc": {
-    "cs": "Mozek doplňuje jen to, co vidí kolem díry. O malém světle uvnitř neví. Stačí ale pohnout okem a kontrolka se objeví.",
-    "en": "The brain fills in only what it sees around the hole. It knows nothing about a small light inside. But move your eye and the light appears."
+    "cs": "Mozek doplňuje jen to, co vidí kolem díry. O malém světle uvnitř neví.",
+    "en": "The brain fills in only what it sees around the hole. It knows nothing about a small light inside."
    }
   },
   {
@@ -3370,8 +3123,8 @@
     }
    ],
    "proc": {
-    "cs": "Díra vznikne jen tam, kde se dráty musí protáhnout mezi buňkami. Tady jsou od začátku za nimi. Co udělají potom, už nevadí.",
-    "en": "A hole forms only where wires have to squeeze between the cells. Here they are behind them from the start. What they do later makes no difference."
+    "cs": "Díra vznikne jen tam, kde se dráty musí protáhnout mezi buňkami. Tady jsou od začátku za nimi.",
+    "en": "A hole forms only where wires have to squeeze between the cells. Here they are behind them from the start."
    }
   },
   {
@@ -3418,8 +3171,8 @@
     }
    ],
    "proc": {
-    "cs": "Domyšlený kruh zvolili asi v 65 případech ze 100. Doplněný obraz působí stejně skutečně jako pravý. Proč mu lidé věří dokonce víc, se zatím jistě neví.",
-    "en": "They picked the filled-in circle about 65 times out of 100. The filled-in picture feels just as real as the true one. Why people trust it even more is not yet known for sure."
+    "cs": "Domyšlený kruh zvolili asi v 65 případech ze 100. Doplněný obraz působí stejně skutečně jako pravý.",
+    "en": "They picked the filled-in circle about 65 times out of 100. The filled-in picture feels just as real as the true one."
    }
   }
  ],
@@ -3851,12 +3604,8 @@
  "styl": "skicak",
  "pohled": [
   {
-   "cs": "Vědci se přeli, jestli mozek díru opravdu vyplní, nebo jen přehlíží, že něco chybí. Pokusy mluví spíš pro vyplnění. U opic našli v mozku buňky patřící ke slepé skvrně, které reagovaly, když ji zakryla velká barevná plocha. Bylo jich ale jen 20 z 82.",
-   "en": "Scientists have argued over whether the brain really fills the hole or just ignores that something is missing. Experiments point to filling in. In monkeys they found brain cells belonging to the blind spot that reacted when a large coloured area covered it. But that was only 20 out of 82."
-  },
-  {
-   "cs": "Někdo také říká, že je naše oko postavené špatně. Pokusy hlavně na očích morčat ale ukázaly, že některé buňky vedou světlo mezi dráty skoro beze ztrát.",
-   "en": "Some people also say our eye is badly built. But experiments, mostly on guinea pig eyes, showed that certain cells guide light past the wires with very little loss."
+   "cs": "Někdo říká, že je naše oko postavené špatně. Pokusy hlavně na očích morčat ale ukázaly, že některé buňky vedou světlo mezi dráty skoro beze ztrát.",
+   "en": "Some say our eye is badly built. But experiments, mostly on guinea pig eyes, showed that some cells guide light between the wires with almost no loss."
   }
  ],
  "badej": {

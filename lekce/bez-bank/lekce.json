@@ -159,16 +159,16 @@
  },
  "kratce": [
   {
-   "cs": "Hlavní irské banky se zavřely od 1. května do 17. listopadu 1970. Zaměstnanci se s vedením přeli o platy.",
-   "en": "Ireland’s main banks were closed from 1 May to 17 November 1970. Staff and management were in dispute over pay."
+   "cs": "Hlavní irské banky byly v roce 1970 přes půl roku zavřené kvůli sporu o platy.",
+   "en": "In 1970 Ireland's main banks were shut for over six months in a dispute over pay."
   },
   {
-   "cs": "Lidé si dál psali šeky, i když je nikdo neproplácel. Šek koloval jako slib, že se jednou zaplatí.",
-   "en": "People kept writing cheques although nobody paid them out. A cheque passed around as a promise to pay one day."
+   "cs": "Lidé dál platili šeky, i když je nikdo neproplácel.",
+   "en": "People went on paying by cheque, although nobody was cashing them."
   },
   {
-   "cs": "Obchod se nezastavil. Přibylo ale podvodů a nesplacených dluhů a tlak s každým měsícem rostl.",
-   "en": "Trade did not stop. But fraud and unpaid debts went up, and the strain grew month by month."
+   "cs": "Obchod se nezastavil, ale přibylo podvodů a dluhů.",
+   "en": "Trade did not stop, but fraud and debts grew."
   }
  ],
  "nakres": {
@@ -2981,8 +2981,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Za běžných časů zákazník napíše šek a dá ho obchodníkovi. Ten ho zanese do banky. Banka mu vyplatí peníze ze zákazníkova účtu.",
-     "en": "In normal times a customer writes a cheque and gives it to the shopkeeper. He takes it to the bank. The bank pays him from the customer’s account."
+     "cs": "Za běžných časů obchodník zanese šek do banky a ta mu vyplatí peníze ze zákazníkova účtu.",
+     "en": "Normally the shopkeeper takes the cheque to the bank, which pays him from the customer's account."
     },
     "lenoch": {
      "cs": "Šek je lístek, za který banka vyplatí peníze.",
@@ -2991,8 +2991,8 @@
    },
    {
     "popis": {
-     "cs": "V květnu 1970 hlavní banky zavřely. Obchodník drží šek, ale nemá ho kde vyměnit za peníze. Neví ani, kdy to půjde.",
-     "en": "In May 1970 the main banks closed. The shopkeeper holds a cheque but has nowhere to exchange it for money. He does not even know when he will."
+     "cs": "V květnu 1970 banky zavřely. Obchodník drží šek, ale nemá ho kde vyměnit.",
+     "en": "In May 1970 the banks shut. The shopkeeper holds a cheque but has nowhere to cash it."
     },
     "lenoch": {
      "cs": "Banka zavřela a šek nikdo neproplatí.",
@@ -3001,8 +3001,8 @@
    },
    {
     "popis": {
-     "cs": "Lidé si začali pomáhat sami. Kdo šek dostal, mohl jím zaplatit někomu dalšímu. Jeden lístek tak zaplatil několik nákupů, i když banka nevydala nic.",
-     "en": "People found their own way. Whoever got a cheque could use it to pay someone else. One slip paid for several purchases, although the bank gave out nothing."
+     "cs": "Kdo šek dostal, mohl jím zaplatit dál. Jeden lístek tak zaplatil několik nákupů.",
+     "en": "Whoever got a cheque could pay with it again. One slip of paper paid for several purchases."
     },
     "lenoch": {
      "cs": "Šek šel z ruky do ruky a platilo se jím jako penězi.",
@@ -3011,8 +3011,8 @@
    },
    {
     "popis": {
-     "cs": "Pokud za šekem nejsou peníze, prodělá ten, kdo ho drží. Hostinský své hosty znal roky. Věděl, čí šek vzít a čí radši ne.",
-     "en": "If there is no money behind a cheque, its holder loses out. A publican had known his regulars for years and knew whose cheque to take."
+     "cs": "Když za šekem peníze nejsou, prodělá ten, kdo ho drží. Hostinský ale věděl, komu z hostů věřit.",
+     "en": "If there is no money behind a cheque, whoever holds it loses. But the publican knew which guests to trust."
     },
     "lenoch": {
      "cs": "Hostinský věděl, čí šek je dobrý, protože hosty znal.",
@@ -3021,8 +3021,8 @@
    },
    {
     "popis": {
-     "cs": "Nikdo šeky neproplácel, a tak se hromadily. Podle odhadu jich bylo kolem deseti milionů, za tři až pět miliard liber. S hromadou rostlo i riziko.",
-     "en": "Nobody paid the cheques out, so they piled up. Estimates speak of around ten million, worth three to five billion pounds. The risk grew with the pile."
+     "cs": "Šeky se hromadily. Podle odhadu jich bylo kolem deseti milionů. S hromadou rostlo i riziko.",
+     "en": "The cheques piled up. By one estimate there were about ten million. The risk grew with the pile."
     },
     "lenoch": {
      "cs": "Neproplacené šeky se měsíce hromadily.",
@@ -3031,8 +3031,8 @@
    },
    {
     "popis": {
-     "cs": "V listopadu banky otevřely a začaly hromadu třídit. Za kryté šeky vyplatily peníze, nekryté vrátily. Hotovo měly až v únoru 1971.",
-     "en": "In November the banks opened and began to sort the pile. They paid out good cheques and returned bad ones. They finished only in February 1971."
+     "cs": "V listopadu banky otevřely a začaly třídit. Kryté šeky vyplatily, nekryté vrátily. Hotovo měly až v únoru.",
+     "en": "In November the banks opened and began sorting. Good cheques were paid, bad ones returned. They finished only in February."
     },
     "lenoch": {
      "cs": "Banky otevřely. Kryté šeky proplatily, nekryté vrátily.",
@@ -3044,257 +3044,13 @@
  "text": [
   {
    "h": {
-    "cs": "Proč se zavřelo",
-    "en": "Why they closed"
-   },
-   "p": [
-    {
-     "cs": "Bankovní úředníci chtěli vyšší platy a s vedením se nedohodli. Nejdřív se zkrátila otevírací doba a od 1. května 1970 bylo zavřeno úplně. Hlavní banky měly 640 poboček a ležela v nich většina vkladů. Otevřeno zůstalo jen několik menších bank, hlavně v Dublinu.",
-     "en": "Bank clerks wanted higher pay and could not agree with management. First the opening hours were cut, and from 1 May 1970 everything was shut. The main banks had 640 branches and held most deposits. Only a few smaller banks stayed open, mostly in Dublin."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     -0.1,
-     6.4,
-     4.2
-    ],
-    "prvky": {
-     "z": {
-      "typ": "mnohouhelnik",
-      "body": [
-       [
-        -4,
-        -3.3
-       ],
-       [
-        -4,
-        -1.5
-       ],
-       [
-        4,
-        -1.5
-       ],
-       [
-        4,
-        -3.3
-       ]
-      ],
-      "barva": "#a9dca4",
-      "rovne": 1,
-      "videt": 1,
-      "vrstva": 0.5
-     },
-     "b": {
-      "typ": "banka",
-      "dily": [
-       [
-        "obdelnik",
-        "#dfe4f2",
-        -1.25,
-        0,
-        2.5,
-        0.18,
-        0.02
-       ],
-       [
-        "obdelnik",
-        "#f4f6fc",
-        -1.1,
-        0.18,
-        2.2,
-        1.15,
-        0.02
-       ],
-       [
-        "obdelnik",
-        "#8a5a34",
-        -0.24,
-        0.18,
-        0.48,
-        0.82,
-        0.03
-       ],
-       [
-        "obdelnik",
-        "#ffffff",
-        -1.0,
-        0.18,
-        0.2,
-        1.15,
-        0.03
-       ],
-       [
-        "obdelnik",
-        "#ffffff",
-        -0.58,
-        0.18,
-        0.2,
-        1.15,
-        0.03
-       ],
-       [
-        "obdelnik",
-        "#ffffff",
-        0.38,
-        0.18,
-        0.2,
-        1.15,
-        0.03
-       ],
-       [
-        "obdelnik",
-        "#ffffff",
-        0.8,
-        0.18,
-        0.2,
-        1.15,
-        0.03
-       ],
-       [
-        "tvar",
-        "#5ab8ff",
-        [
-         [
-          -1.35,
-          1.33
-         ],
-         [
-          1.35,
-          1.33
-         ],
-         [
-          0,
-          1.95
-         ]
-        ]
-       ],
-       [
-        "kruh",
-        "#ffd21f",
-        0,
-        1.55,
-        0.13
-       ]
-      ],
-      "pos": [
-       0.7,
-       -1.5
-      ],
-      "m": 1.45,
-      "videt": 1,
-      "vrstva": 1
-     },
-     "p": {
-      "typ": "prkna",
-      "dily": [
-       [
-        "cara",
-        "#8a5a34",
-        [
-         [
-          -0.55,
-          0.3
-         ],
-         [
-          0.55,
-          1.15
-         ]
-        ],
-        0.17
-       ],
-       [
-        "cara",
-        "#8a5a34",
-        [
-         [
-          -0.55,
-          1.15
-         ],
-         [
-          0.55,
-          0.3
-         ]
-        ],
-        0.17
-       ]
-      ],
-      "pos": [
-       0.7,
-       -1.35
-      ],
-      "m": 1.45,
-      "videt": 1,
-      "vrstva": 2
-     },
-     "k": {
-      "typ": "kalendarik",
-      "dily": [
-       [
-        "obdelnik",
-        "#ffffff",
-        -0.55,
-        -0.6,
-        1.1,
-        1.2,
-        0.08
-       ],
-       [
-        "obdelnik",
-        "#ff4a5f",
-        -0.55,
-        0.35,
-        1.1,
-        0.28,
-        0.06
-       ]
-      ],
-      "pos": [
-       -2.1,
-       0.35
-      ],
-      "m": 1.15,
-      "vrstva": 3
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "1. května",
-       "en": "1 May"
-      },
-      "u": [
-       -2.1,
-       0.2
-      ]
-     },
-     {
-      "text": {
-       "cs": "zavřeno do listopadu",
-       "en": "closed until November"
-      },
-      "u": [
-       0.7,
-       -1.8
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
     "cs": "Lístek místo peněz",
     "en": "A slip instead of money"
    },
    "p": [
     {
-     "cs": "Šek je papír s podpisem. Říká bance: vyplať z mého účtu tolik a tolik. Dnes se s ním skoro nepotkáš, v Irsku ho tehdy znal každý. Asi čtvrtina zaměstnanců jím dostávala výplatu.",
-     "en": "A cheque is a signed piece of paper. It tells the bank: pay this much from my account. In Ireland at that time everybody knew cheques. About a quarter of workers were paid their wages by cheque."
-    },
-    {
-     "cs": "Když banky zavřely, změnil se jeho význam. Už to nebyl příkaz bance, ale slib od člověka: až to půjde, zaplatím.",
-     "en": "When the banks closed, its meaning changed. It was no longer an order to a bank but a promise from a person: I will pay when it becomes possible."
+     "cs": "Šek říká bance: vyplať z mého účtu tolik a tolik. Když banky zavřely, stal se z něj slib od člověka: až to půjde, zaplatím.",
+     "en": "A cheque tells the bank: pay this much from my account. With the banks shut, it became a promise from a person: I will pay when I can."
     }
    ],
    "obr": {
@@ -3425,12 +3181,8 @@
    },
    "p": [
     {
-     "cs": "Banka běžně hlídá, jestli má člověk na účtu dost. Teď to musel odhadnout každý sám. Irsko mělo asi tři miliony obyvatel, 11 000 hospod a 12 000 obchodů. Lidé se v nich potkávali denně.",
-     "en": "A bank normally checks whether someone has enough in the account. Now everybody had to guess. Ireland had about three million people, 11,000 pubs and 12,000 shops. People met there every day."
-    },
-    {
-     "cs": "Ekonom Antoin Murphy to vysvětlil jednoduše. Kdo někomu roky nalévá, ten ví, jak na tom je s penězi. Hostinští a prodavači proto měnili lidem šeky za hotové.",
-     "en": "The economist Antoin Murphy explained it simply. Someone who has served a person drinks for years knows how that person stands with money. So publicans and shopkeepers cashed people’s cheques."
+     "cs": "Irsko mělo asi tři miliony obyvatel a 11 000 hospod. Podle ekonoma Antoina Murphyho hostinští a prodavači své zákazníky znali, a tak uměli odhadnout, kdo zaplatí.",
+     "en": "Ireland had about three million people and 11,000 pubs. The economist Antoin Murphy says publicans and shopkeepers knew their customers, so they could judge who would pay."
     }
    ],
    "obr": {
@@ -3670,12 +3422,8 @@
    },
    "p": [
     {
-     "cs": "Obchodům chyběly mince a továrny těžko sháněly hotové na výplaty. Policie řešila 750 případů podvodů, asi desetkrát víc než obvykle. Většinou šlo o malé částky. Hodně firem mělo víc nesplacených dluhů než jindy.",
-     "en": "Shops ran short of coins and factories struggled to find cash for wages. Police dealt with 750 fraud cases, about ten times the usual number. Most of them involved only small sums. Many firms had more unpaid debts than normal."
-    },
-    {
-     "cs": "Přesto podle svazu průmyslu žádná továrna kvůli zavřeným bankám nezastavila výrobu. Murphy nenašel důkaz, že by kvůli chybějícím penězům klesly tržby obchodů.",
-     "en": "Even so, the industry association heard of no factory that stopped production because of the closed banks. Murphy found no evidence that shop sales fell for lack of money."
+     "cs": "Hladké to nebylo. Policie řešila 750 podvodů, asi desetkrát víc než obvykle, a obchodům chyběly mince. Žádná továrna ale podle svazu průmyslu kvůli bankám nezastavila výrobu.",
+     "en": "It was not smooth. Police dealt with 750 frauds, about ten times more than usual, and shops ran short of coins. But according to the industry federation no factory stopped work because of the banks."
     }
    ],
    "obr": {
@@ -3816,398 +3564,24 @@
      }
     ]
    }
-  },
-  {
-   "h": {
-    "cs": "Kdo to nakonec zaplatil",
-    "en": "Who paid in the end"
-   },
-   "p": [
-    {
-     "cs": "Banky otevřely 17. listopadu. Hromada šeků byla podle centrální banky skoro třikrát větší než to, co Irsko vydělá za rok. Ne proto, že by lidé tolik utráceli. Každý šek byl jednou z mnoha plateb, které se jindy vyrovnají během pár dní.",
-     "en": "The banks reopened on 17 November. According to the central bank, the pile of cheques was worth almost three times what Ireland earned in a year. That was not because people spent so much. Each cheque was one of many payments that would normally be settled within days."
-    },
-    {
-     "cs": "Úředníci dostali přidáno. Banky si z toho vzaly jiné ponaučení: začaly víc investovat do bankomatů a strojů, aby na lidech tolik nezávisely.",
-     "en": "The clerks got their pay rise. The banks drew a different lesson: they put more money into cash machines and other technology, so that they would depend less on people."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0,
-     6.4,
-     4.2
-    ],
-    "prvky": {
-     "a": {
-      "typ": "automat",
-      "dily": [
-       [
-        "obdelnik",
-        "#c9cfe0",
-        -0.95,
-        -1.5,
-        1.9,
-        3.0,
-        0.1
-       ],
-       [
-        "obdelnik",
-        "#5ab8ff",
-        -0.68,
-        0.45,
-        1.36,
-        0.72,
-        0.06
-       ],
-       [
-        "obdelnik",
-        "#5b6483",
-        -0.68,
-        -0.05,
-        1.36,
-        0.2,
-        0.04
-       ],
-       [
-        "obdelnik",
-        "#ffffff",
-        -0.68,
-        -0.95,
-        0.72,
-        0.68,
-        0.05
-       ],
-       [
-        "obdelnik",
-        "#5b6483",
-        0.25,
-        -0.5,
-        0.45,
-        0.12,
-        0.03
-       ]
-      ],
-      "pos": [
-       0.9,
-       0
-      ],
-      "m": 1.15,
-      "vrstva": 2
-     },
-     "p": {
-      "typ": "bankovka",
-      "dily": [
-       [
-        "obdelnik",
-        "#9fe0a8",
-        -0.42,
-        -0.24,
-        0.84,
-        0.48,
-        0.04
-       ],
-       [
-        "kruh",
-        "#ffffff",
-        0,
-        0,
-        0.13
-       ]
-      ],
-      "pos": [
-       0.62,
-       -1.1
-      ],
-      "m": 0.9,
-      "vrstva": 3,
-      "vznaseni": 0.05
-     },
-     "c": {
-      "typ": "clovek",
-      "pos": [
-       -1.6,
-       -1.75
-      ],
-      "m": 1.35,
-      "barva": "#ff4a5f",
-      "videt": 1,
-      "vrstva": 3,
-      "kolebani": 1.5
-     }
-    },
-    "popisky": []
-   }
   }
  ],
  "priklad": {
   "h": {
-   "cs": "Jeden šek, tři nákupy",
-   "en": "One cheque, three purchases"
+   "cs": "I peníze na účtu jsou slib",
+   "en": "Money in your account is a promise too"
   },
   "p": [
    {
-    "cs": "Představ si vymyšlenou Mary. V hospodě zaplatí šekem na pět liber. Hostinský jím zaplatí pekaři za chleba a pekař mlynáři za mouku. Jeden papír zaplatil tři věci a žádná libra se nepohnula.",
-    "en": "Imagine a made-up woman called Mary. She pays in the pub with a five-pound cheque. The publican uses it to pay the baker for bread, and the baker pays the miller for flour. One piece of paper paid for three things and not a single pound moved."
-   },
-   {
-    "cs": "Není to tak daleko od dneška. Anglická centrální banka popisuje peníze jako zvláštní druh dluhu, kterému všichni věří. I číslo na tvém účtu je slib banky, že ti peníze vydá.",
-    "en": "This is not so far from today. The Bank of England describes money as a special kind of IOU that everyone trusts. Even the number in your account is the bank’s promise to pay you."
+    "cs": "Anglická centrální banka popisuje peníze jako zvláštní druh dluhu, kterému všichni věří. I číslo na tvém účtu je jen slib banky, že ti je vydá.",
+    "en": "The Bank of England describes money as a special kind of debt that everyone trusts. Even the number in your account is only the bank’s promise to hand it over."
    }
-  ],
-  "obr": {
-   "kamera": [
-    0,
-    -0.1,
-    6.4,
-    4.2
-   ],
-   "prvky": {
-    "a": {
-     "typ": "clovek",
-     "pos": [
-      -2.3,
-      -1.5
-     ],
-     "m": 1.15,
-     "barva": "#ff4a5f",
-     "videt": 1,
-     "vrstva": 3
-    },
-    "b": {
-     "typ": "clovek",
-     "pos": [
-      -0.75,
-      -1.5
-     ],
-     "m": 1.15,
-     "barva": "#5fcb6d",
-     "videt": 1,
-     "vrstva": 3
-    },
-    "c": {
-     "typ": "clovek",
-     "pos": [
-      0.8,
-      -1.5
-     ],
-     "m": 1.15,
-     "barva": "#ff9d3c",
-     "videt": 1,
-     "vrstva": 3
-    },
-    "d": {
-     "typ": "clovek",
-     "pos": [
-      2.35,
-      -1.5
-     ],
-     "m": 1.15,
-     "barva": "#a98bf0",
-     "videt": 1,
-     "vrstva": 3
-    },
-    "z": {
-     "typ": "mnohouhelnik",
-     "body": [
-      [
-       -4,
-       -3.3
-      ],
-      [
-       -4,
-       -1.5
-      ],
-      [
-       4,
-       -1.5
-      ],
-      [
-       4,
-       -3.3
-      ]
-     ],
-     "barva": "#a9dca4",
-     "rovne": 1,
-     "videt": 1,
-     "vrstva": 0.5
-    },
-    "x": {
-     "typ": "sipky",
-     "od": [
-      [
-       -2.0,
-       0.55
-      ],
-      [
-       -0.45,
-       0.55
-      ],
-      [
-       1.1,
-       0.55
-      ]
-     ],
-     "do": [
-      [
-       -1.05,
-       0.55
-      ],
-      [
-       0.5,
-       0.55
-      ],
-      [
-       2.05,
-       0.55
-      ]
-     ],
-     "tl": 0.12,
-     "barva": "#5ab8ff",
-     "vrstva": 3
-    },
-    "s": {
-     "typ": "sek",
-     "dily": [
-      [
-       "obdelnik",
-       "#d9f0ff",
-       -0.62,
-       -0.34,
-       1.24,
-       0.68,
-       0.05
-      ],
-      [
-       "cara",
-       "#7f93b8",
-       [
-        [
-         -0.48,
-         0.14
-        ],
-        [
-         0.1,
-         0.14
-        ]
-       ],
-       0.045
-      ],
-      [
-       "cara",
-       "#7f93b8",
-       [
-        [
-         -0.48,
-         -0.03
-        ],
-        [
-         0.22,
-         -0.03
-        ]
-       ],
-       0.045
-      ],
-      [
-       "krivka",
-       "#1b2559",
-       [
-        [
-         0.05,
-         -0.2
-        ],
-        [
-         0.17,
-         -0.1
-        ],
-        [
-         0.26,
-         -0.22
-        ],
-        [
-         0.36,
-         -0.12
-        ],
-        [
-         0.48,
-         -0.2
-        ]
-       ],
-       0.045
-      ],
-      [
-       "obdelnik",
-       "#ffffff",
-       0.27,
-       0.03,
-       0.26,
-       0.18,
-       0.02
-      ]
-     ],
-     "pos": [
-      0,
-      1.25
-     ],
-     "m": 0.95,
-     "videt": 1,
-     "vrstva": 5,
-     "kolebani": 3
-    }
-   },
-   "popisky": [
-    {
-     "text": {
-      "cs": "Mary",
-      "en": "Mary"
-     },
-     "u": [
-      -2.3,
-      -1.8
-     ]
-    },
-    {
-     "text": {
-      "cs": "hostinský",
-      "en": "publican"
-     },
-     "u": [
-      -0.75,
-      -1.8
-     ]
-    },
-    {
-     "text": {
-      "cs": "pekař",
-      "en": "baker"
-     },
-     "u": [
-      0.8,
-      -1.8
-     ]
-    },
-    {
-     "text": {
-      "cs": "mlynář",
-      "en": "miller"
-     },
-     "u": [
-      2.35,
-      -1.8
-     ]
-    }
-   ]
-  }
+  ]
  },
  "pohled": [
   {
-   "cs": "Příběh se často vypráví jako důkaz, že banky nepotřebujeme. Ekonom Malte Krueger s tím nesouhlasí. Obchod podle něj držela právě víra, že banky zase otevřou a šeky vyřídí. Dluhy přitom rostly a dlouho by to už nevydrželo.",
-   "en": "The story is often told as proof that we do not need banks. The economist Malte Krueger disagrees. He says trade survived precisely because people believed the banks would reopen and settle the cheques. Debts kept growing, and it could not have lasted much longer."
-  },
-  {
-   "cs": "Důvěra navíc nebyla pro všechny. Kdo v místě nikoho neznal, měl smůlu. A když v roce 1976 hrozila další stávka, visely na mnoha obchodech cedule, že šeky neberou.",
-   "en": "Trust did not cover everyone either. Those who knew nobody locally were out of luck. And when another strike loomed in 1976, many businesses put up signs saying they took no cheques."
+   "cs": "Příběh se vypráví jako důkaz, že banky nepotřebujeme. Ekonom Malte Krueger nesouhlasí: obchod držela víra, že banky zase otevřou. A když v roce 1976 hrozila další stávka, mnohé obchody šeky odmítaly.",
+   "en": "The story is told as proof that we do not need banks. The economist Malte Krueger disagrees: trade rested on the belief that the banks would reopen. And when another strike threatened in 1976, many shops refused cheques."
   }
  ],
  "otazky": [
@@ -4237,8 +3611,8 @@
   },
   {
    "q": {
-    "cs": "Pekař dostal Maryin šek od hostinského. Mary ale nemá na účtu nic. Kdo má problém jako první?",
-    "en": "The baker got Mary’s cheque from the publican. But Mary’s account is empty. Who has the problem first?"
+    "cs": "Mary zaplatí šekem v hospodě a hostinský jím zaplatí pekaři. Mary ale nemá na účtu nic. Kdo má problém jako první?",
+    "en": "Mary pays by cheque in the pub and the publican uses it to pay the baker. But Mary’s account is empty. Who has a problem first?"
    },
    "a": [
     {

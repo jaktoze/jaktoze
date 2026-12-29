@@ -106,24 +106,24 @@
  },
  "kratce": [
   {
-   "cs": "Kdyby byl vesmír nekonečný a hvězdy svítily odjakživa, narazil by pohled všude na nějakou hvězdu. Celá obloha by zářila.",
-   "en": "If the universe were endless and stars had always shone, you would see a star wherever you looked. The whole sky would glow."
+   "cs": "V nekonečném a věčném vesmíru by pohled všude narazil na hvězdu a obloha by zářila.",
+   "en": "In an endless, eternal universe every line of sight would hit a star and the sky would glow."
   },
   {
-   "cs": "Vesmír je ale starý 13,8 miliardy let. Světlo z větší dálky k nám ještě nestihlo doletět.",
-   "en": "But the universe is 13.8 billion years old. Light from farther away has not had time to reach us."
+   "cs": "Vesmír je ale starý 13,8 miliardy let a světlo z větší dálky ještě nedoletělo.",
+   "en": "But the universe is 13.8 billion years old, and light from farther away has not arrived yet."
   },
   {
-   "cs": "A hvězd, jejichž světlo už doletělo, je na celou oblohu málo.",
-   "en": "And the stars whose light has arrived are too few to fill the sky."
+   "cs": "Hvězd, které už vidíme, je na celou oblohu málo.",
+   "en": "The stars we can already see are too few to fill the sky."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Dvakrát dál se do výřezu oblohy vejdou čtyři hvězdy místo jedné. Od každé doletí čtvrtina světla, proto jsou kreslené menší. Ve skutečnosti jsou stejné a mnohem drobnější. Sloupec světlo sčítá.",
-     "en": "Twice as far, the slice of sky holds four stars. Each delivers a quarter of the light, hence drawn smaller. Real stars are equal, far tinier. The column totals light."
+     "cs": "Dvakrát dál se do výřezu vejdou čtyři hvězdy místo jedné. Od každé doletí čtvrtina světla.",
+     "en": "Twice as far away, four stars fit in the frame instead of one. Each sends us a quarter of the light."
     },
     "lenoch": {
      "cs": "Dvakrát dál jsou hvězdy čtyřikrát slabší, ale je jich čtyřikrát víc.",
@@ -132,8 +132,8 @@
    },
    {
     "popis": {
-     "cs": "Ve třetí vrstvě je hvězd devět, ve čtvrté šestnáct. Slábnutí a přibývání se vyruší. Každá vrstva má ve sloupci díl své barvy a všechny díly jsou stejně vysoké.",
-     "en": "The third layer has nine stars, the fourth sixteen. Dimming and growing numbers cancel out. Each layer has a piece of its colour in the column, all equally tall."
+     "cs": "Slábnutí a přibývání se vyruší. Každá další vrstva hvězd přidá do sloupce stejný díl.",
+     "en": "Fading and growing numbers cancel out. Every further layer of stars adds the same share to the column."
     },
     "lenoch": {
      "cs": "Každá další vrstva hvězd proto přidá stejně světla.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Obloha ve vymyšleném vesmíru bez konce a bez počátku. Vrstvy přibývaly, až kotoučky hvězd zakryly každé místo. Celá obloha září jako povrch hvězdy.",
-     "en": "The sky in an imaginary universe with no end and no beginning. Layers kept adding up until star discs covered every spot. The whole sky shines like a star's surface."
+     "cs": "Vymyšlený vesmír bez konce a bez počátku. Hvězdy zakryly každé místo a obloha září.",
+     "en": "An imaginary universe with no end and no beginning. Stars cover every spot and the sky glows."
     },
     "lenoch": {
      "cs": "Kdyby vrstvy nikdy nekončily a svítily odjakživa, zářila by celá obloha.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Pořád vymyšlený vesmír. Mrak prachu nejdřív světlo zastínil. Pohlcené světlo ho ale zahřálo, až se sám rozzářil. Tmu nezachrání.",
-     "en": "Still the imaginary universe. At first the dust cloud blocked the light. But the absorbed light heated it until it glowed too. It cannot keep the sky dark."
+     "cs": "Prach nepomůže. Pohlcené světlo ho zahřívá, až se sám rozzáří.",
+     "en": "Dust does not help. The light it absorbs heats it until it glows too."
     },
     "lenoch": {
      "cs": "Ani prach by oblohu neztmavil. Světlo by ho rozpálilo a svítil by taky.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Skutečný vesmír má omezené stáří. Z hvězd uvnitř kruhu už světlo doletělo, zvenku je ještě na cestě. Hvězd uvnitř je na zaplnění oblohy málo. Měřítko neodpovídá.",
-     "en": "The real universe has a limited age. Light from stars inside the circle has arrived, the rest is still travelling. The stars inside cannot fill the sky. Not to scale."
+     "cs": "Skutečný vesmír má počátek. Zevnitř kruhu už světlo doletělo, zvenku je ještě na cestě. Měřítko neodpovídá.",
+     "en": "The real universe had a beginning. Light from inside the circle has arrived, light from outside is still on its way. Not to scale."
     },
     "lenoch": {
      "cs": "Hvězdy nesvítí odjakživa. Světlo z větší dálky k nám ještě nedoletělo.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Kromě světla hvězd přichází z největší dálky i záře žhavého plynu z mladého vesmíru. Rozpínání její vlny natáhlo asi 1100krát, v nákresu mnohem méně. Oko je nevidí. Barvy jsou naznačené.",
-     "en": "Besides starlight, the glow of the young universe's hot gas arrives from farthest away. Expansion stretched it about 1,100 times, here far less. Eyes can't see it. Colours are illustrative."
+     "cs": "Z největší dálky přichází záře žhavého plynu z mladého vesmíru. Rozpínání její vlny natáhlo asi 1 100krát, a tak ji oko nevidí.",
+     "en": "From farthest away comes the glow of hot gas from the young universe. Expansion stretched its waves about 1,100 times, so the eye cannot see it."
     },
     "lenoch": {
      "cs": "Ještě něco: letí k nám i záře z doby před hvězdami. Oko ji nevidí.",
@@ -3823,16 +3823,8 @@
    },
    "p": [
     {
-     "cs": "Postav se doprostřed velkého lesa. Kam se podíváš, tam uvidíš kmen. V mezerách mezi blízkými stromy stojí vzdálenější.",
-     "en": "Stand in the middle of a big forest. Wherever you look, you see a trunk. In the gaps between near trees stand trees farther away."
-    },
-    {
-     "cs": "Teď si místo stromů představ hvězdy a místo lesa vesmír bez konce. V každém směru by byla nějaká hvězda. Obloha by zářila jako Slunce, ve dne i v noci.",
-     "en": "Now picture stars instead of trees, and an endless universe instead of a forest. There would be a star in every direction. The sky would blaze like the Sun, day and night."
-    },
-    {
-     "cs": "Jenže v noci je tma. V roce 1823 o tom psal německý astronom Heinrich Olbers. Přemýšleli o tom ale i lidé před ním, třeba Johannes Kepler v roce 1610.",
-     "en": "But the night is dark. The German astronomer Heinrich Olbers wrote about this in 1823. Others had wondered before him, such as Johannes Kepler in 1610."
+     "cs": "Je to jako v lese: kam se podíváš, tam uvidíš kmen. Stejně by v nekonečném vesmíru byla v každém směru hvězda. Psal o tom v roce 1823 německý astronom Heinrich Olbers.",
+     "en": "It is like a forest: wherever you look, you see a trunk. In an endless universe there would be a star in every direction too. The German astronomer Heinrich Olbers wrote about it in 1823."
     }
    ],
    "obr": {
@@ -4113,82 +4105,19 @@
   },
   {
    "h": {
-    "cs": "Proč nestačí, že jsou daleko",
-    "en": "Why distance is not enough"
-   },
-   "p": [
-    {
-     "cs": "Vzdálená hvězda je slabší. Když je stejná hvězda dvakrát dál, doletí k tobě čtyřikrát méně světla. Tím by se tma dala vysvětlit, kdyby hvězd s dálkou nepřibývalo.",
-     "en": "A distant star is fainter. When the same star is twice as far away, four times less light reaches you. That could explain the dark, if there were not more stars farther out."
-    },
-    {
-     "cs": "Dvakrát dál se jich ale vejde čtyřikrát víc. Čtyřikrát víc hvězd, každá čtyřikrát slabší: světla je nakonec stejně. Každá další vrstva hvězd přidá stejný díl. Kdyby vrstvy nikdy nekončily, obloha by se zaplnila.",
-     "en": "But twice as far out there is room for four times as many. Four times more stars, each four times fainter: the light comes out the same. Every further layer of stars adds an equal share. If the layers never ended, the sky would fill up."
-    }
-   ],
-   "obr": {
-    "krok": 1,
-    "kamera": [
-     0.35,
-     2.95,
-     10.8,
-     7.2
-    ],
-    "kraj": 1
-   }
-  },
-  {
-   "h": {
-    "cs": "Proč nepomůže prach",
-    "en": "Why dust does not help"
-   },
-   "p": [
-    {
-     "cs": "Olbers si myslel, že světlo cestou něco pohltí. Prach mezi hvězdami opravdu je. Když ale světlo pohltí, zahřeje se. Kdyby hvězdy svítily věčně, prach by se rozpálil a nakonec by svítil také.",
-     "en": "Olbers thought something swallows the light on its way. There really is dust between the stars. But when it swallows light, it warms up. If stars shone for ever, the dust would get so hot that it would glow as well."
-    }
-   ],
-   "obr": {
-    "krok": 3,
-    "u": 1,
-    "kamera": [
-     0,
-     2.45,
-     8.1,
-     5.4
-    ],
-    "kraj": 1
-   }
-  },
-  {
-   "h": {
     "cs": "Světlo nemělo dost času",
     "en": "Light has not had enough time"
    },
    "p": [
     {
-     "cs": "Světlo letí rychle, ale ne nekonečně rychle. Vesmír je starý asi 13,8 miliardy let. Z opravdu velké dálky k nám světlo za tu dobu ještě nedoletělo.",
-     "en": "Light travels fast, but not infinitely fast. The universe is about 13.8 billion years old. From really far away, light has not reached us in that time."
+     "cs": "Hvězdy jsou strašně daleko od sebe. Aby pohled všude narazil na hvězdu, musel by podle hrubého odhadu dosáhnout přes bilionkrát dál.",
+     "en": "Stars are terribly far apart. By a rough estimate, your sight would have to reach over a trillion times farther to hit a star everywhere."
     },
     {
-     "cs": "Hvězd, jejichž světlo už doletělo, je obrovské množství. Jsou ale strašně daleko od sebe. Aby pohled v každém směru narazil na hvězdu, musel by podle hrubého odhadu dosáhnout přes bilionkrát dál. Bilion je milion milionů.",
-     "en": "There are huge numbers of stars whose light has arrived. But they are terribly far apart. For your gaze to hit a star in every direction, by a rough estimate it would have to reach over a trillion times farther. A trillion is a million millions."
-    },
-    {
-     "cs": "Je to, jako bys stál v malém lesíku. Mezi kmeny vidíš ven. Další hvězdy za okrajem existovat můžou, jen o nich ještě nevíme. Totéž napadlo už v roce 1848 spisovatele Edgara Allana Poea.",
-     "en": "It is like standing in a small wood. You can see out between the trunks. There may be more stars beyond the edge, we just do not know about them yet. The writer Edgar Allan Poe had the same idea back in 1848."
+     "cs": "Stojíš tedy v malém lesíku a mezi kmeny vidíš ven. V roce 1848 to napadlo i spisovatele Edgara Allana Poea.",
+     "en": "So you are standing in a small wood and can see out between the trunks. The writer Edgar Allan Poe had the same idea in 1848."
     }
-   ],
-   "obr": {
-    "krok": 4,
-    "kamera": [
-     0,
-     -19.8,
-     11.7,
-     7.8
-    ],
-    "kraj": 1
-   }
+   ]
   },
   {
    "h": {
@@ -4197,24 +4126,10 @@
    },
    "p": [
     {
-     "cs": "Mladý vesmír byl plný žhavého plynu. Asi 380 000 let po svém začátku vychladl, zprůhledněl a světlo z něj se rozletělo na všechny strany. Letí k nám dodnes.",
-     "en": "The young universe was full of hot gas. About 380,000 years after the beginning it cooled, turned clear, and its light flew off in every direction. It still reaches us today."
-    },
-    {
-     "cs": "Vesmír se ale rozpíná a vlny toho světla se natáhly asi 1 100krát. Staly se z nich mikrovlny (záření jako v mikrovlnné troubě). Oko je nevidí, přístroje ano.",
-     "en": "But the universe is expanding, and the waves of that light have stretched about 1,100 times. They became microwaves (as in a microwave oven). The eye cannot see them, instruments can."
+     "cs": "Ta stará záře vznikla asi 380 000 let po začátku vesmíru. Dnes jsou z ní mikrovlny (záření jako v mikrovlnné troubě) a přicházejí ze všech směrů.",
+     "en": "That old glow dates from about 380,000 years after the beginning of the universe. Today it is microwaves (the kind used in a microwave oven), coming from every direction."
     }
-   ],
-   "obr": {
-    "krok": 5,
-    "kamera": [
-     0,
-     -20,
-     11.1,
-     7.4
-    ],
-    "kraj": 1
-   }
+   ]
   }
  ],
  "priklad": {
@@ -4224,16 +4139,12 @@
   },
   "p": [
    {
-    "cs": "Ze Země se tma měří špatně. I daleko od města ruší sluneční světlo, které se odráží od prachu mezi planetami. V roce 2023 ji proto změřila sonda New Horizons. Byla za Plutem, 57krát dál od Slunce než my.",
-    "en": "Darkness is hard to measure from Earth. Even far from cities, sunlight bouncing off dust between the planets gets in the way. So in 2023 the New Horizons spacecraft measured it. It was beyond Pluto, 57 times farther from the Sun than we are."
+    "cs": "V roce 2023 změřila tmu sonda New Horizons za Plutem, kde neruší sluneční světlo od prachu mezi planetami.",
+    "en": "In 2023 the New Horizons probe measured the darkness beyond Pluto, away from sunlight scattered by dust between the planets."
    },
    {
-    "cs": "Sonda vyfotila 15 míst na obloze. Astronomové na snímcích zakryli viditelné hvězdy i galaxie (obrovské skupiny hvězd) a změřili, co zbylo v mezerách.",
-    "en": "The spacecraft photographed 15 places in the sky. Astronomers covered up the visible stars and galaxies (huge groups of stars) in the pictures and measured what was left in the gaps."
-   },
-   {
-    "cs": "Zbylo velmi slabé světlo. Zhruba odpovídalo tomu, co k nám mají posílat vzdálené galaxie. Obloha plná hvězd podobných Slunci by byla víc než milion miliardkrát jasnější.",
-    "en": "What was left was very faint light. It roughly matched what distant galaxies should send us. A sky full of stars like the Sun would be more than a million billion times brighter."
+    "cs": "Mezi hvězdami zbylo jen velmi slabé světlo vzdálených galaxií (obrovských skupin hvězd). Obloha plná hvězd by byla víc než milion miliardkrát jasnější.",
+    "en": "Between the stars only the very faint light of distant galaxies (huge groups of stars) was left. A sky full of stars would be more than a million billion times brighter."
    }
   ],
   "obr": {
@@ -4412,8 +4323,8 @@
     }
    ],
    "proc": {
-    "cs": "Doletělo by k nám světlo z větší dálky, a tak by ho bylo víc. Aby se obloha zaplnila, musela by ta dálka být větší přes bilionkrát. Desetkrát nestačí.",
-    "en": "Light from farther away would reach us, so there would be more of it. To fill the sky, that distance would have to be over a trillion times greater. Ten times is not enough."
+    "cs": "Doletělo by k nám světlo z větší dálky, a tak by ho bylo víc. Aby se obloha zaplnila, musela by ta dálka být větší přes bilionkrát.",
+    "en": "Light from farther away would reach us, so there would be more of it. To fill the sky, that distance would have to be over a trillion times greater."
    }
   },
   {
@@ -4896,12 +4807,8 @@
  "styl": "skicak",
  "pohled": [
   {
-   "cs": "Často se píše, že za tmu může rozpínání vesmíru. Kus pravdy na tom je. Rozpínání světlo hvězd zeslabuje, podle výpočtů ale jen na polovinu až třetinu. Oblohu by hvězdy nezaplnily ani bez něj. U té staré záře, kterou nevidíš, je to naopak: tu skrylo právě rozpínání.",
-   "en": "People often write that the expanding universe makes the night dark. There is some truth in it. Expansion weakens starlight, but by calculation only to a half or a third. Even without it stars would not fill the sky. With the old glow you cannot see it is the other way round: that one was hidden by expansion."
-  },
-  {
-   "cs": "Nikdo neví, jestli je vesmír nekonečný. Tohle vysvětlení ale platí v obou případech.",
-   "en": "Nobody knows whether the universe is endless. But this explanation holds either way."
+   "cs": "Často se píše, že za tmu může rozpínání vesmíru. Světlo hvězd ale podle výpočtů zeslabuje jen na polovinu až třetinu. Oblohu by hvězdy nezaplnily ani bez něj.",
+   "en": "It is often said that the expansion of the universe makes the night dark. By calculation it only dims starlight to a half or a third. Stars would not fill the sky even without it."
   }
  ],
  "badej": {

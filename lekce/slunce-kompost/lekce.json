@@ -110,16 +110,16 @@
  },
  "kratce": [
   {
-   "cs": "Metr krychlový ze středu Slunce vydává asi 276 wattů. Podobně topí stejně velká hromada čerstvého kompostu.",
-   "en": "A cubic metre from the centre of the Sun gives off about 276 watts. An equally large heap of active compost is similar."
+   "cs": "Metr krychlový ze středu Slunce topí asi 276 watty, podobně jako kompost.",
+   "en": "A cubic metre from the centre of the Sun gives about 276 watts, much like compost."
   },
   {
-   "cs": "Lidské tělo topí na svou velikost ještě víc, asi pětkrát.",
-   "en": "For its size, the human body gives off even more heat, about five times as much."
+   "cs": "Tvoje tělo topí na svou velikost asi pětkrát víc.",
+   "en": "For its size, your body gives about five times more."
   },
   {
-   "cs": "Slunce je žhavé díky velikosti. Tepla vzniká dohromady obrovsky moc a ven se dostává pomalu.",
-   "en": "The Sun is hot because of its size. All together it makes a vast amount of heat, which gets out slowly."
+   "cs": "Slunce je žhavé, protože je obrovské a teplo z něj uniká pomalu.",
+   "en": "The Sun is hot because it is huge and its heat escapes slowly."
   }
  ],
  "nakres": {
@@ -1817,8 +1817,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Vyřízni v duchu krychli ze středu Slunce, metr na každou stranu. Podle výpočtů vydává asi 276 wattů. To jsou skoro tři staré stowattové žárovky.",
-     "en": "In your mind, cut a cube from the Sun’s centre, one metre each way. Calculations say it gives off about 276 watts. That is almost three old 100-watt bulbs."
+     "cs": "Krychle ze středu Slunce, metr na každou stranu. Podle výpočtů dává jen 276 wattů, skoro jako tři staré žárovky.",
+     "en": "A cube from the centre of the Sun, one metre on each side. By calculation it gives only 276 watts, almost like three old light bulbs."
     },
     "lenoch": {
      "cs": "Krychle ze středu Slunce topí jako tři žárovky.",
@@ -1827,8 +1827,8 @@
    },
    {
     "popis": {
-     "cs": "Stejně velká hromada kompostu, ve které pracují bakterie, topí podobně. Lidské tělo dá na svou velikost asi pětkrát víc tepla než střed Slunce.",
-     "en": "An equally large compost heap full of busy bacteria is similar. For its size, the human body gives off about five times more heat than the Sun’s centre."
+     "cs": "Stejně velká hromada kompostu, ve které pracují bakterie, topí podobně.",
+     "en": "A heap of compost the same size, with bacteria at work, gives about the same."
     },
     "lenoch": {
      "cs": "Na stejnou velikost topí člověk víc než Slunce.",
@@ -1837,8 +1837,8 @@
    },
    {
     "popis": {
-     "cs": "Teplo vzniká, když se spojí jádra vodíku. Ta se ale navzájem odpuzují. Skoro všechny srážky skončí odrazem a spojení je velmi vzácné.",
-     "en": "Heat is made when hydrogen nuclei join. But they repel each other. Almost all collisions end with a bounce and joining is very rare."
+     "cs": "Teplo vzniká spojením jader vodíku. Ta se ale odpuzují a skoro všechny srážky skončí odrazem.",
+     "en": "The heat comes from hydrogen nuclei joining. But they repel each other, and almost every collision ends in a bounce."
     },
     "lenoch": {
      "cs": "Jádra vodíku se skoro vždy odrazí. Proto topí Slunce slabě.",
@@ -1847,8 +1847,8 @@
    },
    {
     "popis": {
-     "cs": "Teplo vzniká v celém objemu, ale uniká jen povrchem. Když je koule desetkrát širší, topí tisíckrát víc a povrch má jen stokrát větší. Proto se rozpálí.",
-     "en": "Heat is made throughout but leaves only through the surface. A ball ten times wider makes a thousand times more heat with a hundred times more surface."
+     "cs": "Desetkrát širší koule topí tisíckrát víc, ale povrch má jen stokrát větší. Proto se rozpálí.",
+     "en": "A ball ten times wider gives a thousand times more heat, but its surface is only a hundred times bigger. So it gets hot."
     },
     "lenoch": {
      "cs": "Čím větší koule, tím hůř se teplo dostává ven.",
@@ -1857,8 +1857,8 @@
    },
    {
     "popis": {
-     "cs": "Světlo z jádra pořád do něčeho naráží a mění směr. Než se probije vnitřkem Slunce ven, trvá to podle odhadu asi 170 000 let.",
-     "en": "Light from the core keeps bumping into things and changing direction. It takes an estimated 170,000 years to work its way out through the Sun’s interior."
+     "cs": "Světlo z jádra pořád do něčeho naráží. Podle odhadu mu cesta ven trvá asi 170 000 let.",
+     "en": "Light from the core keeps bumping into things. By one estimate it takes about 170,000 years to get out."
     },
     "lenoch": {
      "cs": "Světlo se ven z jádra prodírá tisíce let.",
@@ -1867,8 +1867,8 @@
    },
    {
     "popis": {
-     "cs": "Slunce se samo hlídá. Kdyby střed topil víc, roztáhl by se, zchladl a topení by zase zesláblo. Proto svítí klidně miliardy let.",
-     "en": "The Sun keeps itself in check. If the core heated more, it would swell, cool and weaken again. That is why it shines steadily for billions of years."
+     "cs": "Slunce se samo hlídá. Kdyby střed topil víc, roztáhl by se, zchladl a topení by zesláblo.",
+     "en": "The Sun controls itself. If its centre gave more heat, it would expand, cool and weaken again."
     },
     "lenoch": {
      "cs": "Když střed topí moc, roztáhne se a sám se zklidní.",
@@ -1880,154 +1880,13 @@
  "text": [
   {
    "h": {
-    "cs": "Kolik topí střed Slunce",
-    "en": "How much the centre heats"
-   },
-   "p": [
-    {
-     "cs": "Jádro Slunce má uprostřed 15 milionů stupňů. Hmota je tam tak stlačená, že litr váží 150 kilogramů. Přesto z metru krychlového vychází jen 276 wattů. Blíž k okraji jádra je to dokonce jen 7 wattů.",
-     "en": "The Sun’s core is 15 million degrees at the centre. Matter there is so squeezed that a litre weighs 150 kilograms. Yet a cubic metre gives off only 276 watts. Near the edge of the core it is just 7 watts."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0,
-     6.4,
-     4.2
-    ],
-    "prvky": {
-     "s": {
-      "typ": "slunce",
-      "pos": [
-       -1.6,
-       0.15
-      ],
-      "m": 1.35,
-      "kolebani": 4
-     },
-     "k": {
-      "typ": "kostka",
-      "dily": [
-       [
-        "tvar",
-        "#ffb84d",
-        [
-         [
-          -0.8,
-          -0.8
-         ],
-         [
-          0.45,
-          -0.8
-         ],
-         [
-          0.45,
-          0.45
-         ],
-         [
-          -0.8,
-          0.45
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#ffd98a",
-        [
-         [
-          -0.8,
-          0.45
-         ],
-         [
-          -0.4,
-          0.85
-         ],
-         [
-          0.85,
-          0.85
-         ],
-         [
-          0.45,
-          0.45
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#f08a2a",
-        [
-         [
-          0.45,
-          -0.8
-         ],
-         [
-          0.85,
-          -0.4
-         ],
-         [
-          0.85,
-          0.85
-         ],
-         [
-          0.45,
-          0.45
-         ]
-        ]
-       ]
-      ],
-      "pos": [
-       1.75,
-       0.0
-      ],
-      "m": 1.0,
-      "vrstva": 3
-     },
-     "c": {
-      "typ": "cara",
-      "body": [
-       [
-        -1.55,
-        0.15
-       ],
-       [
-        0.8,
-        0.05
-       ]
-      ],
-      "carkovana": 1,
-      "tl": 0.07,
-      "barva": "#1b2559",
-      "vrstva": 4
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "276 wattů",
-       "en": "276 watts"
-      },
-      "u": [
-       1.75,
-       -1.3
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
     "cs": "Ty topíš víc",
     "en": "You give off more"
    },
    "p": [
     {
-     "cs": "Dospělý člověk vydává v klidu asi 100 wattů a jeho tělo zabere kolem 0,07 metru krychlového. Kdybys složil lidi těsně do krychle metr na metr, dali by přes 1 400 wattů. Na stejný objem je to asi pětkrát víc než střed Slunce.",
-     "en": "A resting adult gives off about 100 watts, and the body takes up around 0.07 cubic metres. Pack people tightly into a cube one metre across and they would give over 1,400 watts. Volume for volume, that is about five times the centre of the Sun."
-    },
-    {
-     "cs": "Teplo přitom není totéž co teplota. Watty říkají, kolik tepla přibývá. Teplota ukazuje, kolik se ho uvnitř nahromadilo.",
-     "en": "Heat output is not the same as temperature. Watts tell you how much heat is being added. Temperature shows how much has built up inside."
+     "cs": "Dospělý člověk vydává v klidu asi 100 wattů. Teplo ale není totéž co teplota. Watty říkají, kolik tepla přibývá, teplota, kolik se ho uvnitř nahromadilo.",
+     "en": "A resting adult gives off about 100 watts. But heat is not the same as temperature. Watts say how much heat is being added, temperature how much has built up inside."
     }
    ],
    "obr": {
@@ -2246,131 +2105,10 @@
    },
    "p": [
     {
-     "cs": "Slunce žije ze spojování jader vodíku na helium (jaderná fúze). Jádra mají stejný elektrický náboj, a tak se odpuzují. I při milionech stupňů se spojí jen výjimečně.",
-     "en": "The Sun lives on hydrogen nuclei joining into helium (nuclear fusion). The nuclei carry the same electric charge, so they repel. Even at millions of degrees they join only once in a while."
-    },
-    {
-     "cs": "Je to štěstí. Vodík díky tomu ubývá pomalu a Slunce svítí už asi čtyři a půl miliardy let. Vodíková bomba spálí svůj vodík naráz.",
-     "en": "That is lucky. The hydrogen runs out slowly, and the Sun has been shining for about four and a half billion years. A hydrogen bomb uses up its fuel all at once."
+     "cs": "Je štěstí, že se jádra vodíku spojují tak vzácně. Vodík ubývá pomalu a Slunce svítí už čtyři a půl miliardy let. Vodíková bomba spálí svůj naráz.",
+     "en": "It is lucky that hydrogen nuclei join so rarely. The hydrogen runs down slowly, and the Sun has been shining for four and a half billion years. A hydrogen bomb burns its supply at once."
     }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0,
-     6.4,
-     4.2
-    ],
-    "prvky": {
-     "a": {
-      "typ": "jadro",
-      "dily": [
-       [
-        "kruh",
-        "#ff4a5f",
-        0,
-        0,
-        0.42
-       ],
-       [
-        "obdelnik",
-        "#ffffff",
-        -0.2,
-        -0.055,
-        0.4,
-        0.11,
-        0.02
-       ],
-       [
-        "obdelnik",
-        "#ffffff",
-        -0.055,
-        -0.2,
-        0.11,
-        0.4,
-        0.02
-       ]
-      ],
-      "pos": [
-       -1.7,
-       0.1
-      ],
-      "m": 1.7
-     },
-     "b": {
-      "typ": "jadro",
-      "dily": [
-       [
-        "kruh",
-        "#ff4a5f",
-        0,
-        0,
-        0.42
-       ],
-       [
-        "obdelnik",
-        "#ffffff",
-        -0.2,
-        -0.055,
-        0.4,
-        0.11,
-        0.02
-       ],
-       [
-        "obdelnik",
-        "#ffffff",
-        -0.055,
-        -0.2,
-        0.11,
-        0.4,
-        0.02
-       ]
-      ],
-      "pos": [
-       1.7,
-       0.1
-      ],
-      "m": 1.7
-     },
-     "s": {
-      "typ": "sipky",
-      "od": [
-       [
-        -0.75,
-        0.1
-       ],
-       [
-        0.75,
-        0.1
-       ]
-      ],
-      "do": [
-       [
-        -0.15,
-        0.1
-       ],
-       [
-        0.15,
-        0.1
-       ]
-      ],
-      "tl": 0.12,
-      "barva": "#a98bf0"
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "srážka",
-       "en": "collision"
-      },
-      "u": [
-       0,
-       0.85
-      ]
-     }
-    ]
-   }
+   ]
   },
   {
    "h": {
@@ -2379,12 +2117,8 @@
    },
    "p": [
     {
-     "cs": "Hromada kompostu má povrch blízko, takže teplo rychle uteče. Slunce má v průměru 1,4 milionu kilometrů. Dohromady vydá každou vteřinu asi 386 kvadrilionů joulů (386 a za tím 24 nul).",
-     "en": "A compost heap has its surface close by, so heat escapes fast. The Sun is 1.4 million kilometres across. All together it gives off about 386 septillion joules every second (386 followed by 24 zeros)."
-    },
-    {
-     "cs": "Teplo ale musí projít stovkami tisíc kilometrů hmoty. Uvnitř se ho proto drží obrovské množství. Kdyby byl kompost velký jako Slunce, taky by se neudržel při šedesáti stupních.",
-     "en": "But the heat has to pass through hundreds of thousands of kilometres of matter. So an enormous amount stays inside. If compost were as big as the Sun, it would not stay lukewarm either."
+     "cs": "Slunce má v průměru 1,4 milionu kilometrů a uprostřed 15 milionů stupňů. Kdyby byl stejně velký kompost, taky by se neudržel při šedesáti stupních.",
+     "en": "The Sun is 1.4 million kilometres across and 15 million degrees at its centre. A compost heap that big would not stay at sixty degrees either."
     }
    ],
    "obr": {
@@ -2497,25 +2231,10 @@
    },
    "p": [
     {
-     "cs": "Světlo, které vznikne v jádru, neletí rovnou ven. Hmota je tam tak hustá, že do něčeho narazí skoro hned. Odrazí se náhodným směrem, zase narazí a pořád dokola. Odhad mluví o 170 000 letech.",
-     "en": "Light made in the core does not fly straight out. Matter there is so dense that it hits something almost at once. It bounces off in a random direction, hits something again, and so on. The estimate is 170,000 years."
-    },
-    {
-     "cs": "Od povrchu Slunce k nám už je to jen osm minut. Teplo, které tě dnes hřeje na tváři, tedy vzniklo v době, kdy v Evropě žili neandertálci.",
-     "en": "From the surface of the Sun it then takes only eight minutes to reach us. So the warmth on your face today was made when Neanderthals lived in Europe."
+     "cs": "Od povrchu k nám už světlo letí jen osm minut. Teplo, které tě dnes hřeje, tak vzniklo v době, kdy v Evropě žili neandertálci.",
+     "en": "From the surface, light takes only eight minutes to reach us. So the warmth you feel today was made when Neanderthals lived in Europe."
     }
-   ],
-   "obr": {
-    "krok": 4,
-    "u": 1,
-    "kamera": [
-     80.2,
-     0.15,
-     7,
-     4.7
-    ],
-    "popisky": []
-   }
+   ]
   }
  ],
  "priklad": {
@@ -2525,12 +2244,8 @@
   },
   "p": [
    {
-    "cs": "Lidé se snaží spojovat jádra vodíku i na Zemi. Kdyby jen napodobili střed Slunce, měli by z krychle tři žárovky. Taková elektrárna by nestála za to.",
-    "en": "People are trying to join hydrogen nuclei on Earth too. If they merely copied the Sun’s centre, a cube of it would light three bulbs. Such a power plant would not be worth building."
-   },
-   {
-    "cs": "Obří tlak Slunce navíc napodobit neumíme. Pokusný reaktor ITER ve Francii má proto dosáhnout 150 milionů stupňů, desetkrát víc než jádro Slunce. Používá i jiné druhy vodíku (deuterium a tritium), které se spojují snáz.",
-    "en": "Nor can we copy the Sun’s immense pressure. That is why the ITER test reactor in France is meant to reach 150 million degrees, ten times the Sun’s core. It also uses other kinds of hydrogen (deuterium and tritium), which join more easily."
+    "cs": "Elektrárna, která by napodobila střed Slunce, by z krychle měla jen tři žárovky. Pokusný reaktor ITER ve Francii má proto dosáhnout 150 milionů stupňů, desetkrát víc než Slunce.",
+    "en": "A power plant copying the centre of the Sun would get only three light bulbs per cube. So the ITER test reactor in France is meant to reach 150 million degrees, ten times hotter than the Sun."
    }
   ],
   "obr": {
@@ -2709,12 +2424,8 @@
  },
  "pohled": [
   {
-   "cs": "Srovnání s kompostem ber jako přirovnání. Každá hromada topí jinak: záleží na tom, co v ní je a jak je horká. Moc horký kompost si dokonce sám zabije bakterie, které ho hřejí. Číslo 276 wattů platí jen pro úplný střed a pochází z modelů, ne z teploměru.",
-   "en": "Take the compost comparison as a comparison. Every heap heats differently, depending on what is in it and how warm it gets. Compost that gets too hot even kills the bacteria that heat it. The figure of 276 watts is for the very centre only and comes from models, not from a thermometer."
-  },
-  {
-   "cs": "Záleží i na tom, jestli porovnáváš objem, nebo váhu. Hmota ve středu Slunce je 150krát těžší než voda. Na kilogram tedy topí ještě mnohem slaběji než ty, asi osm setkrát.",
-   "en": "It also matters whether you compare volume or weight. Matter at the Sun’s centre is 150 times heavier than water. So per kilogram it gives off far less heat than you do, roughly eight hundred times less."
+   "cs": "Srovnání s kompostem ber s rezervou, každá hromada topí jinak. A číslo 276 wattů pochází z modelů, ne z teploměru. Na kilogram navíc Slunce topí ještě slaběji, protože je jeho střed 150krát hustší než voda.",
+   "en": "Take the compost comparison loosely, every heap is different. And the 276 watts come from models, not a thermometer. Per kilogram the Sun is weaker still, because its centre is 150 times denser than water."
   }
  ],
  "otazky": [

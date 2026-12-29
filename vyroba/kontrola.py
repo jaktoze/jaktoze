@@ -37,15 +37,17 @@ for j, mx in (("cs", 20), ("en", 25)):
         if slov(m["t"][j]) > (8 if j == "cs" else 10): err(f"záhada {j}: dlouhá možnost „{m['t'][j]}“")
     if slov(L["titul"][j]) > 8: err(f"titul {j}: moc dlouhý")
 if len(L["kratce"]) != 3: err("kratce: mají být 3 věty")
-if not 4 <= len(L["text"]) <= 6: err("text: 4 až 6 oddílů")
+if not 2 <= len(L["text"]) <= 4: err("text: 2 až 4 oddíly")
+for i, x in enumerate(L["kratce"]):
+    if slov(x["cs"]) > 18 or slov(x["en"]) > 24: err(f"kratce {i+1}: nejvýš 18 slov česky, 24 anglicky")
 for j in ("cs", "en"):
     n = sum(slov(p[j]) for o in L["text"] for p in o["p"]); print(f"text {j}: {n} slov")
-    m = (250, 420) if j == 'cs' else (320, 520)
+    m = (60, 170) if j == 'cs' else (75, 230)
     if not m[0] <= n <= m[1]: err(f"text {j}: {n} slov, má být {m[0]} až {m[1]}")
     n = sum(slov(p[j]) for p in L["priklad"]["p"]); print(f"příklad {j}: {n} slov")
-    if not 60 <= n <= 170: err(f"příklad {j}: {n} slov, má být 60 až 170")
+    if not 20 <= n <= 85: err(f"příklad {j}: {n} slov, má být 20 až 85")
     n = sum(slov(p[j]) for p in L["pohled"])
-    if not 40 <= n <= 130: err(f"jiný pohled {j}: {n} slov, má být 40 až 130")
+    if not 15 <= n <= 75: err(f"jiný pohled {j}: {n} slov, má být 15 až 75")
     for i, o in enumerate(L["otazky"]):
         d = [len(a[j]) for a in o["a"]]
         if d[0] > 1.4 * max(d[1:]): err(f"otázka {i+1} {j}: správná odpověď je nápadně nejdelší")

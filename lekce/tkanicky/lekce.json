@@ -203,16 +203,16 @@
  },
  "kratce": [
   {
-   "cs": "Při chůzi dopadá bota tak prudce, že uzel dostává ránu kolem 7 g. Je to víc než na horské dráze.",
-   "en": "When you walk, the shoe lands so sharply that the knot takes a jolt of about 7 g. That is more than on a roller coaster."
+   "cs": "Při každém kroku dostane uzel ránu kolem 7 g, víc než na horské dráze.",
+   "en": "With every step the knot takes a blow of about 7 g, more than on a roller coaster."
   },
   {
-   "cs": "Rány uzel povolují a švihání nohy tahá za volné konce. Jakmile se konec pohne, uzel povolí během jednoho až dvou kroků.",
-   "en": "The jolts loosen the knot and the swinging leg pulls on the free ends. Once an end starts to slip, the knot fails within one or two strides."
+   "cs": "Rány uzel povolují a švihání nohy tahá za volné konce.",
+   "en": "The blows loosen the knot, and the swinging leg tugs at the free ends."
   },
   {
-   "cs": "Záleží na tom, jak uzel zavážeš. Mašle, která leží napříč botou, drží líp než ta, která se stočí podél.",
-   "en": "It matters how you tie it. A bow that lies across the shoe holds better than one that twists along it."
+   "cs": "Mašle napříč botou drží líp než ta, která míří podél.",
+   "en": "A bow lying across the shoe holds better than one pointing along it."
   }
  ],
  "nakres": {
@@ -2840,8 +2840,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Mašle má dvě smyčky a dva volné konce. Uprostřed ji drží jen tření: tkanička tlačí na tkaničku. Když tlak zeslábne, začne klouzat.",
-     "en": "A bow has two loops and two free ends. In the middle only friction holds it: lace pressing on lace. When the pressure drops, it starts to slip."
+     "cs": "Mašli drží uprostřed jen tření: tkanička tlačí na tkaničku.",
+     "en": "Only friction holds a bow in the middle: lace pressing on lace."
     },
     "lenoch": {
      "cs": "Uzel drží jen tření uprostřed.",
@@ -2850,8 +2850,8 @@
    },
    {
     "popis": {
-     "cs": "Bota dopadne na zem a prudce zastaví. Uzel při tom dostane ránu 6 až 8 g, tedy několikanásobek vlastní váhy. Pokaždé se o kousek uvolní.",
-     "en": "The shoe hits the ground and stops sharply. The knot takes a jolt of 6 to 8 g, several times its own weight. Each time it loosens a little."
+     "cs": "Bota dopadne a prudce zastaví. Uzel dostane ránu 6 až 8 g a o kousek povolí.",
+     "en": "The shoe lands and stops hard. The knot takes a blow of 6 to 8 g and loosens a little."
     },
     "lenoch": {
      "cs": "Každý dopad nohy uzel trochu povolí.",
@@ -2860,8 +2860,8 @@
    },
    {
     "popis": {
-     "cs": "Noha švihne dopředu a zase zastaví. Volné konce tkaničky letí ještě chvíli dál (setrvačnost). Táhnou za uzel, jako by je držela neviditelná ruka.",
-     "en": "The leg swings forward and stops. The free ends fly on for a moment (inertia). They tug at the knot as if held by an invisible hand."
+     "cs": "Noha švihne a zase zastaví. Volné konce letí dál (setrvačnost) a táhnou za uzel.",
+     "en": "The leg swings and stops again. The free ends fly on (inertia) and tug at the knot."
     },
     "lenoch": {
      "cs": "Při švihu letí konce dál a tahají za uzel.",
@@ -2870,8 +2870,8 @@
    },
    {
     "popis": {
-     "cs": "Když konec o kousek vyklouzne, je delší a těžší. Proto příště zatáhne víc. Smyčky se zkracují a celý uzel povolí během jednoho až dvou kroků.",
-     "en": "Once an end slips a little, it is longer and heavier, so next time it pulls harder. The loops shrink and the knot fails within one or two strides."
+     "cs": "Delší konec příště zatáhne víc. Celý uzel pak povolí během jednoho až dvou kroků.",
+     "en": "A longer end tugs harder next time. The whole knot then gives way within one or two steps."
     },
     "lenoch": {
      "cs": "Čím delší konec, tím víc táhne. Pak je konec rychle.",
@@ -2880,8 +2880,8 @@
    },
    {
     "popis": {
-     "cs": "Podívej se na svou mašli shora. Pevnější uzel leží napříč botou. Slabší se stočí a míří od špičky ke kotníku. V pokusech povoloval mnohem rychleji.",
-     "en": "Look at your bow from above. The stronger knot lies across the shoe. The weaker one twists and points from toe to ankle. In tests it failed much faster."
+     "cs": "Pevnější mašle leží napříč botou. Slabší se stočí a míří od špičky ke kotníku.",
+     "en": "The stronger bow lies across the shoe. The weaker one twists and points from toe to ankle."
     },
     "lenoch": {
      "cs": "Mašle napříč drží líp než mašle podél boty.",
@@ -2890,8 +2890,8 @@
    },
    {
     "popis": {
-     "cs": "Míří ti mašle podél boty? Stačí změnit první krok. Při prvním uzlíku dej pravou tkaničku pod levou místo nad ni, nebo naopak. Smyčky pak važ jako vždy.",
-     "en": "Does your bow point along the shoe? Change the first crossing: put the right lace under the left instead of over, or vice versa. Then tie the loops as usual."
+     "cs": "Míří ti podél? Při prvním uzlíku dej pravou tkaničku pod levou místo nad ni, nebo naopak.",
+     "en": "Does yours point along the shoe? In the first knot, put the right lace under the left instead of over it, or the other way round."
     },
     "lenoch": {
      "cs": "Otoč první překřížení. Zbytek zavaž jako vždy.",
@@ -2908,12 +2908,8 @@
    },
    "p": [
     {
-     "cs": "Oliver O’Reilly učí mechaniku na univerzitě v Berkeley. Když učil dceru vázat boty, došlo mu, že neví, proč se rozvazují. Zadal to dvěma studentům, Christopheru Daily-Diamondovi a Christine Greggové.",
-     "en": "Oliver O’Reilly teaches mechanics at the University of California, Berkeley. While teaching his daughter to tie her shoes, he realised he did not know why they come undone. He gave the question to two students, Christopher Daily-Diamond and Christine Gregg."
-    },
-    {
-     "cs": "Greggová si stoupla na běžecký pás a běžela, dokud se jí tkanička nerozvázala. Kamera to snímala 900krát za vteřinu. Studie vyšla v roce 2017.",
-     "en": "Gregg got on a treadmill and ran until her lace came undone. A camera filmed it at 900 frames per second. The study was published in 2017."
+     "cs": "Oliver O’Reilly z univerzity v Berkeley učil dceru vázat boty a došlo mu, že neví, proč se rozvazují. Jeho studentka Christine Greggová pak běžela na pásu a kamera snímala tkaničku 900krát za vteřinu. Studie vyšla v roce 2017.",
+     "en": "Oliver O’Reilly of the University of California, Berkeley was teaching his daughter to tie her shoes and realised he did not know why they come undone. His student Christine Gregg then ran on a treadmill while a camera filmed the lace 900 times a second. The study came out in 2017."
     }
    ],
    "obr": {
@@ -3012,374 +3008,13 @@
   },
   {
    "h": {
-    "cs": "Víc než horská dráha",
-    "en": "More than a roller coaster"
-   },
-   "p": [
-    {
-     "cs": "Měřák na tkaničce ukázal při dopadu asi 7 g. Jedno g je běžná tíha, kterou cítíš teď. Na nejprudší horské dráze to bývá 6,3 g. Tvoje tkanička to zažije při každém kroku.",
-     "en": "A sensor on the lace showed about 7 g on impact. One g is the normal weight you feel right now. The strongest roller coaster gives 6.3 g. Your lace goes through more than that at every step."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0,
-     6.4,
-     4.2
-    ],
-    "prvky": {
-     "a": {
-      "typ": "mnohouhelnik",
-      "body": [
-       [
-        -1.9,
-        -1.3
-       ],
-       [
-        -0.7,
-        -1.3
-       ],
-       [
-        -0.7,
-        1.05
-       ],
-       [
-        -1.9,
-        1.05
-       ]
-      ],
-      "barva": "#5ab8ff",
-      "vrstva": 1
-     },
-     "b": {
-      "typ": "mnohouhelnik",
-      "body": [
-       [
-        0.7,
-        -1.3
-       ],
-       [
-        1.9,
-        -1.3
-       ],
-       [
-        1.9,
-        1.31
-       ],
-       [
-        0.7,
-        1.31
-       ]
-      ],
-      "barva": "#ff9d3c",
-      "vrstva": 1
-     },
-     "z": {
-      "typ": "cara",
-      "body": [
-       [
-        -2.7,
-        -1.3
-       ],
-       [
-        2.7,
-        -1.3
-       ]
-      ],
-      "tl": 0.07,
-      "barva": "#1b2559",
-      "vrstva": 2
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "horská dráha 6,3 g",
-       "en": "roller coaster 6.3 g"
-      },
-      "u": [
-       -1.3,
-       -1.62
-      ]
-     },
-     {
-      "text": {
-       "cs": "tkanička 7 g",
-       "en": "shoelace 7 g"
-      },
-      "u": [
-       1.35,
-       -1.62
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "Neviditelná ruka",
-    "en": "The invisible hand"
-   },
-   "p": [
-    {
-     "cs": "Jak doopravdy rozvazuješ mašli? Vezmeš volný konec a zatáhneš. Přesně to dělá i chůze, jen místo prstů táhne setrvačnost. Noha zabrzdí, tkanička by chtěla letět dál a uzel ji drží.",
-     "en": "How do you really untie a bow? You take a free end and pull. Walking does exactly that, except that inertia pulls instead of fingers. The foot brakes, the lace wants to fly on, and the knot holds it back."
-    },
-    {
-     "cs": "Smyčky táhnou taky, ale na opačnou stranu. Dokud jsou obě strany podobně těžké, uzel to vyrovná.",
-     "en": "The loops pull too, but the other way. As long as both sides are about equally heavy, the knot balances them out."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0.05,
-     6.4,
-     4.2
-    ],
-    "prvky": {
-     "za1": {
-      "typ": "cara",
-      "body": [
-       [
-        -0.6,
-        0.4
-       ],
-       [
-        -0.96,
-        0.8
-       ],
-       [
-        -1.56,
-        0.976
-       ],
-       [
-        -1.896,
-        0.6
-       ],
-       [
-        -1.6,
-        0.24
-       ],
-       [
-        -1.0,
-        0.256
-       ],
-       [
-        -0.6,
-        0.4
-       ]
-      ],
-      "hladka": 1,
-      "tl": 0.17,
-      "barva": "#ff4a5f",
-      "vrstva": 3,
-      "videt": 1
-     },
-     "za2": {
-      "typ": "cara",
-      "body": [
-       [
-        -0.6,
-        0.4
-       ],
-       [
-        -0.24,
-        0.8
-       ],
-       [
-        0.36,
-        0.976
-       ],
-       [
-        0.696,
-        0.6
-       ],
-       [
-        0.4,
-        0.24
-       ],
-       [
-        -0.2,
-        0.256
-       ],
-       [
-        -0.6,
-        0.4
-       ]
-      ],
-      "hladka": 1,
-      "tl": 0.17,
-      "barva": "#ff4a5f",
-      "vrstva": 3,
-      "videt": 1
-     },
-     "za3": {
-      "typ": "cara",
-      "body": [
-       [
-        -0.6,
-        0.4
-       ],
-       [
-        -0.95,
-        -0.1
-       ],
-       [
-        -1.437,
-        -0.95
-       ],
-       [
-        -1.545,
-        -1.625
-       ]
-      ],
-      "hladka": 1,
-      "tl": 0.17,
-      "barva": "#ff4a5f",
-      "vrstva": 2.9,
-      "videt": 1
-     },
-     "za4": {
-      "typ": "cara",
-      "body": [
-       [
-        -0.6,
-        0.4
-       ],
-       [
-        -0.25,
-        -0.1
-       ],
-       [
-        0.237,
-        -0.95
-       ],
-       [
-        0.345,
-        -1.625
-       ]
-      ],
-      "hladka": 1,
-      "tl": 0.17,
-      "barva": "#ff4a5f",
-      "vrstva": 2.9,
-      "videt": 1
-     },
-     "za5": {
-      "typ": "uzlik",
-      "dily": [
-       [
-        "hladky",
-        "#d9304a",
-        [
-         [
-          -0.3,
-          0.02
-         ],
-         [
-          -0.2,
-          0.24
-         ],
-         [
-          0.2,
-          0.24
-         ],
-         [
-          0.3,
-          0.02
-         ],
-         [
-          0.2,
-          -0.24
-         ],
-         [
-          -0.2,
-          -0.24
-         ]
-        ]
-       ],
-       [
-        "cara",
-        "#a81f35",
-        [
-         [
-          -0.08,
-          0.2
-         ],
-         [
-          0.06,
-          -0.2
-         ]
-        ],
-        0.04
-       ]
-      ],
-      "pos": [
-       -0.6,
-       0.4
-      ],
-      "rot": 0,
-      "m": 1.0,
-      "vrstva": 4,
-      "kolebani": 4,
-      "videt": 1
-     },
-     "s": {
-      "typ": "sipky",
-      "od": [
-       [
-        -1.4,
-        -1.05
-       ],
-       [
-        0.2,
-        -1.05
-       ]
-      ],
-      "do": [
-       [
-        -1.75,
-        -1.75
-       ],
-       [
-        0.55,
-        -1.75
-       ]
-      ],
-      "tl": 0.13,
-      "barva": "#5ab8ff",
-      "vrstva": 5
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "jako by někdo tahal",
-       "en": "as if someone pulled"
-      },
-      "u": [
-       2.15,
-       -1.3
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
     "cs": "Dlouho nic, pak najednou",
     "en": "Nothing for ages, then all at once"
    },
    "p": [
     {
-     "cs": "Uzel může držet hodiny. Pak se volný konec poprvé pohne a začne lavina. Delší konec táhne silněji, silnější tah ho prodlouží ještě víc. Zvenku to skoro nic neohlásí.",
-     "en": "A knot can hold for hours. Then a free end moves for the first time and an avalanche begins. A longer end pulls harder, and a harder pull makes it longer still. From the outside there is almost no warning until it is over."
-    },
-    {
-     "cs": "Vědci si to ověřili na kyvadle, na které připevnili zavázanou tkaničku. Na konce jí přidali závaží. Se třemi gramy na každém konci povolil slabý uzel vždycky. Pevný v osmi pokusech z patnácti.",
-     "en": "The researchers checked this on a pendulum with a tied lace attached to it. They added weights to its ends. With three grams on each end, the weak knot failed every time. The strong one failed in eight tests out of fifteen."
+     "cs": "Uzel drží třeba hodiny a pak povolí jako lavina. V pokusu na kyvadle stačily na každém konci tři gramy a slabý uzel povolil vždycky. Pevný v osmi pokusech z patnácti.",
+     "en": "A knot may hold for hours and then go like an avalanche. In a pendulum test three grams on each end were enough, and the weak knot always came undone. The strong one did in eight tests out of fifteen."
     }
    ],
    "obr": {
@@ -3633,25 +3268,10 @@
    },
    "p": [
     {
-     "cs": "Mašle jsou vlastně dva uzlíky na sobě: první překřížení a pak smyčky. Když oba stočíš stejným směrem, vznikne uzel, který se kroutí. Když je stočíš opačně, drží rovně a pevněji.",
-     "en": "A bow is really two knots on top of each other: the first crossing and then the loops. Turn both the same way and you get a knot that twists. Turn them opposite ways and it lies flat and holds better."
-    },
-    {
-     "cs": "Na pohled jsou skoro stejné, a tak si roky nemusíš všimnout, že vážeš ten horší. Věčně ale nevydrží ani ten lepší.",
-     "en": "They look almost the same, so for years you may not notice you are tying the worse one. But even the better one does not last forever."
+     "cs": "Mašle jsou dva uzlíky na sobě. Když oba stočíš stejným směrem, kroutí se. Když opačně, drží rovně a pevněji.",
+     "en": "A bow is two knots on top of each other. Tie both in the same direction and it twists. Tie them in opposite directions and it sits straight and holds better."
     }
-   ],
-   "obr": {
-    "krok": 4,
-    "u": 1,
-    "kamera": [
-     100,
-     0.1,
-     7.6,
-     5
-    ],
-    "popisky": []
-   }
+   ]
   }
  ],
  "priklad": {
@@ -3661,12 +3281,8 @@
   },
   "p": [
    {
-    "cs": "Dopad a švih přicházejí při chůzi vždycky spolu. Kdo jen kouká, nepozná, který z nich za to může. Vědci je proto oddělili.",
-    "en": "While walking, impact and swing always come together. Just by looking you cannot tell which one is to blame. So the researchers separated them."
-   },
-   {
-    "cs": "Sedli si na stůl a kývali nohou ve vzduchu. Uzel vydržel. Pak stáli a dupali na místě. Uzel zase vydržel. Rozvázal se jen tehdy, když uzel dostal ránu a konce se u toho hýbaly. Stejný postup se hodí doma i v dílně: měň vždycky jen jednu věc.",
-    "en": "They sat on a table and swung a foot in the air. The knot held. Then they stood and stomped on the spot. The knot held again. It came undone only when the knot took a jolt while the ends were moving. The same approach works at home or in a workshop: change just one thing at a time."
+    "cs": "Vědci oddělili dopad od švihu. Nejdřív jen kývali nohou ve vzduchu, pak jen dupali na místě. Uzel pokaždé vydržel. Rozvázal se, až když působilo obojí.",
+    "en": "The scientists separated the landing from the swing. First they only swung a leg in the air, then they only stamped on the spot. The knot held each time. It came undone only when both acted together."
    }
   ],
   "obr": {
@@ -3967,12 +3583,8 @@
  },
  "pohled": [
   {
-   "cs": "Studie má i slabší místa. Rychlou kamerou natočili jen jednu běžkyni. Nezkoušeli různé materiály, takže nevíme, jestli hladké kulaté tkaničky povolují jinak než ploché bavlněné. Dvojitý uzel neměřili vůbec. Podle Greggové povolí méně často, ale občas taky.",
-   "en": "The study has its weak spots. Only one runner was filmed with the fast camera. Different materials were not tested, so we do not know whether smooth round laces behave differently from flat cotton ones. Double knots were not measured at all. Gregg says they fail less often, but sometimes still do."
-  },
-  {
-   "cs": "Přesně taky neumí říct, kdy uzel povolí. Autoři to berou jako první krok. Podobně se podle nich mohou chovat i jiné zamotané věci, třeba vlákna DNA.",
-   "en": "Nor can it say exactly when a knot will fail. The authors see it as a first step. They think other tangled things, such as strands of DNA, may behave in a similar way."
+   "cs": "Rychlou kamerou natočili jen jednu běžkyni a nezkoušeli různé tkaničky ani dvojitý uzel. Přesně říct, kdy uzel povolí, zatím neumějí.",
+   "en": "They filmed only one runner with the fast camera and did not test different laces or the double knot. They still cannot say exactly when a knot will give way."
   }
  ],
  "otazky": [

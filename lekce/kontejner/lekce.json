@@ -106,24 +106,24 @@
  },
  "kratce": [
   {
-   "cs": "V roce 1956 poslal Američan Malcom McLean na moře loď s 58 velkými bednami, protože jeho kamiony stály v zácpách.",
-   "en": "In 1956 the American Malcom McLean sent a ship to sea with 58 big boxes, because his trucks kept getting stuck in traffic."
+   "cs": "V roce 1956 poslal Američan Malcom McLean na moře loď s 58 velkými bednami.",
+   "en": "In 1956 the American Malcom McLean sent a ship to sea with 58 big boxes."
   },
   {
-   "cs": "Jeřáb přesune celou bednu i se zbožím najednou. Loď proto stojí v přístavu mnohem kratší dobu a stihne víc cest.",
-   "en": "A crane moves the whole box with everything in it at once. So the ship spends far less time in port and makes more trips."
+   "cs": "Jeřáb přesune bednu i se zbožím, a tak loď míň stojí v přístavu.",
+   "en": "A crane moves the box with everything in it, so the ship spends less time in port."
   },
   {
    "cs": "Funguje to, jen když stejná bedna sedí na loď, vlak i kamion.",
-   "en": "It works only if the same box fits the ship, the train and the truck."
+   "en": "It works only if the same box fits a ship, a train and a truck."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Běžná nákladní loď. Dělníci nosí pytle, ráhno zvedá paletu a každý kus se v lodi ukládá zvlášť. Velikosti v celém nákresu nejsou v měřítku.",
-     "en": "A conventional cargo ship. Workers carry sacks, a boom lifts a pallet, and every piece is stowed separately. Sizes throughout this drawing are not to scale."
+     "cs": "Dřív se každý kus ukládal do lodi zvlášť. Velikosti v celém nákresu nejsou v měřítku.",
+     "en": "Once, every item was stowed in the ship separately. Nothing in these drawings is to scale."
     },
     "lenoch": {
      "cs": "Dřív se loď nakládala kus po kusu.",
@@ -132,8 +132,8 @@
    },
    {
     "popis": {
-     "cs": "Sto mincí je odhadovaná cena cesty jednoho kamionu léků z Chicaga do Nancy bez kontejneru. Skoro polovinu spolkly přístavy, plavba asi čtvrtinu.",
-     "en": "The hundred coins are the estimated price of sending one truckload of medicine from Chicago to Nancy without containers. Ports took almost half, the voyage about a quarter."
+     "cs": "Sto mincí je odhad ceny jednoho kamionu léků z Chicaga do Nancy kolem roku 1960. Skoro polovinu spolkly přístavy, plavba asi čtvrtinu.",
+     "en": "A hundred coins stand for the estimated cost of one truckload of medicine from Chicago to Nancy around 1960. Ports took almost half, the voyage about a quarter."
     },
     "lenoch": {
      "cs": "Skoro polovinu ceny dopravy spolkly přístavy, víc než cesta po moři.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Zboží se naloží do kontejneru jednou. Jeřáb pak zvedá celou bednu a její obsah se v přístavu nepřekládá. Stěna je průhledná jen v nákresu.",
-     "en": "Goods are packed into the container once. The crane then lifts the whole box, and the contents are not unpacked in port. The see-through wall exists only in this drawing."
+     "cs": "Zboží se naloží jednou. Jeřáb pak zvedá celou bednu a uvnitř se nic nepřekládá.",
+     "en": "The goods are loaded once. The crane then lifts the whole box and nothing inside is moved."
     },
     "lenoch": {
      "cs": "Jeřáb zvedne celou bednu najednou, i se zbožím.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Délka kruhu je čas jednoho okruhu, oranžová část stání v přístavech. Podle výpočtu z roku 1959 klesne z 8,5 dne na 2, takže místo tří lodí stačí dvě.",
-     "en": "A ring's length is the time of one round trip, orange is port time. In a 1959 calculation that falls from 8.5 days to 2, so two ships replace three."
+     "cs": "Oranžová je stání v přístavech. Podle výpočtu z roku 1959 klesne z 8,5 dne na 2, a tak stačí dvě lodě místo tří.",
+     "en": "Orange is time in port. A 1959 calculation has it falling from 8.5 days to 2, so two ships do the work of three."
     },
     "lenoch": {
      "cs": "Loď méně stojí v přístavu, a tak stihne víc cest.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Stejnou bednu převezme kamion i vlak. Musí jim sedět rozměry a rohy, za které ji jeřáb chytá. První dopravci měli každý svou délku.",
-     "en": "A truck or a train can take over the same box. Its size and the corners the crane grips must fit them. Early carriers each used their own length."
+     "cs": "Stejnou bednu převezme kamion i vlak. Musí jim sedět rozměry i rohy, za které ji jeřáb chytá.",
+     "en": "The same box moves on to a truck or a train. Its size and the corners the crane grabs must fit them all."
     },
     "lenoch": {
      "cs": "Stejná bedna musí sedět na loď, kamion i vlak.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Jedna bedna je jedna země. Ze 157 zkoumaných jich 122 zavedlo kontejnery mezi lety 1966 a 1983, 35 je nemělo ani v roce 1990. Pořadí ani tempo přibývání nic neznamenají.",
-     "en": "One box is one country. Of 157 studied, 122 adopted containers between 1966 and 1983; 35 had none even in 1990. Their order and pace mean nothing."
+     "cs": "Jedna bedna je jedna země. Ze 157 zemí jich 122 zavedlo kontejnery mezi lety 1966 a 1983.",
+     "en": "One box is one country. Of 157 countries, 122 adopted containers between 1966 and 1983."
     },
     "lenoch": {
      "cs": "Od plavby Ideal X uplynulo 27 let, než bedny přijala většina zemí.",
@@ -5698,12 +5698,8 @@
    },
    "p": [
     {
-     "cs": "Malcom McLean začínal jako řidič a vybudoval velkou kamionovou firmu. Jeho auta ale zdržovaly zácpy. Napadlo ho poslat náklad kus cesty po moři.",
-     "en": "Malcom McLean started as a driver and built a big trucking company. But traffic jams held his trucks up. He had the idea of sending the cargo part of the way by sea."
-    },
-    {
-     "cs": "Nejdřív chtěl na loď najíždět s celými přívěsy. Kola by ale zabrala moc místa. Nechal proto bednu od kol oddělit, aby šly bedny skládat na sebe. Kamionová firma tehdy v Americe nesměla vlastnit lodě, a tak ji prodal a koupil lodní společnost. První loď s bednami vyplula 26. dubna 1956.",
-     "en": "At first he wanted to drive whole trailers onto the ship. But the wheels would have taken up too much room. So he had the box separated from the wheels, and the boxes could be stacked. In America a trucking company was not allowed to own ships, so he sold it and bought a shipping company. The first ship with boxes sailed on 26 April 1956."
+     "cs": "McLean měl kamionovou firmu a jeho auta zdržovaly zácpy. Napadlo ho poslat náklad kus cesty po moři. Kola by ale na lodi zabrala moc místa, a tak od nich bednu oddělil.",
+     "en": "McLean owned a trucking company and his trucks kept getting stuck in traffic. He thought of sending the cargo part of the way by sea. But wheels would waste space on a ship, so he separated the box from them."
     }
    ],
    "obr": {
@@ -5757,143 +5753,17 @@
   },
   {
    "h": {
-    "cs": "Jak to bylo předtím",
-    "en": "How it was before"
-   },
-   "p": [
-    {
-     "cs": "Loď tehdy vezla pytle, bedny a sudy. Každý kus někdo zvedl, uložil a zajistil, aby se ve vlnách nepohnul. V cíli šlo všechno zase po kusech ven. Loď přitom čekala. Podle odhadů strávila v přístavech polovinu až dvě třetiny času.",
-     "en": "Ships then carried sacks, crates and barrels. Someone lifted each piece, stowed it and secured it so it would not move in the waves. At the other end everything came out piece by piece again. Meanwhile the ship waited. By estimates it spent half to two thirds of its time in port."
-    },
-    {
-     "cs": "Asi v roce 1960 někdo odhadl cenu cesty jednoho kamionu léků z Chicaga do Francie. Skoro polovinu spolkly přístavy. Plavba přes celý oceán stála asi čtvrtinu.",
-     "en": "Around 1960 someone estimated the cost of sending one truckload of medicine from Chicago to France. The ports swallowed almost half. Crossing the whole ocean cost about a quarter."
-    }
-   ],
-   "graf": {
-    "typ": "podil",
-    "nadpis": {
-     "cs": "Co stála cesta léků z Chicaga do Francie",
-     "en": "The cost of a trip from Chicago to France"
-    },
-    "casti": [
-     {
-      "t": {
-       "cs": "přístavy",
-       "en": "ports"
-      },
-      "p": {
-       "cs": "skoro polovina",
-       "en": "almost half"
-      },
-      "k": 49,
-      "barva": "#ff9d3c"
-     },
-     {
-      "t": {
-       "cs": "oceán",
-       "en": "ocean"
-      },
-      "p": {
-       "cs": "asi čtvrtina",
-       "en": "about a quarter"
-      },
-      "k": 24,
-      "barva": "#8fcaf7"
-     },
-     {
-      "t": {
-       "cs": "zbytek",
-       "en": "the rest"
-      },
-      "k": 27,
-      "barva": "#dfe3ef"
-     }
-    ]
-   },
-   "obr": {
-    "kamera": [
-     0,
-     0.65,
-     6,
-     3.2
-    ],
-    "pomer": 1.87,
-    "prvky": {
-     "ze": {
-      "typ": "cara",
-      "hladka": 0,
-      "body": [
-       [
-        -2.8,
-        -0.05
-       ],
-       [
-        2.8,
-        -0.05
-       ]
-      ],
-      "tl": 0.09,
-      "barva": "#c9cfe6",
-      "vrstva": -1
-     },
-     "k1": {
-      "typ": "krabice",
-      "pos": [
-       -2.05,
-       0
-      ],
-      "m": 1.25
-     },
-     "k2": {
-      "typ": "krabice",
-      "pos": [
-       -2.05,
-       0.94
-      ],
-      "m": 0.8,
-      "barva": "#efc790"
-     },
-     "su": {
-      "typ": "sud",
-      "pos": [
-       -0.55,
-       0
-      ],
-      "m": 1.4
-     },
-     "p1": {
-      "typ": "pytel",
-      "pos": [
-       0.85,
-       0
-      ],
-      "m": 1.15
-     },
-     "p2": {
-      "typ": "pytel",
-      "pos": [
-       1.95,
-       0
-      ],
-      "m": 0.95
-     }
-    }
-   }
-  },
-  {
-   "h": {
     "cs": "Co bedna změnila",
     "en": "What the box changed"
    },
    "p": [
     {
-     "cs": "Zboží se naloží jednou u odesílatele a vyloží jednou u příjemce. Mezitím se přesouvá jen bedna. Kdyby ji v přístavu otevřeli a zboží přenesli po kusech, nic by se neušetřilo.",
-     "en": "Goods are loaded once by the sender and unloaded once by the receiver. In between, only the box moves. If they opened it in port and carried the goods piece by piece, nothing would be saved."
+     "cs": "V britských a evropských přístavech se v roce 1965 přeložilo 1,7 tuny za hodinu práce. O pět až šest let později to bylo 30 tun.",
+     "en": "In British and European ports in 1965, 1.7 tonnes were moved per hour of work. Five to six years later it was 30 tonnes."
     },
     {
-     "cs": "V Británii a v Evropě se v roce 1965 v přístavu zvládlo přeložit 1,7 tuny za hodinu práce. O pět až šest let později to bylo 30 tun. Zavřená bedna se navíc hůř vykrádá a zboží se v ní méně rozbije.",
-     "en": "In Britain and Europe in 1965, an hour of work in port moved 1.7 tonnes. Five to six years later it was 30 tonnes. A closed box is also harder to steal from, and goods inside get broken less."
+     "cs": "Zavřená bedna se navíc hůř vykrádá.",
+     "en": "A closed box is also harder to steal from."
     }
    ],
    "obr": {
@@ -7280,102 +7150,17 @@
   },
   {
    "h": {
-    "cs": "Dvě lodě místo tří",
-    "en": "Two ships instead of three"
-   },
-   "p": [
-    {
-     "cs": "Americký výpočet z roku 1959 porovnal dvě lodě na stejné trase. Obyčejná byla na moři 12 a půl dne a v přístavech 8 a půl. Celkem 21 dnů. Kontejnerová byla na moři 12 dnů a v přístavech 2. Celkem 14.",
-     "en": "An American calculation from 1959 compared two ships on the same route. The ordinary one spent 12 and a half days at sea and 8 and a half in port. That makes 21 days. The container ship spent 12 days at sea and 2 in port. That makes 14."
-    },
-    {
-     "cs": "Aby každý týden jedna loď vyplula, musely být tři obyčejné. Kontejnerové stačily dvě. Nepluly o moc rychleji, jen méně stály.",
-     "en": "To have one ship leave every week you needed three ordinary ones. Two container ships were enough. They did not sail much faster, they just stood still less."
-    }
-   ],
-   "graf": [
-    {
-     "typ": "podil",
-     "nadpis": {
-      "cs": "Obyčejná loď: 21 dnů",
-      "en": "Conventional ship: 21 days"
-     },
-     "casti": [
-      {
-       "t": {
-        "cs": "na moři",
-        "en": "at sea"
-       },
-       "p": {
-        "cs": "12 a půl dne",
-        "en": "12.5 days"
-       },
-       "k": 12.5,
-       "barva": "#8fcaf7"
-      },
-      {
-       "t": {
-        "cs": "v přístavech",
-        "en": "in port"
-       },
-       "p": {
-        "cs": "8 a půl dne",
-        "en": "8.5 days"
-       },
-       "k": 8.5,
-       "barva": "#ff9d3c"
-      }
-     ]
-    },
-    {
-     "typ": "podil",
-     "sirka": 66.7,
-     "nadpis": {
-      "cs": "Kontejnerová: 14 dnů",
-      "en": "Container ship: 14 days"
-     },
-     "casti": [
-      {
-       "t": {
-        "cs": "na moři",
-        "en": "at sea"
-       },
-       "p": {
-        "cs": "12 dnů",
-        "en": "12 days"
-       },
-       "k": 12,
-       "barva": "#8fcaf7"
-      },
-      {
-       "t": {
-        "cs": "přístav",
-        "en": "port"
-       },
-       "p": {
-        "cs": "2 dny",
-        "en": "2 days"
-       },
-       "k": 2,
-       "barva": "#ff9d3c"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": {
     "cs": "Stejná bedna pro všechny",
     "en": "The same box for everyone"
    },
    "p": [
     {
-     "cs": "Zpočátku měl každý jinou. McLean používal bedny dlouhé asi 10 metrů, jiná firma asi 7. Jeřáb nebo loď postavené na jednu délku si s druhou neporadily. Firmy se dohadovaly roky. Společné délky přijala mezinárodní organizace v roce 1964.",
-     "en": "At first everyone had a different one. McLean used boxes about 10 metres long, another company about 7. A crane or ship built for one length could not handle the other. The companies argued for years. An international organisation adopted common lengths in 1964."
+     "cs": "Zpočátku měl každý jinou bednu: McLean asi desetimetrovou, jiná firma sedmimetrovou. Společné délky se dohodly až v roce 1964.",
+     "en": "At first everyone had a different box: McLean's was about ten metres long, another company's seven. Common lengths were agreed only in 1964."
     },
     {
-     "cs": "Přístavy potřebovaly silné jeřáby a hodně místa na bedny. A mnohem méně lidí. Dělníci v přístavech se proto změnám na některých místech bránili.",
-     "en": "Ports needed strong cranes and a lot of space for boxes. And far fewer people. So in some places dock workers fought the changes."
+     "cs": "Přístavy pak potřebovaly mnohem méně lidí, a tak se dělníci na některých místech bránili.",
+     "en": "Ports then needed far fewer people, so in some places the workers fought back."
     }
    ],
    "obr": {
@@ -7617,16 +7402,12 @@
   },
   "p": [
    {
-    "cs": "V sobotu 28. ledna 1978 v osm ráno připlula do amerického Seattlu kontejnerová loď z Tokia. V devět začala práce. Během dne pracovaly tři jeřáby, v noci dva.",
-    "en": "At eight in the morning on Saturday 28 January 1978 a container ship from Tokyo reached Seattle in the USA. Work started at nine. Three cranes worked during the day and two at night."
+    "cs": "V lednu 1978 připlula do Seattlu kontejnerová loď z Tokia. Za 31 hodin a 15 minut tam přesunuli 1 565 beden, asi 50 za hodinu.",
+    "en": "In January 1978 a container ship from Tokyo reached Seattle. In 31 hours and 15 minutes they moved 1,565 boxes, about 50 an hour."
    },
    {
-    "cs": "Druhý den ve čtvrt na čtyři odpoledne loď odplula. Za 31 hodin a 15 minut tam přesunuli 1 565 beden. To je asi 50 za každou hodinu.",
-    "en": "At a quarter past three the next afternoon the ship left. In 31 hours and 15 minutes they had moved 1,565 boxes. That is about 50 every hour."
-   },
-   {
-    "cs": "Srovnej to s obyčejnou lodí z výpočtu z roku 1959. Ta by v jednom přístavu stála přes čtyři dny.",
-    "en": "Compare that with the ordinary ship in the 1959 calculation. It would have stayed in one port for more than four days."
+    "cs": "Obyčejná loď by v jednom přístavu stála přes čtyři dny.",
+    "en": "An ordinary ship would have spent over four days in one port."
    }
   ],
   "obr": {
@@ -8140,8 +7921,8 @@
     }
    ],
    "proc": {
-    "cs": "Polovina z 8 dnů jsou 4 dny. Čtvrtina z 12 dnů jsou 3 dny. Desetina z obojího jsou 2 dny. Rychlejší plavba navíc potřebuje silnější loď.",
-    "en": "Half of 8 days is 4 days. A quarter of 12 days is 3 days. A tenth of both is 2 days. Faster sailing also needs a more powerful ship."
+    "cs": "Polovina z 8 dnů jsou 4 dny. Čtvrtina z 12 dnů jsou 3 dny.",
+    "en": "Half of 8 days is 4 days. A quarter of 12 days is 3 days."
    }
   },
   {
@@ -8212,8 +7993,8 @@
     }
    ],
    "proc": {
-    "cs": "McLean používal bedny dlouhé asi 10 metrů, jiná firma asi 7. Jeřáb nebo loď na jednu délku si s druhou neporadily. Společné délky se dohodly až v roce 1964.",
-    "en": "McLean used boxes about 10 metres long, another company about 7. A crane or ship made for one length could not handle the other. Common lengths were agreed only in 1964."
+    "cs": "McLean používal bedny dlouhé asi 10 metrů, jiná firma asi 7. Jeřáb nebo loď na jednu délku si s druhou neporadily.",
+    "en": "McLean used boxes about 10 metres long, another company about 7. A crane or ship made for one length could not handle the other."
    }
   },
   {
@@ -8703,12 +8484,8 @@
  ],
  "pohled": [
   {
-   "cs": "Čekal bys, že díky kontejnerům doprava hned zlevnila. Ceny to ale neukazují. V 70. letech lodní doprava do Evropy naopak zdražila. Ve stejné době prudce zdražilo palivo i přístavy. Ekonom David Hummels z toho usuzuje, že kontejnery opravdu šetřily, jen to zdražení bylo větší.",
-   "en": "You would expect containers to make shipping cheaper right away. The prices do not show it. In the 1970s shipping to Europe actually got more expensive. Fuel and port charges shot up at the same time. Economist David Hummels concludes that containers did save money, but the price rises were bigger."
-  },
-  {
-   "cs": "Jisté není ani to, o kolik díky nim vzrostl obchod. Jedna studie spočítala velký růst. Její autoři ale sami varují, že čísla pro celý svět příčinu nedokazují.",
-   "en": "Nor is it certain how much they increased trade. One study calculated a big rise. But its authors warn that their figures for the whole world do not prove the cause."
+   "cs": "Čekal bys, že doprava hned zlevnila. V 70. letech ale do Evropy zdražila, protože prudce zdražilo palivo i přístavy. Ekonom David Hummels soudí, že kontejnery přesto šetřily.",
+   "en": "You would expect shipping to get cheaper at once. But in the 1970s shipping to Europe got more expensive, because fuel and ports did. The economist David Hummels believes containers still saved money."
   }
  ],
  "badej": {

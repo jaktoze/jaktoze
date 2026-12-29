@@ -106,24 +106,24 @@
  },
  "kratce": [
   {
-   "cs": "Křídlo letí trochu natočené, přední hranou výš. Vzduch se drží jeho povrchu a odchází šikmo dolů.",
-   "en": "A wing flies slightly tilted, front edge higher. Air follows its surface and leaves slanting down."
+   "cs": "Křídlo letí trochu natočené a vzduch za ním odchází šikmo dolů.",
+   "en": "A wing flies slightly tilted, and the air behind it leaves at a downward slant."
   },
   {
    "cs": "Křídlo tlačí vzduch dolů, a vzduch proto tlačí křídlo nahoru.",
-   "en": "The wing pushes the air down, so the air pushes the wing up."
+   "en": "The wing pushes air down, so the air pushes the wing up."
   },
   {
-   "cs": "Horní vzduch letí rychleji, ale ne proto, že by musel dohnat ten spodní. Nic je nenutí se potkat.",
-   "en": "The upper air is faster, but not because it has to catch up with the lower air. Nothing makes them meet."
+   "cs": "Horní vzduch letí rychleji, ale nic ho nenutí dohnat ten spodní.",
+   "en": "The upper air is faster, but nothing makes it catch up with the lower air."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Křídlo v řezu letí doleva, vzduch k němu tedy proudí zleva. U přední hrany se rozdělí. Dva sousední balíčky vzduchu se tu rozcházejí.",
-     "en": "This is a slice through a wing flying left, so air streams in from the left. At the front edge two neighbouring parcels of air part ways."
+     "cs": "Křídlo v řezu letí doleva. Dva sousední balíčky vzduchu se u přední hrany rozdělí.",
+     "en": "A wing cut across, flying left. Two neighbouring parcels of air split at the front edge."
     },
     "lenoch": {
      "cs": "Vzduch se před křídlem rozdělí. Část jde horem, část spodem.",
@@ -132,8 +132,8 @@
    },
    {
     "popis": {
-     "cs": "Často se říká, že se oba proudy vzadu zase potkají. Nepotkají: když je horní za křídlem, spodní je ještě pod ním. Náskok je spočítaný bez tření vzduchu.",
-     "en": "People often say both streams meet again at the back. They do not: the lower one is still under the wing. The lead is calculated without friction."
+     "cs": "Často se říká, že se vzadu zase potkají. Nepotkají: horní je za křídlem dřív.",
+     "en": "People often say they meet again at the back. They do not: the upper one gets there first."
     },
     "lenoch": {
      "cs": "Horní vzduch letí rychleji a je vzadu dřív. Se spodním se už nesejde.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Vzduch sleduje povrch křídla a zadní hranu opouští šikmo dolů. Křídlo ho tedy tlačí dolů a vzduch tlačí křídlo nahoru. Modrá šipka sklon silně zveličuje.",
-     "en": "Air follows the surfaces and leaves slanting down. The wing pushes the air down, so the air pushes the wing up. The blue arrow greatly exaggerates the slope."
+     "cs": "Vzduch sleduje povrch křídla a odchází šikmo dolů. Křídlo tlačí jeho dolů, on tlačí křídlo nahoru. Sklon je zveličený.",
+     "en": "Air follows the wing's surface and leaves slanting down. The wing pushes it down, and it pushes the wing up. The slope is exaggerated."
     },
     "lenoch": {
      "cs": "Křídlo ohne vzduch dolů. Vzduch přitom tlačí křídlo nahoru.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Kde vzduch zatáčí, mění se jeho tlak. Shora proto tlačí na křídlo méně než zdola. Rozdíl v délce šipek je silně zvětšený.",
-     "en": "Where air bends, its pressure changes. So it pushes less on the wing from above than from below. The difference in arrow length is greatly enlarged."
+     "cs": "Kde vzduch zatáčí, mění se jeho tlak. Shora tlačí na křídlo méně než zdola.",
+     "en": "Where air curves, its pressure changes. It presses on the wing less from above than from below."
     },
     "lenoch": {
      "cs": "Shora tlačí vzduch na křídlo méně než zdola. Rozdíl ho zvedá.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Přední hrana je výš, vzduch odchází strměji dolů a křídlo zvedá víc. Asi od 15 stupňů se vzduch obvykle od křídla odtrhne a síla, která letadlo zvedá, klesá.",
-     "en": "With the front edge higher, air leaves more steeply and the wing lifts more. From about 15 degrees the air usually breaks away and the lifting force drops."
+     "cs": "Víc natočené křídlo zvedá víc. Asi od 15 stupňů se od něj ale vzduch odtrhne a síla klesne.",
+     "en": "A wing tilted more lifts more. But from about 15 degrees the air breaks away and the upward push drops."
     },
     "lenoch": {
      "cs": "Víc natočené křídlo ohne vzduch víc a zvedá silněji.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Křídlo je vzhůru nohama, vypouklou stranou dolů. Když má přední hranu dost vysoko, vzduch za ním zase odchází dolů a křídlo letadlo dál zvedá.",
-     "en": "The wing is upside down, bulging side at the bottom. With its front edge high enough, air still leaves downwards and the wing still holds the plane up."
+     "cs": "Křídlo vzhůru nohama. Když má přední hranu dost vysoko, vzduch za ním odchází dolů a křídlo dál zvedá.",
+     "en": "A wing upside down. With its front edge high enough, air still leaves downwards and the wing keeps lifting."
     },
     "lenoch": {
      "cs": "I převrácené křídlo zvedá letadlo, když je natočené tak, aby ohýbalo vzduch dolů.",
@@ -1402,49 +1402,10 @@
    },
    "p": [
     {
-     "cs": "Často se učí tohle: křídlo je nahoře vypouklé, takže vzduch má horem delší cestu. Musí proto letět rychleji, aby vzadu dohnal ten spodní.",
-     "en": "People are often taught this: the wing is curved on top, so the air has a longer way over it. So it must fly faster to catch up with the lower air at the back."
-    },
-    {
-     "cs": "Vzduch nahoře opravdu letí rychleji. Nic ho ale nenutí ten spodní dohnat. Vědci to zkusili s kouřem. Před křídlo pustili obláčky ve stejný okamžik. Horní byl za křídlem dřív než spodní.",
-     "en": "The air on top really is faster. But nothing forces it to catch up with the lower air. Scientists tried it with smoke. They released puffs in front of the wing at the same moment. The upper one was past the wing before the lower one."
+     "cs": "Často se učí, že horní vzduch má delší cestu, a musí proto spěchat. Vědci pustili před křídlo obláčky kouře ve stejný okamžik. Horní byl vzadu dřív, žádné dohánění se nekonalo.",
+     "en": "It is often taught that the upper air has a longer path and must hurry. Scientists released puffs of smoke in front of a wing at the same moment. The upper one reached the back first, so there was no catching up."
     }
-   ],
-   "obr": {
-    "krok": 1,
-    "u": 1,
-    "kamera": [
-     -0.1,
-     -0.05,
-     5.7,
-     3.8
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "Křídlo ohýbá vzduch dolů",
-    "en": "The wing bends air down"
-   },
-   "p": [
-    {
-     "cs": "Křídlo má přední hranu o kousek výš než zadní. Spodní vzduch klouže po šikmé spodní straně. Horní vzduch se drží horního povrchu, a ten vede také dolů. Za křídlem proto vzduch odchází šikmo dolů.",
-     "en": "The front edge of the wing is a little higher than the back edge. The lower air slides along the slanting underside. The upper air follows the top surface, which also leads down. So behind the wing the air leaves slanting down."
-    },
-    {
-     "cs": "Když něco tlačíš jedním směrem, tlačí to stejně silně na tebe zpátky. Popsal to Isaac Newton. Křídlo tlačí vzduch dolů, a vzduch proto tlačí křídlo nahoru.",
-     "en": "When you push something one way, it pushes back on you just as hard. Isaac Newton described this. The wing pushes the air down, so the air pushes the wing up."
-    }
-   ],
-   "obr": {
-    "krok": 2,
-    "kamera": [
-     0.1,
-     0.05,
-     5.4,
-     3.6
-    ]
-   }
+   ]
   },
   {
    "h": {
@@ -1453,49 +1414,10 @@
    },
    "p": [
     {
-     "cs": "Vzduch kolem nás pořád tlačí ze všech stran. Tam, kde proud zatáčí, se tlak změní. Nad křídlem je nižší, pod křídlem vyšší. Zdola to tedy tlačí víc než shora a rozdíl letadlo nese.",
-     "en": "The air around us pushes from all sides all the time. Where the flow bends, the pressure changes. It is lower above the wing and higher below. So there is more push from below than from above, and the difference carries the plane."
-    },
-    {
-     "cs": "Nejsou to dvě různé síly. Je to jedna síla popsaná dvěma způsoby.",
-     "en": "These are not two different forces. It is one force described in two ways."
+     "cs": "Někdo vysvětluje létání tlakem, jiný vzduchem odkloněným dolů. Nejsou to dvě síly, ale jedna popsaná dvěma způsoby.",
+     "en": "Some explain flight by pressure, others by air turned downwards. These are not two forces, but one described in two ways."
     }
-   ],
-   "obr": {
-    "krok": 3,
-    "kamera": [
-     0,
-     -0.2,
-     5.7,
-     3.8
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "Proč letadlo při startu zvedne příď",
-    "en": "Why a plane lifts its nose to take off"
-   },
-   "p": [
-    {
-     "cs": "Víc natočené křídlo ohne víc vzduchu, a tak zvedá silněji. Proto pilot při startu zvedne přední část letadla.",
-     "en": "A wing tilted more bends more air, so it lifts more strongly. That is why the pilot raises the front of the plane at take-off."
-    },
-    {
-     "cs": "Má to ale mez. Obvykle asi při 15 stupních už vzduch nestačí sledovat povrch křídla a odtrhne se od něj. Křídlo pak najednou zvedá mnohem méně.",
-     "en": "But there is a limit. Usually at about 15 degrees the air can no longer follow the surface and breaks away from it. The wing then suddenly lifts much less."
-    }
-   ],
-   "obr": {
-    "krok": 4,
-    "u": 1,
-    "kamera": [
-     0.1,
-     0.1,
-     7.2,
-     4.8
-    ]
-   }
+   ]
   },
   {
    "h": {
@@ -1504,23 +1426,10 @@
    },
    "p": [
     {
-     "cs": "Když letí letadlo na zádech, je vypouklá strana křídla dole. Kdyby platila ta delší cesta, tlačilo by ho to k zemi. Letadla ale na zádech létat umějí.",
-     "en": "When a plane flies upside down, the curved side of the wing is at the bottom. If the longer path were the reason, it would be pushed to the ground. Yet planes can fly upside down."
-    },
-    {
-     "cs": "Pilot musí křídlo víc natočit, aby vzduch zase odcházel dolů. Křídlu z obrázku by normálně stačilo 5 stupňů, na zádech potřebuje asi 13. Letadla, která mají takhle létat dobře, proto mívají křídlo nahoře i dole stejné.",
-     "en": "The pilot has to tilt the wing more so that the air leaves downwards again. The wing in our picture would normally need 5 degrees, upside down about 13. Planes built to fly this way well often have wings with the same shape on top and bottom."
+     "cs": "Křídlu z nákresu normálně stačí natočení o 5 stupňů. Na zádech potřebuje asi 13. Letadla pro takové létání mívají křídlo nahoře i dole stejné.",
+     "en": "The wing in the drawing normally needs a tilt of 5 degrees. Upside down it needs about 13. Planes built for such flying often have wings that are the same on top and bottom."
     }
-   ],
-   "obr": {
-    "krok": 5,
-    "kamera": [
-     0.1,
-     0.35,
-     6.9,
-     4.6
-    ]
-   }
+   ]
   }
  ],
  "priklad": {
@@ -1530,16 +1439,12 @@
   },
   "p": [
    {
-    "cs": "Cessna 172 je malé letadlo. Jedna její verze smí při startu vážit 1 043 kilogramů. Každý metr čtvereční křídla tak nese asi 64 kilogramů.",
-    "en": "The Cessna 172 is a small plane. One version may weigh 1,043 kilograms at take-off. So each square metre of wing carries about 64 kilograms."
+    "cs": "Malé letadlo Cessna 172 smí při startu vážit 1 043 kilogramů. Unese ho rozdíl tlaku jen asi 0,6 procenta běžného tlaku vzduchu.",
+    "en": "The small Cessna 172 may weigh 1,043 kilograms at take-off. A pressure difference of only about 0.6 per cent of normal air pressure carries it."
    },
    {
-    "cs": "Zní to jako hodně. Stačí ale, když je tlak pod křídlem vyšší než nad ním asi o 0,6 procenta běžného tlaku vzduchu.",
-    "en": "That sounds like a lot. But it is enough if the pressure under the wing is higher than above it by about 0.6 per cent of normal air pressure."
-   },
-   {
-    "cs": "A kolik vzduchu musí křídlo ohnout dolů? Dva američtí odborníci to odhadli pro rychlost 204 kilometrů za hodinu. Vyšlo jim asi 2,2 tuny každou sekundu, tedy dvakrát víc, než váží celé letadlo. Je to hrubý odhad, podle nich to může být i dvakrát tolik.",
-    "en": "And how much air must the wing bend down? Two American experts estimated it for a speed of 204 kilometres per hour. They got about 2.2 tonnes every second, twice the weight of the whole plane. It is a rough estimate, and they say it could be up to twice as much."
+    "cs": "Křídlo přitom každou sekundu ohne dolů asi 2,2 tuny vzduchu, tedy dvakrát víc, než letadlo váží. Je to hrubý odhad.",
+    "en": "Every second the wing turns about 2.2 tonnes of air downwards, twice the weight of the plane. That is a rough estimate."
    }
   ],
   "obr": {
@@ -1822,8 +1727,8 @@
     }
    ],
    "proc": {
-    "cs": "Křídlo tlačí vzduch nahoru, vzduch proto tlačí auto dolů. Je to křídlo letadla obráceně. Auto se díky tomu líp drží silnice.",
-    "en": "The wing pushes the air up, so the air pushes the car down. It is a plane wing the other way round. It helps the car grip the road."
+    "cs": "Křídlo tlačí vzduch nahoru, vzduch proto tlačí auto dolů. Je to křídlo letadla obráceně.",
+    "en": "The wing pushes the air up, so the air pushes the car down. It is a plane wing the other way round."
    }
   },
   {
@@ -1846,8 +1751,8 @@
     }
    ],
    "proc": {
-    "cs": "Při menší rychlosti křídlo ohne méně vzduchu. Musí ho tedy ohnout víc dolů. Jen nesmí přehnat náklon, jinak se vzduch od křídla odtrhne.",
-    "en": "At lower speed the wing bends less air. So it must bend it down more. But the tilt must not go too far, or the air breaks away from the wing."
+    "cs": "Při menší rychlosti křídlo ohne méně vzduchu. Musí ho tedy ohnout víc dolů.",
+    "en": "At lower speed the wing bends less air. So it must bend it down more."
    }
   },
   {
@@ -1894,8 +1799,8 @@
     }
    ],
    "proc": {
-    "cs": "Ukázal to pokus s kouřem. Vzduch nad křídlem letí rychleji a ten spodní předběhne. Nic je nenutí se vzadu potkat.",
-    "en": "An experiment with smoke showed it. The air above the wing flies faster and gets ahead of the lower air. Nothing forces them to meet at the back."
+    "cs": "Ukázal to pokus s kouřem. Vzduch nad křídlem letí rychleji a ten spodní předběhne.",
+    "en": "An experiment with smoke showed it. The air above the wing flies faster and gets ahead of the lower air."
    }
   }
  ],
@@ -2323,12 +2228,8 @@
  "styl": "skicak",
  "pohled": [
   {
-   "cs": "Odborníci se neshodnou, jak létání nejlíp vysvětlit. Jedni začínají tím, že křídlo tlačí vzduch dolů. Druzí začínají tlakem kolem křídla. Americká NASA píše, že správné je obojí.",
-   "en": "Experts disagree on the best way to explain flight. Some start with the wing pushing air down. Others start with the pressure around the wing. NASA says both are right."
-  },
-  {
-   "cs": "Ani to rozšířené vysvětlení není celé špatně. Vzduch nad křídlem opravdu letí rychleji a tlak je tam opravdu nižší. Špatný je jen důvod, proč má vzduch zrychlit.",
-   "en": "Even the widespread explanation is not all wrong. The air above the wing really is faster, and the pressure there really is lower. Only the reason given for the speed is wrong."
+   "cs": "Ani rozšířené vysvětlení není celé špatně. Vzduch nad křídlem opravdu letí rychleji a tlak je tam nižší. Špatný je jen důvod, proč má zrychlit.",
+   "en": "Even the common explanation is not all wrong. Air above the wing really is faster and its pressure lower. Only the reason given for its speed is wrong."
   }
  ],
  "badej": {

@@ -106,24 +106,24 @@
  },
  "kratce": [
   {
-   "cs": "Když se loď nakloní, jeden bok je hlouběji ve vodě. Voda ho víc zvedá a loď se narovná.",
-   "en": "When a ship leans, one side sits deeper in the water. The water lifts it more and the ship comes upright."
+   "cs": "Nakloněnou loď voda víc zvedá na nižším boku, a tak se narovná.",
+   "en": "Water lifts a leaning ship more on her lower side, so she comes upright."
   },
   {
-   "cs": "Vasa byla nahoře moc těžká. Její váha se při náklonu vyklonila do strany, a tak se loď narovnávala jen slabě.",
-   "en": "The Vasa was too heavy on top. When she leaned, her weight swung out to the side, so she came back only weakly."
+   "cs": "Vasa byla nahoře moc těžká a narovnávala se jen slabě.",
+   "en": "The Vasa was too heavy at the top and righted herself only weakly."
   },
   {
-   "cs": "Stačil silnější závan větru. Loď se naklonila a voda natekla otevřenými okny pro děla.",
-   "en": "One stronger gust was enough. The ship leaned over and water poured in through the open gun windows."
+   "cs": "V roce 1628 ji naklonil vítr a voda natekla okny pro děla.",
+   "en": "In 1628 the wind tipped her and water poured in through the gun windows."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Průřez obyčejnou lodí. Tíha ji táhne dolů, vztlak (síla vody, která nadnáší loď) nahoru. Obě síly leží přesně nad sebou, a proto loď stojí rovně. Tvar trupu je zjednodušený.",
-     "en": "A ship cut across. Weight pulls her down, buoyancy (the upward push of the water) pushes her up. The two forces line up exactly, so she sits upright. Simplified hull."
+     "cs": "Tíha táhne loď dolů, vztlak (síla vody, která loď nadnáší) nahoru. Leží přesně nad sebou, a tak loď stojí rovně.",
+     "en": "Weight pulls the ship down, buoyancy (the upward push of the water) pushes her up. They line up exactly, so she sits upright."
     },
     "lenoch": {
      "cs": "Tíha táhne loď dolů, voda ji tlačí nahoru.",
@@ -132,8 +132,8 @@
    },
    {
     "popis": {
-     "cs": "Vítr loď naklonil. Levý bok (na obrázku vpravo) je hlouběji, a proto ho voda zvedá víc. Tíha a síla vody spolu trup otáčejí zpátky. Posun je zvětšený.",
-     "en": "Wind has tipped the ship. Her port side (right) sits deeper, so the water lifts it more. Weight and water together turn her back upright. The shift is enlarged."
+     "cs": "Vítr loď naklonil. Nižší bok zvedá voda víc a loď se otáčí zpátky. Posun je zvětšený.",
+     "en": "Wind has tipped the ship. The water lifts the lower side more and turns her back. The shift is enlarged."
     },
     "lenoch": {
      "cs": "Při náklonu voda víc zvedá potopenější bok. Loď se narovná.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Vasa byla nad vodou příliš těžká, zde oranžově. Při náklonu se její váha vyklání skoro tak daleko jako síla vody. Vrací se proto jen slabě. Posun je zvětšený.",
-     "en": "The Vasa was too heavy above water, shown in orange. When she leans, her weight swings out almost as far as the water's push. She returns weakly. Enlarged."
+     "cs": "Vasa byla nad vodou moc těžká. Její váha se vyklání skoro tak daleko jako síla vody, a tak se vrací slabě.",
+     "en": "The Vasa was too heavy above water. Her weight swings out almost as far as the water's push, so she returns weakly."
     },
     "lenoch": {
      "cs": "Vasa byla nahoře moc těžká, a tak se narovnávala jen slabě.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Zkouška před plavbou. Třicet mužů běhá z boku na bok a loď se houpe čím dál víc. Po třetím přeběhnutí viceadmirál zkoušku zastavil. Velikost náklonu není doložená.",
-     "en": "The test before sailing. Thirty men run side to side and the ship rolls more each time. After three runs the vice admiral stopped it. The angle is a guess."
+     "cs": "Zkouška před plavbou: třicet mužů běhá z boku na bok. Po třetím přeběhnutí ji viceadmirál zastavil. Náklon je odhadnutý.",
+     "en": "The test before sailing: thirty men run from side to side. After three runs the vice admiral stopped it. The angle is a guess."
     },
     "lenoch": {
      "cs": "Třicet běžících mužů ji málem převrátilo. Přesto pak vyplula.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Silnější poryv stlačil pod hladinu okraj otevřených oken pro děla. Voda se hromadí na nižší straně a naklání loď ještě víc. Tvar trupu je zjednodušený, velikost náklonu odhadnutá.",
-     "en": "A stronger gust pushed the open gun windows under. Water collects on the low side and tips her further. The hull is simplified and the angle is an estimate."
+     "cs": "Silnější poryv stlačil pod hladinu otevřená okna pro děla. Voda teče dovnitř a naklání loď ještě víc.",
+     "en": "A stronger gust pushed the open gun windows under. Water runs in and tips her even further."
     },
     "lenoch": {
      "cs": "O něco silnější závan ji naklonil a voda natekla otevřenými okny pro děla.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Vlevo Vasa, vpravo její sesterská loď Äpplet, asi o metr širší. Stejný vítr ji nakloní méně, protože se u ní vztlak posune dál. Trupy zjednodušené, výška těžkých částí odhadnutá.",
-     "en": "Left, the Vasa; right, her sister Äpplet, about a metre wider. The same wind tips Äpplet less, because buoyancy moves further out. Hulls simplified, weight heights estimated."
+     "cs": "Vpravo sesterská loď Äpplet, asi o metr širší. Stejný vítr ji nakloní méně.",
+     "en": "On the right, her sister ship Äpplet, about a metre wider. The same wind tips her less."
     },
     "lenoch": {
      "cs": "Další loď postavili širší. Širší trup se ve stejném větru nakloní méně.",
@@ -3612,12 +3612,12 @@
    },
    "p": [
     {
-     "cs": "Vasa byla nová válečná loď švédského krále. Vyplula v neděli 10. srpna 1628 ze Stockholmu a měla 64 děl. Muzeum o ní píše, že byla nejsilněji vyzbrojenou lodí na Baltském moři.",
-     "en": "The Vasa was the Swedish king's new warship. She left Stockholm on Sunday 10 August 1628 with 64 guns. Her museum calls her the most heavily armed ship on the Baltic Sea."
+     "cs": "Vasa byla nová válečná loď švédského krále se 64 děly. Vyplula 10. srpna 1628 ze Stockholmu a urazila asi 1 300 metrů.",
+     "en": "The Vasa was the Swedish king's new warship with 64 guns. She left Stockholm on 10 August 1628 and covered about 1,300 metres."
     },
     {
-     "cs": "Vál slabý vítr. První závan loď naklonil a ona se pomalu narovnala. Druhý byl silnější a voda natekla otevřenými okny pro děla. Loď urazila asi 1 300 metrů a potopila se. Na palubě bylo 150 až 200 lidí. Zahynulo jich 30 až 50, přesně se to neví.",
-     "en": "The wind was light. The first gust tipped the ship and she slowly came back. The second was stronger, and water poured in through the open gun windows. She had travelled about 1,300 metres when she sank. There were 150 to 200 people on board. Between 30 and 50 died, nobody knows exactly."
+     "cs": "Na palubě bylo 150 až 200 lidí. Zahynulo jich 30 až 50.",
+     "en": "There were 150 to 200 people on board. Between 30 and 50 died."
     }
    ],
    "obr": {
@@ -3696,285 +3696,17 @@
   },
   {
    "h": {
-    "cs": "Co loď narovná",
-    "en": "What brings a ship upright"
-   },
-   "p": [
-    {
-     "cs": "Na loď působí dvě velké síly. Její váha ji táhne dolů. Voda ji tlačí nahoru. Když loď stojí rovně, leží obě síly přesně nad sebou.",
-     "en": "Two big forces act on a ship. Her weight pulls her down. The water pushes her up. When she sits upright, the two line up exactly."
-    },
-    {
-     "cs": "Teď ji vítr nakloní doleva. Levý bok klesne hlouběji a pravý se zčásti vynoří. Voda proto tlačí nahoru víc na levé straně. Váha dál táhne dolů blíž ke středu. Tyhle dvě síly spolu loď otočí zpátky.",
-     "en": "Now the wind tips her to the left. The left side sinks deeper and the right side partly rises out. So the water pushes up more on the left. Her weight still pulls down nearer the middle. Together the two forces turn her back."
-    }
-   ],
-   "obr": {
-    "krok": 1,
-    "u": 1,
-    "kamera": [
-     0,
-     0.2,
-     8.1,
-     5.4
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "Proč vadí váha nahoře",
-    "en": "Why weight up high is a problem"
-   },
-   "p": [
-    {
-     "cs": "Nakloň láhev na stole. Hrdlo se posune o velký kus do strany, místo u dna jen o kousek. U lodi je to podobné: co je vysoko, vykloní se nejdál.",
-     "en": "Tilt a bottle on a table. The neck moves a long way sideways, the part near the bottom only a little. A ship is similar: whatever is high up swings out farthest."
-    },
-    {
-     "cs": "Když je loď těžká nahoře, vykloní se její váha skoro tak daleko jako síla vody. Loď se pak vrací jen slabě. A když se váha vykloní ještě dál než síla vody, loď se převrátí.",
-     "en": "If a ship is heavy on top, her weight swings out almost as far as the push of the water. Then she comes back only weakly. And if the weight swings out farther than the push of the water, she rolls over."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     1.3,
-     6.6,
-     4.4
-    ],
-    "prvky": {
-     "st": {
-      "typ": "cara",
-      "hladka": 0,
-      "body": [
-       [
-        -2.8,
-        -0.06
-       ],
-       [
-        2.8,
-        -0.06
-       ]
-      ],
-      "tl": 0.09,
-      "barva": "#c9cfe6",
-      "vrstva": -1
-     },
-     "l0": {
-      "typ": "lahev_a",
-      "dily": [
-       [
-        "hladky",
-        "#dfe4ee",
-        [
-         [
-          -0.42,
-          0
-         ],
-         [
-          -0.45,
-          1.0
-         ],
-         [
-          -0.4,
-          1.25
-         ],
-         [
-          -0.16,
-          1.65
-         ],
-         [
-          -0.15,
-          2.2
-         ],
-         [
-          0.15,
-          2.2
-         ],
-         [
-          0.16,
-          1.65
-         ],
-         [
-          0.4,
-          1.25
-         ],
-         [
-          0.45,
-          1.0
-         ],
-         [
-          0.42,
-          0
-         ]
-        ]
-       ],
-       [
-        "obdelnik",
-        "#d3213b",
-        -0.19,
-        2.15,
-        0.38,
-        0.24,
-        0.05
-       ],
-       [
-        "obdelnik",
-        "#ffffff",
-        -0.44,
-        0.4,
-        0.88,
-        0.5,
-        0.02
-       ]
-      ],
-      "pos": [
-       -0.4,
-       0
-      ],
-      "a": 0.45
-     },
-     "l1": {
-      "typ": "lahev_b",
-      "dily": [
-       [
-        "hladky",
-        "#5fcb6d",
-        [
-         [
-          -0.42,
-          0
-         ],
-         [
-          -0.45,
-          1.0
-         ],
-         [
-          -0.4,
-          1.25
-         ],
-         [
-          -0.16,
-          1.65
-         ],
-         [
-          -0.15,
-          2.2
-         ],
-         [
-          0.15,
-          2.2
-         ],
-         [
-          0.16,
-          1.65
-         ],
-         [
-          0.4,
-          1.25
-         ],
-         [
-          0.45,
-          1.0
-         ],
-         [
-          0.42,
-          0
-         ]
-        ]
-       ],
-       [
-        "obdelnik",
-        "#d3213b",
-        -0.19,
-        2.15,
-        0.38,
-        0.24,
-        0.05
-       ],
-       [
-        "obdelnik",
-        "#ffffff",
-        -0.44,
-        0.4,
-        0.88,
-        0.5,
-        0.02
-       ]
-      ],
-      "pos": [
-       0,
-       0
-      ],
-      "rot": -24,
-      "vrstva": 2
-     },
-     "s1": {
-      "typ": "sipka",
-      "od": [
-       -0.1,
-       2.65
-      ],
-      "do": [
-       1.05,
-       2.65
-      ],
-      "tl": 0.13,
-      "barva": "#ff4a5f",
-      "vrstva": 4
-     },
-     "s2": {
-      "typ": "sipka",
-      "od": [
-       0.65,
-       0.2
-      ],
-      "do": [
-       0.95,
-       0.2
-      ],
-      "tl": 0.09,
-      "barva": "#ff4a5f",
-      "vrstva": 4
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "nahoře velký posun",
-       "en": "top moves a lot"
-      },
-      "u": [
-       -0.2,
-       2.95
-      ]
-     },
-     {
-      "text": {
-       "cs": "dole malý",
-       "en": "bottom moves little"
-      },
-      "u": [
-       1.85,
-       0.25
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
     "cs": "Chyba Vasy",
     "en": "What was wrong with the Vasa"
    },
    "p": [
     {
-     "cs": "Část nad vodou byla moc vysoká a těžká na to, jak malá část byla pod hladinou. Archeologové proměřili každý kus dřeva a zjistili, že paluby byly těžší, než musely být. Děla za to tolik nemohla. Tvořila jen asi pět procent váhy lodi.",
-     "en": "The part above the water was too tall and heavy for the small part below. Archaeologists measured every piece of timber and found that the decks were heavier than they needed to be. The guns were less to blame. They made up only about five per cent of her weight."
+     "cs": "Děla za to tolik nemohla, tvořila jen asi pět procent váhy. Moc těžké a vysoké bylo všechno nad vodou.",
+     "en": "The guns were not the main problem, they made up only about five per cent of the weight. Everything above the water was too tall and too heavy."
     },
     {
-     "cs": "Na dně leželo asi 120 tun kamene, aby loď lépe držela. Víc se ho dovnitř nevešlo. Těžší loď by navíc seděla hlouběji a okna pro děla by byla ještě blíž k vodě.",
-     "en": "About 120 tonnes of stone lay in the bottom to steady her. There was no room for more. A heavier ship would also have sat deeper, with her gun windows even closer to the water."
+     "cs": "Na dně leželo asi 120 tun kamene a víc se ho nevešlo. Těžší loď by navíc seděla hlouběji, s okny blíž k vodě.",
+     "en": "About 120 tonnes of stone lay at the bottom and there was no room for more. A heavier ship would also sit deeper, with the windows closer to the water."
     }
    ],
    "obr": {
@@ -4079,36 +3811,10 @@
    },
    "p": [
     {
-     "cs": "Ještě u břehu nechal kapitán běhat třicet mužů po palubě z boku na bok. Loď se rozhoupala tak, že viceadmirál po třetím přeběhnutí zkoušku zastavil. Králi ale o výsledku nenapsal.",
-     "en": "While she was still at the quay, the captain had thirty men run from side to side across the deck. She rolled so badly that the vice admiral stopped the test after three runs. But he did not write to the king about it."
-    },
-    {
-     "cs": "Nikdo tehdy neuměl spočítat, jak moc je loď vratká. Matematika na to vznikla až o víc než sto let později. Stavitelé se řídili zkušeností s loděmi, které už plavaly.",
-     "en": "Nobody then could calculate how unsteady a ship was. The mathematics for that came more than a hundred years later. Shipbuilders relied on their experience with ships that already sailed."
+     "cs": "Viceadmirál o zkoušce králi nenapsal. A spočítat, jak moc je loď vratká, tehdy nikdo neuměl. Matematika na to vznikla až o víc než sto let později.",
+     "en": "The vice admiral did not tell the king about the test. And nobody then could calculate how unsteady a ship was. The maths for that came more than a hundred years later."
     }
-   ],
-   "obr": {
-    "krok": 3,
-    "u": 1,
-    "kamera": [
-     0,
-     1.35,
-     5.4,
-     3.6
-    ],
-    "popisky": [
-     {
-      "text": {
-       "cs": "třicet mužů běhá",
-       "en": "thirty men running"
-      },
-      "u": [
-       0,
-       2.85
-      ]
-     }
-    ]
-   }
+   ]
   }
  ],
  "priklad": {
@@ -4118,27 +3824,14 @@
   },
   "p": [
    {
-    "cs": "Hein Jacobsson, který Vasu dokončil, postavil další velkou loď. Jmenovala se Äpplet, tedy Jablko, a byla asi o metr širší.",
-    "en": "Hein Jacobsson, who finished the Vasa, built another big ship. She was called Äpplet, the Apple, and was about a metre wider."
+    "cs": "Äpplet dokončili v roce 1629. Převezla do války asi tisíc lidí a v námořnictvu zůstala do roku 1658.",
+    "en": "The Äpplet was finished in 1629. She carried about a thousand people to war and stayed in the navy until 1658."
    },
    {
-    "cs": "Metr vypadá na loď širokou skoro 12 metrů jako málo. U širší lodi se ale síla vody při náklonu posune dál do strany. Loď se pak narovnává silněji.",
-    "en": "A metre seems little on a ship almost 12 metres wide. But in a wider ship the push of the water moves farther sideways when she leans. So she comes back more strongly."
-   },
-   {
-    "cs": "Äpplet dokončili v roce 1629. Převezla do války asi tisíc lidí a v námořnictvu zůstala do roku 1658. Úplně bez potíží nebyla, nahoru musela dostat lehčí děla. Nakonec ji potopili schválně, aby pomohla zahradit průliv nepřátelům. Její vrak našli archeologové v roce 2021.",
-    "en": "Äpplet was finished in 1629. She carried about a thousand people to war and stayed in the navy until 1658. She was not free of trouble: her upper guns had to be swapped for lighter ones. In the end she was sunk on purpose to help block a strait against enemies. Archaeologists found her wreck in 2021."
+    "cs": "Nakonec ji potopili schválně, aby zahradila průliv nepřátelům. Vrak našli archeologové v roce 2021.",
+    "en": "In the end she was sunk on purpose to block a strait against enemies. Archaeologists found the wreck in 2021."
    }
-  ],
-  "obr": {
-   "krok": 5,
-   "kamera": [
-    20,
-    0.1,
-    8.1,
-    5.4
-   ]
-  }
+  ]
  },
  "otazky": [
   {
@@ -4185,8 +3878,8 @@
     }
    ],
    "proc": {
-    "cs": "Voda zvedá oba stejně silně. Záleží ale na tom, jak daleko od středu na ně tlačí. U širokého voru je to dál, proto ho narovná silněji. Hloubka sama nepomůže.",
-    "en": "Water lifts both equally hard. What matters is how far from the middle it pushes. With the wide raft it is farther out, so it rights it more strongly. Depth alone does not help."
+    "cs": "Voda zvedá oba stejně silně. Záleží ale na tom, jak daleko od středu na ně tlačí.",
+    "en": "Water lifts both equally hard. What matters is how far from the middle it pushes."
    }
   },
   {
@@ -4209,8 +3902,8 @@
     }
    ],
    "proc": {
-    "cs": "Loď bude nahoře lehčí a zavřenými okny voda jen tak nenateče. S dalším kamenem by seděla hlouběji a otevřená okna by byla blíž k hladině. Děla u jednoho boku by ji naklonila hned.",
-    "en": "The ship gets lighter on top, and water cannot easily come in through closed windows. More stone would make her sit deeper, with the open windows closer to the water. Guns on one side would tip her at once."
+    "cs": "Loď bude nahoře lehčí a zavřenými okny voda jen tak nenateče. S dalším kamenem by seděla hlouběji a otevřená okna by byla blíž k hladině.",
+    "en": "The ship gets lighter on top, and water cannot easily come in through closed windows. More stone would make her sit deeper, with the open windows closer to the water."
    }
   },
   {
@@ -4809,12 +4502,8 @@
  ],
  "pohled": [
   {
-   "cs": "Často se píše, že loď pokazil král, protože během stavby měnil její rozměry. Archeolog Fred Hocker pro to ve dřevě lodi doklad nenašel. Chyba byla podle něj už v prvním plánu. Král ale chtěl těžká děla na dvou palubách a na stavbu spěchal.",
-   "en": "People often write that the king ruined the ship by changing her size during building. Archaeologist Fred Hocker found no proof of that in her timbers. He thinks the mistake was already in the first plan. But the king did want heavy guns on two decks, and he was in a hurry."
-  },
-  {
-   "cs": "Neshoda je i o oknech pro děla. Jeden odborník tvrdí, že se zavřenými by se loď nepotopila. Muzeum si tím jisté není.",
-   "en": "There is disagreement about the gun windows too. One expert says that with them closed the ship would not have sunk. The museum is not so sure."
+   "cs": "Často se píše, že loď pokazil král změnami během stavby. Archeolog Fred Hocker pro to ve dřevě doklad nenašel. Chyba byla podle něj už v prvním plánu.",
+   "en": "It is often said that the king ruined the ship with changes during construction. The archaeologist Fred Hocker found no evidence of that in the timber. He believes the mistake was in the plan from the start."
   }
  ],
  "badej": {

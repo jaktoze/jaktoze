@@ -107,23 +107,23 @@
  "kratce": [
   {
    "cs": "U rovníku teplý vzduch stoupá, ochladí se a prší z něj.",
-   "en": "At the equator warm air rises, cools down and rains out."
+   "en": "At the equator warm air rises, cools and rains out."
   },
   {
-   "cs": "Nahoře odteče pryč. Země se otáčí a stočí ho na východ, a tak klesne už kolem 30. stupně.",
-   "en": "Up high it flows away. The spinning Earth bends it east, so it sinks at around 30 degrees."
+   "cs": "Suchý pak klesá kolem 30. stupně, protože ho otáčení Země stočí na východ.",
+   "en": "The dry air then sinks near 30 degrees, because the turning Earth bends it eastwards."
   },
   {
-   "cs": "Klesající vzduch se ohřívá a mraky v něm zmizí. Proto jsou pod ním pouště.",
-   "en": "Sinking air warms up and clouds in it vanish. That is why there are deserts below."
+   "cs": "Klesající vzduch se ohřívá a mraky v něm zmizí.",
+   "en": "Sinking air warms up and its clouds disappear."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Oranžově jsou zhruba vyznačené velké pouště. Většina leží blízko 30. stupně, tedy třetinu cesty od rovníku k pólu, na severu i na jihu.",
-     "en": "Large deserts are marked roughly in orange. Most lie near 30 degrees, a third of the way from the equator to the pole, both north and south."
+     "cs": "Oranžově jsou velké pouště. Většina leží kolem 30. stupně, tedy třetinu cesty od rovníku k pólu.",
+     "en": "The big deserts are orange. Most lie near 30 degrees, a third of the way from the equator to the pole."
     },
     "lenoch": {
      "cs": "Velké pouště leží hlavně ve dvou pásech, na sever a na jih od rovníku.",
@@ -132,8 +132,8 @@
    },
    {
     "popis": {
-     "cs": "Řez krajinou od rovníku k 30. stupni, 3 300 km. Výška je silně zvětšená. Teplý vlhký vzduch stoupá, chladne a voda z něj vyprší.",
-     "en": "A slice from the equator to 30 degrees, 3,300 km. Height is greatly exaggerated. Warm, moist air rises, cools, and its water falls as rain."
+     "cs": "Řez od rovníku k 30. stupni. Teplý vlhký vzduch stoupá, chladne a voda z něj vyprší.",
+     "en": "A slice from the equator to 30 degrees. Warm moist air rises, cools and its water rains out."
     },
     "lenoch": {
      "cs": "U rovníku teplý vzduch stoupá, ochladí se a prší z něj.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Suchý vzduch teče ve výšce pryč od rovníku a kolem 30. stupně klesá. Při zemi se část vrací a nad oceánem sbírá novou páru.",
-     "en": "Dry air flows away from the equator high up and sinks around 30 degrees. Part of it returns near the ground, picking up new vapour over the ocean."
+     "cs": "Suchý vzduch odteče ve výšce pryč a kolem 30. stupně klesá.",
+     "en": "The dry air flows away high up and sinks near 30 degrees."
     },
     "lenoch": {
      "cs": "Nahoře odteče pryč, už skoro bez vody, a nad pouští klesne.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Klesající vzduch okolí stlačuje, a tím ho ohřívá. Vody v něm zůstává stejně, ale teplejší vzduch by jí pojmul víc. Mráček proto zmizí. Zmenšení je v obrázku přehnané.",
-     "en": "Surrounding air squeezes the sinking air and so heats it. Its water stays the same, but warmer air could hold more, so the cloud vanishes. The shrinking is exaggerated."
+     "cs": "Okolí klesající vzduch stlačuje, a tím ho ohřívá. Teplejší vzduch pojme víc páry, a tak mráček zmizí.",
+     "en": "Its surroundings squeeze the sinking air and so warm it. Warmer air can hold more vapour, so the little cloud vanishes."
     },
     "lenoch": {
      "cs": "Cestou dolů se vzduch stlačí a ohřeje. Mraky v něm zmizí.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Čárkovaně je cesta k pólu, kdyby se Země neotáčela. Na otáčející se Zemi se vzduch stáčí na východ a k pólu téměř nepostupuje. Stočení je zjednodušené.",
-     "en": "The dashed line is the way to the pole if Earth did not rotate. On the rotating Earth the air turns east and hardly gets closer. The curve is simplified."
+     "cs": "Čárkovaně je cesta vzduchu, kdyby se Země neotáčela. Ve skutečnosti se stočí na východ a k pólu nedojde.",
+     "en": "The dashed line is the air's path if the Earth did not turn. In reality it bends eastwards and never reaches the pole."
     },
     "lenoch": {
      "cs": "Země se otáčí a stočí vzduch na východ. Klesne proto už kolem 30. stupně.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Gobi leží daleko od moře a za horami. U Atacamy vzduch chladí studené moře a teplý vzduch nad ním ho nepustí výš. Vzdálenosti jsou v obrázku zkrácené.",
-     "en": "The Gobi lies far from the sea, behind mountains. At the Atacama a cold sea chills the air, and warm air above keeps it down. Distances are shortened."
+     "cs": "Gobi leží daleko od moře a za horami. U Atacamy vzduch chladí studené moře a mraky nevystoupají výš.",
+     "en": "The Gobi lies far from the sea, behind mountains. At the Atacama, a cold sea chills the air and clouds cannot climb."
     },
     "lenoch": {
      "cs": "Některé pouště mají jiný důvod: Gobi hory a dálku, Atacama studené moře.",
@@ -2306,70 +2306,10 @@
    },
    "p": [
     {
-     "cs": "Vzdálenost od rovníku se měří ve stupních. Rovník má nulu, póly devadesát. Sahara, Kalahari i pouště Austrálie a Mexika leží kolem třicátého stupně, některé na severu a jiné na jihu.",
-     "en": "Distance from the equator is measured in degrees. The equator is zero, the poles are ninety. The Sahara, the Kalahari and the deserts of Australia and Mexico lie around thirty degrees, some north and some south."
-    },
-    {
-     "cs": "U rovníku přitom rostou pralesy, i když tam slunce svítí nejpříměji. Samotné horko tedy sucho nedělá. Nestačí ani vzdálenost od moře: pouště Atacama a Namib začínají hned na pobřeží.",
-     "en": "Yet rainforests grow at the equator, where the sun shines most directly. So heat alone does not make a place dry. Distance from the sea is not enough either: the Atacama and Namib deserts start right on the coast."
+     "cs": "Samotné horko sucho nedělá: na rovníku svítí slunce nejpříměji, a rostou tam pralesy. Nestačí ani vzdálenost od moře, poušť Namib začíná hned na pobřeží.",
+     "en": "Heat alone does not make a place dry: the sun is most direct at the equator, and rainforests grow there. Distance from the sea is not enough either, the Namib starts right on the coast."
     }
-   ],
-   "obr": {
-    "krok": 0,
-    "kamera": [
-     0.35,
-     0,
-     6.2,
-     4.13
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "U rovníku vzduch stoupá",
-    "en": "At the equator air rises"
-   },
-   "p": [
-    {
-     "cs": "Slunce tam silně ohřeje zem, moře i vzduch. Teplý vlhký vzduch stoupá. Ve výšce je menší tlak, a tak se vzduch rozepne a ochladí. Studený vzduch udrží méně páry. Pára se srazí na kapky a prší.",
-     "en": "The sun strongly heats the ground, the sea and the air. Warm moist air rises. Up high the pressure is lower, so the air expands and cools. Cold air can hold less vapour. The vapour turns into drops and it rains."
-    },
-    {
-     "cs": "Kolem 12 kilometrů je asi −53 °C a ve vzduchu tam nezbude skoro žádná voda.",
-     "en": "At about 12 kilometres it is around −53 °C, and there is almost no water left in the air."
-    }
-   ],
-   "obr": {
-    "krok": 1,
-    "kamera": [
-     18.65,
-     0.75,
-     6.2,
-     4.13
-    ],
-    "popisky": [
-     {
-      "text": {
-       "cs": "teplý vzduch stoupá",
-       "en": "warm air rises"
-      },
-      "u": [
-       18.5,
-       2.6
-      ]
-     },
-     {
-      "text": {
-       "cs": "prší",
-       "en": "rain"
-      },
-      "u": [
-       19.45,
-       0.35
-      ]
-     }
-    ]
-   }
+   ]
   },
   {
    "h": {
@@ -2378,46 +2318,10 @@
    },
    "p": [
     {
-     "cs": "Suchý vzduch odteče ve výšce na sever a na jih a pak klesá. Dole je větší tlak. Okolní vzduch ten klesající stlačí, a tím ho ohřeje. Když cestou neztrácí teplo, je to asi o 10 °C na každý kilometr.",
-     "en": "Up high the dry air flows north and south, then sinks. The pressure is higher lower down. The surrounding air squeezes the sinking air and so heats it. If it loses no heat on the way, that is about 10 °C for every kilometre."
-    },
-    {
-     "cs": "Teplejší vzduch udrží víc páry, jenže žádná nová nepřibyla. Vzduch je proto čím dál sušší a mraky v něm zmizí. Bez mraků pak slunce celý den ohřívá zem.",
-     "en": "Warmer air can hold more vapour, but no new vapour has been added. So the air gets drier and drier, and the clouds in it vanish. With no clouds, the sun heats the ground all day."
+     "cs": "Když klesající vzduch cestou neztrácí teplo, ohřeje se asi o 10 °C na každý kilometr. Žádná nová pára do něj přitom nepřibyde.",
+     "en": "If sinking air loses no heat on the way, it warms by about 10 °C for every kilometre. No new vapour joins it."
     }
-   ],
-   "obr": {
-    "krok": 3,
-    "u": 1,
-    "kamera": [
-     40,
-     -1.0,
-     6,
-     4
-    ],
-    "popisky": [
-     {
-      "text": {
-       "cs": "okolní vzduch stlačí",
-       "en": "surrounding air squeezes it"
-      },
-      "u": [
-       39.7,
-       0.4
-      ]
-     },
-     {
-      "text": {
-       "cs": "u země 34 °C",
-       "en": "at ground 34 °C"
-      },
-      "u": [
-       41.65,
-       -1.0
-      ]
-     }
-    ]
-   }
+   ]
   },
   {
    "h": {
@@ -2426,91 +2330,22 @@
    },
    "p": [
     {
-     "cs": "Kdyby se Země neotáčela, doputoval by vzduch až k pólům. Země se ale točí na východ. Zem na rovníku uhání asi 465 metrů za sekundu, na 30. stupni jen 403.",
-     "en": "If the Earth did not spin, the air would travel all the way to the poles. But the Earth spins eastward. Ground at the equator races along at about 465 metres per second, at 30 degrees only 403."
-    },
-    {
-     "cs": "Vzduch si rychlost od rovníku nese s sebou, a tak zem pod sebou předbíhá. Stáčí se na východ a k pólu se skoro neposouvá. Dole se pak část vzduchu vrací k rovníku a nad mořem nabere novou vodu.",
-     "en": "The air carries its speed from the equator with it, so it overtakes the ground below. It bends east and barely moves towards the pole. Near the ground, part of the air then flows back to the equator and picks up new water over the sea."
+     "cs": "Zem na rovníku uhání na východ asi 465 metrů za sekundu, na 30. stupni jen 403. Vzduch si rychlost od rovníku nese s sebou, a tak zem pod sebou předbíhá.",
+     "en": "At the equator the ground races eastwards at about 465 metres per second, at 30 degrees only 403. The air carries its speed from the equator and overtakes the ground below."
     }
-   ],
-   "obr": {
-    "krok": 4,
-    "kamera": [
-     60,
-     -0.1,
-     7.2,
-     4.8
-    ]
-   }
+   ]
   },
   {
    "h": {
-    "cs": "Pouště z jiných důvodů",
-    "en": "Deserts with other causes"
+    "cs": "I Antarktida je poušť",
+    "en": "Antarctica is a desert too"
    },
    "p": [
     {
-     "cs": "Gobi leží daleko od moře a za vysokými horami. Když vzduch stoupá přes hory, vyprší na jejich přední straně. Za hory přijde suchý. Za poušť se počítá i Antarktida. Také nad ní vzduch klesá.",
-     "en": "The Gobi lies far from the sea and behind high mountains. Air climbing over mountains rains out on the front side. It arrives dry on the other. Antarctica counts as a desert too. Air sinks above it as well."
-    },
-    {
-     "cs": "Pouště tu nejsou odjakživa. Sahara má dnešní podobu asi 5 000 let. Předtím tam víc pršelo a byla zelenější.",
-     "en": "Deserts have not always been there. The Sahara has looked the way it does for about 5,000 years. Before that it rained more and it was greener."
+     "cs": "Za poušť se počítá i Antarktida, také nad ní vzduch klesá. A Sahara je suchá jen asi 5 000 let. Předtím byla zelenější.",
+     "en": "Antarctica counts as a desert too, and air sinks above it as well. And the Sahara has been this dry for only about 5,000 years. Before that it was greener."
     }
-   ],
-   "obr": {
-    "krok": 5,
-    "z": [
-     "g_mo",
-     "g_ze",
-     "g_po",
-     "g_ho",
-     "g_mr",
-     "g_de",
-     "g_v1",
-     "g_v2"
-    ],
-    "kamera": [
-     80,
-     1.75,
-     5.4,
-     3.3
-    ],
-    "pomer": 1.63,
-    "popisky": [
-     {
-      "text": {
-       "cs": "prší tady",
-       "en": "rain falls here"
-      },
-      "u": [
-       79.3,
-       2.95
-      ]
-     },
-     {
-      "text": {
-       "cs": "sucho",
-       "en": "dry"
-      },
-      "u": [
-       81.9,
-       1.55
-      ]
-     },
-     {
-      "text": {
-       "cs": "poušť Gobi",
-       "en": "Gobi desert"
-      },
-      "u": [
-       81.75,
-       0.86
-      ]
-     }
-    ]
-   }
+   ]
   }
  ],
  "priklad": {
@@ -2520,16 +2355,12 @@
   },
   "p": [
    {
-    "cs": "Město Antofagasta v Chile leží přímo u Tichého oceánu. Kolem něj je poušť Atacama. Na jejích nejsušších místech naprší v průměru asi 10 milimetrů za deset let.",
-    "en": "The city of Antofagasta in Chile lies right on the Pacific Ocean. Around it is the Atacama desert. Its driest places get on average about 10 millimetres of rain in ten years."
+    "cs": "Město Antofagasta v Chile leží přímo u oceánu. Přesto na nejsušších místech pouště Atacama kolem něj naprší asi 10 milimetrů za deset let.",
+    "en": "The city of Antofagasta in Chile sits right by the ocean. Yet the driest places in the Atacama desert around it get about 10 millimetres of rain in ten years."
    },
    {
-    "cs": "Shora na ni klesá teplý suchý vzduch, stejně jako na Saharu. Zdola vzduch chladí studené moře. Studený vlhký vzduch je těžší a zůstane ležet dole, asi do výšky 800 metrů. Teplý vzduch nad ním funguje jako poklička.",
-    "en": "Warm dry air sinks onto it from above, just as over the Sahara. From below, a cold sea chills the air. Cold moist air is heavier and stays at the bottom, up to about 800 metres. The warm air above acts like a lid."
-   },
-   {
-    "cs": "Pod pokličkou vzniknou jen tenké nízké mraky. Aby pořádně pršelo, musel by vzduch vystoupat o kilometry výš. Skrz teplou vrstvu se ale nedostane.",
-    "en": "Under the lid only thin, low clouds form. For proper rain the air would have to rise kilometres higher. But it cannot get through the warm layer."
+    "cs": "Studené moře drží vlhký vzduch dole, asi do 800 metrů. Teplý vzduch nad ním funguje jako poklička.",
+    "en": "The cold sea keeps the moist air low, up to about 800 metres. The warm air above it works like a lid."
    }
   ],
   "obr": {
@@ -2604,8 +2435,8 @@
     }
    ],
    "proc": {
-    "cs": "Pomalé otáčení by vzduch stáčelo slaběji, a tak by došel blíž k pólům. Podobá se tomu Saturnův měsíc Titan, který se točí pomalu. Vzduch tam koluje skoro přes celý měsíc.",
-    "en": "A slow spin would bend the air less, so it would get closer to the poles. Saturn's moon Titan, which spins slowly, is like that. Its air loops across almost the whole moon."
+    "cs": "Pomalé otáčení by vzduch stáčelo slaběji, a tak by došel blíž k pólům. Podobá se tomu Saturnův měsíc Titan, který se točí pomalu.",
+    "en": "A slow spin would bend the air less, so it would get closer to the poles. Saturn's moon Titan, which spins slowly, is like that."
    }
   },
   {
@@ -2628,8 +2459,8 @@
     }
    ],
    "proc": {
-    "cs": "Cestou dolů se vzduch stlačí a ohřeje, za 2 kilometry skoro o 20 °C. Mlha zmizí a vzduch je suchý. Je to stejné jako nad pouští.",
-    "en": "On the way down the air is squeezed and warms by almost 20 °C over 2 kilometres. The fog vanishes and the air is dry. It is the same as above a desert."
+    "cs": "Cestou dolů se vzduch stlačí a ohřeje, za 2 kilometry skoro o 20 °C. Mlha zmizí a vzduch je suchý.",
+    "en": "On the way down the air is squeezed and warms by almost 20 °C over 2 kilometres. The fog vanishes and the air is dry."
    }
   },
   {
@@ -2652,8 +2483,8 @@
     }
    ],
    "proc": {
-    "cs": "Pára sama nestačí. Vzduch s ní musí vystoupat a ochladit se. Tady většinou klesá, a tak se víc vody vypaří, než naprší. Páru odnese vítr jinam.",
-    "en": "Vapour alone is not enough. The air has to rise with it and cool. Here it mostly sinks, so more water evaporates than falls. The wind carries the vapour elsewhere."
+    "cs": "Pára sama nestačí. Vzduch s ní musí vystoupat a ochladit se.",
+    "en": "Vapour alone is not enough. The air has to rise with it and cool."
    }
   },
   {
@@ -2676,8 +2507,8 @@
     }
    ],
    "proc": {
-    "cs": "Zem na rovníku uhání na východ rychleji než dál od něj. Vzduch si tu rychlost nese s sebou. Stáčí se proto na východ a k pólu se skoro neposouvá.",
-    "en": "The ground at the equator rushes east faster than the ground farther away. The air carries that speed with it. So it bends to the east and hardly moves toward the pole."
+    "cs": "Zem na rovníku uhání na východ rychleji než dál od něj. Vzduch si tu rychlost nese s sebou.",
+    "en": "The ground at the equator rushes east faster than the ground farther away. The air carries that speed with it."
    }
   },
   {
@@ -2700,8 +2531,8 @@
     }
    ],
    "proc": {
-    "cs": "Když vzduch stoupá přes hory, vyprší na jejich přední straně. Za hory přijde suchý. Ne každá poušť tedy vzniká pod klesajícím vzduchem.",
-    "en": "When air climbs over mountains, it rains out on their front side. It arrives dry behind them. So not every desert forms under sinking air."
+    "cs": "Když vzduch stoupá přes hory, vyprší na jejich přední straně. Za hory přijde suchý.",
+    "en": "When air climbs over mountains, it rains out on their front side. It arrives dry behind them."
    }
   }
  ],
@@ -3148,12 +2979,8 @@
  "styl": "skicak",
  "pohled": [
   {
-   "cs": "Dva pásy jsou zjednodušení. Severní pouště zůstávají suché i v létě, kdy tenhle koloběh vzduchu slábne. Někteří vědci to vysvětlují silnými letními dešti v Asii, které ovlivní vzduch daleko na západ. Jiní dávají větší váhu tomu, že se pevnina a moře ohřívají různě.",
-   "en": "The two belts are a simplification. The northern deserts stay dry even in summer, when this air loop weakens. Some scientists explain it by the heavy summer rains in Asia, which affect the air far to the west. Others give more weight to land and sea heating up differently."
-  },
-  {
-   "cs": "Vědci se neshodnou ani na Atacamě. Podle některých ji vysušily hlavně hory Andy. Když ale jiný tým hory v počítači zmenšil, víc tam pršet nezačalo.",
-   "en": "Scientists disagree about the Atacama too. Some say it was dried out mainly by the Andes mountains. But when another team shrank the mountains in a computer, it did not start raining more."
+   "cs": "Dva pásy jsou zjednodušení. Severní pouště zůstávají suché i v létě, kdy tenhle koloběh slábne, a vědci se o důvodu přou.",
+   "en": "Two belts are a simplification. The northern deserts stay dry even in summer, when this circulation weakens, and scientists disagree about why."
   }
  ],
  "badej": {

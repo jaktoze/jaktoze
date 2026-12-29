@@ -101,24 +101,24 @@
  },
  "kratce": [
   {
-   "cs": "Měsíc táhne nejvíc za vodu, která je k němu blíž, a nejmíň za tu vzdálenou.",
-   "en": "The Moon pulls hardest on the water nearest to it and weakest on the water farthest away."
+   "cs": "Měsíc táhne nejvíc za bližší vodu a nejmíň za tu vzdálenou.",
+   "en": "The Moon pulls hardest on the nearer water and least on the far water."
   },
   {
-   "cs": "Voda se proto nahrne na dvě místa: na stranu k Měsíci a na stranu přesně naproti.",
-   "en": "So the water gathers in two places: on the side facing the Moon and on the side directly opposite."
+   "cs": "Voda se nahrne na dvě místa: k Měsíci a přesně naproti.",
+   "en": "Water gathers in two places: towards the Moon and exactly opposite."
   },
   {
-   "cs": "Země se otáčí, a tak na mnoha pobřežích přijde příliv dvakrát denně.",
-   "en": "The Earth turns, so on many coasts high tide comes twice a day."
+   "cs": "Země se pod nimi otočí, a tak přijde příliv dvakrát denně.",
+   "en": "The Earth turns beneath them, so high tide comes twice a day."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Měsíc táhne bližší vodu asi o 3 % silněji než střed Země. Vzdálenou asi o 3 % slaběji. Na obrázku je rozdíl zvětšený a Měsíc je moc blízko.",
-     "en": "The Moon pulls the near water about 3% harder than the Earth's centre, the far water about 3% less. The difference is enlarged and the Moon is too close."
+     "cs": "Měsíc táhne bližší vodu asi o 3 % silněji než střed Země, vzdálenou o 3 % slaběji. Rozdíl je zvětšený.",
+     "en": "The Moon pulls the nearer water about 3% harder than the Earth's centre, the far water 3% weaker. The difference is enlarged."
     },
     "lenoch": {
      "cs": "Měsíc táhne nejvíc za bližší vodu a nejmíň za vzdálenou.",
@@ -127,8 +127,8 @@
    },
    {
     "popis": {
-     "cs": "Celá Země k Měsíci pořád padá, jen ho míjí. Bližší voda by padala rychleji než střed Země, vzdálená pomaleji. Obě se tak od středu vzdalují.",
-     "en": "The whole Earth keeps falling towards the Moon and missing it. The near water would fall faster than the centre, the far water slower. Both move away from the centre."
+     "cs": "Země k Měsíci pořád padá, jen ho míjí. Bližší voda by padala rychleji, vzdálená pomaleji. Obě se od středu vzdalují.",
+     "en": "The Earth keeps falling towards the Moon and missing it. Nearer water would fall faster, far water slower. Both move away from the centre."
     },
     "lenoch": {
      "cs": "Bližší voda tak Zemi předbíhá a vzdálená za ní zaostává.",
@@ -137,8 +137,8 @@
    },
    {
     "popis": {
-     "cs": "Šipky ukazují, co z tahu Měsíce zbude, když se nepočítá pád celé Země. Po stranách míří ven, nahoře a dole k Zemi.",
-     "en": "The arrows show what is left of the Moon's pull once you leave out the fall of the whole Earth. Outward at the sides, inward at top and bottom."
+     "cs": "Šipky ukazují, co z tahu zbude: po stranách ven, nahoře a dole k Zemi.",
+     "en": "The arrows show what is left of the pull: outwards at the sides, inwards at the top and bottom."
     },
     "lenoch": {
      "cs": "Zbytek tahu míří po stranách ven, nahoře a dole k Zemi.",
@@ -147,8 +147,8 @@
    },
    {
     "popis": {
-     "cs": "Zvednout vodu tyhle síly nedokážou, tíže Země je mnohem silnější. Dokážou ji ale posouvat po povrchu, a to ke dvěma místům.",
-     "en": "These forces cannot lift the water, the Earth's gravity is far stronger. But they can slide it along the surface, towards two places."
+     "cs": "Zvednout vodu tyhle síly nedokážou. Posouvají ji po povrchu ke dvěma místům.",
+     "en": "These forces cannot lift the water. They slide it along the surface towards two places."
     },
     "lenoch": {
      "cs": "Vodu to nezvedne, ale posune ji po povrchu.",
@@ -157,8 +157,8 @@
    },
    {
     "popis": {
-     "cs": "Pohled shora na severní pól. Zjednodušení: voda se stíhá přesouvat a pevniny jí nebrání. Červený bod projde za jedno otočení dvěma přílivy a dvěma odlivy. Výška vody je zvětšená.",
-     "en": "From above the North Pole. Simplified: water keeps up and land never blocks it. The red dot passes two high and two low tides per turn. Water height exaggerated."
+     "cs": "Pohled na severní pól. Červený bod projde za jedno otočení dvěma přílivy. Pevniny tu chybějí a výška vody je zvětšená.",
+     "en": "Looking down on the North Pole. In one turn the red dot passes through two high tides. Continents are left out and heights enlarged."
     },
     "lenoch": {
      "cs": "Zjednodušeně: voda se nahrne na dvě místa a Země se pod nimi otáčí.",
@@ -167,8 +167,8 @@
    },
    {
     "popis": {
-     "cs": "Skutečný oceán dělí pevniny. V jeho částech, třeba v severním Atlantiku, proto vlna krouží. Světlá strana je příliv, tmavá odliv. Celý oběh trvá 12 hodin 25 minut. Výška je zvětšená.",
-     "en": "Real oceans are divided by land, so in the North Atlantic the wave circulates. Bright is high tide, dark is low. One lap takes 12 hours 25 minutes. Height exaggerated."
+     "cs": "Skutečný oceán dělí pevniny, a tak v něm vlna krouží. Jeden oběh trvá 12 hodin 25 minut.",
+     "en": "Continents divide the real ocean, so the wave circles inside it. One lap takes 12 hours 25 minutes."
     },
     "lenoch": {
      "cs": "Ve skutečném moři příliv často krouží dokola jako vlna.",
@@ -1694,660 +1694,19 @@
  "text": [
   {
    "h": {
-    "cs": "Dva přílivy, jeden Měsíc",
-    "en": "Two tides, one Moon"
-   },
-   "p": [
-    {
-     "cs": "Na mnoha pobřežích přijde příliv každých 12 hodin a 25 minut. Měsíc se ale nad stejné místo vrátí až za 24 hodin a 50 minut.",
-     "en": "On many coasts high tide comes every 12 hours and 25 minutes. The Moon, though, returns above the same place only after 24 hours and 50 minutes."
-    },
-    {
-     "cs": "Kdyby vodu jen přitáhl k sobě, byl by příliv jednou za den. Přílivy jsou ale dva. Musíme tedy vysvětlit i vodu na straně, která je od Měsíce odvrácená.",
-     "en": "If it simply pulled water towards itself, there would be one high tide a day. There are two. So we also have to explain the water on the side facing away from the Moon."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0.1,
-     6,
-     4
-    ],
-    "prvky": {
-     "osa": {
-      "typ": "cara",
-      "hladka": 0,
-      "body": [
-       [
-        -2.6,
-        -1.75
-       ],
-       [
-        2.6,
-        -1.75
-       ]
-      ],
-      "tl": 0.09,
-      "barva": "#c9cfe6",
-      "vrstva": -1
-     },
-     "hl": {
-      "typ": "cara",
-      "body": [
-       [
-        -2.5,
-        -0.13
-       ],
-       [
-        -2.429,
-        -0.14
-       ],
-       [
-        -2.357,
-        -0.17
-       ],
-       [
-        -2.286,
-        -0.218
-       ],
-       [
-        -2.214,
-        -0.283
-       ],
-       [
-        -2.143,
-        -0.363
-       ],
-       [
-        -2.071,
-        -0.456
-       ],
-       [
-        -2.0,
-        -0.558
-       ],
-       [
-        -1.929,
-        -0.667
-       ],
-       [
-        -1.857,
-        -0.778
-       ],
-       [
-        -1.786,
-        -0.888
-       ],
-       [
-        -1.714,
-        -0.994
-       ],
-       [
-        -1.643,
-        -1.092
-       ],
-       [
-        -1.571,
-        -1.178
-       ],
-       [
-        -1.5,
-        -1.252
-       ],
-       [
-        -1.429,
-        -1.309
-       ],
-       [
-        -1.357,
-        -1.348
-       ],
-       [
-        -1.286,
-        -1.368
-       ],
-       [
-        -1.214,
-        -1.368
-       ],
-       [
-        -1.143,
-        -1.348
-       ],
-       [
-        -1.071,
-        -1.309
-       ],
-       [
-        -1.0,
-        -1.252
-       ],
-       [
-        -0.929,
-        -1.178
-       ],
-       [
-        -0.857,
-        -1.092
-       ],
-       [
-        -0.786,
-        -0.994
-       ],
-       [
-        -0.714,
-        -0.888
-       ],
-       [
-        -0.643,
-        -0.778
-       ],
-       [
-        -0.571,
-        -0.667
-       ],
-       [
-        -0.5,
-        -0.558
-       ],
-       [
-        -0.429,
-        -0.456
-       ],
-       [
-        -0.357,
-        -0.363
-       ],
-       [
-        -0.286,
-        -0.283
-       ],
-       [
-        -0.214,
-        -0.218
-       ],
-       [
-        -0.143,
-        -0.17
-       ],
-       [
-        -0.071,
-        -0.14
-       ],
-       [
-        0.0,
-        -0.13
-       ],
-       [
-        0.071,
-        -0.14
-       ],
-       [
-        0.143,
-        -0.17
-       ],
-       [
-        0.214,
-        -0.218
-       ],
-       [
-        0.286,
-        -0.283
-       ],
-       [
-        0.357,
-        -0.363
-       ],
-       [
-        0.429,
-        -0.456
-       ],
-       [
-        0.5,
-        -0.558
-       ],
-       [
-        0.571,
-        -0.667
-       ],
-       [
-        0.643,
-        -0.778
-       ],
-       [
-        0.714,
-        -0.888
-       ],
-       [
-        0.786,
-        -0.994
-       ],
-       [
-        0.857,
-        -1.092
-       ],
-       [
-        0.929,
-        -1.178
-       ],
-       [
-        1.0,
-        -1.252
-       ],
-       [
-        1.071,
-        -1.309
-       ],
-       [
-        1.143,
-        -1.348
-       ],
-       [
-        1.214,
-        -1.368
-       ],
-       [
-        1.286,
-        -1.368
-       ],
-       [
-        1.357,
-        -1.348
-       ],
-       [
-        1.429,
-        -1.309
-       ],
-       [
-        1.5,
-        -1.252
-       ],
-       [
-        1.571,
-        -1.178
-       ],
-       [
-        1.643,
-        -1.092
-       ],
-       [
-        1.714,
-        -0.994
-       ],
-       [
-        1.786,
-        -0.888
-       ],
-       [
-        1.857,
-        -0.778
-       ],
-       [
-        1.929,
-        -0.667
-       ],
-       [
-        2.0,
-        -0.558
-       ],
-       [
-        2.071,
-        -0.456
-       ],
-       [
-        2.143,
-        -0.363
-       ],
-       [
-        2.214,
-        -0.283
-       ],
-       [
-        2.286,
-        -0.218
-       ],
-       [
-        2.357,
-        -0.17
-       ],
-       [
-        2.429,
-        -0.14
-       ],
-       [
-        2.5,
-        -0.13
-       ]
-      ],
-      "tl": 0.13,
-      "barva": "#5ab8ff",
-      "vrstva": 2
-     },
-     "m1": {
-      "typ": "mesic",
-      "pos": [
-       -2.5,
-       1.1
-      ],
-      "m": 0.85,
-      "vznaseni": 0.04
-     },
-     "m2": {
-      "typ": "mesic",
-      "pos": [
-       2.5,
-       1.1
-      ],
-      "m": 0.85,
-      "vznaseni": 0.04
-     },
-     "spoj": {
-      "typ": "cara",
-      "hladka": 0,
-      "body": [
-       [
-        -1.9,
-        1.1
-       ],
-       [
-        1.9,
-        1.1
-       ]
-      ],
-      "carkovana": 1,
-      "tl": 0.04,
-      "barva": "#aeb7c9"
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "Měsíc se vrátí za 24 h 50 min",
-       "en": "Moon returns after 24 h 50 min"
-      },
-      "u": [
-       0,
-       1.45
-      ]
-     },
-     {
-      "text": {
-       "cs": "příliv",
-       "en": "high tide"
-      },
-      "u": [
-       -2.35,
-       0.22
-      ]
-     },
-     {
-      "text": {
-       "cs": "příliv",
-       "en": "high tide"
-      },
-      "u": [
-       0,
-       0.22
-      ]
-     },
-     {
-      "text": {
-       "cs": "příliv",
-       "en": "high tide"
-      },
-      "u": [
-       2.35,
-       0.22
-      ]
-     },
-     {
-      "text": {
-       "cs": "odliv",
-       "en": "low tide"
-      },
-      "u": [
-       -1.25,
-       -1.05
-      ]
-     },
-     {
-      "text": {
-       "cs": "odliv",
-       "en": "low tide"
-      },
-      "u": [
-       1.25,
-       -1.05
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "Měsíc táhne i za Zemi",
-    "en": "The Moon pulls the Earth too"
-   },
-   "p": [
-    {
-     "cs": "Měsíc nepřitahuje jen moře. Přitahuje celou planetu. A čím je něco od něj dál, tím slaběji. Bližší stranu Země táhne asi o 3 % silněji než její střed. Vzdálenou stranu asi o 3 % slaběji.",
-     "en": "The Moon does not pull only the sea. It pulls the whole planet, and the farther away something is, the weaker the pull. It pulls the near side of the Earth about 3% harder than the centre, and the far side about 3% less."
-    },
-    {
-     "cs": "Představ si tři koule v řadě, které začnou padat k Měsíci. Za hodinu urazí bližší koule 222 metrů, prostřední 215 a vzdálená 208. Kdo by seděl na prostřední, viděl by, že se od něj vzdalují obě krajní. Jedna mu utíká dopředu, druhá zaostává.",
-     "en": "Picture three balls in a row that start falling towards the Moon. In one hour the nearest ball covers 222 metres, the middle one 215 and the farthest 208. Someone sitting on the middle ball would see both others moving away. One runs ahead, the other falls behind."
-    },
-    {
-     "cs": "Prostřední koule je Země. Krajní koule jsou voda na jejích dvou stranách. Země na Měsíc nespadne, protože se zároveň pohybuje do strany a pořád ho míjí.",
-     "en": "The middle ball is the Earth. The outer balls are the water on its two sides. The Earth does not crash into the Moon because it also moves sideways and keeps missing it."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0.25,
-     0,
-     6,
-     4
-    ],
-    "prvky": {
-     "hv": {
-      "typ": "mesic",
-      "pos": [
-       2.55,
-       0
-      ],
-      "m": 1.25
-     },
-     "k0": {
-      "typ": "kruh",
-      "r": 0.3,
-      "pos": [
-       -2.1,
-       0
-      ],
-      "barva": "#5ab8ff",
-      "vrstva": 3
-     },
-     "k1": {
-      "typ": "kruh",
-      "r": 0.3,
-      "pos": [
-       -0.75,
-       0
-      ],
-      "barva": "#ffffff",
-      "vrstva": 3
-     },
-     "k2": {
-      "typ": "kruh",
-      "r": 0.3,
-      "pos": [
-       0.6000000000000001,
-       0
-      ],
-      "barva": "#5ab8ff",
-      "vrstva": 3
-     },
-     "s0": {
-      "typ": "sipka",
-      "od": [
-       -2.1,
-       -0.65
-      ],
-      "do": [
-       -1.5,
-       -0.65
-      ],
-      "tl": 0.13,
-      "barva": "#ff4a5f",
-      "vrstva": 4
-     },
-     "s1": {
-      "typ": "sipka",
-      "od": [
-       -0.75,
-       -0.65
-      ],
-      "do": [
-       -0.03,
-       -0.65
-      ],
-      "tl": 0.13,
-      "barva": "#ff4a5f",
-      "vrstva": 4
-     },
-     "s2": {
-      "typ": "sipka",
-      "od": [
-       0.6,
-       -0.65
-      ],
-      "do": [
-       1.46,
-       -0.65
-      ],
-      "tl": 0.13,
-      "barva": "#ff4a5f",
-      "vrstva": 4
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "208 m",
-       "en": "208 m"
-      },
-      "u": [
-       -1.85,
-       -1.15
-      ]
-     },
-     {
-      "text": {
-       "cs": "215 m",
-       "en": "215 m"
-      },
-      "u": [
-       -0.4,
-       -1.15
-      ]
-     },
-     {
-      "text": {
-       "cs": "222 m",
-       "en": "222 m"
-      },
-      "u": [
-       1.0,
-       -1.15
-      ]
-     },
-     {
-      "text": {
-       "cs": "vzadu",
-       "en": "far"
-      },
-      "u": [
-       -2.0,
-       0.72
-      ]
-     },
-     {
-      "text": {
-       "cs": "Země",
-       "en": "Earth"
-      },
-      "u": [
-       -0.7,
-       0.72
-      ]
-     },
-     {
-      "text": {
-       "cs": "vpředu",
-       "en": "near"
-      },
-      "u": [
-       0.75,
-       0.72
-      ]
-     }
-    ],
-    "hybatko": {
-     "co": {
-      "cs": "Pusť je",
-      "en": "Let go"
-     },
-     "zmeny": {
-      "k0": {
-       "pos": [
-        -1.72,
-        0
-       ]
-      },
-      "k1": {
-       "pos": [
-        -0.25,
-        0
-       ]
-      },
-      "k2": {
-       "pos": [
-        1.22,
-        0
-       ]
-      }
-     },
-     "tempo": 2.6
-    }
-   }
-  },
-  {
-   "h": {
     "cs": "Voda se nenatáhne, ale přiteče",
     "en": "The water does not stretch, it flows"
    },
    "p": [
     {
-     "cs": "Na obrázcích vypadá moře často jako natažená guma. Tak to není. Zemská tíže je asi devětmilionkrát silnější než ten malý rozdíl v tahu Měsíce. Zvednout vodu tedy Měsíc nedokáže.",
-     "en": "Pictures often show the sea stretched like rubber. That is not what happens. Earth's gravity is about nine million times stronger than that small difference in the Moon's pull. So the Moon cannot lift the water."
+     "cs": "Zemská tíže je asi devětmilionkrát silnější než rozdíl v tahu Měsíce. Hladina se proto jen nepatrně nakloní, nejvýš o 8 centimetrů na 1 000 kilometrů.",
+     "en": "The Earth's gravity is about nine million times stronger than the difference in the Moon's pull. The surface only tilts slightly, at most 8 centimetres over 1,000 kilometres."
     },
     {
-     "cs": "Do strany ale vodu nic tak silně nedrží. Slabý tah ji posouvá po povrchu, dokud se hladina trochu nenakloní. Náklon je nepatrný, nejvýš asi 8 centimetrů na 1 000 kilometrů. Moře je ale obrovské, a tak se to nasčítá. Na Zemi celé pokryté klidnou vodou by byl rozdíl mezi přílivem a odlivem asi půl metru.",
-     "en": "Nothing holds the water that firmly sideways, though. The weak pull slides it along the surface until the sea tilts a little. The tilt is tiny, at most about 8 centimetres per 1,000 kilometres. But the sea is huge, so it adds up. On an Earth covered in calm water, high and low tide would differ by about half a metre."
+     "cs": "Moře je ale obrovské. Na Zemi celé pokryté klidnou vodou by z toho byl asi půlmetrový příliv.",
+     "en": "But the sea is huge. On an Earth covered entirely by calm water, that would add up to a tide of about half a metre."
     }
-   ],
-   "obr": {
-    "krok": 3,
-    "u": 1,
-    "kamera": [
-     0.7,
-     0,
-     5.9,
-     3.93
-    ]
-   }
+   ]
   },
   {
    "h": {
@@ -2356,46 +1715,14 @@
    },
    "p": [
     {
-     "cs": "Pevniny stojí vodě v cestě. Vlna by navíc musela na rovníku běžet asi 450 metrů za sekundu, aby Měsíci stačila. V oceánu hlubokém 4 kilometry zvládne jen asi 200.",
-     "en": "Continents get in the way. And at the equator the wave would have to run about 450 metres per second to keep up with the Moon. In an ocean 4 kilometres deep it manages only about 200."
+     "cs": "Vlna by musela na rovníku běžet 450 metrů za sekundu, aby Měsíci stačila. V oceánu zvládne jen asi 200.",
+     "en": "At the equator the wave would have to run at 450 metres per second to keep up with the Moon. In the ocean it manages only about 200."
     },
     {
-     "cs": "Voda se proto v různých částech oceánu rozhoupe a příliv v nich krouží dokola. Kolem Nového Zélandu je na jedné straně příliv, když je na druhé odliv. V Mexickém zálivu přijde na mnoha místech jen jednou za den.",
-     "en": "So the water in each part of the ocean starts to rock, and the tide travels around in circles. New Zealand has high tide on one side while the other has low tide. In many places in the Gulf of Mexico it comes only once a day."
+     "cs": "Každé moře se proto houpe po svém. V Mexickém zálivu přijde příliv na mnoha místech jen jednou denně.",
+     "en": "So each sea sways in its own way. In many parts of the Gulf of Mexico, high tide comes only once a day."
     }
-   ],
-   "obr": {
-    "krok": 5,
-    "kamera": [
-     40.0,
-     0,
-     6.6,
-     4.4
-    ],
-    "kraj": 1,
-    "popisky": [
-     {
-      "text": {
-       "cs": "světle: příliv",
-       "en": "light: high tide"
-      },
-      "u": [
-       39.87,
-       1.55
-      ]
-     },
-     {
-      "text": {
-       "cs": "tmavě: odliv",
-       "en": "dark: low tide"
-      },
-      "u": [
-       39.87,
-       -1.45
-      ]
-     }
-    ]
-   }
+   ]
   },
   {
    "h": {
@@ -2404,12 +1731,12 @@
    },
    "p": [
     {
-     "cs": "Slunce přitahuje Zemi asi 180krát silněji než Měsíc. Je ale tak daleko, že obě strany Země táhne skoro stejně. A příliv dělá právě rozdíl. Proto je příliv od Slunce víc než dvakrát menší.",
-     "en": "The Sun pulls the Earth about 180 times harder than the Moon does. But it is so far away that it pulls both sides almost equally, and it is the difference that makes a tide. So the Sun's tide is less than half as big."
+     "cs": "Slunce táhne Zemi asi 180krát silněji než Měsíc. Je ale tak daleko, že obě strany táhne skoro stejně, a jeho příliv je víc než dvakrát menší.",
+     "en": "The Sun pulls the Earth about 180 times harder than the Moon. But it is so far away that it pulls both sides almost equally, so its tide is less than half the size."
     },
     {
-     "cs": "V novu a v úplňku stojí Slunce, Země a Měsíc skoro v jedné přímce. Oba přílivy se sečtou a moře stoupá nejvíc.",
-     "en": "At new moon and full moon the Sun, Earth and Moon stand almost in a line. The two tides add up and the sea rises most."
+     "cs": "V novu a v úplňku se oba přílivy sečtou a moře stoupá nejvíc.",
+     "en": "At new moon and full moon the two tides add up and the sea rises highest."
     }
    ],
    "obr": {
@@ -2629,20 +1956,12 @@
   },
   "p": [
    {
-    "cs": "Záliv Fundy leží na východě Kanady. Na kraji oceánu je tam rozdíl mezi přílivem a odlivem v průměru asi 90 centimetrů. Na konci zálivu je to v průměru až 13,6 metru.",
-    "en": "The Bay of Fundy is in eastern Canada. At the edge of the ocean, high and low tide differ by about 90 centimetres on average. At the end of the bay the average reaches 13.6 metres."
+    "cs": "Na kraji oceánu má příliv v kanadském zálivu Fundy asi 90 centimetrů. Na jeho konci až 13,6 metru.",
+    "en": "At the ocean's edge, the tide in Canada's Bay of Fundy is about 90 centimetres. At its far end it reaches 13.6 metres."
    },
    {
-    "cs": "První důvod je tvar. Záliv se zužuje, takže voda má čím dál méně místa a musí nahoru.",
-    "en": "The first reason is shape. The bay narrows, so the water has less and less room and has to go up."
-   },
-   {
-    "cs": "Druhý důvod je rytmus. Voda v zálivu a v moři před ním se kýve tam a zpátky asi za 13 hodin. Příliv z oceánu do ní strčí každých 12 hodin a 25 minut, tedy skoro ve stejném rytmu. Je to jako houpačka: když strkáš vždy ve správnou chvíli, vyletí vysoko, i když strkáš slabě.",
-    "en": "The second reason is rhythm. Water in the bay and in the sea outside it sloshes back and forth in about 13 hours. The ocean tide pushes it every 12 hours and 25 minutes, almost the same rhythm. It is like a swing: push at the right moment each time and it flies high, even if you push gently."
-   },
-   {
-    "cs": "Měsíc tedy určuje, kdy voda přijde. Jak vysoko vystoupá, určuje tady hlavně tvar a velikost zálivu.",
-    "en": "So the Moon sets when the water comes. How high it gets here depends mostly on the shape and size of the bay."
+    "cs": "Záliv se zužuje a voda se v něm sama kýve asi za 13 hodin. Příliv do ní strká skoro ve stejném rytmu, jako když rozhoupáváš houpačku.",
+    "en": "The bay narrows, and its water sways by itself in about 13 hours. The tide pushes in almost the same rhythm, like someone pushing a swing."
    }
   ],
   "obr": {
@@ -2757,8 +2076,8 @@
     }
    ],
    "proc": {
-    "cs": "Na 25 metrech udělá takový náklon jen asi dvě tisíciny milimetru. Měsíc táhne každou kapku, ať je kdekoli. A nadzvednout vodu nedokáže ani v moři.",
-    "en": "Over 25 metres that tilt makes only about two thousandths of a millimetre. The Moon pulls every drop, wherever it is. And it cannot lift water even in the sea."
+    "cs": "Na 25 metrech udělá takový náklon jen asi dvě tisíciny milimetru. Měsíc táhne každou kapku, ať je kdekoli.",
+    "en": "Over 25 metres that tilt makes only about two thousandths of a millimetre. The Moon pulls every drop, wherever it is."
    }
   },
   {
@@ -2781,8 +2100,8 @@
     }
    ],
    "proc": {
-    "cs": "Příliv dělá rozdíl mezi bližší a vzdálenou stranou Země. Čím je Měsíc dál, tím je ten rozdíl menší. Stejně je to se Sluncem: táhne silně, ale z velké dálky.",
-    "en": "Tides come from the difference between the near and the far side of the Earth. The farther the Moon, the smaller that difference. The Sun is the same: it pulls hard, but from far away."
+    "cs": "Příliv dělá rozdíl mezi bližší a vzdálenou stranou Země. Čím je Měsíc dál, tím je ten rozdíl menší.",
+    "en": "Tides come from the difference between the near and the far side of the Earth. The farther the Moon, the smaller that difference."
    }
   },
   {
@@ -2829,8 +2148,8 @@
     }
    ],
    "proc": {
-    "cs": "Voda má v zúženém místě méně prostoru, a tak musí nahoru. A příliv do ní strká skoro ve stejném rytmu, jako se sama kýve. Je to jako houpačka.",
-    "en": "In a narrowing bay the water has less room, so it must go up. And the tide pushes it almost in the same rhythm as it sways by itself. It works like a swing."
+    "cs": "Voda má v zúženém místě méně prostoru, a tak musí nahoru. A příliv do ní strká skoro ve stejném rytmu, jako se sama kýve.",
+    "en": "In a narrowing bay the water has less room, so it must go up. And the tide pushes it almost in the same rhythm as it sways by itself."
    }
   },
   {
@@ -3266,12 +2585,8 @@
  },
  "pohled": [
   {
-   "cs": "V mnoha textech se píše, že druhý příliv dělá odstředivá síla (síla, která tě v zatáčce tlačí ven). Počítat se s ní dá a vyjde to stejně. Chyba je tvrdit, že je na odvrácené straně větší. Při oběhu Země s Měsícem je všude stejná.",
-   "en": "Many texts say the second tide is made by centrifugal force (the force that pushes you outward in a bend). You can calculate it that way and the result is the same. The mistake is to say the force is bigger on the far side. As Earth and Moon circle each other, it is the same everywhere."
-  },
-  {
-   "cs": "Ani obrázek dvou kopců vody není celá pravda. Dobře vysvětlí, proč jsou přílivy dva. Mapu skutečného moře ale nevysvětlí.",
-   "en": "The picture of two water hills is not the whole truth either. It explains well why there are two tides. It does not explain the map of the real sea."
+   "cs": "Často se píše, že druhý příliv dělá odstředivá síla (ta, co tě v zatáčce tlačí ven). Při oběhu Země s Měsícem je ale všude stejná, takže rozdíl neudělá.",
+   "en": "It is often said that centrifugal force (the one that pushes you outwards in a bend) makes the second tide. But as the Earth and Moon circle each other it is the same everywhere, so it makes no difference between the sides."
   }
  ],
  "badej": {

@@ -153,16 +153,16 @@
  },
  "kratce": [
   {
-   "cs": "Během těhotenství přejde pár buněk dítěte do těla mámy. Většina po porodu zmizí, některé zůstanou i desítky let.",
-   "en": "During pregnancy a few of the baby’s cells cross into the mother’s body. Most vanish after birth, but some stay for decades."
+   "cs": "V těhotenství přejde pár buněk dítěte do těla mámy. Některé tam zůstanou desítky let.",
+   "en": "During pregnancy a few of the child's cells pass into the mother. Some stay for decades."
   },
   {
-   "cs": "Našly se v krvi, v kůži a jejich stopy i v mozku. Je jich málo a poznají se hlavně u maminek synů.",
-   "en": "They have been found in blood and skin, and traces even in the brain. They are few, and mostly detectable in mothers of sons."
+   "cs": "Nejsnáz se poznají u maminek synů, podle chromozomu Y.",
+   "en": "They are easiest to spot in mothers of sons, by the Y chromosome."
   },
   {
-   "cs": "Jestli mámě pomáhají, nebo škodí, se zatím neví. Pokusy na myších ukazují, že umějí doputovat ke zranění.",
-   "en": "Whether they help or harm the mother is not yet known. Experiments with mice show they can travel to an injury."
+   "cs": "Jestli mámě pomáhají, nebo škodí, se zatím neví.",
+   "en": "Whether they help or harm the mother is not yet known."
   }
  ],
  "nakres": {
@@ -2996,8 +2996,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Krev mámy a dítěte odděluje placenta. Pouští živiny a kyslík, ale neudrží úplně všechno. Několik buněk dítěte přejde do máminy krve a rozejde se po těle.",
-     "en": "The placenta separates the blood of mother and baby. It is not perfectly tight. A few of the baby’s cells pass into the mother’s blood and spread around."
+     "cs": "Krev mámy a dítěte odděluje placenta. Několik buněk dítěte jí ale projde a rozejde se po těle mámy.",
+     "en": "The placenta separates the blood of mother and child. But a few of the child's cells get through and spread around the mother's body."
     },
     "lenoch": {
      "cs": "Pár buněk dítěte přejde do těla mámy.",
@@ -3006,8 +3006,8 @@
    },
    {
     "popis": {
-     "cs": "Jak cizí buňku poznat? Buňky mámy mají chromozomy XX. Buňky syna mají XY. Když se u ženy najde Y, buňka není její.",
-     "en": "How do you spot a foreign cell? The mother’s cells have XX chromosomes, a son’s have XY. If a Y turns up in a woman, the cell is not hers."
+     "cs": "Buňky mámy mají chromozomy XX, buňky syna XY. Když se u ženy najde Y, buňka není její.",
+     "en": "The mother's cells have XX chromosomes, a son's have XY. If a Y is found in a woman, the cell is not hers."
     },
     "lenoch": {
      "cs": "Buňku syna prozradí chromozom Y.",
@@ -3016,8 +3016,8 @@
    },
    {
     "popis": {
-     "cs": "Po porodu tělo většinu cizích buněk odklidí. Pár jich ale zůstane. U jedné ženy se našly ještě 27 let po narození syna. Obrázek jich kreslí víc než ve skutečnosti.",
-     "en": "After birth the body clears most of the foreign cells away. But a few remain. In one woman they were found 27 years later. The picture shows more than there really are."
+     "cs": "Po porodu tělo většinu cizích buněk odklidí. U jedné ženy se ale našly ještě po 27 letech.",
+     "en": "After birth the body clears away most of the foreign cells. But in one woman they were found 27 years later."
     },
     "lenoch": {
      "cs": "Většina buněk zmizí, pár jich zůstane desítky let.",
@@ -3026,8 +3026,8 @@
    },
    {
     "popis": {
-     "cs": "Buňky dětí se našly v krvi, v kůži i v jizvách po porodu císařským řezem. Mužská DNA byla i v mozku 37 z 59 zkoumaných žen.",
-     "en": "Children’s cells were found in blood, in skin and in scars from caesarean births. Male DNA was also in the brains of 37 of 59 women studied."
+     "cs": "Buňky dětí se našly v krvi, v kůži i v jizvách po císařském řezu.",
+     "en": "Children's cells have been found in blood, in skin and in Caesarean scars."
     },
     "lenoch": {
      "cs": "Našly se v krvi, kůži a stopy i v mozku.",
@@ -3036,8 +3036,8 @@
    },
    {
     "popis": {
-     "cs": "Co tam dělají? U myší po poranění srdce doputovaly buňky mláďat až k ráně. Možná pomáhají s opravou. U lidí to zatím nikdo nedokázal.",
-     "en": "What are they doing there? In mice with an injured heart, the pups’ cells travelled to the wound. Perhaps they help with repairs. In humans nobody has proved this yet."
+     "cs": "U myší po poranění srdce doputovaly buňky mláďat až k ráně. U lidí pomoc zatím nikdo nedokázal.",
+     "en": "In mice with an injured heart, cells from their young travelled to the wound. In people, nobody has yet proved that they help."
     },
     "lenoch": {
      "cs": "U myší šly buňky mláďat k poraněnému srdci mámy.",
@@ -3046,8 +3046,8 @@
    },
    {
     "popis": {
-     "cs": "Funguje to i obráceně. Buňky mámy přecházejí do dítěte a mohou v něm zůstat desítky let. Nejspíš tedy nosíš pár buněk své mámy.",
-     "en": "It works the other way too. The mother’s cells cross into the child and can stay for decades. So you probably carry a few of your mother’s cells."
+     "cs": "Funguje to i obráceně. Nejspíš tedy nosíš pár buněk své mámy.",
+     "en": "It works the other way too. So you probably carry a few of your mother's cells."
     },
     "lenoch": {
      "cs": "I dítě si nechá pár buněk své mámy.",
@@ -3064,12 +3064,8 @@
    },
    "p": [
     {
-     "cs": "První stopu našel v roce 1893 německý lékař Georg Schmorl. V plicích žen, které zemřely kolem porodu, viděl velké buňky z placenty. Usoudil, že se tam musely dostat krví.",
-     "en": "The German doctor Georg Schmorl found the first clue in 1893. In the lungs of women who had died around childbirth he saw large cells from the placenta. He concluded they must have travelled there in the blood."
-    },
-    {
-     "cs": "Dnes víme, že je to běžné. V první třetině těhotenství se buňky dítěte najdou v krvi asi čtvrtiny žen. V poslední třetině je to 40 až 70 procent.",
-     "en": "Today we know this is common. In the first third of pregnancy, the baby’s cells are found in the blood of about a quarter of women. In the last third it is 40 to 70 percent."
+     "cs": "První stopu našel v roce 1893 německý lékař Georg Schmorl. Dnes víme, že je to běžné. V poslední třetině těhotenství mají buňky dítěte v krvi 4 až 7 žen z deseti.",
+     "en": "The German doctor Georg Schmorl found the first trace in 1893. Today we know it is common. In the last third of pregnancy, 4 to 7 women in ten have the child's cells in their blood."
     }
    ],
    "obr": {
@@ -3406,12 +3402,8 @@
    },
    "p": [
     {
-     "cs": "Genetička Diana Bianchiová se v roce 1996 podívala na osm žen, které už těhotné nebyly. Všechny měly syna, narozeného před půl rokem až 27 lety. Mužskou DNA našla u šesti z nich.",
-     "en": "In 1996 the geneticist Diana Bianchi looked at eight women who were no longer pregnant. All had a son, born between six months and 27 years earlier. She found male DNA in six of them."
-    },
-    {
-     "cs": "Buňka z těhotenství by tak dlouho sama nevydržela. Vědci proto soudí, že šlo o buňky, které se umějí dál dělit a doplňovat.",
-     "en": "A single cell from pregnancy would hardly last that long. So the scientists think these were cells that can keep dividing and renewing themselves."
+     "cs": "V roce 1996 hledala genetička Diana Bianchiová mužskou DNA u osmi maminek synů. Našla ji u šesti. Jedna buňka by tak dlouho nevydržela, musí se tedy umět dělit a doplňovat.",
+     "en": "In 1996 the geneticist Diana Bianchi looked for male DNA in eight mothers of sons. She found it in six. A single cell would not last that long, so these must be able to divide and renew."
     }
    ],
    "obr": {
@@ -3720,12 +3712,8 @@
    },
    "p": [
     {
-     "cs": "V roce 2012 prohledali vědci ze Seattlu mozky 59 zemřelých žen. U 37 z nich našli mužskou DNA. Nejstarší bylo 94 let.",
-     "en": "In 2012 scientists in Seattle searched the brains of 59 women who had died. In 37 of them they found male DNA. The oldest had been 94."
-    },
-    {
-     "cs": "Ženy s Alzheimerovou nemocí ji měly méně často. To ale neznamená, že buňky synů mozek chrání. Může za tím být něco úplně jiného a žen bylo málo.",
-     "en": "Women with Alzheimer’s disease had it less often. That does not mean a son’s cells protect the brain. Something else may be behind it, and the study was small."
+     "cs": "V roce 2012 našli vědci ze Seattlu mužskou DNA v mozku 37 z 59 zemřelých žen. Ženy s Alzheimerovou nemocí ji měly méně často. To ale neznamená, že buňky synů mozek chrání.",
+     "en": "In 2012 scientists from Seattle found male DNA in the brains of 37 of 59 women who had died. Women with Alzheimer's disease had it less often. That does not mean sons' cells protect the brain."
     }
    ],
    "graf": {
@@ -3761,111 +3749,6 @@
      }
     ]
    }
-  },
-  {
-   "h": {
-    "cs": "Pomocníci, nebo hosté?",
-    "en": "Helpers or guests?"
-   },
-   "p": [
-    {
-     "cs": "Buňky dětí se našly v zahojených jizvách. Častější byly i u některých nemocí, kdy tělo útočí samo na sebe (autoimunitní nemoci). Jinde výsledky vyšly opačně nebo vůbec.",
-     "en": "Children’s cells were found in healed scars. They were also more common in some illnesses in which the body attacks itself (autoimmune diseases). Elsewhere the results came out the other way, or not at all."
-    },
-    {
-     "cs": "Bioložka Amy Boddyová a její kolegové nabízejí vysvětlení. Dítěti se hodí zdravá máma, ale taky máma, která mu dá co nejvíc mléka a tepla. Buňky by tak mohly někdy pomáhat a jindy si říkat o víc. Je to zatím jen úvaha.",
-     "en": "The biologist Amy Boddy and her colleagues offer an explanation. A child benefits from a healthy mother, but also from one who gives it as much milk and warmth as possible. So the cells might sometimes help and sometimes ask for more. For now this is only an idea."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0.45,
-     6.4,
-     4.2
-    ],
-    "prvky": {
-     "v": {
-      "typ": "vaha",
-      "pos": [
-       0,
-       -1
-      ],
-      "m": 1.8,
-      "kolebani": 3
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "pomáhají?",
-       "en": "helping?"
-      },
-      "u": [
-       -1.75,
-       -1.1
-      ]
-     },
-     {
-      "text": {
-       "cs": "škodí?",
-       "en": "harming?"
-      },
-      "u": [
-       1.75,
-       -1.1
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "Máma v tobě",
-    "en": "Your mother in you"
-   },
-   "p": [
-    {
-     "cs": "Placenta propouští buňky i druhým směrem. Buňky mámy se našly v tkáních plodů i kojenců a mohou v člověku vydržet desítky let.",
-     "en": "The placenta lets cells through in the other direction as well. The mother’s cells have been found in the tissues of fetuses and babies, and they can last in a person for decades."
-    },
-    {
-     "cs": "Vědci dokonce uvažují, že by se do dítěte mohly dostat i buňky staršího sourozence nebo babičky, které už v mámě byly. Potvrzené to zatím není.",
-     "en": "Scientists even wonder whether cells of an older sibling or a grandmother, already living in the mother, might reach the baby too. This has not been confirmed."
-    }
-   ],
-   "obr": {
-    "krok": 5,
-    "u": 1,
-    "kamera": [
-     120.1,
-     0.1,
-     7,
-     4.7
-    ],
-    "popisky": [
-     {
-      "text": {
-       "cs": "buňky mámy",
-       "en": "mother’s cells"
-      },
-      "u": [
-       120.25,
-       1.6
-      ]
-     },
-     {
-      "text": {
-       "cs": "buňky dítěte",
-       "en": "child’s cells"
-      },
-      "u": [
-       120.25,
-       -2.15
-      ]
-     }
-    ]
-   }
   }
  ],
  "priklad": {
@@ -3875,12 +3758,8 @@
   },
   "p": [
    {
-    "cs": "V krvi těhotné ženy neplavou jen celé buňky, ale i volné kousky DNA dítěte. Může jich být až šest procent ze všech volných kousků.",
-    "en": "A pregnant woman’s blood carries not only whole cells but also loose pieces of the baby’s DNA. They can make up as much as six percent of all the loose pieces."
-   },
-   {
-    "cs": "Lékaři toho dnes využívají. Z obyčejného odběru krve mámy umějí odhadnout, jestli má dítě některé vrozené vady. Nemusí se tak hned píchat do břicha pro vzorek plodové vody, což je pro těhotenství o něco rizikovější. Podezřelý výsledek se ale musí ověřit dalším vyšetřením.",
-    "en": "Doctors make use of this today. From an ordinary blood sample of the mother they can estimate whether the baby has certain inborn conditions. That often avoids a needle into the belly to sample the fluid around the baby, which carries a little more risk. But a suspicious result has to be confirmed by further tests."
+    "cs": "V krvi těhotné ženy plavou i volné kousky DNA dítěte. Lékaři z nich umějí odhadnout, jestli má některé vrozené vady. Podezřelý výsledek se musí ověřit dalším vyšetřením.",
+    "en": "Loose pieces of the child's DNA also float in a pregnant woman's blood. Doctors can use them to estimate whether the child has certain congenital conditions. A suspicious result must be confirmed by another test."
    }
   ],
   "obr": {
@@ -4009,12 +3888,8 @@
  },
  "pohled": [
   {
-   "cs": "Chromozom Y v ženě nemusí pocházet jen od syna. Mohla ho získat od dvojčete, od staršího bratra přes mámu, nebo z těhotenství, které skončilo dřív, než o něm věděla. A protože jde o pár buněk, může výsledek zkazit i nečistota v laboratoři.",
-   "en": "A Y chromosome in a woman need not come from a son. She may have got it from a twin, from an older brother through her mother, or from a pregnancy that ended before she knew of it. And since only a few cells are involved, contamination in the laboratory can also spoil the result."
-  },
-  {
-   "cs": "O buňkách v mámě se píše hodně dojemných věcí. Že má máma děti „navždy v srdci“, je hezké, ale věda umí říct jen to, že tam někdy jsou. Proč, to ještě neví.",
-   "en": "Many touching things are written about these cells. That a mother carries her children “in her heart forever” is a nice thought, but science can only say that the cells are sometimes there. Why is still unknown."
+   "cs": "Chromozom Y nemusí být od syna. Žena ho mohla získat od dvojčete, od staršího bratra přes mámu, nebo z těhotenství, o kterém nevěděla. U pár buněk může výsledek zkazit i nečistota v laboratoři.",
+   "en": "A Y chromosome need not come from a son. A woman could have got it from a twin, from an older brother through her mother, or from a pregnancy she never knew about. With so few cells, contamination in the lab can also spoil the result."
   }
  ],
  "otazky": [
