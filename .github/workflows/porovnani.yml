@@ -15,11 +15,14 @@ jobs:
       sady: ${{ steps.s.outputs.sady }}
     steps:
       - uses: actions/checkout@v4
-        with: { persist-credentials: false }
+        with: { persist-credentials: false, ref: main }
       - id: s
-        run: echo "sady=$(jq -c .sady vyroba/test.json)" >> "$GITHUB_OUTPUT"
+        run: | # model, který už má na webu lekci, se znovu neplatí
+          S=$(jq -r '.sady[]' vyroba/test.json | while read -r s; do [ "$(jq -r .zobrazit "testy/$s/vysledek.json" 2>/dev/null)" = true ] || echo "$s"; done | jq -Rnc '[inputs]')
+          echo "sady=$S" >> "$GITHUB_OUTPUT"
   model:
     needs: sady
+    if: needs.sady.outputs.sady != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     permissions:
@@ -32,7 +35,7 @@ jobs:
         sada: ${{ fromJson(needs.sady.outputs.sady) }}
     steps:
       - uses: actions/checkout@v4
-        with: { persist-credentials: false }
+        with: { persist-credentials: false, ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12', cache: pip, cache-dependency-path: vyroba/requirements.txt }
       - run: pip install -q -r vyroba/requirements.txt && python -m playwright install --with-deps chromium

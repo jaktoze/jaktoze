@@ -1,11 +1,8 @@
 {
- "pokus": 2,
+ "pokus": 3,
  "sady": [
-  "haiku",
   "deepseek-flash",
-  "deepseek-pro",
-  "sonnet",
-  "opus"
+  "deepseek-pro"
  ],
  "tema": {
   "tema": "Proč je v létě tepleji než v zimě. Většina lidí si myslí, že je to tím, že je Země v létě blíž Slunci.",
@@ -14,5 +11,12 @@
    "en": "space and mathematics"
   },
   "id": "leto-a-zima"
- }
+ },
+ "poradi": [
+  "haiku",
+  "deepseek-flash",
+  "deepseek-pro",
+  "sonnet",
+  "opus"
+ ]
 }

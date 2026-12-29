@@ -103,7 +103,7 @@ class Hovor:
         s.z.append({"role": "user", "content": obsah if isinstance(obsah, list) else [{"type": "text", "text": obsah}]}); text = ""
         for _ in range(60):
             if utraceno() > SADA["rozpocet"]: raise Dost(f"lekce překročila rozpočet {SADA['rozpocet']} $")
-            p = dict(model=s.model, max_tokens=NAS["max_tokens"], system=[{"type": "text", "text": s.zadani}], messages=s.z, output_config={"effort": "high" if s.ds and s.usili == "medium" else s.usili})
+            p = dict(model=s.model, max_tokens=NAS["max_tokens"]["deepseek" if s.ds else "claude"], system=[{"type": "text", "text": s.zadani}], messages=s.z, output_config={"effort": "high" if s.ds and s.usili == "medium" else s.usili})
             if not s.ds: p["cache_control"] = {"type": "ephemeral"}
             if s.nastroje: p["tools"] = s.nastroje
             zac = time.time()
@@ -125,7 +125,9 @@ class Hovor:
             if r.stop_reason == "tool_use":
                 s.z.append({"role": "user", "content": [{"type": "tool_result", "tool_use_id": b.id, "content": precti_stranku(b.input.get("url", ""), b.input.get("od", 0)) if b.name == "precti_stranku" else "Neznámý nástroj."} for b in r.content if b.type == "tool_use"]}); continue
             if r.stop_reason == "refusal": raise Dost("AI téma odmítla")
-            if r.stop_reason == "max_tokens": raise Dost("odpověď byla moc dlouhá")
+            if r.stop_reason == "max_tokens":  # přemýšlel moc dlouho: jednou zkusit znovu s menším úsilím
+                if s.usili == "low": raise Dost("odpověď byla moc dlouhá")
+                s.z.pop(); s.usili = "low"; continue
             k = max([i for i, b in enumerate(r.content) if b.type not in ("text", "thinking", "redacted_thinking")], default=-1); T = ["".join(b.text for b in q if b.type == "text") for q in (r.content[k + 1:], r.content)]  # odpověď je až za posledním hledáním
             return T[0] if "{" in T[0] else T[1]
         raise Dost("AI se zacyklila v hledání")

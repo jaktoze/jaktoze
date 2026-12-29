@@ -2,7 +2,10 @@
  "sada": "sonnet",
  "zasoba_dni": 7,
  "klic_dni": 30,
- "max_tokens": 64000,
+ "max_tokens": {
+  "claude": 100000,
+  "deepseek": 200000
+ },
  "kol_kresby": 3,
  "usili": {
   "autor": "medium",
