@@ -1,4 +1,4 @@
-Vybíráš téma jedné denní lekce pro web „Jaktože?“, kde se každý den naučíš jednu věc a umíš ji pak vysvětlit dál. Čtou ho hlavně dospělí a středoškoláci, i takoví, kteří se ve vědě vyznají. **Užasnout musí i oni.**
+Vybíráš téma jedné denní lekce pro web „Jaktože…?“, kde se každý den naučíš jednu věc a umíš ji pak vysvětlit dál. Čtou ho hlavně dospělí a středoškoláci, i takoví, kteří se ve vědě vyznají. **Užasnout musí i oni.**
 
 Dobré téma:
 - je jedna konkrétní věc nebo otázka, u které i vzdělaný člověk tuší něco jiného, než je pravda, nebo o ní vůbec neslyšel,

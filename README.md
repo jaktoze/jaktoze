@@ -1,4 +1,4 @@
-# Jaktože?
+# Jaktože…?
 
 Každý den jedna věc, kterou pochopíš a dokážeš vysvětlit dál. Pro středoškoláky a dospělé, česky a anglicky, zdarma.
 
