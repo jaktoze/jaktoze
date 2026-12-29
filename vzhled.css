@@ -87,3 +87,5 @@ details{box-shadow:0 1px 0 var(--li),0 -1px 0 var(--li)}summary{min-height:60px;
 }
 @media (min-width:1000px) and (max-width:1250px){.hl #dny{gap:2px}#zah .in{width:480px}#lin .st,#lin.sh .st{right:calc(var(--kraj) + 420px)}#lin .tx,#lin.sh .tx{width:380px}#lin .tx p{font-size:38px}#n{grid-template-columns:minmax(0,1fr) 360px;gap:40px}.lek .nazev{font-size:20px;max-width:200px}.cesta{flex-basis:58vw}.od{gap:0 50px}.karty{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1000px){#zah .siroke{width:auto;padding:0 40px}.lek .ry{margin-right:-60px}}
+@media(max-width:359px){.hl .zn{font-size:22px}.hl button:not(.zn){padding:0 7px;gap:5px}.hl .ry{width:36px}}
+@media(min-width:1000px){.hl #dny{translate:0 8px}}
