@@ -8,7 +8,7 @@
 <script type="importmap">{"imports":{"./ctecka.js":"./ctecka-56ded01e.js","./jeviste.js":"./jeviste-959f7182.js","./kresby.js":"./kresby-a68b91ac.js","./modely.js":"./modely-c32f83fa.js","./modely2.js":"./modely2-5903ee25.js","./nahraj.js":"./nahraj-c04f5cca.js","./obraz.js":"./obraz-b1ff7c62.js","./platno.js":"./platno-2f0f406d.js","./qr.js":"./qr-c0916b67.js","./spravce.js":"./spravce-ae1c3370.js","./stahni.js":"./stahni-64c01da8.js","./stavebnice.js":"./stavebnice-724c9f06.js"}}</script>
 <link rel="preload" href="tyden.json" as="fetch" crossorigin><link rel="preload" href="pisma/caveat-brush-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="modulepreload" href="obraz-b1ff7c62.js"><link rel="modulepreload" href="platno-2f0f406d.js"><link rel="modulepreload" href="kresby-a68b91ac.js"><link rel="preload" href="pisma/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="pisma/onest-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:Onest;src:url(pisma/onest-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Caveat Brush';src:url(pisma/caveat-brush-latin-400-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Onest;src:url(pisma/onest-latin-ext-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Caveat Brush';src:url(pisma/caveat-brush-latin-ext-400-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}</style>
-<link rel="stylesheet" href="styl-df2f4243.css">
+<link rel="stylesheet" href="styl-afcba18b.css">
 </head><body>
 <div id="app"></div><noscript><div class="in" style="padding:40px 22px"><h1>Jaktože…?</h1><p>Každý den jedna věc, kterou pochopíš a dokážeš vysvětlit dál.</p><p><a href="lekce/">Všechny lekce</a></p></div></noscript><div class="jev" id="jev"></div>
 <script type="module">
@@ -186,7 +186,7 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('button,a
  else if(d.sou)stahni(b)
  else if(d.kap)$('#k'+d.kap)?.scrollIntoView({behavior:klid()?'auto':'smooth'})
  else if(d.lp){lin=Math.max(0,lin+ +d.lp);linKrok()}
- else if(d.o){if(S.done)return;S.tip=+d.o;S.done=1;uloz();b.classList.add('vyb');const id=D.id,c=chci==='line'?'line':'naplno';chci='';setTimeout(()=>{if(poh!=='zahada'||D.id!==id)return;history.replaceState(null,'','#'+id+'-'+c);smer()},klid()?200:420)}
+ else if(d.o){if(S.done)return;S.tip=+d.o;S.done=1;uloz();b.classList.add('muj');const id=D.id,c=chci==='line'?'line':'naplno';chci='';setTimeout(()=>{if(poh!=='zahada'||D.id!==id)return;history.replaceState(null,'','#'+id+'-'+c);smer()},klid()?200:420)}
  else if(d.o2){if(S.tip2!=null)return;S.tip2=+d.o2;uloz();$('#q').innerHTML=otazky();const z=$('#q .kdl');z.focus({preventScroll:true});z.scrollIntoView({block:'nearest',behavior:klid()?'auto':'smooth'})}
  else if('tipdal'in d)tipDal()
  else if(d.q){S.q[d.q]=+d.a;S.qi=+d.q;const v=kvizStav();if(v.o===v.n)zapisKviz(v.b,v.n);uloz();$('#q').innerHTML=otazky();const z=$('#q .kdl');z.focus({preventScroll:true});z.scrollIntoView({block:'nearest',behavior:klid()?'auto':'smooth'})}
@@ -197,7 +197,7 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('button,a
 addEventListener('keydown',v=>{if(['uvod','temata','postup'].includes(poh)||!D)return;if(v.key==='Escape')jdi(D.id);if(poh!=='line')return;if(v.key==='ArrowRight'&&lin<D.nakres.kroky.length-1){lin++;linKrok()}if(v.key==='ArrowLeft'&&lin){lin--;linKrok()}});
 addEventListener('hashchange',smer);
 /* web se sám obnoví, když vyjde nová verze: po otevření, po návratu do karty a při přechodu mezi stránkami. Rozečtenou lekci ani správu nepřeruší */
-const VERZE='7447da15d3';let nova='',naposled=0,obBezi=false;
+const VERZE='533ff9d122';let nova='',naposled=0,obBezi=false;
 const smi=()=>nova&&nova!==VERZE&&!obBezi&&!document.hidden&&['uvod','temata','o','postup'].includes(poh)&&!$('dialog[open]');
 /* síť GitHubu může chvíli po nahrání vracet starou stránku, proto se přepíná, až když přišla opravdu nová */
 async function obnov(){if(!smi())return;obBezi=true;const je=async u=>{try{return(await(await fetch(u,{cache:'reload'})).text()).includes(`VERZE='${nova}'`)}catch{return false}};let u=await je('/')?'/':await je('/?v='+nova)?'/?v='+nova:'';obBezi=false;if(!u){setTimeout(zjisti,30000);return}if(!smi())return;
