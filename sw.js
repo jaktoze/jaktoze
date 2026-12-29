@@ -1,5 +1,5 @@
 // Uloží web do telefonu: příště se otevře hned a funguje i bez signálu.
-const V = 'jaktoze-2612291347', OBRAZKY = /\.(woff2|ttf|webp|jpg|png)$|zeme(110)?\.json$|\/(d3-|fontkit|pdf-lib|pptxgen)[^/]*\.js$/;
+const V = 'jaktoze-2612291348', OBRAZKY = /\.(woff2|ttf|webp|jpg|png)$|zeme(110)?\.json$|\/(d3-|fontkit|pdf-lib|pptxgen)[^/]*\.js$/;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
