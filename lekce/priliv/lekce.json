@@ -2808,6 +2808,54 @@
     "cs": "Voda by se pořád hromadila na dvou místech. Žádné pobřeží by pod nimi ale neprojíždělo, a tak by se hladina neměnila.",
     "en": "Water would still gather in two places. But no coast would pass beneath them, so the level would not change."
    }
+  },
+  {
+   "q": {
+    "cs": "Proč je v zálivu Fundy příliv mnohem vyšší než na kraji oceánu?",
+    "en": "Why is the tide in the Bay of Fundy much higher than at the edge of the ocean?"
+   },
+   "a": [
+    {
+     "cs": "Záliv se zužuje a voda se kýve v rytmu přílivu",
+     "en": "The bay narrows and its water sways in time with the tide"
+    },
+    {
+     "cs": "Měsíc nad ním stojí níž, a proto táhne víc",
+     "en": "The Moon hangs lower above it, so it pulls harder"
+    },
+    {
+     "cs": "Řeky do něj přinášejí hodně vody navíc",
+     "en": "Rivers bring a lot of extra water into it"
+    }
+   ],
+   "proc": {
+    "cs": "Voda má v zúženém místě méně prostoru, a tak musí nahoru. A příliv do ní strká skoro ve stejném rytmu, jako se sama kýve. Je to jako houpačka.",
+    "en": "In a narrowing bay the water has less room, so it must go up. And the tide pushes it almost in the same rhythm as it sways by itself. It works like a swing."
+   }
+  },
+  {
+   "q": {
+    "cs": "Kdy stoupá moře nejvíc?",
+    "en": "When does the sea rise the most?"
+   },
+   "a": [
+    {
+     "cs": "V novu a v úplňku",
+     "en": "At new moon and full moon"
+    },
+    {
+     "cs": "Jen v úplňku",
+     "en": "Only at full moon"
+    },
+    {
+     "cs": "Když je na obloze půlměsíc",
+     "en": "When there is a half moon"
+    }
+   ],
+   "proc": {
+    "cs": "Slunce, Země a Měsíc jsou tehdy skoro v jedné přímce a oba přílivy se sečtou. Záleží na poloze, ne na tom, kolik Měsíce svítí.",
+    "en": "The Sun, the Earth and the Moon are then almost in one line and both tides add up. What matters is their position, not how much of the Moon is lit."
+   }
   }
  ],
  "dal": {

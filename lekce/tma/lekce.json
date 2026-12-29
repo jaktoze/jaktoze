@@ -4463,6 +4463,54 @@
     "cs": "Ve velkém hustém lese by pohled všude narazil na kmen. Tma mezi hvězdami říká něco podobného: hvězd, jejichž světlo už doletělo, je na celou oblohu málo.",
     "en": "In a big dense forest your gaze would hit a trunk everywhere. The dark between stars says something similar: the stars whose light has arrived are too few for the whole sky."
    }
+  },
+  {
+   "q": {
+    "cs": "Představ si vesmír bez konce, kde hvězdy svítí odjakživa. Je v něm i spousta tmavého prachu. Jaká je obloha?",
+    "en": "Imagine an endless universe where stars have always shone. It also holds a lot of dark dust. What does the sky look like?"
+   },
+   "a": [
+    {
+     "cs": "Září, prach se rozpálil a svítí taky",
+     "en": "It shines, the dust got hot and glows too"
+    },
+    {
+     "cs": "Je tmavá, prach světlo navždy pohltil",
+     "en": "It is dark, the dust swallowed the light for good"
+    },
+    {
+     "cs": "Je tmavá jen tam, kde je prachu víc",
+     "en": "It is dark only where there is more dust"
+    }
+   ],
+   "proc": {
+    "cs": "Prach pohlcené světlo nezničí, ale zahřeje se jím. Kdyby na něj hvězdy svítily věčně, rozpálil by se a svítil by taky.",
+    "en": "Dust does not destroy the light it swallows, it gets warm from it. If stars shone on it forever, it would get hot and glow too."
+   }
+  },
+  {
+   "q": {
+    "cs": "Kdyby tvoje oči viděly mikrovlny (záření jako v mikrovlnné troubě), co by se na noční obloze změnilo?",
+    "en": "If your eyes could see microwaves (radiation like in a microwave oven), what would change in the night sky?"
+   },
+   "a": [
+    {
+     "cs": "Uviděl bys záři ze všech směrů",
+     "en": "You would see a glow from every direction"
+    },
+    {
+     "cs": "Nic, byla by stejně tmavá",
+     "en": "Nothing, it would be just as dark"
+    },
+    {
+     "cs": "Uviděl bys jen jasnější hvězdy",
+     "en": "You would only see brighter stars"
+    }
+   ],
+   "proc": {
+    "cs": "Letí k nám světlo z doby asi 380 000 let po začátku vesmíru. Rozpínání mu natáhlo vlny asi 1 100krát, a tak je z něj mikrovlnné záření.",
+    "en": "Light from about 380,000 years after the start of the universe still reaches us. Expansion stretched its waves about 1,100 times, so now it is microwaves."
+   }
   }
  ],
  "dal": {

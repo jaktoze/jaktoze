@@ -1849,6 +1849,54 @@
     "cs": "Při menší rychlosti křídlo ohne méně vzduchu. Musí ho tedy ohnout víc dolů. Jen nesmí přehnat náklon, jinak se vzduch od křídla odtrhne.",
     "en": "At lower speed the wing bends less air. So it must bend it down more. But the tilt must not go too far, or the air breaks away from the wing."
    }
+  },
+  {
+   "q": {
+    "cs": "Pilot natáčí křídlo čím dál víc. Co se obvykle stane kolem 15 stupňů?",
+    "en": "A pilot tilts the wing more and more. What usually happens at around 15 degrees?"
+   },
+   "a": [
+    {
+     "cs": "Vzduch se odtrhne a křídlo zvedá méně",
+     "en": "The air breaks away and the wing lifts less"
+    },
+    {
+     "cs": "Křídlo zvedá pořád víc a víc",
+     "en": "The wing keeps lifting more and more"
+    },
+    {
+     "cs": "Vzduch nad křídlem se úplně zastaví",
+     "en": "The air above the wing stops completely"
+    }
+   ],
+   "proc": {
+    "cs": "Víc natočené křídlo zvedá silněji, ale jen do určité meze. Pak už vzduch nestačí sledovat jeho povrch.",
+    "en": "A wing tilted more lifts harder, but only up to a limit. Then the air can no longer follow its surface."
+   }
+  },
+  {
+   "q": {
+    "cs": "Dva obláčky kouře dorazí ke křídlu najednou. Jeden letí nad ním, druhý pod ním. Který bude vzadu dřív?",
+    "en": "Two puffs of smoke reach the wing together. One goes over it, the other under it. Which gets to the back first?"
+   },
+   "a": [
+    {
+     "cs": "Ten horní",
+     "en": "The upper one"
+    },
+    {
+     "cs": "Ten spodní",
+     "en": "The lower one"
+    },
+    {
+     "cs": "Oba stejně",
+     "en": "Both at once"
+    }
+   ],
+   "proc": {
+    "cs": "Ukázal to pokus s kouřem. Vzduch nad křídlem letí rychleji a ten spodní předběhne. Nic je nenutí se vzadu potkat.",
+    "en": "An experiment with smoke showed it. The air above the wing flies faster and gets ahead of the lower air. Nothing forces them to meet at the back."
+   }
   }
  ],
  "dal": {

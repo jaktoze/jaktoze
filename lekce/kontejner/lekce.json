@@ -8191,6 +8191,54 @@
     "cs": "Vlastní rozměr funguje, dokud bednu veze jen technika postavená pro ni. Jakmile ji má převzít někdo cizí, nemusí mu sedět.",
     "en": "Your own size works as long as only machines built for it carry the box. Once someone else has to take it, it may not fit."
    }
+  },
+  {
+   "q": {
+    "cs": "Proč se kontejnery zpočátku nedaly snadno předávat mezi firmami?",
+    "en": "Why was it hard at first to pass containers between companies?"
+   },
+   "a": [
+    {
+     "cs": "Každá firma měla jinou délku",
+     "en": "Each company had its own length"
+    },
+    {
+     "cs": "Jeřáby ještě nikdo nevynalezl",
+     "en": "Nobody had invented cranes yet"
+    },
+    {
+     "cs": "Zboží se v nich hodně rozbíjelo",
+     "en": "Goods often broke inside them"
+    }
+   ],
+   "proc": {
+    "cs": "McLean používal bedny dlouhé asi 10 metrů, jiná firma asi 7. Jeřáb nebo loď na jednu délku si s druhou neporadily. Společné délky se dohodly až v roce 1964.",
+    "en": "McLean used boxes about 10 metres long, another company about 7. A crane or ship made for one length could not handle the other. Common lengths were agreed only in 1964."
+   }
+  },
+  {
+   "q": {
+    "cs": "V 70. letech doprava do Evropy zdražila, i když už jezdily kontejnery. Co z toho plyne?",
+    "en": "In the 1970s shipping to Europe got more expensive, even though containers were already in use. What does that tell us?"
+   },
+   "a": [
+    {
+     "cs": "Samo o sobě nic, zdražilo i palivo a přístavy",
+     "en": "Nothing by itself, fuel and ports got pricier too"
+    },
+    {
+     "cs": "Kontejnery dopravu určitě prodražily",
+     "en": "Containers surely made shipping more expensive"
+    },
+    {
+     "cs": "Kontejnery ve skutečnosti nic neušetřily",
+     "en": "Containers did not really save anything"
+    }
+   ],
+   "proc": {
+    "cs": "Cenu ovlivňuje víc věcí najednou. Ekonom David Hummels z čísel usuzuje, že kontejnery opravdu šetřily, jen zdražení paliva a přístavů bylo větší.",
+    "en": "Many things affect the price at once. Economist David Hummels concludes from the numbers that containers really saved money, but the rise in fuel and port costs was bigger."
+   }
   }
  ],
  "dal": {

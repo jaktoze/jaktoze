@@ -3373,6 +3373,54 @@
     "cs": "Díra vznikne jen tam, kde se dráty musí protáhnout mezi buňkami. Tady jsou od začátku za nimi. Co udělají potom, už nevadí.",
     "en": "A hole forms only where wires have to squeeze between the cells. Here they are behind them from the start. What they do later makes no difference."
    }
+  },
+  {
+   "q": {
+    "cs": "Co v místě slepé skvrny chybí?",
+    "en": "What is missing at the blind spot?"
+   },
+   "a": [
+    {
+     "cs": "Buňky, které vnímají světlo",
+     "en": "Cells that sense light"
+    },
+    {
+     "cs": "Světlo, čočka ho tam nepošle",
+     "en": "Light, the lens sends none there"
+    },
+    {
+     "cs": "Dráty, které vedou do mozku",
+     "en": "Wires that lead to the brain"
+    }
+   ],
+   "proc": {
+    "cs": "Dráty tudy naopak odcházejí z oka ven, a proto tam na buňky nezbylo místo. Světlo sem dopadá, ale nemá ho co zachytit.",
+    "en": "The wires do the opposite, they leave the eye right here, so there was no room for the cells. Light lands here, but nothing can catch it."
+   }
+  },
+  {
+   "q": {
+    "cs": "Lidé v pokusu vybírali mezi kruhem, který oko vidělo celý, a kruhem, kterému střed domyslel mozek. Co dělali?",
+    "en": "In an experiment people chose between a circle the eye saw whole and one whose middle the brain filled in. What did they do?"
+   },
+   "a": [
+    {
+     "cs": "Častěji věřili tomu domyšlenému",
+     "en": "They trusted the filled-in one more often"
+    },
+    {
+     "cs": "Častěji věřili tomu skutečnému",
+     "en": "They trusted the real one more often"
+    },
+    {
+     "cs": "Vybírali oba zhruba stejně často",
+     "en": "They chose both about equally often"
+    }
+   ],
+   "proc": {
+    "cs": "Domyšlený kruh zvolili asi v 65 případech ze 100. Doplněný obraz působí stejně skutečně jako pravý. Proč mu lidé věří dokonce víc, se zatím jistě neví.",
+    "en": "They picked the filled-in circle about 65 times out of 100. The filled-in picture feels just as real as the true one. Why people trust it even more is not yet known for sure."
+   }
   }
  ],
  "dal": {

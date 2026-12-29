@@ -6342,6 +6342,54 @@
     "cs": "Nic by ji nechránilo a hlen by zůstal tuhý, takže by se jím neprotáhla. Ověřily to pokusy na selatech.",
     "en": "Nothing would protect it, and the mucus would stay stiff, so it could not get through. Experiments on piglets confirmed this."
    }
+  },
+  {
+   "q": {
+    "cs": "Marshall bakterii vypil a dostal zánět žaludku. Co tím ukázal?",
+    "en": "Marshall drank the bacteria and got an inflamed stomach. What did that show?"
+   },
+   "a": [
+    {
+     "cs": "Že bakterie dělá zánět",
+     "en": "That the bacterium causes inflammation"
+    },
+    {
+     "cs": "Že bakterie dělá vředy",
+     "en": "That the bacterium causes ulcers"
+    },
+    {
+     "cs": "Že bakterie je neškodná",
+     "en": "That the bacterium is harmless"
+    }
+   ],
+   "proc": {
+    "cs": "Vřed nedostal a pokus skončil po dvou týdnech. Že bakterie často stojí i za vředy, ukázaly až pokusy s léčbou.",
+    "en": "He got no ulcer, and the experiment ended after two weeks. Only the treatment trials showed that the bacterium is often behind ulcers too."
+   }
+  },
+  {
+   "q": {
+    "cs": "Proč vědci rozdělili pacienty do dvou skupin losem?",
+    "en": "Why did scientists split the patients into two groups by lot?"
+   },
+   "a": [
+    {
+     "cs": "Aby si byly obě skupiny podobné",
+     "en": "So that both groups were alike"
+    },
+    {
+     "cs": "Aby měl každý šanci na lék",
+     "en": "So that everyone had a chance of the drug"
+    },
+    {
+     "cs": "Aby byl pokus rychleji hotový",
+     "en": "So that the trial finished sooner"
+    }
+   ],
+   "proc": {
+    "cs": "Kdyby léčbu dostali třeba jen mladší lidé, nebylo by jasné, co pomohlo. Mohla to být léčba, ale i věk.",
+    "en": "If only younger people had got the treatment, for example, it would not be clear what helped. It could be the treatment, but also their age."
+   }
   }
  ],
  "dal": {

@@ -4212,6 +4212,54 @@
     "cs": "Loď bude nahoře lehčí a zavřenými okny voda jen tak nenateče. S dalším kamenem by seděla hlouběji a otevřená okna by byla blíž k hladině. Děla u jednoho boku by ji naklonila hned.",
     "en": "The ship gets lighter on top, and water cannot easily come in through closed windows. More stone would make her sit deeper, with the open windows closer to the water. Guns on one side would tip her at once."
    }
+  },
+  {
+   "q": {
+    "cs": "Proč stavitelé nedali na dno Vasy víc kamene?",
+    "en": "Why did the builders not put more stone at the bottom of the Vasa?"
+   },
+   "a": [
+    {
+     "cs": "Nevešel se a loď by seděla hlouběji",
+     "en": "It did not fit and the ship would sit deeper"
+    },
+    {
+     "cs": "Kámen by loď při náklonu převážil",
+     "en": "The stone would tip a leaning ship over"
+    },
+    {
+     "cs": "Kámen by dole prorazil dřevěné dno",
+     "en": "The stone would break through the wooden bottom"
+    }
+   ],
+   "proc": {
+    "cs": "Na dně už leželo asi 120 tun a víc místa tam nebylo. Těžší loď by navíc klesla a otevřená okna pro děla by byla ještě blíž k vodě.",
+    "en": "About 120 tonnes already lay there and there was no more room. A heavier ship would also sink deeper, with the open gun ports even closer to the water."
+   }
+  },
+  {
+   "q": {
+    "cs": "Co byla podle archeologů hlavní chyba Vasy?",
+    "en": "What was the main fault of the Vasa, according to archaeologists?"
+   },
+   "a": [
+    {
+     "cs": "Část nad vodou byla moc vysoká a těžká",
+     "en": "The part above the water was too tall and heavy"
+    },
+    {
+     "cs": "Děla tvořila většinu váhy celé lodi",
+     "en": "The guns made up most of the ship's weight"
+    },
+    {
+     "cs": "Loď postavili ze shnilého dřeva",
+     "en": "The ship was built of rotten wood"
+    }
+   ],
+   "proc": {
+    "cs": "Nahoře byla loď moc těžká na to, jak malá část byla pod hladinou. Děla tvořila jen asi pět procent její váhy.",
+    "en": "The ship was too heavy at the top for how little of it was under water. The guns made up only about five percent of its weight."
+   }
   }
  ],
  "dal": {

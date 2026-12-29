@@ -2655,6 +2655,54 @@
     "cs": "Pára sama nestačí. Vzduch s ní musí vystoupat a ochladit se. Tady většinou klesá, a tak se víc vody vypaří, než naprší. Páru odnese vítr jinam.",
     "en": "Vapour alone is not enough. The air has to rise with it and cool. Here it mostly sinks, so more water evaporates than falls. The wind carries the vapour elsewhere."
    }
+  },
+  {
+   "q": {
+    "cs": "Proč vzduch od rovníku nedoletí až k pólům?",
+    "en": "Why does the air from the equator not reach the poles?"
+   },
+   "a": [
+    {
+     "cs": "Země se točí a stáčí ho na východ",
+     "en": "The Earth turns and bends it to the east"
+    },
+    {
+     "cs": "Cestou se ochladí a zůstane stát",
+     "en": "It cools on the way and stops moving"
+    },
+    {
+     "cs": "Zastaví ho vysoká pohoří",
+     "en": "High mountains stop it"
+    }
+   ],
+   "proc": {
+    "cs": "Zem na rovníku uhání na východ rychleji než dál od něj. Vzduch si tu rychlost nese s sebou. Stáčí se proto na východ a k pólu se skoro neposouvá.",
+    "en": "The ground at the equator rushes east faster than the ground farther away. The air carries that speed with it. So it bends to the east and hardly moves toward the pole."
+   }
+  },
+  {
+   "q": {
+    "cs": "Poušť Gobi leží dál od rovníku než oba suché pásy. Proč je tam přesto sucho?",
+    "en": "The Gobi Desert lies farther from the equator than the two dry belts. Why is it still dry?"
+   },
+   "a": [
+    {
+     "cs": "Je daleko od moře a za vysokými horami",
+     "en": "It is far from the sea and behind high mountains"
+    },
+    {
+     "cs": "Slunce tam pálí víc než u rovníku",
+     "en": "The Sun burns more there than at the equator"
+    },
+    {
+     "cs": "Písek tam každý déšť hned odvede pryč",
+     "en": "The sand there drains every rain away at once"
+    }
+   ],
+   "proc": {
+    "cs": "Když vzduch stoupá přes hory, vyprší na jejich přední straně. Za hory přijde suchý. Ne každá poušť tedy vzniká pod klesajícím vzduchem.",
+    "en": "When air climbs over mountains, it rains out on their front side. It arrives dry behind them. So not every desert forms under sinking air."
+   }
   }
  ],
  "dal": {

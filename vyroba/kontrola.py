@@ -52,7 +52,7 @@ for j in ("cs", "en"):
         if d[0] > 1.4 * max(d[1:]): err(f"otázka {i+1} {j}: správná odpověď je nápadně nejdelší")
     d = [len(m["t"][j]) for m in z["moznosti"]]
     if d[0] > 1.4 * max(d[1:]): err(f"záhada {j}: správná odpověď je nápadně nejdelší")
-if len(L["otazky"]) != 3 or any(len(o["a"]) != 3 for o in L["otazky"]): err("otázky: 3 otázky po 3 možnostech")
+if len(L["otazky"]) != 5 or any(len(o["a"]) != 3 for o in L["otazky"]): err("otázky: 5 otázek po 3 možnostech")
 # věty musí být krátké, aby lekci zvládl i jedenáctiletý
 for j, prum, nej in (("cs", 11, 20), ("en", 14, 26)):
     vse = []
