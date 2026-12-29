@@ -1,9 +1,6 @@
 {
  "pokus": 3,
- "sady": [
-  "deepseek-flash",
-  "deepseek-pro"
- ],
+ "sady": [],
  "tema": {
   "tema": "Proč je v létě tepleji než v zimě. Většina lidí si myslí, že je to tím, že je Země v létě blíž Slunci.",
   "obor": {
@@ -16,7 +13,6 @@
   "haiku",
   "deepseek-flash",
   "deepseek-pro",
-  "sonnet",
-  "opus"
+  "sonnet"
  ]
 }

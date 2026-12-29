@@ -5007,5 +5007,8 @@
    ]
   }
  },
- "styl": "skicak"
+ "styl": "skicak",
+ "znak": {
+  "typ": "lod"
+ }
 }

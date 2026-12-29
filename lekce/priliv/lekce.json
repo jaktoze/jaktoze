@@ -3030,5 +3030,8 @@
    ]
   }
  },
- "styl": "skicak"
+ "styl": "skicak",
+ "znak": {
+  "typ": "mesic"
+ }
 }

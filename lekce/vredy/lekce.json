@@ -5950,5 +5950,8 @@
    ]
   }
  },
- "styl": "skicak"
+ "styl": "skicak",
+ "znak": {
+  "typ": "bakterie"
+ }
 }
