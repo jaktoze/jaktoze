@@ -1,9 +1,9 @@
 // Uloží web do telefonu: příště se otevře hned a funguje i bez signálu.
-const V = 'jaktoze-2612292005', OBRAZKY = /\.(woff2|ttf|webp|jpg|png)$|zeme(110)?\.json$|\/(d3-|fontkit|pdf-lib|pptxgen|three\.)[^/]*\.js$/;
+const V = 'jaktoze-2612292007', OBRAZKY = /\.(woff2|ttf|webp|jpg|png)$|zeme(110)?\.json$|\/(d3-|fontkit|pdf-lib|pptxgen|three\.)[^/]*\.js$/;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
-  const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin || u.pathname.includes('/testy/') || u.pathname === '/web.json') return; // testy a číslo verze vždy čerstvé
+  const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin || u.pathname === '/web.json') return; // číslo verze vždy čerstvé
   const verze = /-[0-9a-f]{8}\.(js|css)$/.test(u.pathname); // soubor s otiskem obsahu se nikdy nezmění
   e.respondWith(caches.open(V).then(async c => {
     const mam = await c.match(e.request, { ignoreSearch: !verze }); if (mam && verze) return mam;

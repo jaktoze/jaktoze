@@ -69,7 +69,7 @@ for l in ('cs', 'en'):
 nej = VEN[0]['datum'] if VEN else DNES
 U = [('/', nej), ('/lekce/', nej), ('/lekce/en/', nej)] + [(adresa(w['id'], l), w['datum']) for w in VEN for l in ('cs', 'en')]
 zapis(K / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{WEB}{a}</loc><lastmod>{d}</lastmod></url>\n' for a, d in U) + '</urlset>\n')
-zapis(K / 'robots.txt', f'User-agent: *\nAllow: /\nDisallow: /testy/\n\nSitemap: {WEB}/sitemap.xml\n')
+zapis(K / 'robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {WEB}/sitemap.xml\n')
 zapis(K / '404.html', stranka('cs', 'Stránka tu není | Jaktože…?', 'Tahle stránka neexistuje.', '/404.html', '<main class="in clanek"><h1>Tady nic není</h1><p class="uvod">Možná lekce ještě nevyšla, nebo je v adrese překlep.</p><p class="jdi"><a class="a" href="/">Dnešní lekce</a></p></main>', typ='website').replace('<link rel="canonical"', '<meta name="robots" content="noindex"><link rel="canonical"'))
 # náhled odkazu https://jaktoze.cz ve zprávách: obrázek a název lekce, která je právě nahoře
 if VEN:

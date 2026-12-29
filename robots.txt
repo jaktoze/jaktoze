@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /testy/
 
 Sitemap: https://jaktoze.cz/sitemap.xml
