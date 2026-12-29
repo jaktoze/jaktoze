@@ -45,10 +45,44 @@
    ],
    "zobrazit": true,
    "cena_skutecna": 0.52
+  },
+  {
+   "sada": "deepseek-flash",
+   "nazev": "DeepSeek Flash",
+   "cena": 0.1202,
+   "doba": 700,
+   "casti": {
+    "autor": {
+     "doba": 243.4,
+     "cena": 0.0523,
+     "volani": 8
+    },
+    "overovatel": {
+     "doba": 122.5,
+     "cena": 0.0291,
+     "volani": 5
+    },
+    "kreslir": {
+     "doba": 233.0,
+     "cena": 0.0388,
+     "volani": 1
+    }
+   },
+   "modely": {
+    "tema": "deepseek-flash",
+    "autor": "deepseek-flash",
+    "overovatel": "deepseek-flash",
+    "kreslir": "deepseek-flash",
+    "ctenar": "deepseek-flash"
+   },
+   "ok": false,
+   "vady": [
+    "odpověď byla moc dlouhá"
+   ],
+   "zobrazit": false
   }
  ],
  "ceka": [
-  "DeepSeek Flash",
   "DeepSeek Pro (kreslí Flash)",
   "Claude Sonnet 5.6",
   "Claude Opus 5.6"
