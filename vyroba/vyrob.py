@@ -178,7 +178,27 @@ def program(n, *a):
     r = subprocess.run([sys.executable, str(ZDE / n), *a], capture_output=True, text=True, env={**os.environ, "JAKTOZE": str(K)}); return r.returncode, (r.stdout + r.stderr).strip()
 
 
+def tvar(L):
+    """Přesně řekne, které pole chybí nebo má špatný tvar. {} je text v obou jazycích."""
+    T = {}; V = {"titul": T, "uvod": T, "barvy": {"pozadi": "", "pozadi2": "", "akcent": ""}, "zahada": {"otazka": T, "moznosti": [{"t": T}], "napovedy": [T], "odpoved": T}, "kratce": [T], "nakres": {"kroky": [{"popis": T, "lenoch": T}]}, "text": [{"h": T, "p": [T]}], "priklad": {"h": T, "p": [T]}, "pohled": [T],
+         "otazky": [{"q": T, "a": [T], "proc": T}], "badej": {"zkus": T, "postup": [T], "ptej": [{"q": T, "hledej": T}], "temata": [{"t": T, "proc": T, "hledej": T}]}, "dal": {"videa": [{"nazev": "", "url": "", "jazyk": "", "proc": T}], "cteni": [{"nazev": "", "url": "", "jazyk": "", "proc": T}]}, "fakta": [{"tvrzeni": "", "zdroj": ""}]}; zle = []
+
+    def projdi(o, v, c):
+        if v == "": return zle.append(f"{c}: má být text") if not isinstance(o, str) else None
+        if v == {}: return zle.append(f"{c}: má být {{\"cs\":\"…\",\"en\":\"…\"}}") if not (isinstance(o, dict) and all(isinstance(o.get(j), str) and o[j].strip() for j in ("cs", "en"))) else None
+        if isinstance(v, list):
+            if not isinstance(o, list) or not o: return zle.append(f"{c}: má být neprázdný seznam")
+            for i, x in enumerate(o): projdi(x, v[0], f"{c}[{i}]")
+        elif not isinstance(o, dict): zle.append(f"{c}: má být objekt s klíči {', '.join(v)}")
+        else:
+            for k, x in v.items(): projdi(o[k], x, f"{c}.{k}".strip(".")) if k in o else zle.append(f"{c}.{k}: chybí".strip("."))
+    projdi(L, V, "")
+    for i, m in enumerate((L.get("zahada") or {}).get("moznosti", [])[1:] if isinstance(L.get("zahada"), dict) else [], 1): projdi(m.get("proc") if isinstance(m, dict) else None, T, f"zahada.moznosti[{i}].proc")
+    return zle
+
+
 def vady_textu(L, jen_text=True):
+    if z := tvar(L): return ["lekce má špatný tvar, " + x for x in z]
     uloz(L); kod, t = program("kontrola.py", L["id"], *(["--text"] if jen_text else [])); vady = [] if kod == 0 else [x for x in t.split("\n") if x and not re.fullmatch(r"(text|příklad) (cs|en): \d+ slov", x)]
     if "Traceback" in t:
         if re.search(r"(ModuleNotFound|Import|FileNotFound|Name)Error", t): raise RuntimeError("chyba v kontrole: " + t.split("\n")[-1])
