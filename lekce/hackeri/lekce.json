@@ -1,0 +1,4603 @@
+{
+ "id": "hackeri",
+ "datum": "2026-12-30",
+ "styl": "skicak",
+ "znak": {
+  "typ": "jmeno",
+  "dily": [
+   [
+    "obdelnik",
+    "#ecd3a0",
+    -0.3,
+    -0.8,
+    0.6,
+    0.8,
+    0.04
+   ],
+   [
+    "cara",
+    "#ff4a5f",
+    [
+     [
+      -0.418,
+      0.03200000000000003
+     ],
+     [
+      0.418,
+      0.868
+     ]
+    ],
+    0.133
+   ],
+   [
+    "cara",
+    "#ff4a5f",
+    [
+     [
+      0.418,
+      0.868
+     ],
+     [
+      0.418,
+      0.46900000000000003
+     ]
+    ],
+    0.1045
+   ],
+   [
+    "cara",
+    "#ff4a5f",
+    [
+     [
+      -0.418,
+      0.03200000000000003
+     ],
+     [
+      -0.418,
+      0.431
+     ]
+    ],
+    0.1045
+   ]
+  ]
+ },
+ "obor": {
+  "cs": "historie",
+  "en": "history"
+ },
+ "barvy": {
+  "pozadi": "#2a1408",
+  "pozadi2": "#5c3418",
+  "akcent": "#ff8a7a"
+ },
+ "titul": {
+  "cs": "Hackeři z roku 1834",
+  "en": "The hackers of 1834"
+ },
+ "uvod": {
+  "cs": "Dva bratři z Bordeaux chtěli znát ceny z pařížské burzy dřív než ostatní. Napadli proto státní telegraf, který ještě neznal elektřinu.",
+  "en": "Two brothers in Bordeaux wanted to know Paris market prices before anyone else. So they broke into the state telegraph, which did not even use electricity yet."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "V roce 1834 propašovali dva bratři tajné zprávy přes státní telegraf. Jak je schovali?",
+   "en": "In 1834 two brothers smuggled secret messages through the state telegraph. How did they hide them?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Jako překlep, který hned opravili",
+     "en": "As a slip they corrected at once"
+    }
+   },
+   {
+    "t": {
+     "cs": "Postavili si vlastní řadu věží",
+     "en": "They built their own line of towers"
+    },
+    "proc": {
+     "cs": "Na celou trasu by potřebovali desítky věží na kopcích a každý by je viděl. Použili ty, které už stály.",
+     "en": "For the whole route they would have needed dozens of hilltop towers that anyone could see. They used the ones already standing."
+    }
+   },
+   {
+    "t": {
+     "cs": "Rozluštili tajné státní znaky",
+     "en": "They cracked the secret state code"
+    },
+    "proc": {
+     "cs": "Tajný slovník měl přes osm tisíc výrazů a znali ho jen ředitelé linek. Bratři ho k ničemu nepotřebovali.",
+     "en": "The secret codebook had over eight thousand entries, known only to the line directors. The brothers had no need for it."
+    }
+   },
+   {
+    "t": {
+     "cs": "Posílali je v noci, když nikdo nehlídal",
+     "en": "They sent them at night, unwatched"
+    },
+    "proc": {
+     "cs": "V noci tenhle telegraf nefungoval vůbec. Obsluha musela na sousední věž vidět.",
+     "en": "At night this telegraph did not work at all. The crew had to see the next tower."
+    }
+   },
+   {
+    "t": {
+     "cs": "Podplatili ředitele v Tours",
+     "en": "They bribed the director in Tours"
+    },
+    "proc": {
+     "cs": "Ředitel v Tours o ničem nevěděl. Bratři ho naopak potřebovali obejít, protože zprávy četl a opravoval.",
+     "en": "The director in Tours knew nothing. The brothers had to get around him, because he read and corrected the messages."
+    }
+   },
+   {
+    "t": {
+     "cs": "Přidali je na konec úřední zprávy",
+     "en": "They added them at the end of a message"
+    },
+    "proc": {
+     "cs": "Slova navíc by v Bordeaux každý úředník poznal. Hotová zpráva musela zůstat beze změny.",
+     "en": "Any clerk in Bordeaux would have spotted extra words. The finished message had to stay unchanged."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Věže měly nahoře pohyblivá ramena. Obsluha sledovala dalekohledem sousední věž a její tvar opsala.",
+    "en": "The towers had moving arms on top. The crew watched the next tower through a telescope and copied its shape."
+   },
+   {
+    "cs": "Obsluha věží zprávám nerozuměla. Posílala dál úplně všechno, co viděla.",
+    "en": "The tower crews did not understand the messages. They passed on everything they saw."
+   },
+   {
+    "cs": "Telegraf měl zvláštní znak, který říkal: předchozí znak neplatí.",
+    "en": "The telegraph had a special sign that said: ignore the previous sign."
+   },
+   {
+    "cs": "Do hotové zprávy se neplatný znak nedostal. Na ramenech věže ho ale mohl vidět každý, kdo se díval.",
+    "en": "A cancelled sign never made it into the finished message. But anyone watching could see it on the arms of the tower."
+   }
+  ],
+  "odpoved": {
+   "cs": "Podplacený telegrafista vložil do zprávy znak navíc a hned ho označil za překlep. Úředník ho vynechal, ale pomocník bratrů si ho přečetl z věže.",
+   "en": "A bribed operator put an extra sign into the message and at once marked it as a slip. The clerk left it out, but the brothers’ helper read it off the tower."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "V letech 1834 až 1836 zneužili bratři Blancové francouzský státní telegraf. Chtěli znát ceny z pařížské burzy dřív než ostatní.",
+   "en": "From 1834 to 1836 the Blanc brothers misused the French state telegraph. They wanted to know Paris market prices before everyone else."
+  },
+  {
+   "cs": "Podplatili telegrafistu v Tours. Ten vložil do úřední zprávy znak navíc a hned ho označil za překlep.",
+   "en": "They bribed an operator in Tours. He put an extra sign into an official message and at once marked it as a slip."
+  },
+  {
+   "cs": "Věže poslaly dál všechno, i překlep. V Bordeaux ho úředník vynechal, ale pomocník bratrů si ho předtím přečetl z věže.",
+   "en": "The towers passed on everything, slips included. In Bordeaux the clerk left it out, but the brothers’ helper had already read it off the tower."
+  }
+ ],
+ "nakres": {
+  "kresba": {
+   "prvky": {
+    "kop2": {
+     "typ": "kopce",
+     "pos": [
+      0,
+      -1.15
+     ],
+     "vlna": 0.35,
+     "delka": 1.2,
+     "barva": "#a9dca4",
+     "faze": 1
+    },
+    "kop": {
+     "typ": "kopce",
+     "pos": [
+      0,
+      -1.75
+     ],
+     "vlna": 0.25,
+     "delka": 1,
+     "barva": "#6cc774"
+    },
+    "v1": {
+     "typ": "vez",
+     "dily": [
+      [
+       "obdelnik",
+       "#ecd3a0",
+       -0.42,
+       0,
+       0.84,
+       1.25,
+       0.04
+      ],
+      [
+       "tvar",
+       "#c9655a",
+       [
+        [
+         -0.56,
+         1.25
+        ],
+        [
+         0.56,
+         1.25
+        ],
+        [
+         0.3,
+         1.58
+        ],
+        [
+         -0.3,
+         1.58
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5b6483",
+       -0.13,
+       0.5,
+       0.26,
+       0.36,
+       0.04
+      ],
+      [
+       "cara",
+       "#5b4a3a",
+       [
+        [
+         0,
+         1.58
+        ],
+        [
+         0,
+         2.55
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      -0.75,
+      -1.35
+     ],
+     "m": 1.3,
+     "videt": 1,
+     "vrstva": 2
+    },
+    "r1": {
+     "typ": "ramena_a",
+     "dily": [
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.62,
+         0
+        ],
+        [
+         0.62,
+         0
+        ]
+       ],
+       0.14
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.62,
+         0
+        ],
+        [
+         -0.62,
+         0.42
+        ]
+       ],
+       0.11
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.62,
+         0
+        ],
+        [
+         0.62,
+         -0.42
+        ]
+       ],
+       0.11
+      ]
+     ],
+     "pos": [
+      -0.75,
+      1.9
+     ],
+     "m": 1.3,
+     "videt": 1,
+     "vrstva": 3,
+     "kolebani": 1.5
+    },
+    "v2": {
+     "typ": "vez",
+     "dily": [
+      [
+       "obdelnik",
+       "#ecd3a0",
+       -0.42,
+       0,
+       0.84,
+       1.25,
+       0.04
+      ],
+      [
+       "tvar",
+       "#c9655a",
+       [
+        [
+         -0.56,
+         1.25
+        ],
+        [
+         0.56,
+         1.25
+        ],
+        [
+         0.3,
+         1.58
+        ],
+        [
+         -0.3,
+         1.58
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5b6483",
+       -0.13,
+       0.5,
+       0.26,
+       0.36,
+       0.04
+      ],
+      [
+       "cara",
+       "#5b4a3a",
+       [
+        [
+         0,
+         1.58
+        ],
+        [
+         0,
+         2.55
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      1.55,
+      -1.05
+     ],
+     "m": 0.62,
+     "videt": 1,
+     "vrstva": 1
+    },
+    "r2": {
+     "typ": "ramena_a",
+     "dily": [
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.62,
+         0
+        ],
+        [
+         0.62,
+         0
+        ]
+       ],
+       0.14
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.62,
+         0
+        ],
+        [
+         -0.62,
+         0.42
+        ]
+       ],
+       0.11
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.62,
+         0
+        ],
+        [
+         0.62,
+         -0.42
+        ]
+       ],
+       0.11
+      ]
+     ],
+     "pos": [
+      1.55,
+      0.5
+     ],
+     "m": 0.62,
+     "videt": 1,
+     "vrstva": 1,
+     "kolebani": 1.5
+    },
+    "v3": {
+     "typ": "vez",
+     "dily": [
+      [
+       "obdelnik",
+       "#ecd3a0",
+       -0.42,
+       0,
+       0.84,
+       1.25,
+       0.04
+      ],
+      [
+       "tvar",
+       "#c9655a",
+       [
+        [
+         -0.56,
+         1.25
+        ],
+        [
+         0.56,
+         1.25
+        ],
+        [
+         0.3,
+         1.58
+        ],
+        [
+         -0.3,
+         1.58
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5b6483",
+       -0.13,
+       0.5,
+       0.26,
+       0.36,
+       0.04
+      ],
+      [
+       "cara",
+       "#5b4a3a",
+       [
+        [
+         0,
+         1.58
+        ],
+        [
+         0,
+         2.55
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      2.5,
+      -0.85
+     ],
+     "m": 0.3,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "r3": {
+     "typ": "ramena_a",
+     "dily": [
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.62,
+         0
+        ],
+        [
+         0.62,
+         0
+        ]
+       ],
+       0.14
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.62,
+         0
+        ],
+        [
+         -0.62,
+         0.42
+        ]
+       ],
+       0.11
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.62,
+         0
+        ],
+        [
+         0.62,
+         -0.42
+        ]
+       ],
+       0.11
+      ]
+     ],
+     "pos": [
+      2.5,
+      -0.1
+     ],
+     "m": 0.3,
+     "videt": 0,
+     "vrstva": 1,
+     "kolebani": 1.5
+    },
+    "mr": {
+     "typ": "mrak",
+     "pos": [
+      1.35,
+      2.45
+     ],
+     "m": 0.6,
+     "vznaseni": 0.05
+    },
+    "k3": {
+     "typ": "kopce",
+     "pos": [
+      40,
+      -1.05
+     ],
+     "vlna": 0.1,
+     "delka": 1,
+     "barva": "#a9dca4",
+     "videt": 0
+    },
+    "k5": {
+     "typ": "kopce",
+     "pos": [
+      80,
+      -0.12
+     ],
+     "vlna": 0.1,
+     "delka": 1,
+     "barva": "#a9dca4",
+     "videt": 0
+    },
+    "up": {
+     "typ": "sipka",
+     "od": [
+      18.7,
+      0.75
+     ],
+     "do": [
+      18.7,
+      2.15
+     ],
+     "tl": 0.2,
+     "barva": "#5fcb6d",
+     "videt": 0
+    },
+    "dn": {
+     "typ": "sipka",
+     "od": [
+      21.3,
+      2.15
+     ],
+     "do": [
+      21.3,
+      0.75
+     ],
+     "tl": 0.2,
+     "barva": "#ff9d3c",
+     "videt": 0
+    },
+    "ruk": {
+     "typ": "rukavice",
+     "dily": [
+      [
+       "obdelnik",
+       "#5fcb6d",
+       -0.34,
+       -0.5,
+       0.68,
+       0.62,
+       0.14
+      ],
+      [
+       "obdelnik",
+       "#5fcb6d",
+       -0.34,
+       0.02,
+       0.155,
+       0.44,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#5fcb6d",
+       -0.16500000000000004,
+       0.02,
+       0.155,
+       0.55,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#5fcb6d",
+       0.009999999999999953,
+       0.02,
+       0.155,
+       0.55,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#5fcb6d",
+       0.1849999999999999,
+       0.02,
+       0.155,
+       0.44,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#5fcb6d",
+       0.3,
+       -0.28,
+       0.36,
+       0.17,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.38,
+       -0.66,
+       0.76,
+       0.2,
+       0.06
+      ]
+     ],
+     "pos": [
+      18.7,
+      -0.35
+     ],
+     "m": 1.15,
+     "kolebani": 3,
+     "videt": 0
+    },
+    "pun": {
+     "typ": "puncocha",
+     "dily": [
+      [
+       "hladky",
+       "#ff9d3c",
+       [
+        [
+         -0.25,
+         0.7
+        ],
+        [
+         0.25,
+         0.7
+        ],
+        [
+         0.24,
+         -0.1
+        ],
+        [
+         0.62,
+         -0.38
+        ],
+        [
+         0.6,
+         -0.62
+        ],
+        [
+         0.2,
+         -0.68
+        ],
+        [
+         -0.22,
+         -0.5
+        ],
+        [
+         -0.27,
+         -0.1
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.3,
+       0.62,
+       0.6,
+       0.2,
+       0.06
+      ]
+     ],
+     "pos": [
+      21.25,
+      -0.35
+     ],
+     "m": 1.1,
+     "kolebani": 3,
+     "faze": 2,
+     "videt": 0
+    },
+    "bal": {
+     "typ": "krabice",
+     "pos": [
+      20,
+      -2.3
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "s1": {
+     "typ": "sipka",
+     "od": [
+      18.9,
+      -1.25
+     ],
+     "do": [
+      19.45,
+      -1.7
+     ],
+     "tl": 0.1,
+     "barva": "#8f97b3",
+     "videt": 0
+    },
+    "s2": {
+     "typ": "sipka",
+     "od": [
+      21.1,
+      -1.25
+     ],
+     "do": [
+      20.55,
+      -1.7
+     ],
+     "tl": 0.1,
+     "barva": "#8f97b3",
+     "videt": 0
+    },
+    "v4": {
+     "typ": "vez",
+     "dily": [
+      [
+       "obdelnik",
+       "#ecd3a0",
+       -0.42,
+       0,
+       0.84,
+       1.25,
+       0.04
+      ],
+      [
+       "tvar",
+       "#c9655a",
+       [
+        [
+         -0.56,
+         1.25
+        ],
+        [
+         0.56,
+         1.25
+        ],
+        [
+         0.3,
+         1.58
+        ],
+        [
+         -0.3,
+         1.58
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5b6483",
+       -0.13,
+       0.5,
+       0.26,
+       0.36,
+       0.04
+      ],
+      [
+       "cara",
+       "#5b4a3a",
+       [
+        [
+         0,
+         1.58
+        ],
+        [
+         0,
+         2.55
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      40,
+      -0.95
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "r4": {
+     "typ": "ramena_rr",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.44,
+         -0.44
+        ],
+        [
+         0.44,
+         0.44
+        ]
+       ],
+       0.14
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0.44,
+         0.44
+        ],
+        [
+         0.44,
+         0.02
+        ]
+       ],
+       0.11
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.44,
+         -0.44
+        ],
+        [
+         -0.44,
+         -0.02
+        ]
+       ],
+       0.11
+      ]
+     ],
+     "pos": [
+      40,
+      2.175
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.5
+    },
+    "z1": {
+     "typ": "znak_a",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.42,
+       -0.42,
+       0.84,
+       0.84,
+       0.1
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         0.0
+        ],
+        [
+         0.31,
+         0.0
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         0.0
+        ],
+        [
+         -0.31,
+         0.21
+        ]
+       ],
+       0.055
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.31,
+         0.0
+        ],
+        [
+         0.31,
+         -0.21
+        ]
+       ],
+       0.055
+      ]
+     ],
+     "pos": [
+      37.95,
+      -1.9
+     ],
+     "videt": 0,
+     "vrstva": 4
+    },
+    "z2": {
+     "typ": "znak_b",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.42,
+       -0.42,
+       0.84,
+       0.84,
+       0.1
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         0.0
+        ],
+        [
+         0.31,
+         0.0
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         0.0
+        ],
+        [
+         -0.31,
+         0.21
+        ]
+       ],
+       0.055
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.31,
+         0.0
+        ],
+        [
+         0.31,
+         0.21
+        ]
+       ],
+       0.055
+      ]
+     ],
+     "pos": [
+      38.97,
+      -1.9
+     ],
+     "videt": 0,
+     "vrstva": 4
+    },
+    "z3": {
+     "typ": "znak_r",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.42,
+       -0.42,
+       0.84,
+       0.84,
+       0.1
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.22,
+         -0.22
+        ],
+        [
+         0.22,
+         0.22
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0.22,
+         0.22
+        ],
+        [
+         0.22,
+         0.01
+        ]
+       ],
+       0.055
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.22,
+         -0.22
+        ],
+        [
+         -0.22,
+         -0.01
+        ]
+       ],
+       0.055
+      ]
+     ],
+     "pos": [
+      39.99,
+      -0.6
+     ],
+     "videt": 0,
+     "vrstva": 4
+    },
+    "z4": {
+     "typ": "znak_x",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.42,
+       -0.42,
+       0.84,
+       0.84,
+       0.1
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.22,
+         -0.22
+        ],
+        [
+         0.22,
+         0.22
+        ]
+       ],
+       0.1
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.22,
+         0.22
+        ],
+        [
+         0.22,
+         -0.22
+        ]
+       ],
+       0.1
+      ]
+     ],
+     "pos": [
+      41.01,
+      -0.6
+     ],
+     "videt": 0,
+     "vrstva": 4
+    },
+    "z5": {
+     "typ": "znak_c",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.42,
+       -0.42,
+       0.84,
+       0.84,
+       0.1
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         -0.31
+        ],
+        [
+         0.0,
+         0.31
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         0.31
+        ],
+        [
+         0.2,
+         0.31
+        ]
+       ],
+       0.055
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         -0.31
+        ],
+        [
+         -0.2,
+         -0.31
+        ]
+       ],
+       0.055
+      ]
+     ],
+     "pos": [
+      42.03,
+      -1.9
+     ],
+     "videt": 0,
+     "vrstva": 4
+    },
+    "k4": {
+     "typ": "kopce",
+     "pos": [
+      60,
+      -1.5
+     ],
+     "vlna": 0.2,
+     "delka": 1,
+     "barva": "#6cc774",
+     "videt": 0
+    },
+    "v5": {
+     "typ": "vez",
+     "dily": [
+      [
+       "obdelnik",
+       "#ecd3a0",
+       -0.42,
+       0,
+       0.84,
+       1.25,
+       0.04
+      ],
+      [
+       "tvar",
+       "#c9655a",
+       [
+        [
+         -0.56,
+         1.25
+        ],
+        [
+         0.56,
+         1.25
+        ],
+        [
+         0.3,
+         1.58
+        ],
+        [
+         -0.3,
+         1.58
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5b6483",
+       -0.13,
+       0.5,
+       0.26,
+       0.36,
+       0.04
+      ],
+      [
+       "cara",
+       "#5b4a3a",
+       [
+        [
+         0,
+         1.58
+        ],
+        [
+         0,
+         2.55
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      58.1,
+      -1.35
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "r5": {
+     "typ": "ramena_rr",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.44,
+         -0.44
+        ],
+        [
+         0.44,
+         0.44
+        ]
+       ],
+       0.14
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0.44,
+         0.44
+        ],
+        [
+         0.44,
+         0.02
+        ]
+       ],
+       0.11
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.44,
+         -0.44
+        ],
+        [
+         -0.44,
+         -0.02
+        ]
+       ],
+       0.11
+      ]
+     ],
+     "pos": [
+      58.1,
+      0.775
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.5
+    },
+    "v6": {
+     "typ": "vez",
+     "dily": [
+      [
+       "obdelnik",
+       "#ecd3a0",
+       -0.42,
+       0,
+       0.84,
+       1.25,
+       0.04
+      ],
+      [
+       "tvar",
+       "#c9655a",
+       [
+        [
+         -0.56,
+         1.25
+        ],
+        [
+         0.56,
+         1.25
+        ],
+        [
+         0.3,
+         1.58
+        ],
+        [
+         -0.3,
+         1.58
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5b6483",
+       -0.13,
+       0.5,
+       0.26,
+       0.36,
+       0.04
+      ],
+      [
+       "cara",
+       "#5b4a3a",
+       [
+        [
+         0,
+         1.58
+        ],
+        [
+         0,
+         2.55
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      60,
+      -1.35
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "r6": {
+     "typ": "ramena_rr",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.44,
+         -0.44
+        ],
+        [
+         0.44,
+         0.44
+        ]
+       ],
+       0.14
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0.44,
+         0.44
+        ],
+        [
+         0.44,
+         0.02
+        ]
+       ],
+       0.11
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.44,
+         -0.44
+        ],
+        [
+         -0.44,
+         -0.02
+        ]
+       ],
+       0.11
+      ]
+     ],
+     "pos": [
+      60,
+      0.775
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.5
+    },
+    "v7": {
+     "typ": "vez",
+     "dily": [
+      [
+       "obdelnik",
+       "#ecd3a0",
+       -0.42,
+       0,
+       0.84,
+       1.25,
+       0.04
+      ],
+      [
+       "tvar",
+       "#c9655a",
+       [
+        [
+         -0.56,
+         1.25
+        ],
+        [
+         0.56,
+         1.25
+        ],
+        [
+         0.3,
+         1.58
+        ],
+        [
+         -0.3,
+         1.58
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5b6483",
+       -0.13,
+       0.5,
+       0.26,
+       0.36,
+       0.04
+      ],
+      [
+       "cara",
+       "#5b4a3a",
+       [
+        [
+         0,
+         1.58
+        ],
+        [
+         0,
+         2.55
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      61.9,
+      -1.35
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "r7": {
+     "typ": "ramena_rr",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.44,
+         -0.44
+        ],
+        [
+         0.44,
+         0.44
+        ]
+       ],
+       0.14
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0.44,
+         0.44
+        ],
+        [
+         0.44,
+         0.02
+        ]
+       ],
+       0.11
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.44,
+         -0.44
+        ],
+        [
+         -0.44,
+         -0.02
+        ]
+       ],
+       0.11
+      ]
+     ],
+     "pos": [
+      61.9,
+      0.775
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.5
+    },
+    "dr": {
+     "typ": "cara",
+     "body": [
+      [
+       58.1,
+       1.95
+      ],
+      [
+       61.9,
+       1.95
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.06,
+     "barva": "#8f97b3",
+     "videt": 0
+    },
+    "n1": {
+     "typ": "dvojice",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.86,
+       -0.42,
+       0.84,
+       0.84,
+       0.1
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.66,
+         -0.22
+        ],
+        [
+         -0.22,
+         0.22
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.22,
+         0.22
+        ],
+        [
+         -0.22,
+         0.01
+        ]
+       ],
+       0.055
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.66,
+         -0.22
+        ],
+        [
+         -0.66,
+         -0.01
+        ]
+       ],
+       0.055
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.02,
+       -0.42,
+       0.84,
+       0.84,
+       0.1
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0.22,
+         -0.22
+        ],
+        [
+         0.66,
+         0.22
+        ]
+       ],
+       0.1
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0.22,
+         0.22
+        ],
+        [
+         0.66,
+         -0.22
+        ]
+       ],
+       0.1
+      ]
+     ],
+     "pos": [
+      58.1,
+      2.0
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "v8": {
+     "typ": "vez",
+     "dily": [
+      [
+       "obdelnik",
+       "#ecd3a0",
+       -0.42,
+       0,
+       0.84,
+       1.25,
+       0.04
+      ],
+      [
+       "tvar",
+       "#c9655a",
+       [
+        [
+         -0.56,
+         1.25
+        ],
+        [
+         0.56,
+         1.25
+        ],
+        [
+         0.3,
+         1.58
+        ],
+        [
+         -0.3,
+         1.58
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5b6483",
+       -0.13,
+       0.5,
+       0.26,
+       0.36,
+       0.04
+      ],
+      [
+       "cara",
+       "#5b4a3a",
+       [
+        [
+         0,
+         1.58
+        ],
+        [
+         0,
+         2.55
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      79.1,
+      0.1
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "r8": {
+     "typ": "ramena_rr",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.44,
+         -0.44
+        ],
+        [
+         0.44,
+         0.44
+        ]
+       ],
+       0.14
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0.44,
+         0.44
+        ],
+        [
+         0.44,
+         0.02
+        ]
+       ],
+       0.11
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.44,
+         -0.44
+        ],
+        [
+         -0.44,
+         -0.02
+        ]
+       ],
+       0.11
+      ]
+     ],
+     "pos": [
+      79.1,
+      2.475
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.5
+    },
+    "poz": {
+     "typ": "pozorovatel",
+     "pos": [
+      81.5,
+      -0.2
+     ],
+     "zrcadlo": 1,
+     "m": 1,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "dal": {
+     "typ": "dalekohledek",
+     "dily": [
+      [
+       "obdelnik",
+       "#8a5a34",
+       -0.42,
+       -0.09,
+       0.84,
+       0.18,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#ffd21f",
+       -0.5,
+       -0.12,
+       0.14,
+       0.24,
+       0.03
+      ]
+     ],
+     "pos": [
+      80.98,
+      0.98
+     ],
+     "rot": -32,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "pl": {
+     "typ": "cara",
+     "body": [
+      [
+       80.55,
+       1.28
+      ],
+      [
+       79.55,
+       2.15
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.07,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "q1": {
+     "typ": "znak_a",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.42,
+       -0.42,
+       0.84,
+       0.84,
+       0.1
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         0.0
+        ],
+        [
+         0.31,
+         0.0
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         0.0
+        ],
+        [
+         -0.31,
+         0.21
+        ]
+       ],
+       0.055
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.31,
+         0.0
+        ],
+        [
+         0.31,
+         -0.21
+        ]
+       ],
+       0.055
+      ]
+     ],
+     "pos": [
+      78.4,
+      -1.75
+     ],
+     "videt": 0,
+     "vrstva": 4
+    },
+    "q2": {
+     "typ": "znak_b",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.42,
+       -0.42,
+       0.84,
+       0.84,
+       0.1
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         0.0
+        ],
+        [
+         0.31,
+         0.0
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         0.0
+        ],
+        [
+         -0.31,
+         0.21
+        ]
+       ],
+       0.055
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.31,
+         0.0
+        ],
+        [
+         0.31,
+         0.21
+        ]
+       ],
+       0.055
+      ]
+     ],
+     "pos": [
+      79.4,
+      -1.75
+     ],
+     "videt": 0,
+     "vrstva": 4
+    },
+    "q3": {
+     "typ": "znak_r",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.42,
+       -0.42,
+       0.84,
+       0.84,
+       0.1
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.22,
+         -0.22
+        ],
+        [
+         0.22,
+         0.22
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0.22,
+         0.22
+        ],
+        [
+         0.22,
+         0.01
+        ]
+       ],
+       0.055
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.22,
+         -0.22
+        ],
+        [
+         -0.22,
+         -0.01
+        ]
+       ],
+       0.055
+      ]
+     ],
+     "pos": [
+      80.4,
+      -1.75
+     ],
+     "videt": 0,
+     "vrstva": 4
+    },
+    "q4": {
+     "typ": "znak_c",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.42,
+       -0.42,
+       0.84,
+       0.84,
+       0.1
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         -0.31
+        ],
+        [
+         0.0,
+         0.31
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         0.31
+        ],
+        [
+         0.2,
+         0.31
+        ]
+       ],
+       0.055
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         -0.31
+        ],
+        [
+         -0.2,
+         -0.31
+        ]
+       ],
+       0.055
+      ]
+     ],
+     "pos": [
+      81.4,
+      -1.75
+     ],
+     "videt": 0,
+     "vrstva": 4
+    },
+    "skr": {
+     "typ": "cara",
+     "body": [
+      [
+       79.95,
+       -2.2
+      ],
+      [
+       79.96,
+       -2.19
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#1b2559",
+     "videt": 0,
+     "vrstva": 6
+    },
+    "k1": {
+     "typ": "kalendar",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -1.15,
+       -1.6,
+       2.3,
+       3.2,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#ff4a5f",
+       -1.15,
+       1.15,
+       2.3,
+       0.45,
+       0.12
+      ]
+     ],
+     "pos": [
+      98.65,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 1
+    },
+    "k2": {
+     "typ": "kalendar",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -1.15,
+       -1.6,
+       2.3,
+       3.2,
+       0.12
+      ],
+      [
+       "obdelnik",
+       "#ff4a5f",
+       -1.15,
+       1.15,
+       2.3,
+       0.45,
+       0.12
+      ]
+     ],
+     "pos": [
+      101.35,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 1
+    },
+    "b1": {
+     "typ": "clovek",
+     "pos": [
+      98.25,
+      -1.35
+     ],
+     "m": 1.05,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b2": {
+     "typ": "clovek",
+     "pos": [
+      99.05,
+      -1.35
+     ],
+     "m": 1.05,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "mi": {
+     "typ": "mince",
+     "pos": [
+      98.65,
+      0.65
+     ],
+     "m": 0.62,
+     "vznaseni": 0.07,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "o1": {
+     "typ": "clovek",
+     "pos": [
+      100.75,
+      -1.35
+     ],
+     "m": 0.82,
+     "barva": "#c9cfe0",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "o2": {
+     "typ": "clovek",
+     "pos": [
+      101.35,
+      -1.35
+     ],
+     "m": 0.82,
+     "barva": "#c9cfe0",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "o3": {
+     "typ": "clovek",
+     "pos": [
+      101.95,
+      -1.35
+     ],
+     "m": 0.82,
+     "barva": "#c9cfe0",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "do": {
+     "typ": "dopis",
+     "pos": [
+      101.35,
+      0.6
+     ],
+     "m": 0.8,
+     "vznaseni": 0.05,
+     "videt": 0,
+     "vrstva": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0.65,
+     5,
+     5.2
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "mr": {
+       "videt": 0
+      },
+      "v3": {
+       "videt": 1
+      },
+      "r3": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Pošli znak",
+       "en": "Send a sign"
+      },
+      "zmeny": {
+       "r1": {
+        "rot": -60
+       },
+       "r2": {
+        "rot": -60
+       },
+       "r3": {
+        "rot": -60
+       }
+      },
+      "tempo": 1.8
+     },
+     "kamera": [
+      0.45,
+      0.55,
+      5.2,
+      4.7
+     ]
+    },
+    {
+     "zmeny": {
+      "up": {
+       "videt": 1
+      },
+      "dn": {
+       "videt": 1
+      },
+      "ruk": {
+       "videt": 1
+      },
+      "pun": {
+       "videt": 1
+      },
+      "bal": {
+       "videt": 1
+      },
+      "s1": {
+       "videt": 1
+      },
+      "s2": {
+       "videt": 1
+      },
+      "kop": {
+       "videt": 0
+      },
+      "kop2": {
+       "videt": 0
+      }
+     },
+     "kamera": [
+      20,
+      -0.1,
+      5.2,
+      5.4
+     ]
+    },
+    {
+     "zmeny": {
+      "k3": {
+       "videt": 1
+      },
+      "v4": {
+       "videt": 1
+      },
+      "r4": {
+       "videt": 1
+      },
+      "z1": {
+       "videt": 1
+      },
+      "z2": {
+       "videt": 1
+      },
+      "z5": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Vlož chybu",
+       "en": "Insert the error"
+      },
+      "zmeny": {
+       "z3": {
+        "videt": 1,
+        "pos": [
+         39.99,
+         -1.9
+        ]
+       },
+       "z4": {
+        "videt": 1,
+        "pos": [
+         41.01,
+         -1.9
+        ]
+       }
+      },
+      "tempo": 2.2
+     },
+     "kamera": [
+      40,
+      -0.1,
+      5.4,
+      5.2
+     ]
+    },
+    {
+     "zmeny": {
+      "k3": {
+       "videt": 0
+      },
+      "k4": {
+       "videt": 1
+      },
+      "v5": {
+       "videt": 1
+      },
+      "r5": {
+       "videt": 1
+      },
+      "v6": {
+       "videt": 1
+      },
+      "r6": {
+       "videt": 1
+      },
+      "v7": {
+       "videt": 1
+      },
+      "r7": {
+       "videt": 1
+      },
+      "dr": {
+       "videt": 1
+      },
+      "n1": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Pošli to dál",
+       "en": "Pass it on"
+      },
+      "zmeny": {
+       "n1": {
+        "pos": [
+         61.9,
+         2.0
+        ]
+       }
+      },
+      "tempo": 3
+     },
+     "kamera": [
+      60,
+      0.35,
+      5.6,
+      4.6
+     ]
+    },
+    {
+     "zmeny": {
+      "k4": {
+       "videt": 0
+      },
+      "k5": {
+       "videt": 1
+      },
+      "v8": {
+       "videt": 1
+      },
+      "r8": {
+       "videt": 1
+      },
+      "poz": {
+       "videt": 1
+      },
+      "dal": {
+       "videt": 1
+      },
+      "pl": {
+       "videt": 1
+      },
+      "q1": {
+       "videt": 1
+      },
+      "q2": {
+       "videt": 1
+      },
+      "q3": {
+       "videt": 1
+      },
+      "q4": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Škrtni chybu",
+       "en": "Cross out the error"
+      },
+      "zmeny": {
+       "skr": {
+        "videt": 1,
+        "body": [
+         [
+          79.95,
+          -2.2
+         ],
+         [
+          80.85,
+          -1.3
+         ]
+        ]
+       }
+      },
+      "tempo": 1.8
+     },
+     "kamera": [
+      80,
+      0.2,
+      5.2,
+      5.4
+     ]
+    },
+    {
+     "zmeny": {
+      "k5": {
+       "videt": 0
+      },
+      "k1": {
+       "videt": 1
+      },
+      "k2": {
+       "videt": 1
+      },
+      "b1": {
+       "videt": 1
+      },
+      "b2": {
+       "videt": 1
+      },
+      "mi": {
+       "videt": 1
+      },
+      "o1": {
+       "videt": 1
+      },
+      "o2": {
+       "videt": 1
+      },
+      "o3": {
+       "videt": 1
+      },
+      "do": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      100,
+      -0.05,
+      5.4,
+      4.4
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "ramena",
+      "en": "arms"
+     },
+     "u": [
+      0.95,
+      2.05
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "další věž",
+      "en": "next tower"
+     },
+     "u": [
+      1.75,
+      -1.65
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "cena stoupla",
+      "en": "price rose"
+     },
+     "u": [
+      18.7,
+      2.45
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "cena klesla",
+      "en": "price fell"
+     },
+     "u": [
+      21.3,
+      2.45
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "balíček do Tours",
+      "en": "parcel to Tours"
+     },
+     "u": [
+      20,
+      -2.6
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "věž v Tours",
+      "en": "tower in Tours"
+     },
+     "u": [
+      41.75,
+      1.2
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "znak navíc",
+      "en": "extra sign"
+     },
+     "u": [
+      39.99,
+      -2.55
+     ],
+     "od": 2,
+     "do": 2,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "„překlep“",
+      "en": "“error”"
+     },
+     "u": [
+      41.25,
+      -2.55
+     ],
+     "od": 2,
+     "do": 2,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "státní zpráva",
+      "en": "state message"
+     },
+     "u": [
+      38.4,
+      -2.55
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "Tours",
+      "en": "Tours"
+     },
+     "u": [
+      58.1,
+      -1.75
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "další věže",
+      "en": "more towers"
+     },
+     "u": [
+      60,
+      -1.75
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "Bordeaux",
+      "en": "Bordeaux"
+     },
+     "u": [
+      61.9,
+      -1.75
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "pomocník bratrů",
+      "en": "the brothers’ helper"
+     },
+     "u": [
+      81.45,
+      1.85
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "zpráva pro úřad",
+      "en": "message for the office"
+     },
+     "u": [
+      79.7,
+      -2.55
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "bratři: dnes",
+      "en": "brothers: today"
+     },
+     "u": [
+      98.65,
+      1.95
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "ostatní: zítra",
+      "en": "others: tomorrow"
+     },
+     "u": [
+      101.35,
+      1.95
+     ],
+     "od": 5,
+     "do": 5
+    }
+   ]
+  },
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Věže stály na kopcích na dohled od sebe. Měly nahoře ramena a každá jejich poloha byla jeden znak. Obsluha opsala, co viděla na předchozí věži.",
+     "en": "The towers stood on hills within sight of each other. Each position of the arms on top was one sign. The crew copied what they saw on the previous tower."
+    },
+    "lenoch": {
+     "cs": "Věže si podávaly státní zprávy pohybem ramen.",
+     "en": "Towers passed on state messages by moving their arms."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Pomocník v Paříži sledoval burzu. Když cena stoupla, poslal poštou do Tours rukavice. Když klesla, poslal punčochy nebo kravatu.",
+     "en": "A helper in Paris watched the exchange. When the price rose, he mailed gloves to Tours. When it fell, he sent stockings or a cravat."
+    },
+    "lenoch": {
+     "cs": "Rukavice z Paříže znamenaly růst ceny, punčochy pokles.",
+     "en": "Gloves from Paris meant the price rose, stockings meant it fell."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Telegrafista Guibout v Tours vložil mezi znaky státní zprávy jeden navíc, tady červeně. Hned za něj poslal znak pro překlep.",
+     "en": "In Tours the operator Guibout slipped an extra sign, shown in red, among the signs of a state message. Right after it he sent the sign for a slip."
+    },
+    "lenoch": {
+     "cs": "Telegrafista v Tours přidal do zprávy znak navíc a označil ho za překlep.",
+     "en": "An operator in Tours added an extra sign and marked it as a slip."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Obsluha dalších věží znakům nerozuměla. Poslala proto dál falešný znak i jeho opravu, věž po věži až do Bordeaux.",
+     "en": "The crews of the next towers did not understand the signs. So they passed on both the false sign and its correction, tower by tower, all the way to Bordeaux."
+    },
+    "lenoch": {
+     "cs": "Další věže znakům nerozuměly, a tak poslaly dál i překlep.",
+     "en": "The other towers did not understand the signs and passed on the slip too."
+    }
+   },
+   {
+    "popis": {
+     "cs": "V Bordeaux úředník neplatný znak vynechal a dostal správnou zprávu. Pomocník bratrů si ho ale mezitím přečetl přímo z ramen věže.",
+     "en": "In Bordeaux the clerk left out the cancelled sign and got the right message. Meanwhile the brothers’ helper had read it straight off the arms of the tower."
+    },
+    "lenoch": {
+     "cs": "Úředník překlep škrtl. Pomocník bratrů si ho ale stihl přečíst.",
+     "en": "The clerk crossed the slip out. But the brothers’ helper had already read it."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Bratři znali novou cenu asi o den dřív, než ji do Bordeaux přivezla pošta. Mohli nakoupit nebo prodat před ostatními.",
+     "en": "The brothers knew the new price about a day before the mail brought it to Bordeaux. They could buy or sell ahead of everyone else."
+    },
+    "lenoch": {
+     "cs": "Bratři znali cenu asi o den dřív než ostatní obchodníci.",
+     "en": "The brothers knew the price about a day before the other traders."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Síť z dřevěných ramen",
+    "en": "A network of wooden arms"
+   },
+   "p": [
+    {
+     "cs": "První linku telegrafu otevřel Claude Chappe v roce 1794 mezi Paříží a Lille. Do roku 1845 měla síť asi 5 000 kilometrů a spojovala zhruba třicet měst.",
+     "en": "Claude Chappe opened the first telegraph line in 1794, between Paris and Lille. By 1845 the network was about 5,000 kilometres long and linked roughly thirty cities."
+    },
+    {
+     "cs": "Z Paříže do Toulonu došla zpráva za tři hodiny, poštou jela týden. Znaky zastupovaly celá slova a věty a rozuměli jim jen ředitelé linek. Síť sloužila hlavně státu.",
+     "en": "A message from Paris to Toulon took three hours, compared with a week by post. The signs stood for whole words and phrases, and only the line directors understood them. The network mainly served the state."
+    }
+   ],
+   "obr": {
+    "krok": 0,
+    "u": 1,
+    "kamera": [
+     0.45,
+     0.75,
+     7,
+     4.7
+    ],
+    "popisky": []
+   }
+  },
+  {
+   "h": {
+    "cs": "Náskok, který vydělá",
+    "en": "A head start that pays"
+   },
+   "p": [
+    {
+     "cs": "Louis a François Blancové byli dvojčata a bankéři. V Bordeaux obchodovali se státním dluhopisem (stát si půjčí a platí úrok). Jeho cenu určovala hlavně burza v Paříži.",
+     "en": "Louis and François Blanc were twins and bankers. In Bordeaux they traded a government bond (the state borrows and pays interest). Its price was set mainly by the exchange in Paris."
+    },
+    {
+     "cs": "Nová cena jela do Bordeaux poštou. Kdo by ji znal dřív, mohl nakoupit, než to napadne ostatní.",
+     "en": "The new price travelled to Bordeaux by mail. Anyone who knew it earlier could buy or sell before the other traders had any idea."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "o": {
+      "typ": "osy",
+      "dily": [
+       [
+        "cara",
+        "#8f97b3",
+        [
+         [
+          -2.4,
+          1.4
+         ],
+         [
+          -2.4,
+          -1.3
+         ]
+        ],
+        0.07
+       ],
+       [
+        "cara",
+        "#8f97b3",
+        [
+         [
+          -2.4,
+          -1.3
+         ],
+         [
+          2.4,
+          -1.3
+         ]
+        ],
+        0.07
+       ]
+      ]
+     },
+     "k": {
+      "typ": "cara",
+      "body": [
+       [
+        -2.1,
+        -0.6
+       ],
+       [
+        -1.3,
+        -0.1
+       ],
+       [
+        -0.6,
+        -0.5
+       ],
+       [
+        0.2,
+        0.4
+       ],
+       [
+        0.9,
+        0.1
+       ],
+       [
+        1.9,
+        1.1
+       ]
+      ],
+      "tl": 0.12,
+      "barva": "#5fcb6d",
+      "hladka": 0,
+      "vrstva": 2
+     },
+     "p": {
+      "typ": "cenabod",
+      "dily": [
+       [
+        "kruh",
+        "#ff4a5f",
+        0,
+        0,
+        0.16
+       ]
+      ],
+      "pos": [
+       1.9,
+       1.1
+      ],
+      "vrstva": 3
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "nová cena v Paříži",
+       "en": "new price in Paris"
+      },
+      "u": [
+       1.0,
+       1.45
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Proč začali až v Tours",
+    "en": "Why they started in Tours"
+   },
+   "p": [
+    {
+     "cs": "Poslat falešný znak rovnou z Paříže nešlo. V Tours totiž seděl ředitel, který zprávy četl a chybné znaky z nich mazal. Bratři proto spojili poštu a telegraf.",
+     "en": "Sending a false sign straight from Paris would not work. In Tours there was a director who read the messages and removed wrong signs. So the brothers combined the mail and the telegraph."
+    },
+    {
+     "cs": "Balíčky z Paříže chodily na jméno Pierre Guibout. Guibout byl telegrafista a vyráběl i punčochy. Rukavice poslal pomocník, když cena stoupla aspoň o 25 centimů, tedy o čtvrt franku.",
+     "en": "The parcels from Paris were addressed to Pierre Guibout. He was a telegraph operator who also made stockings. The helper sent gloves when the price had risen by at least 25 centimes, a quarter of a franc."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "pa": {
+      "typ": "cara",
+      "body": [
+       [
+        1.5,
+        1.35
+       ],
+       [
+        0.2,
+        0.2
+       ]
+      ],
+      "carkovana": 1,
+      "tl": 0.1,
+      "barva": "#8a5a34"
+     },
+     "te": {
+      "typ": "sipka",
+      "od": [
+       0.05,
+       0.0
+      ],
+      "do": [
+       -1.35,
+       -1.35
+      ],
+      "tl": 0.13,
+      "barva": "#ff4a5f"
+     },
+     "b1": {
+      "typ": "mesta",
+      "dily": [
+       [
+        "kruh",
+        "#5ab8ff",
+        1.6,
+        1.45,
+        0.2
+       ],
+       [
+        "kruh",
+        "#ffd21f",
+        0.12,
+        0.1,
+        0.24
+       ],
+       [
+        "kruh",
+        "#5ab8ff",
+        -1.5,
+        -1.5,
+        0.2
+       ]
+      ],
+      "vrstva": 3
+     },
+     "kr": {
+      "typ": "krabice",
+      "pos": [
+       1.35,
+       0.25
+      ],
+      "m": 0.55,
+      "vrstva": 3
+     },
+     "vv": {
+      "typ": "vez",
+      "dily": [
+       [
+        "obdelnik",
+        "#ecd3a0",
+        -0.42,
+        0,
+        0.84,
+        1.25,
+        0.04
+       ],
+       [
+        "tvar",
+        "#c9655a",
+        [
+         [
+          -0.56,
+          1.25
+         ],
+         [
+          0.56,
+          1.25
+         ],
+         [
+          0.3,
+          1.58
+         ],
+         [
+          -0.3,
+          1.58
+         ]
+        ]
+       ],
+       [
+        "obdelnik",
+        "#5b6483",
+        -0.13,
+        0.5,
+        0.26,
+        0.36,
+        0.04
+       ],
+       [
+        "cara",
+        "#5b4a3a",
+        [
+         [
+          0,
+          1.58
+         ],
+         [
+          0,
+          2.55
+         ]
+        ],
+        0.09
+       ]
+      ],
+      "pos": [
+       -1.75,
+       -0.55
+      ],
+      "m": 0.45,
+      "vrstva": 3
+     },
+     "rr": {
+      "typ": "ramena_r",
+      "dily": [
+       [
+        "cara",
+        "#ff4a5f",
+        [
+         [
+          -0.44,
+          -0.44
+         ],
+         [
+          0.44,
+          0.44
+         ]
+        ],
+        0.14
+       ],
+       [
+        "cara",
+        "#ff4a5f",
+        [
+         [
+          0.44,
+          0.44
+         ],
+         [
+          0.44,
+          0.02
+         ]
+        ],
+        0.11
+       ],
+       [
+        "cara",
+        "#ff4a5f",
+        [
+         [
+          -0.44,
+          -0.44
+         ],
+         [
+          -0.44,
+          -0.02
+         ]
+        ],
+        0.11
+       ]
+      ],
+      "pos": [
+       -1.75,
+       0.575
+      ],
+      "m": 0.45,
+      "vrstva": 4
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "Paříž",
+       "en": "Paris"
+      },
+      "u": [
+       2.35,
+       1.5
+      ]
+     },
+     {
+      "text": {
+       "cs": "Tours",
+       "en": "Tours"
+      },
+      "u": [
+       0.95,
+       -0.15
+      ]
+     },
+     {
+      "text": {
+       "cs": "Bordeaux",
+       "en": "Bordeaux"
+      },
+      "u": [
+       -0.6,
+       -1.6
+      ]
+     },
+     {
+      "text": {
+       "cs": "poštou",
+       "en": "by mail"
+      },
+      "u": [
+       2.15,
+       0.45
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Chyba, kterou nikdo nezastavil",
+    "en": "An error nobody stopped"
+   },
+   "p": [
+    {
+     "cs": "Za Tours už zprávy cestou nikdo nečetl. V Poitiers a Angoulême byli jen inspektoři a ti znakům nerozuměli. Falešný znak i s opravou tak dorazil až do Bordeaux.",
+     "en": "Beyond Tours nobody read or corrected the messages on the way. Poitiers and Angoulême had only inspectors, who did not understand the signs. So the false sign and its correction reached Bordeaux."
+    },
+    {
+     "cs": "Tam ho podle soudu sledoval Pierre Renaud, bývalý telegrafista. Dva telegrafisté v Tours měli dostat 1 500 franků hned a 150 každý měsíc.",
+     "en": "There, according to the court record, it was watched by Pierre Renaud, a former operator. Two operators in Tours were promised 1,500 francs up front and 150 every month."
+    }
+   ],
+   "obr": {
+    "krok": 3,
+    "u": 1,
+    "kamera": [
+     60,
+     0.4,
+     6.8,
+     4.5
+    ],
+    "popisky": [
+     {
+      "text": {
+       "cs": "znak a oprava",
+       "en": "sign and correction"
+      },
+      "u": [
+       61.0,
+       2.75
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Jak to prasklo",
+    "en": "How it came out"
+   },
+   "p": [
+    {
+     "cs": "Vydrželo to dva roky. V lednu 1836 umíral Guiboutův kolega Lucas a svěřil se příteli. Zvěsti pak došly k řediteli v Tours a úřady si všimly, že někdo dělá chyby schválně.",
+     "en": "It lasted two years. In January 1836 Guibout’s colleague Lucas was dying and confided in a friend. Rumours then reached the director in Tours, and officials noticed that someone was making errors on purpose."
+    },
+    {
+     "cs": "V srpnu našla policie u Guibouta dopis, který obžaloba připsala bratrům. Stálo v něm, že někdo v Bordeaux zná ceny o den dřív a že tajná cesta brzy skončí.",
+     "en": "In August the police found a letter at Guibout’s that the prosecution attributed to the brothers. It said that someone in Bordeaux knew the prices a day early, and that the secret route would soon be lost."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "d": {
+      "typ": "dopis",
+      "pos": [
+       -0.35,
+       -0.1
+      ],
+      "m": 2.1,
+      "vrstva": 1
+     },
+     "l": {
+      "typ": "lupa",
+      "pos": [
+       1.05,
+       0.35
+      ],
+      "m": 1.35,
+      "vrstva": 2
+     }
+    },
+    "popisky": []
+   }
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Soud, který neměl podle čeho trestat",
+   "en": "A court with no law to punish by"
+  },
+  "p": [
+   {
+    "cs": "V březnu 1837 stálo v Tours před soudem pět lidí. Bratři se přiznali. Tvrdili ale, že tajné cesty ke zprávám používají všichni velcí obchodníci.",
+    "en": "In March 1837 five people stood trial in Tours. The brothers admitted what they had done. But they claimed that all big traders used secret channels for news."
+   },
+   {
+    "cs": "Porota uznala, že Guibout posílal cizí znaky a bral za to dary. Zároveň řekla, že to nepatřilo k jeho úřední práci. Na trest za podplacení úředníka to proto nestačilo. Guibout a bratři zaplatili jen náklady soudu.",
+    "en": "The jury agreed that Guibout had sent signs that were not official and had taken gifts for it. But it also said this was not part of his official work. So it did not count as bribing an official. Guibout and the brothers paid only the court costs."
+   },
+   {
+    "cs": "Zákon, který by cizí zprávy v telegrafu zakazoval, tehdy neexistoval. Vznikl až 2. května 1837. Za posílání signálů bez povolení hrozil měsíc až rok vězení a pokuta 1 000 až 10 000 franků.",
+    "en": "No law against private messages in the telegraph existed then. One was passed on 2 May 1837. Sending signals without permission could now mean a month to a year in prison and a fine of 1,000 to 10,000 francs."
+   }
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0.55,
+    6.4,
+    4.2
+   ],
+   "prvky": {
+    "v": {
+     "typ": "vaha",
+     "pos": [
+      0,
+      -1
+     ],
+     "m": 1.9,
+     "kolebani": 1
+    }
+   },
+   "popisky": []
+  }
+ },
+ "pohled": [
+  {
+   "cs": "Často se píše, že za dva roky prošlo 121 falešných zpráv. Rozbor soudních zápisů ukazuje něco jiného. Zaměstnanec pošty dosvědčil, že do Tours odešlo 121 balíčků. Kolik znaků pak opravdu prošlo telegrafem, nevíme.",
+   "en": "It is often written that 121 false messages got through in two years. An analysis of the court records shows something else. A mail worker testified that 121 parcels were sent to Tours. How many signs really went through the telegraph, we do not know."
+  },
+  {
+   "cs": "Říkat tomu první kyberútok začal až novinář Tom Standage v roce 2017. Nikdo se tu nevlámal do stroje. Selhal podplacený člověk a pravidlo, že se posílají dál i chyby.",
+   "en": "Calling it the first cyberattack goes back to the journalist Tom Standage in 2017. Nobody broke into a machine here. What failed was a bribed man and the rule that errors get passed on too."
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "Proč věže za Tours falešný znak nezastavily?",
+    "en": "Why did the towers beyond Tours not stop the false sign?"
+   },
+   "a": [
+    {
+     "cs": "Obsluha jen opisovala tvary a nerozuměla jim",
+     "en": "The crews only copied shapes and did not understand them"
+    },
+    {
+     "cs": "Bratři podplatili obsluhu všech věží na trase",
+     "en": "The brothers had bribed the crews of all the towers"
+    },
+    {
+     "cs": "Falešný znak byl z dálky skoro neviditelný",
+     "en": "The false sign was almost invisible from afar"
+    }
+   ],
+   "proc": {
+    "cs": "Význam znaků znali jen ředitelé linek. Obsluha proto nemohla poznat, co do zprávy nepatří. Stačilo podplatit lidi na jednom místě.",
+    "en": "Only the line directors knew what the signs meant. So the crews could not tell what did not belong. Bribing people in one place was enough."
+   }
+  },
+  {
+   "q": {
+    "cs": "K čemu byl znak pro překlep hned za falešným znakem?",
+    "en": "What was the sign for a slip, right after the false sign, good for?"
+   },
+   "a": [
+    {
+     "cs": "Úředník pak falešný znak vynechal",
+     "en": "The clerk then left the false sign out"
+    },
+    {
+     "cs": "Věže pak zprávu poslaly rychleji",
+     "en": "The towers then sent the message faster"
+    },
+    {
+     "cs": "Pomocník z něj poznal přesnou cenu",
+     "en": "The helper read the exact price from it"
+    }
+   ],
+   "proc": {
+    "cs": "Hotová zpráva tak zůstala správná a nikdo si nestěžoval. Bez opravy by v Bordeaux přišel nesmysl.",
+    "en": "The finished message stayed correct and nobody complained. Without the correction, Bordeaux would have received nonsense."
+   }
+  },
+  {
+   "q": {
+    "cs": "Proč nestačilo poslat falešný znak už z Paříže?",
+    "en": "Why was it not enough to send the false sign from Paris?"
+   },
+   "a": [
+    {
+     "cs": "V Tours by ho ředitel smazal",
+     "en": "The director in Tours would have removed it"
+    },
+    {
+     "cs": "Mezi Paříží a Tours nebyly věže",
+     "en": "There were no towers between Paris and Tours"
+    },
+    {
+     "cs": "V Paříži telegraf nikdo neobsluhoval",
+     "en": "Nobody operated the telegraph in Paris"
+    }
+   ],
+   "proc": {
+    "cs": "V Tours se zprávy cestou četly a opravovaly. Bratři proto potřebovali člověka až za touhle kontrolou.",
+    "en": "In Tours messages were read and corrected on the way. So the brothers needed a man placed after that check."
+   }
+  },
+  {
+   "q": {
+    "cs": "Kdyby každá věž znak označený za překlep rovnou vynechala, co by se stalo?",
+    "en": "What if every tower had simply dropped a sign marked as a slip?"
+   },
+   "a": [
+    {
+     "cs": "Trik by přestal fungovat",
+     "en": "The trick would stop working"
+    },
+    {
+     "cs": "Trik by fungoval úplně stejně",
+     "en": "The trick would work just the same"
+    },
+    {
+     "cs": "Trik by byl ještě rychlejší",
+     "en": "The trick would be even faster"
+    }
+   ],
+   "proc": {
+    "cs": "Falešný znak by skončil hned u první další věže a do Bordeaux by nedošel. Slabé místo bylo v pravidle, ne ve strojích.",
+    "en": "The false sign would have ended at the very next tower and never reached Bordeaux. The weak spot was in the rule, not in the machines."
+   }
+  },
+  {
+   "q": {
+    "cs": "Někdo dnes schová zprávu do drobných vad fotky. Co má společného s bratry Blancovými?",
+    "en": "Today someone hides a message in tiny flaws of a photo. What do they share with the Blanc brothers?"
+   },
+   "a": [
+    {
+     "cs": "Zpráva vypadá jako chyba, které si nikdo nevšímá",
+     "en": "The message looks like an error nobody minds"
+    },
+    {
+     "cs": "Zpráva je zašifrovaná, takže ji nikdo nerozluští",
+     "en": "The message is encrypted so nobody can crack it"
+    },
+    {
+     "cs": "Zpráva dojde rychleji než všechny ostatní",
+     "en": "The message arrives faster than all the others"
+    }
+   ],
+   "proc": {
+    "cs": "Šifra ukazuje, že tu je něco tajného. Schovaná zpráva se tváří, že tu nic není. Blancové ji schovali do překlepu.",
+    "en": "A cipher shows that something is secret. A hidden message pretends there is nothing there. The Blancs hid theirs in a slip."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Domluv se s kamarádem, že škrtnuté slovo ve vzkazu znamená ano a vzkaz bez škrtu ne. Napiš obyčejný vzkaz a jedno slovo v něm škrtni. Dej ho přečíst i někomu dalšímu. Zprávu pozná jen kamarád.",
+   "en": "Agree with a friend that a crossed-out word in a note means yes and a clean note means no. Write an ordinary note and cross out one word. Let someone else read it too. Only your friend gets the message."
+  },
+  "postup": [
+   {
+    "cs": "Domluv se s kamarádem: škrtnuté slovo znamená ano.",
+    "en": "Agree with a friend: a crossed-out word means yes."
+   },
+   {
+    "cs": "Napiš obyčejný vzkaz a jedno slovo v něm škrtni.",
+    "en": "Write an ordinary note and cross out one word in it."
+   },
+   {
+    "cs": "Ukaž ho dvěma lidem. Zprávu pozná jen kamarád.",
+    "en": "Show it to two people. Only your friend gets the message."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "p0": {
+     "typ": "papir",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -1.1,
+       -1.35,
+       2.2,
+       2.7,
+       0.06
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         0.85
+        ],
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         0.3,
+         0.85
+        ],
+        [
+         0.8,
+         0.85
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         0.35
+        ],
+        [
+         -0.3,
+         0.35
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.1,
+         0.35
+        ],
+        [
+         0.8,
+         0.35
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         -0.15
+        ],
+        [
+         0.3,
+         -0.15
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         -0.65
+        ],
+        [
+         -0.1,
+         -0.65
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         0.1,
+         -0.65
+        ],
+        [
+         0.8,
+         -0.65
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      -1.4,
+      0.1
+     ],
+     "m": 0.9,
+     "videt": 0
+    },
+    "x0": {
+     "typ": "cara",
+     "body": [
+      [
+       -1.52,
+       0.46
+      ],
+      [
+       -0.62,
+       0.38
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "p1": {
+     "typ": "papir",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -1.1,
+       -1.35,
+       2.2,
+       2.7,
+       0.06
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         0.85
+        ],
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         0.3,
+         0.85
+        ],
+        [
+         0.8,
+         0.85
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         0.35
+        ],
+        [
+         -0.3,
+         0.35
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.1,
+         0.35
+        ],
+        [
+         0.8,
+         0.35
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         -0.15
+        ],
+        [
+         0.3,
+         -0.15
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         -0.65
+        ],
+        [
+         -0.1,
+         -0.65
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         0.1,
+         -0.65
+        ],
+        [
+         0.8,
+         -0.65
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      1.4,
+      0.1
+     ],
+     "m": 0.9,
+     "videt": 0
+    },
+    "p2": {
+     "typ": "papir",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -1.1,
+       -1.35,
+       2.2,
+       2.7,
+       0.06
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         0.85
+        ],
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         0.3,
+         0.85
+        ],
+        [
+         0.8,
+         0.85
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         0.35
+        ],
+        [
+         -0.3,
+         0.35
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.1,
+         0.35
+        ],
+        [
+         0.8,
+         0.35
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         -0.15
+        ],
+        [
+         0.3,
+         -0.15
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         -0.65
+        ],
+        [
+         -0.1,
+         -0.65
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         0.1,
+         -0.65
+        ],
+        [
+         0.8,
+         -0.65
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      20,
+      0
+     ],
+     "m": 1.2,
+     "videt": 0
+    },
+    "x1": {
+     "typ": "cara",
+     "body": [
+      [
+       19.85,
+       0.46
+      ],
+      [
+       19.9,
+       0.455
+      ]
+     ],
+     "tl": 0.13,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "tu": {
+     "typ": "tuzka",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffd21f",
+       -0.1,
+       0.2,
+       0.2,
+       1.3,
+       0.02
+      ],
+      [
+       "tvar",
+       "#ffd9b8",
+       [
+        [
+         -0.1,
+         0.2
+        ],
+        [
+         0.1,
+         0.2
+        ],
+        [
+         0,
+         -0.05
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#1b2559",
+       [
+        [
+         -0.03,
+         0.03
+        ],
+        [
+         0.03,
+         0.03
+        ],
+        [
+         0,
+         -0.05
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      19.92,
+      0.5
+     ],
+     "rot": -35,
+     "m": 1.1,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "l1": {
+     "typ": "clovek",
+     "pos": [
+      37.95,
+      -1.35
+     ],
+     "m": 1.7,
+     "barva": "#5fcb6d",
+     "videt": 0
+    },
+    "l2": {
+     "typ": "clovek",
+     "pos": [
+      42.05,
+      -1.35
+     ],
+     "m": 1.7,
+     "barva": "#c9cfe0",
+     "videt": 0
+    },
+    "p3": {
+     "typ": "papir",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -1.1,
+       -1.35,
+       2.2,
+       2.7,
+       0.06
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         0.85
+        ],
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         0.3,
+         0.85
+        ],
+        [
+         0.8,
+         0.85
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         0.35
+        ],
+        [
+         -0.3,
+         0.35
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.1,
+         0.35
+        ],
+        [
+         0.8,
+         0.35
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         -0.15
+        ],
+        [
+         0.3,
+         -0.15
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         -0.8,
+         -0.65
+        ],
+        [
+         -0.1,
+         -0.65
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8f97b3",
+       [
+        [
+         0.1,
+         -0.65
+        ],
+        [
+         0.8,
+         -0.65
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      40,
+      -0.05
+     ],
+     "m": 0.95,
+     "videt": 0
+    },
+    "x2": {
+     "typ": "cara",
+     "body": [
+      [
+       39.9,
+       0.33
+      ],
+      [
+       40.8,
+       0.26
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0,
+     5.6,
+     3.7
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "p0": {
+       "videt": 1
+      },
+      "p1": {
+       "videt": 1
+      },
+      "x0": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0,
+      -0.05,
+      5.8,
+      3.85
+     ]
+    },
+    {
+     "zmeny": {
+      "p0": {
+       "videt": 0
+      },
+      "p1": {
+       "videt": 0
+      },
+      "x0": {
+       "videt": 0
+      },
+      "p2": {
+       "videt": 1
+      },
+      "x1": {
+       "videt": 1
+      },
+      "tu": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      0,
+      5.6,
+      3.7
+     ],
+     "hybatko": {
+      "co": {
+       "cs": "Škrtni",
+       "en": "Cross out"
+      },
+      "zmeny": {
+       "x1": {
+        "body": [
+         [
+          19.85,
+          0.46
+         ],
+         [
+          21.0,
+          0.38
+         ]
+        ]
+       },
+       "tu": {
+        "pos": [
+         21.02,
+         0.42
+        ]
+       }
+      },
+      "tempo": 1.5
+     }
+    },
+    {
+     "zmeny": {
+      "p2": {
+       "videt": 0
+      },
+      "x1": {
+       "videt": 0
+      },
+      "tu": {
+       "videt": 0
+      },
+      "l1": {
+       "videt": 1
+      },
+      "l2": {
+       "videt": 1
+      },
+      "p3": {
+       "videt": 1
+      },
+      "x2": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40,
+      0,
+      6,
+      4
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "škrt = ano",
+      "en": "crossed out = yes"
+     },
+     "u": [
+      -1.4,
+      -1.45
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "bez škrtu = ne",
+      "en": "clean = no"
+     },
+     "u": [
+      1.4,
+      -1.45
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "„ano“",
+      "en": "“yes”"
+     },
+     "u": [
+      37.95,
+      1.35
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "„jen překlep“",
+      "en": "“just a slip”"
+     },
+     "u": [
+      42.05,
+      1.35
+     ],
+     "od": 2,
+     "do": 2
+    }
+   ]
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Kde ještě stojí věže Chappova telegrafu?",
+     "en": "Where do towers of the Chappe telegraph still stand?"
+    },
+    "hledej": {
+     "cs": "Chappův telegraf dochované věže Francie",
+     "en": "Chappe telegraph towers that still exist"
+    }
+   },
+   {
+    "q": {
+     "cs": "Co dělal François Blanc potom?",
+     "en": "What did François Blanc do later?"
+    },
+    "hledej": {
+     "cs": "François Blanc kasino Monte Carlo",
+     "en": "François Blanc casino Monte Carlo"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jak rychle dnes obchodují počítače na burze?",
+     "en": "How fast do computers trade today?"
+    },
+    "hledej": {
+     "cs": "vysokofrekvenční obchodování jak funguje",
+     "en": "how high frequency trading works"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Skryté zprávy",
+     "en": "Hidden messages"
+    },
+    "proc": {
+     "cs": "Jak schovat zprávu tak, aby nikdo netušil, že existuje?",
+     "en": "How do you hide a message so that nobody suspects it exists?"
+    },
+    "hledej": {
+     "cs": "steganografie ukrytí zprávy",
+     "en": "steganography hidden messages"
+    }
+   },
+   {
+    "t": {
+     "cs": "Opravy chyb v datech",
+     "en": "Error correction in data"
+    },
+    "proc": {
+     "cs": "Jak dnes telefon pozná, že se zpráva cestou poškodila?",
+     "en": "How does a phone know that a message got damaged on the way?"
+    },
+    "hledej": {
+     "cs": "samoopravné kódy jak fungují",
+     "en": "how do error correcting codes work"
+    }
+   },
+   {
+    "t": {
+     "cs": "Poštovní holubi",
+     "en": "Carrier pigeons"
+    },
+    "proc": {
+     "cs": "Proč holub trefí domů ze vzdálenosti stovek kilometrů?",
+     "en": "Why does a pigeon find its way home from hundreds of kilometres away?"
+    },
+    "hledej": {
+     "cs": "jak se poštovní holubi orientují",
+     "en": "how do homing pigeons navigate"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "Idées de génies - Le télégraphe de Chappe",
+    "url": "https://www.youtube.com/watch?v=DhGP42Z7gJ0",
+    "jazyk": "fr",
+    "kanal": "Yannick Mahe",
+    "delka": "1:57",
+    "proc": {
+     "cs": "Dvouminutové francouzské video o tom, jak Chappe vyřešil posílání zpráv na dálku.",
+     "en": "A two-minute French video on how Chappe solved sending messages over a distance."
+    }
+   },
+   {
+    "nazev": "TeleCommunication: Semaphore Systems",
+    "url": "https://www.youtube.com/watch?v=muMXPVCMI5o",
+    "jazyk": "en",
+    "kanal": "Chris stanger",
+    "delka": "11:30",
+    "proc": {
+     "cs": "Delší výklad o tom, jak na přelomu 18. a 19. století fungovaly telegrafy s rameny.",
+     "en": "A longer talk on how signalling systems with arms worked around 1800."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "1834: The First Cyberattack (Schneier on Security)",
+    "url": "https://www.schneier.com/blog/archives/2018/05/1834_the_first_.html",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Krátké shrnutí příběhu na blogu známého odborníka na bezpečnost.",
+     "en": "A short summary of the story on the blog of a well-known security expert."
+    }
+   },
+   {
+    "nazev": "« L’Affaire des télégraphes », ou la première cyber-attaque de l’Histoire (Retronews)",
+    "url": "https://www.retronews.fr/justice/echo-de-presse/2018/10/10/laffaire-des-telegraphes-ou-la-premiere-cyber-attaque-de-lhistoire",
+    "jazyk": "fr",
+    "proc": {
+     "cs": "Francouzský článek postavený na novinách z roku 1837.",
+     "en": "A French article built on newspapers from 1837."
+    }
+   },
+   {
+    "nazev": "The Blanc Brothers' Telegraph Hack (1834): How It Actually Worked (artwaste.land)",
+    "url": "https://artwaste.land/strata/the-error-was-the-message/",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Podrobný rozbor soudních zápisů, který opravuje i časté omyly.",
+     "en": "A detailed analysis of the court records that also corrects common mistakes."
+    }
+   },
+   {
+    "nazev": "Le télégraphe Chappe (Musée de La Poste)",
+    "url": "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf",
+    "jazyk": "fr",
+    "proc": {
+     "cs": "Přehled francouzského poštovního muzea o tom, jak telegraf fungoval.",
+     "en": "An overview from the French postal museum of how the telegraph worked."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Falešný znak následovala předepsaná značka „erreur“, která ruší předchozí znak",
+   "zdroj": "https://artwaste.land/strata/the-error-was-the-message/",
+   "citace": "turns on one regulation sign of the telegraph code, the one called erreur"
+  },
+  {
+   "tvrzeni": "Úředník zrušený znak vynechal, pozorovatel ho viděl na ramenech; oprava zprávu nezměnila",
+   "zdroj": "https://www.schneier.com/blog/archives/2018/05/1834_the_first_.html",
+   "citace": "this extra character could be seen by another accomplice"
+  },
+  {
+   "tvrzeni": "Rukavice při růstu, punčochy při poklesu, práh 25 centimů; ředitel v Tours chybné znaky mazal; Poitiers a Angoulême měly jen inspektory",
+   "zdroj": "https://artwaste.land/strata/the-error-was-the-message/",
+   "citace": "Gloves for a rise, stockings for a fall"
+  },
+  {
+   "tvrzeni": "121 je počet balíčků od 22. 8. 1834 do 25. 8. 1836, ne falešných znaků",
+   "zdroj": "https://artwaste.land/strata/the-error-was-the-message/",
+   "citace": "121 is a count of parcels, not of false signals"
+  },
+  {
+   "tvrzeni": "Bratři věděli cenu asi o den dřív",
+   "zdroj": "https://artwaste.land/strata/the-error-was-the-message/",
+   "citace": "connaît le cours un jour plus tôt"
+  },
+  {
+   "tvrzeni": "Úřady byly upozorněny na mnoho chyb dělaných schválně",
+   "zdroj": "https://artwaste.land/strata/the-error-was-the-message/",
+   "citace": "de nombreuses erreurs commises exprès"
+  },
+  {
+   "tvrzeni": "Lucas umřel v lednu 1836 a svěřil se; platby 1 500 franků a 150 měsíčně; verdikt: jen náklady soudu",
+   "zdroj": "https://www.retronews.fr/justice/echo-de-presse/2018/10/10/laffaire-des-telegraphes-ou-la-premiere-cyber-attaque-de-lhistoire",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Proces začal v březnu 1837 s pěti obžalovanými (dvojčata Blancové, Renaud, Guibout a jeho žena)",
+   "zdroj": "https://www.retronews.fr/justice/echo-de-presse/2018/10/10/laffaire-des-telegraphes-ou-la-premiere-cyber-attaque-de-lhistoire",
+   "citace": "cinq accusés (les jumeaux Blanc, Renaud, Guibout et son épouse)"
+  },
+  {
+   "tvrzeni": "Podvod probíhal v letech 1834 až 1836 na lince Paříž–Bordeaux",
+   "zdroj": "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf",
+   "citace": "de 1834 à 1836, des banquiers soudoient les stationnaires"
+  },
+  {
+   "tvrzeni": "Slovník 1799 měl 8 464 položek, četli ho jen ředitelé linek; v noci a v mlze telegraf nefungoval",
+   "zdroj": "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf",
+   "citace": "Seuls les directeurs de lignes sont capables de le déchiffrer"
+  },
+  {
+   "tvrzeni": "Paříž–Toulon tři hodiny proti týdnu; linka do Lille 1794; síť 5 000 km a asi třicet měst v roce 1845",
+   "zdroj": "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Zákon z 2. května 1837: měsíc až rok vězení a pokuta 1 000 až 10 000 franků",
+   "zdroj": "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf",
+   "citace": "emprisonnement d’un mois à un an et d’une amende de 1000 à 10 000"
+  },
+  {
+   "tvrzeni": "Dvojčata Louis a François Blancové spekulovala v Bordeaux",
+   "zdroj": "https://fr.wikipedia.org/wiki/Piratage_du_t%C3%A9l%C3%A9graphe_Chappe",
+   "citace": "les frères Blanc exploitant une faille structurelle"
+  },
+  {
+   "tvrzeni": "Výsledek soudu: Renaud a Guiboutova žena osvobozeni, ostatní zaplatili náklady",
+   "zdroj": "https://glthr.com/agentic-action-channel-steganography",
+   "citace": "The court acquitted Renaud and Guibout’s wife"
+  },
+  {
+   "tvrzeni": "Označení první kyberútok je od Toma Standage",
+   "zdroj": "https://www.schneier.com/blog/archives/2018/05/1834_the_first_.html",
+   "citace": "Tom Standage has a great story of the first cyberattack"
+  }
+ ]
+}

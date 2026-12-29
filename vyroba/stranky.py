@@ -71,3 +71,9 @@ U = [('/', nej), ('/lekce/', nej), ('/lekce/en/', nej)] + [(adresa(w['id'], l), 
 zapis(K / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{WEB}{a}</loc><lastmod>{d}</lastmod></url>\n' for a, d in U) + '</urlset>\n')
 zapis(K / 'robots.txt', f'User-agent: *\nAllow: /\nDisallow: /testy/\n\nSitemap: {WEB}/sitemap.xml\n')
 zapis(K / '404.html', stranka('cs', 'Stránka tu není | Jaktože…?', 'Tahle stránka neexistuje.', '/404.html', '<main class="in clanek"><h1>Tady nic není</h1><p class="uvod">Možná lekce ještě nevyšla, nebo je v adrese překlep.</p><p class="jdi"><a class="a" href="/">Dnešní lekce</a></p></main>', typ='website').replace('<link rel="canonical"', '<meta name="robots" content="noindex"><link rel="canonical"'))
+# náhled odkazu https://jaktoze.cz ve zprávách: obrázek a název lekce, která je právě nahoře
+if VEN:
+    w = VEN[0]; i = (K / 'index.html').read_text(encoding='utf-8'); n = i
+    for jm, h in (('title', f"Jaktože…? {w['titul']['cs']}"), ('description', kratky(w['uvod']['cs'])), ('image', f"{WEB}/lekce/{w['id']}/og.jpg" if (K / f"lekce/{w['id']}/og.jpg").exists() else f'{WEB}/og.jpg')):
+        n = re.sub(rf'(<meta property="og:{jm}" content=")[^"]*', lambda m, h=h: m[1] + e(h), n, count=1)
+    if n != i: (K / 'index.html').write_text(n, encoding='utf-8'); print('náhled hlavní stránky:', w['id'])

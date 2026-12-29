@@ -1,21 +1,89 @@
-# Jak vyrobit další lekci v chatu s Claudem
+# Jak vyrobit lekci pro Jaktože…?
 
-Uživatel do chatu vloží větu „Vyrob další lekci Jaktože“ (může přidat téma). Claude udělá všechno sám, bez API klíče:
+Tenhle soubor stačí přečíst jako první. Platí pro jakoukoli AI (Claude, ChatGPT, Gemini a další) i v úplně novém chatu. Web: https://jaktoze.cz
 
-1. Připojí projekt `jaktoze/jaktoze` se zápisem a přečte `vyroba/autor.md`, `kreslir.md`, `overovatel.md`, `ctenar.md`, `tema.md`.
-2. Datum je v zadání. Když chybí, je to den po poslední nevypnuté lekci v `tyden.json`, nejdřív dnešek. Je-li ten den mezitím obsazený, vezmi další volný. Pořadí a vypnutí hotových lekcí mění správce na webu, takže existujícím záznamům v `tyden.json` datum ani `vypnuto` neměň. Když téma chybí, vybere ho podle `tema.md` a poctivě udělá zkoušku známosti: školní látka a běžné zajímavosti nesmí projít. Uživateli název tématu neprozradí, je to pro něj překvapení.
-3. **Autor:** najde a přečte zdroje, napíše `lekce/<id>/lekce.json` se `"styl":"skicak"`. Kontrola: `JAKTOZE=$PWD python3 vyroba/kontrola.py <id> --text`.
-4. **Ověřovatel:** projde každé tvrzení znovu proti zdrojům, jako by lekci nenapsal. Opraví nebo vypustí, co nejde doložit.
-5. **Kreslíř:** doplní `nakres.kresba`, `badej.kresba`, `obr` nebo `graf` ke každému oddílu a `znak`. Snímky všech kroků si prohlédne a opraví. 3D jen výjimečně, když je opravdu lepší.
-6. **Čtenář naslepo:** zkusí z obrázků a vět `lenoch` pochopit hlavní myšlenku jako člověk, který vědu nestudoval. Když to nejde, kresba se předělá. Podruhé čte jako vědec z jiného oboru: když by řekl „to znám“, téma se vymění.
-7. Kontroly bez jediné chyby: `kontrola.py <id>`, `kontrola_sceny.py <id>`. Potom `obaly.py <id>`, `obrazky.py <id>` (obrázky pro vyhledávače a sdílení), id přidat do `overeno.json`, `banka.py` (všechno s `JAKTOZE=$PWD`, `mkdir -p prace`).
-8. Spustí `python3 vyroba/verze.py`, nahraje do větve `main`, počká na zveřejnění a ověří živý web https://jaktoze.cz.
-9. Uživateli napíše: na který den je lekce hotová, na kolik dní je zásoba a co zůstalo nejisté.
+## Co děláš
 
-Když je v zadání víc lekcí, dělej je po jedné: hotovou nahraj a teprve pak začni další.
+Každý den vyjde jedna krátká kreslená lekce, česky a anglicky. Čtou ji hlavně dospělí a středoškoláci, i lidé, kteří se ve vědě vyznají. **Mají užasnout i oni**, a přitom tomu má na první přečtení rozumět každý. Pravda je na prvním místě: co nejde doložit, do lekce nepatří. Lekce smí kdokoli použít, uvede jen zdroj jaktoze.cz.
 
-Stránky pro vyhledávače (`lekce/<id>/index.html`, `sitemap.xml`) vyrábí samo GitHub Actions v den vydání. Ručně je nedělej a budoucí lekce nikde nezveřejňuj.
+## Dvě cesty
 
-Texty hotových lekcí může správce měnit na webu, proto před prací vždy stáhni nejnovější stav projektu a cizí úpravy nepřepisuj.
+- **Umíš zapisovat do tohoto projektu na GitHubu:** pokračuj postupem níž.
+- **Neumíš:** nech si dát zadání ze správy webu (Nové lekce → Zkopírovat zadání). Výsledek vrátíš jako JSON a správce ho nahraje sám. Placené API se nepoužívá.
 
-Lekce, která kontrolou neprojde, se nenahraje.
+## Co si přečíst, v tomhle pořadí
+
+1. `vyroba/tema.md` jaké téma projde a jaké ne
+2. `vyroba/autor.md` jak psát, délky a tvar JSON
+3. `vyroba/kreslir.md` jak kreslit
+4. `vyroba/overovatel.md` jak ověřit fakta
+5. `vyroba/ctenar.md` zkouška naslepo
+6. Vzor: `lekce/hackeri/lekce.json` a `lekce/vterinovka/lekce.json`. Drž se jejich úrovně textu i kreseb.
+
+## Který den a jaké téma
+
+Každý den v týdnu má svůj obor:
+
+| den | obor |
+|---|---|
+| pondělí | fyzika a technika |
+| úterý | tělo a mozek |
+| středa | historie |
+| čtvrtek | Země a zeměpis |
+| pátek | peníze a společnost |
+| sobota | vesmír a matematika |
+| neděle | slavné omyly a objevy |
+
+- Témata na další dny jsou v `plan.json` (`datum`, `tema`, `jadro`). Vezmi nejbližší den, na který v `tyden.json` ještě není zapnutá lekce. Když je plán prázdný, vyber téma podle `tema.md` a oboru toho dne.
+- `jadro` je jen nápad. **Nejdřív ho ověř.** Když neplatí, uprav lekci podle pravdy, nebo téma vyměň.
+- Lekcím, které už v `tyden.json` jsou, neměň `datum` ani `vypnuto`. Řídí je správce na webu.
+
+## Postup, vždy po jedné lekci
+
+1. Stáhni nejnovější stav projektu. Správce mění věci i přes web.
+2. **Zdroje.** Přednost mají studie, muzea, univerzity a původní dokumenty. Hledej i zdroj, který s hlavním výkladem nesouhlasí, ten patří do `pohled`. Populární verze příběhů bývají nepřesné, ověř je v původním zdroji.
+3. **Text a kvíz** do `lekce/<id>/lekce.json`, se `"styl":"skicak"`. Kvíz má přesně pět otázek, první možnost je správná.
+4. **Fakta znovu**, jako bys lekci nepsal. Co nejde doložit, oprav nebo vyhoď.
+5. **Kresby:** `nakres.kresba`, `badej.kresba` (3 kroky), `obr` nebo `graf` ke každému oddílu a `znak`.
+6. **Podívej se na ně.** Bez prohlédnutí snímků lekce není hotová:
+   ```
+   export JAKTOZE=$PWD; mkdir -p prace
+   python3 vyroba/kontrola.py <id>           # text, délky, zdroje
+   python3 vyroba/slova.py <id>              # odborná slova bez vysvětlení
+   python3 vyroba/kontrola_sceny.py <id>     # kresby
+   python3 vyroba/snimky_kresby.py <id>      # prace/kresby.png, všechny kroky
+   python3 vyroba/projdi.py <id> 390         # prace/projdi-390.png, celá lekce na mobilu
+   python3 vyroba/projdi.py <id> 1440        # totéž na počítači
+   ```
+   Potřebuješ `pip install playwright pillow numpy` a `playwright install chromium`.
+7. **Do seznamu:** přidej záznam do `tyden.json` stejně, jako ho mají ostatní lekce (`id, datum, titul, obor, uvod, hledat, styl, barvy`).
+8. **Obrázky:** `python3 vyroba/obaly.py --jen <id>` a `python3 vyroba/obrazky.py <id>`.
+9. **Nahraj** do větve `main`. Stránky pro vyhledávače, náhled odkazu a mapu webu dodělá GitHub sám. Budoucí lekci čtenáři neuvidí, dokud nepřijde její den.
+10. **Ověř živý web** a napiš správci, na který den lekce je, z čeho vychází a co zůstalo nejisté. Pak teprve začni další.
+
+Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, nezávislá AI.
+
+## Na co si dát pozor
+
+- Úvodní věta (`uvod`) a titulek **nesmí prozradit odpověď na tip**. Čtenář je vidí dřív.
+- Text neopakuje nákres. Přidá čísla, jak se na to přišlo, výjimky a co z toho plyne.
+- Špatné možnosti mají být omyly, kterým lidé věří. Správná nesmí být nápadně nejdelší.
+- Žádná vata, žádné pomlčky místo čárek, žádné „fascinující“. Krátké věty, odborné slovo hned vysvětlené v závorce.
+- U videí a článků ověř, že existují, a napiš jejich skutečný název. `jazyk` je cs, en, fr nebo de. Aspoň jedno video z YouTube.
+- Citace ve `fakta` musí být doslova ze zdroje. Když ji nemáš, nech ji prázdnou, nic nevymýšlej.
+- Domácí pokus musí vyjít, být bezpečný a jít zvládnout sám do pěti minut.
+
+**Kreslení**
+
+- `kopce` a `more` se táhnou přes celou šířku všude. V krocích, kam nepatří, je vypni (`"videt":0`).
+- Každá scéna má vlastní místo na papíře (x = 0, 20, 40…). Věci z jiných kroků tak nezasahují.
+- Prvek se nesmí jmenovat `cs` ani `en`, kontrola by ho brala jako text.
+- Popisek nesmí ležet přes kresbu ani se tlačit s jiným. Na mobilu je méně místa, prohlédni si to.
+- Dej aspoň jednomu prvku v každém kroku lehký pohyb (`kolebani`, `vznaseni`), jinak kontrola hlásí nehybnou scénu.
+- Hybátko dej tam, kde pohyb ukáže příčinu a následek.
+
+## Když měníš samotný web
+
+- `index.html`, `vzhled.css` a soubory `.js` jsou zdroj. Po každé změně spusť `JAKTOZE=$PWD python3 vyroba/verze.py` a `JAKTOZE=$PWD python3 vyroba/stranky.py`. Soubory s otiskem v názvu (`platno-1a2b3c4d.js`, `styl-….css`) neupravuj, vznikají samy.
+- Vždycky vyzkoušej mobil (390 i 320 px) i počítač.
+- Klíče, hesla ani tokeny do projektu nikdy nepatří.
