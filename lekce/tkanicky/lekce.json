@@ -1,0 +1,5445 @@
+{
+ "id": "tkanicky",
+ "datum": "2027-01-04",
+ "styl": "skicak",
+ "znak": {
+  "typ": "jmeno",
+  "dily": [
+   [
+    "krivka",
+    "#ff4a5f",
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -0.45,
+      0.4
+     ],
+     [
+      -0.6,
+      0.05
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    0.13
+   ],
+   [
+    "krivka",
+    "#ff4a5f",
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0.45,
+      0.4
+     ],
+     [
+      0.6,
+      0.05
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    0.13
+   ],
+   [
+    "krivka",
+    "#ff4a5f",
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -0.2,
+      -0.3
+     ],
+     [
+      -0.3,
+      -0.55
+     ]
+    ],
+    0.12
+   ],
+   [
+    "krivka",
+    "#ff4a5f",
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0.2,
+      -0.3
+     ],
+     [
+      0.3,
+      -0.55
+     ]
+    ],
+    0.12
+   ],
+   [
+    "kruh",
+    "#d9304a",
+    0,
+    0,
+    0.14
+   ]
+  ]
+ },
+ "obor": {
+  "cs": "fyzika a technika",
+  "en": "physics and technology"
+ },
+ "barvy": {
+  "pozadi": "#0a2412",
+  "pozadi2": "#2a7a3e",
+  "akcent": "#ffd36e"
+ },
+ "titul": {
+  "cs": "Proč se samy rozvazují tkaničky",
+  "en": "Why shoelaces untie themselves"
+ },
+ "uvod": {
+  "cs": "Tkaničky drží celé hodiny a pak najednou povolí během dvou kroků. Přitom za ně nikdo netahal.",
+  "en": "Your laces hold for hours and then suddenly come undone within two strides. And nobody pulled them."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Co tkaničku při chůzi rozváže?",
+   "en": "What unties a shoelace while you walk?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Dupnutí ji povolí a švih ji vytáhne",
+     "en": "Stomping loosens it, swinging pulls it out"
+    }
+   },
+   {
+    "t": {
+     "cs": "Samotné dupání, které uzlem třese",
+     "en": "Stomping alone, by shaking the knot"
+    },
+    "proc": {
+     "cs": "Vědci to zkusili a jen dupali na místě. Uzel zůstal zavázaný.",
+     "en": "The researchers tried it and stomped on the spot. The knot stayed tied."
+    }
+   },
+   {
+    "t": {
+     "cs": "Samotné švihání nohou tam a zpátky",
+     "en": "Swinging the leg back and forth alone"
+    },
+    "proc": {
+     "cs": "I to zkusili. Seděli na stole a jen kývali nohou. Uzel vydržel.",
+     "en": "They tried that too, sitting on a table and just swinging a foot. The knot held."
+    }
+   },
+   {
+    "t": {
+     "cs": "Natahování, když je tkanička nová",
+     "en": "Stretching, while the lace is new"
+    },
+    "proc": {
+     "cs": "Rozvazují se i staré tkaničky. Rozhoduje pohyb, ne stáří.",
+     "en": "Old laces come undone as well. Movement decides, not age."
+    }
+   },
+   {
+    "t": {
+     "cs": "Teplo a vlhko, které vychází z nohy",
+     "en": "Heat and damp rising from the foot"
+    },
+    "proc": {
+     "cs": "Uzel se rozvázal i v laboratoři na kyvadle, ve kterém žádná noha nebyla.",
+     "en": "The knot also came undone in the laboratory on a pendulum with no foot in it."
+    }
+   },
+   {
+    "t": {
+     "cs": "Kotník, který na uzel zespodu tlačí",
+     "en": "The ankle pressing on the knot from below"
+    },
+    "proc": {
+     "cs": "Na pokusném kyvadle žádný kotník nebyl, a uzel povolil taky.",
+     "en": "The test pendulum had no ankle, and the knot failed there too."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Zkoušelo se dupat bez švihání i švihat bez dupání. Ani jedno samo nestačilo.",
+    "en": "They tried stomping without swinging and swinging without stomping. Neither was enough alone."
+   },
+   {
+    "cs": "Uzel drží jen proto, že tkanička tlačí sama na sebe.",
+    "en": "A knot holds only because the lace presses on itself."
+   },
+   {
+    "cs": "Když noha prudce změní směr, volné konce letí ještě chvíli dál.",
+    "en": "When the foot changes direction sharply, the free ends keep flying for a moment."
+   },
+   {
+    "cs": "Kdo rozvazuje mašli, zatáhne za volný konec.",
+    "en": "To undo a bow, you pull on a free end."
+   }
+  ],
+  "odpoved": {
+   "cs": "Každý dopad nohy uzel o kousek povolí. Při švihu pak volné konce letí dál a táhnou tkaničku ven, jako by za ně někdo tahal. Teprve obojí dohromady uzel rozváže.",
+   "en": "Each impact of the foot loosens the knot a little. During the swing the free ends fly on and pull the lace out, as if someone were tugging. Only the two together undo the knot."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Při chůzi dopadá bota tak prudce, že uzel dostává ránu kolem 7 g. Je to víc než na horské dráze.",
+   "en": "When you walk, the shoe lands so sharply that the knot takes a jolt of about 7 g. That is more than on a roller coaster."
+  },
+  {
+   "cs": "Rány uzel povolují a švihání nohy tahá za volné konce. Jakmile se konec pohne, uzel povolí během jednoho až dvou kroků.",
+   "en": "The jolts loosen the knot and the swinging leg pulls on the free ends. Once an end starts to slip, the knot fails within one or two strides."
+  },
+  {
+   "cs": "Záleží na tom, jak uzel zavážeš. Mašle, která leží napříč botou, drží líp než ta, která se stočí podél.",
+   "en": "It matters how you tie it. A bow that lies across the shoe holds better than one that twists along it."
+  }
+ ],
+ "nakres": {
+  "kresba": {
+   "prvky": {
+    "z0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -4,
+       -1.75
+      ],
+      [
+       4,
+       -1.75
+      ],
+      [
+       4,
+       -3.55
+      ],
+      [
+       -4,
+       -3.55
+      ]
+     ],
+     "barva": "#c9cfe0",
+     "rovne": 1,
+     "videt": 1,
+     "vrstva": 0.5
+    },
+    "b0": {
+     "typ": "boticka",
+     "dily": [
+      [
+       "cara",
+       "#3a4a8c",
+       [
+        [
+         -0.62,
+         1.0
+        ],
+        [
+         -0.62,
+         2.6
+        ]
+       ],
+       0.72
+      ],
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.02,
+         1.15
+        ],
+        [
+         -1.12,
+         0.2
+        ],
+        [
+         -1.05,
+         -0.35
+        ],
+        [
+         1.35,
+         -0.35
+        ],
+        [
+         1.62,
+         -0.12
+        ],
+        [
+         1.45,
+         0.22
+        ],
+        [
+         0.75,
+         0.42
+        ],
+        [
+         0.2,
+         0.82
+        ],
+        [
+         -0.2,
+         1.18
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5ab8ff",
+       -1.18,
+       -0.62,
+       2.85,
+       0.34,
+       0.14
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.02,
+         0.72
+        ],
+        [
+         0.3,
+         0.98
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         0.28,
+         0.44
+        ],
+        [
+         0.6,
+         0.72
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      -0.15,
+      -0.9
+     ],
+     "m": 1.4,
+     "rot": 0,
+     "videt": 1,
+     "vrstva": 2
+    },
+    "t0": {
+     "typ": "tkan",
+     "dily": [
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0.12,
+         0.95
+        ],
+        [
+         -0.12,
+         1.35
+        ],
+        [
+         0.28,
+         1.45
+        ],
+        [
+         0.12,
+         0.95
+        ]
+       ],
+       0.1
+      ],
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0.12,
+         0.95
+        ],
+        [
+         0.5,
+         1.42
+        ],
+        [
+         0.72,
+         1.12
+        ],
+        [
+         0.12,
+         0.95
+        ]
+       ],
+       0.1
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0.12,
+       0.95,
+       0.12
+      ]
+     ],
+     "pos": [
+      -0.15,
+      -0.9
+     ],
+     "m": 1.4,
+     "rot": 0,
+     "videt": 1,
+     "vrstva": 3,
+     "kolebani": 2
+    },
+    "k0": {
+     "typ": "konec",
+     "dily": [
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0.12,
+         -0.25
+        ],
+        [
+         0.08,
+         -0.5
+        ],
+        [
+         0.22,
+         -0.75
+        ]
+       ],
+       0.1
+      ],
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0.3,
+         -0.18
+        ],
+        [
+         0.4,
+         -0.42
+        ],
+        [
+         0.58,
+         -0.6
+        ]
+       ],
+       0.1
+      ]
+     ],
+     "pos": [
+      0.02,
+      0.43
+     ],
+     "m": 1.4,
+     "rot": 0,
+     "videt": 1,
+     "vrstva": 4,
+     "kolebani": 8
+    },
+    "ma1": {
+     "typ": "cara",
+     "body": [
+      [
+       20.0,
+       0.35
+      ],
+      [
+       19.392,
+       1.025
+      ],
+      [
+       18.38,
+       1.322
+      ],
+      [
+       17.813,
+       0.688
+      ],
+      [
+       18.312,
+       0.08
+      ],
+      [
+       19.325,
+       0.107
+      ],
+      [
+       20.0,
+       0.35
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.22950000000000004,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "ma2": {
+     "typ": "cara",
+     "body": [
+      [
+       20.0,
+       0.35
+      ],
+      [
+       20.608,
+       1.025
+      ],
+      [
+       21.62,
+       1.322
+      ],
+      [
+       22.187,
+       0.688
+      ],
+      [
+       21.688,
+       0.08
+      ],
+      [
+       20.675,
+       0.107
+      ],
+      [
+       20.0,
+       0.35
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.22950000000000004,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "ma3": {
+     "typ": "cara",
+     "body": [
+      [
+       20.0,
+       0.35
+      ],
+      [
+       19.527,
+       -0.325
+      ],
+      [
+       19.163,
+       -1.0
+      ],
+      [
+       19.055,
+       -1.675
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.22950000000000004,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "ma4": {
+     "typ": "cara",
+     "body": [
+      [
+       20.0,
+       0.35
+      ],
+      [
+       20.473,
+       -0.325
+      ],
+      [
+       20.837,
+       -1.0
+      ],
+      [
+       20.945,
+       -1.675
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.22950000000000004,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "ma5": {
+     "typ": "uzlik",
+     "dily": [
+      [
+       "hladky",
+       "#d9304a",
+       [
+        [
+         -0.3,
+         0.02
+        ],
+        [
+         -0.2,
+         0.24
+        ],
+        [
+         0.2,
+         0.24
+        ],
+        [
+         0.3,
+         0.02
+        ],
+        [
+         0.2,
+         -0.24
+        ],
+        [
+         -0.2,
+         -0.24
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#a81f35",
+       [
+        [
+         -0.08,
+         0.2
+        ],
+        [
+         0.06,
+         -0.2
+        ]
+       ],
+       0.04
+      ]
+     ],
+     "pos": [
+      20,
+      0.35
+     ],
+     "rot": 0,
+     "m": 1.35,
+     "vrstva": 4,
+     "kolebani": 4,
+     "videt": 0
+    },
+    "tr1": {
+     "typ": "sipky",
+     "od": [
+      [
+       20,
+       1.85
+      ],
+      [
+       20,
+       -1.2
+      ]
+     ],
+     "do": [
+      [
+       20,
+       0.95
+      ],
+      [
+       20,
+       -0.3
+      ]
+     ],
+     "tl": 0.13,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 5
+    },
+    "z2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       36,
+       -1.35
+      ],
+      [
+       44,
+       -1.35
+      ],
+      [
+       44,
+       -3.1500000000000004
+      ],
+      [
+       36,
+       -3.1500000000000004
+      ]
+     ],
+     "barva": "#c9cfe0",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "b2": {
+     "typ": "boticka",
+     "dily": [
+      [
+       "cara",
+       "#3a4a8c",
+       [
+        [
+         -0.62,
+         1.0
+        ],
+        [
+         -0.62,
+         2.6
+        ]
+       ],
+       0.72
+      ],
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.02,
+         1.15
+        ],
+        [
+         -1.12,
+         0.2
+        ],
+        [
+         -1.05,
+         -0.35
+        ],
+        [
+         1.35,
+         -0.35
+        ],
+        [
+         1.62,
+         -0.12
+        ],
+        [
+         1.45,
+         0.22
+        ],
+        [
+         0.75,
+         0.42
+        ],
+        [
+         0.2,
+         0.82
+        ],
+        [
+         -0.2,
+         1.18
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5ab8ff",
+       -1.18,
+       -0.62,
+       2.85,
+       0.34,
+       0.14
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.02,
+         0.72
+        ],
+        [
+         0.3,
+         0.98
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         0.28,
+         0.44
+        ],
+        [
+         0.6,
+         0.72
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      39.7,
+      0.55
+     ],
+     "m": 1.2,
+     "rot": 12,
+     "videt": 0,
+     "vrstva": 2,
+     "kolebani": 1
+    },
+    "t2": {
+     "typ": "tkan",
+     "dily": [
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0.12,
+         0.95
+        ],
+        [
+         -0.12,
+         1.35
+        ],
+        [
+         0.28,
+         1.45
+        ],
+        [
+         0.12,
+         0.95
+        ]
+       ],
+       0.1
+      ],
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0.12,
+         0.95
+        ],
+        [
+         0.5,
+         1.42
+        ],
+        [
+         0.72,
+         1.12
+        ],
+        [
+         0.12,
+         0.95
+        ]
+       ],
+       0.1
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0.12,
+       0.95,
+       0.12
+      ]
+     ],
+     "pos": [
+      39.7,
+      0.55
+     ],
+     "m": 1.2,
+     "rot": 12,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1
+    },
+    "ra2": {
+     "typ": "raz",
+     "dily": [
+      [
+       "cara",
+       "#ffd21f",
+       [
+        [
+         -1.9,
+         0
+        ],
+        [
+         -2.4,
+         0.25
+        ]
+       ],
+       0.12
+      ],
+      [
+       "cara",
+       "#ffd21f",
+       [
+        [
+         -1.75,
+         -0.3
+        ],
+        [
+         -2.35,
+         -0.3
+        ]
+       ],
+       0.12
+      ],
+      [
+       "cara",
+       "#ffd21f",
+       [
+        [
+         2.3,
+         0
+        ],
+        [
+         2.8,
+         0.25
+        ]
+       ],
+       0.12
+      ],
+      [
+       "cara",
+       "#ffd21f",
+       [
+        [
+         2.15,
+         -0.3
+        ],
+        [
+         2.75,
+         -0.3
+        ]
+       ],
+       0.12
+      ]
+     ],
+     "pos": [
+      39.85,
+      -0.75
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "ob2": {
+     "typ": "oblouk",
+     "r": 0.72,
+     "uhly": [
+      0,
+      359
+     ],
+     "bezHrotu": 1,
+     "tl": 0.08,
+     "pos": [
+      39.9,
+      1.0
+     ],
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 6
+    },
+    "z3": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       56,
+       -1.75
+      ],
+      [
+       64,
+       -1.75
+      ],
+      [
+       64,
+       -3.55
+      ],
+      [
+       56,
+       -3.55
+      ]
+     ],
+     "barva": "#c9cfe0",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "b3": {
+     "typ": "boticka",
+     "dily": [
+      [
+       "cara",
+       "#3a4a8c",
+       [
+        [
+         -0.62,
+         1.0
+        ],
+        [
+         -0.62,
+         2.6
+        ]
+       ],
+       0.72
+      ],
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.02,
+         1.15
+        ],
+        [
+         -1.12,
+         0.2
+        ],
+        [
+         -1.05,
+         -0.35
+        ],
+        [
+         1.35,
+         -0.35
+        ],
+        [
+         1.62,
+         -0.12
+        ],
+        [
+         1.45,
+         0.22
+        ],
+        [
+         0.75,
+         0.42
+        ],
+        [
+         0.2,
+         0.82
+        ],
+        [
+         -0.2,
+         1.18
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5ab8ff",
+       -1.18,
+       -0.62,
+       2.85,
+       0.34,
+       0.14
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.02,
+         0.72
+        ],
+        [
+         0.3,
+         0.98
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         0.28,
+         0.44
+        ],
+        [
+         0.6,
+         0.72
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      58.95,
+      -0.1
+     ],
+     "m": 1.1,
+     "rot": -22,
+     "videt": 0,
+     "vrstva": 2,
+     "kolebani": 1
+    },
+    "t3": {
+     "typ": "tkan",
+     "dily": [
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0.12,
+         0.95
+        ],
+        [
+         -0.12,
+         1.35
+        ],
+        [
+         0.28,
+         1.45
+        ],
+        [
+         0.12,
+         0.95
+        ]
+       ],
+       0.1
+      ],
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0.12,
+         0.95
+        ],
+        [
+         0.5,
+         1.42
+        ],
+        [
+         0.72,
+         1.12
+        ],
+        [
+         0.12,
+         0.95
+        ]
+       ],
+       0.1
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0.12,
+       0.95,
+       0.12
+      ]
+     ],
+     "pos": [
+      58.95,
+      -0.1
+     ],
+     "m": 1.1,
+     "rot": -22,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1
+    },
+    "k3": {
+     "typ": "konec",
+     "dily": [
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0.12,
+         -0.25
+        ],
+        [
+         0.08,
+         -0.5
+        ],
+        [
+         0.22,
+         -0.75
+        ]
+       ],
+       0.1
+      ],
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0.3,
+         -0.18
+        ],
+        [
+         0.4,
+         -0.42
+        ],
+        [
+         0.58,
+         -0.6
+        ]
+       ],
+       0.1
+      ]
+     ],
+     "pos": [
+      59.47,
+      0.8
+     ],
+     "m": 1.25,
+     "rot": -65,
+     "videt": 0,
+     "vrstva": 4,
+     "kolebani": 6
+    },
+    "sv": {
+     "typ": "oblouk",
+     "pos": [
+      60.2,
+      1.9
+     ],
+     "r": 1.6,
+     "uhly": [
+      215,
+      320
+     ],
+     "tl": 0.13,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "mb1": {
+     "typ": "cara",
+     "body": [
+      [
+       80.0,
+       0.75
+      ],
+      [
+       79.438,
+       1.375
+      ],
+      [
+       78.5,
+       1.65
+      ],
+      [
+       77.975,
+       1.062
+      ],
+      [
+       78.438,
+       0.5
+      ],
+      [
+       79.375,
+       0.525
+      ],
+      [
+       80.0,
+       0.75
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.21250000000000002,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "mb2": {
+     "typ": "cara",
+     "body": [
+      [
+       80.0,
+       0.75
+      ],
+      [
+       80.562,
+       1.375
+      ],
+      [
+       81.5,
+       1.65
+      ],
+      [
+       82.025,
+       1.062
+      ],
+      [
+       81.562,
+       0.5
+      ],
+      [
+       80.625,
+       0.525
+      ],
+      [
+       80.0,
+       0.75
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.21250000000000002,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "mb3": {
+     "typ": "cara",
+     "body": [
+      [
+       80.0,
+       0.75
+      ],
+      [
+       79.562,
+       0.125
+      ],
+      [
+       79.225,
+       -0.5
+      ],
+      [
+       79.125,
+       -1.125
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.21250000000000002,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "mb4": {
+     "typ": "cara",
+     "body": [
+      [
+       80.0,
+       0.75
+      ],
+      [
+       80.438,
+       0.125
+      ],
+      [
+       80.775,
+       -0.5
+      ],
+      [
+       80.875,
+       -1.125
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.21250000000000002,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "mb5": {
+     "typ": "uzlik",
+     "dily": [
+      [
+       "hladky",
+       "#d9304a",
+       [
+        [
+         -0.3,
+         0.02
+        ],
+        [
+         -0.2,
+         0.24
+        ],
+        [
+         0.2,
+         0.24
+        ],
+        [
+         0.3,
+         0.02
+        ],
+        [
+         0.2,
+         -0.24
+        ],
+        [
+         -0.2,
+         -0.24
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#a81f35",
+       [
+        [
+         -0.08,
+         0.2
+        ],
+        [
+         0.06,
+         -0.2
+        ]
+       ],
+       0.04
+      ]
+     ],
+     "pos": [
+      80,
+      0.75
+     ],
+     "rot": 0,
+     "m": 1.25,
+     "vrstva": 4,
+     "kolebani": 4,
+     "videt": 0
+    },
+    "sh1": {
+     "typ": "shora",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -0.95,
+         -2.0
+        ],
+        [
+         -1.15,
+         -0.6
+        ],
+        [
+         -1.12,
+         0.9
+        ],
+        [
+         -0.75,
+         1.9
+        ],
+        [
+         0,
+         2.2
+        ],
+        [
+         0.75,
+         1.9
+        ],
+        [
+         1.12,
+         0.9
+        ],
+        [
+         1.15,
+         -0.6
+        ],
+        [
+         0.95,
+         -2.0
+        ],
+        [
+         0,
+         -2.25
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#dfe4f2",
+       [
+        [
+         -0.6,
+         -1.9
+        ],
+        [
+         -0.68,
+         -0.5
+        ],
+        [
+         -0.45,
+         0.75
+        ],
+        [
+         0,
+         0.95
+        ],
+        [
+         0.45,
+         0.75
+        ],
+        [
+         0.68,
+         -0.5
+        ],
+        [
+         0.6,
+         -1.9
+        ],
+        [
+         0,
+         -2.05
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.55,
+         0.45
+        ],
+        [
+         0.55,
+         0.1
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         0.55,
+         0.45
+        ],
+        [
+         -0.55,
+         0.1
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      98.55,
+      -0.1
+     ],
+     "m": 1.12,
+     "videt": 0,
+     "vrstva": 1,
+     "kolebani": 0.8
+    },
+    "sh2": {
+     "typ": "shora",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -0.95,
+         -2.0
+        ],
+        [
+         -1.15,
+         -0.6
+        ],
+        [
+         -1.12,
+         0.9
+        ],
+        [
+         -0.75,
+         1.9
+        ],
+        [
+         0,
+         2.2
+        ],
+        [
+         0.75,
+         1.9
+        ],
+        [
+         1.12,
+         0.9
+        ],
+        [
+         1.15,
+         -0.6
+        ],
+        [
+         0.95,
+         -2.0
+        ],
+        [
+         0,
+         -2.25
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#dfe4f2",
+       [
+        [
+         -0.6,
+         -1.9
+        ],
+        [
+         -0.68,
+         -0.5
+        ],
+        [
+         -0.45,
+         0.75
+        ],
+        [
+         0,
+         0.95
+        ],
+        [
+         0.45,
+         0.75
+        ],
+        [
+         0.68,
+         -0.5
+        ],
+        [
+         0.6,
+         -1.9
+        ],
+        [
+         0,
+         -2.05
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.55,
+         0.45
+        ],
+        [
+         0.55,
+         0.1
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         0.55,
+         0.45
+        ],
+        [
+         -0.55,
+         0.1
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      101.45,
+      -0.1
+     ],
+     "m": 1.12,
+     "videt": 0,
+     "vrstva": 1,
+     "kolebani": 0.8
+    },
+    "mc1": {
+     "typ": "cara",
+     "body": [
+      [
+       98.55,
+       0.1
+      ],
+      [
+       98.226,
+       0.46
+      ],
+      [
+       97.686,
+       0.618
+      ],
+      [
+       97.384,
+       0.28
+      ],
+      [
+       97.65,
+       -0.044
+      ],
+      [
+       98.19,
+       -0.03
+      ],
+      [
+       98.55,
+       0.1
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12240000000000001,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "mc2": {
+     "typ": "cara",
+     "body": [
+      [
+       98.55,
+       0.1
+      ],
+      [
+       98.874,
+       0.46
+      ],
+      [
+       99.414,
+       0.618
+      ],
+      [
+       99.716,
+       0.28
+      ],
+      [
+       99.45,
+       -0.044
+      ],
+      [
+       98.91,
+       -0.03
+      ],
+      [
+       98.55,
+       0.1
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12240000000000001,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "mc3": {
+     "typ": "cara",
+     "body": [
+      [
+       98.55,
+       0.1
+      ],
+      [
+       98.298,
+       -0.26
+      ],
+      [
+       98.104,
+       -0.62
+      ],
+      [
+       98.046,
+       -0.98
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12240000000000001,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "mc4": {
+     "typ": "cara",
+     "body": [
+      [
+       98.55,
+       0.1
+      ],
+      [
+       98.802,
+       -0.26
+      ],
+      [
+       98.996,
+       -0.62
+      ],
+      [
+       99.054,
+       -0.98
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12240000000000001,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "mc5": {
+     "typ": "uzlik",
+     "dily": [
+      [
+       "hladky",
+       "#d9304a",
+       [
+        [
+         -0.3,
+         0.02
+        ],
+        [
+         -0.2,
+         0.24
+        ],
+        [
+         0.2,
+         0.24
+        ],
+        [
+         0.3,
+         0.02
+        ],
+        [
+         0.2,
+         -0.24
+        ],
+        [
+         -0.2,
+         -0.24
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#a81f35",
+       [
+        [
+         -0.08,
+         0.2
+        ],
+        [
+         0.06,
+         -0.2
+        ]
+       ],
+       0.04
+      ]
+     ],
+     "pos": [
+      98.55,
+      0.1
+     ],
+     "rot": 0,
+     "m": 0.72,
+     "vrstva": 4,
+     "kolebani": 4,
+     "videt": 0
+    },
+    "md1": {
+     "typ": "cara",
+     "body": [
+      [
+       101.45,
+       0.1
+      ],
+      [
+       101.007,
+       -0.097
+      ],
+      [
+       100.69,
+       -0.562
+      ],
+      [
+       100.918,
+       -0.954
+      ],
+      [
+       101.309,
+       -0.8
+      ],
+      [
+       101.462,
+       -0.282
+      ],
+      [
+       101.45,
+       0.1
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12240000000000001,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "md2": {
+     "typ": "cara",
+     "body": [
+      [
+       101.45,
+       0.1
+      ],
+      [
+       101.208,
+       0.519
+      ],
+      [
+       101.224,
+       1.082
+      ],
+      [
+       101.639,
+       1.265
+      ],
+      [
+       101.865,
+       0.911
+      ],
+      [
+       101.685,
+       0.402
+      ],
+      [
+       101.45,
+       0.1
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12240000000000001,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "md3": {
+     "typ": "cara",
+     "body": [
+      [
+       101.45,
+       0.1
+      ],
+      [
+       101.715,
+       -0.251
+      ],
+      [
+       101.997,
+       -0.547
+      ],
+      [
+       102.321,
+       -0.713
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12240000000000001,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "md4": {
+     "typ": "cara",
+     "body": [
+      [
+       101.45,
+       0.1
+      ],
+      [
+       101.87,
+       0.228
+      ],
+      [
+       102.273,
+       0.302
+      ],
+      [
+       102.633,
+       0.246
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12240000000000001,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "md5": {
+     "typ": "uzlik",
+     "dily": [
+      [
+       "hladky",
+       "#d9304a",
+       [
+        [
+         -0.3,
+         0.02
+        ],
+        [
+         -0.2,
+         0.24
+        ],
+        [
+         0.2,
+         0.24
+        ],
+        [
+         0.3,
+         0.02
+        ],
+        [
+         0.2,
+         -0.24
+        ],
+        [
+         -0.2,
+         -0.24
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#a81f35",
+       [
+        [
+         -0.08,
+         0.2
+        ],
+        [
+         0.06,
+         -0.2
+        ]
+       ],
+       0.04
+      ]
+     ],
+     "pos": [
+      101.45,
+      0.1
+     ],
+     "rot": 72,
+     "m": 0.72,
+     "vrstva": 4,
+     "kolebani": 4,
+     "videt": 0
+    },
+    "fj": {
+     "typ": "fajfka",
+     "pos": [
+      98.55,
+      -2.95
+     ],
+     "m": 0.55,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "kj": {
+     "typ": "krizek",
+     "pos": [
+      101.45,
+      -2.95
+     ],
+     "m": 0.5,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "p1a": {
+     "typ": "cara",
+     "body": [
+      [
+       116.95,
+       -1.4
+      ],
+      [
+       118.0,
+       -0.2
+      ],
+      [
+       118.35,
+       0.25
+      ],
+      [
+       119.3,
+       1.35
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.24,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "p1b": {
+     "typ": "cara",
+     "body": [
+      [
+       119.35,
+       -1.4
+      ],
+      [
+       118.35,
+       -0.2
+      ],
+      [
+       118.0,
+       0.25
+      ],
+      [
+       117.0,
+       1.35
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.24,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "p2a": {
+     "typ": "cara",
+     "body": [
+      [
+       120.7,
+       -1.4
+      ],
+      [
+       121.75,
+       -0.2
+      ],
+      [
+       122.1,
+       0.25
+      ],
+      [
+       123.05,
+       1.35
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.24,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "p2b": {
+     "typ": "cara",
+     "body": [
+      [
+       123.1,
+       -1.4
+      ],
+      [
+       122.1,
+       -0.2
+      ],
+      [
+       121.75,
+       0.25
+      ],
+      [
+       120.75,
+       1.35
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.24,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "si6": {
+     "typ": "sipka",
+     "od": [
+      119.55,
+      0
+     ],
+     "do": [
+      120.45,
+      0
+     ],
+     "tl": 0.15,
+     "barva": "#1b2559",
+     "videt": 0,
+     "vrstva": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0.25,
+     5,
+     5.2
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "z0": {
+       "videt": 0
+      },
+      "b0": {
+       "videt": 0
+      },
+      "t0": {
+       "videt": 0
+      },
+      "k0": {
+       "videt": 0
+      },
+      "ma1": {
+       "videt": 1
+      },
+      "ma2": {
+       "videt": 1
+      },
+      "ma3": {
+       "videt": 1
+      },
+      "ma4": {
+       "videt": 1
+      },
+      "ma5": {
+       "videt": 1
+      },
+      "tr1": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      0.0,
+      5.4,
+      4.7
+     ]
+    },
+    {
+     "zmeny": {
+      "ma1": {
+       "videt": 0
+      },
+      "ma2": {
+       "videt": 0
+      },
+      "ma3": {
+       "videt": 0
+      },
+      "ma4": {
+       "videt": 0
+      },
+      "ma5": {
+       "videt": 0
+      },
+      "tr1": {
+       "videt": 0
+      },
+      "z2": {
+       "videt": 1
+      },
+      "b2": {
+       "videt": 1
+      },
+      "t2": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Dupni",
+       "en": "Stomp"
+      },
+      "zmeny": {
+       "b2": {
+        "pos": [
+         39.7,
+         -0.62
+        ],
+        "rot": 0
+       },
+       "t2": {
+        "pos": [
+         39.7,
+         -0.62
+        ],
+        "rot": 0,
+        "m": 1.28
+       },
+       "ra2": {
+        "videt": 1
+       },
+       "ob2": {
+        "videt": 1,
+        "pos": [
+         39.85,
+         0.55
+        ]
+       }
+      },
+      "tempo": 0.9
+     },
+     "kamera": [
+      40,
+      0.45,
+      5.4,
+      4.9
+     ]
+    },
+    {
+     "zmeny": {
+      "z2": {
+       "videt": 0
+      },
+      "b2": {
+       "videt": 0
+      },
+      "t2": {
+       "videt": 0
+      },
+      "ra2": {
+       "videt": 0
+      },
+      "ob2": {
+       "videt": 0
+      },
+      "z3": {
+       "videt": 1
+      },
+      "b3": {
+       "videt": 1
+      },
+      "t3": {
+       "videt": 1
+      },
+      "k3": {
+       "videt": 1
+      },
+      "sv": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Švihni nohou",
+       "en": "Swing the leg"
+      },
+      "zmeny": {
+       "b3": {
+        "pos": [
+         61.0,
+         0.35
+        ],
+        "rot": 16
+       },
+       "t3": {
+        "pos": [
+         61.0,
+         0.35
+        ],
+        "rot": 16
+       },
+       "k3": {
+        "pos": [
+         60.83,
+         1.38
+        ],
+        "rot": 38
+       }
+      },
+      "tempo": 1.0
+     },
+     "kamera": [
+      60.3,
+      0.55,
+      5.6,
+      5
+     ]
+    },
+    {
+     "zmeny": {
+      "z3": {
+       "videt": 0
+      },
+      "b3": {
+       "videt": 0
+      },
+      "t3": {
+       "videt": 0
+      },
+      "k3": {
+       "videt": 0
+      },
+      "sv": {
+       "videt": 0
+      },
+      "mb1": {
+       "videt": 1
+      },
+      "mb2": {
+       "videt": 1
+      },
+      "mb3": {
+       "videt": 1
+      },
+      "mb4": {
+       "videt": 1
+      },
+      "mb5": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Udělej dva kroky",
+       "en": "Take two strides"
+      },
+      "zmeny": {
+       "mb1": {
+        "body": [
+         [
+          80.0,
+          0.75
+         ],
+         [
+          79.876,
+          0.887
+         ],
+         [
+          79.67,
+          0.948
+         ],
+         [
+          79.555,
+          0.819
+         ],
+         [
+          79.656,
+          0.695
+         ],
+         [
+          79.862,
+          0.701
+         ],
+         [
+          80.0,
+          0.75
+         ]
+        ]
+       },
+       "mb2": {
+        "body": [
+         [
+          80.0,
+          0.75
+         ],
+         [
+          80.124,
+          0.887
+         ],
+         [
+          80.33,
+          0.948
+         ],
+         [
+          80.445,
+          0.819
+         ],
+         [
+          80.344,
+          0.695
+         ],
+         [
+          80.138,
+          0.701
+         ],
+         [
+          80.0,
+          0.75
+         ]
+        ]
+       },
+       "mb3": {
+        "body": [
+         [
+          80.0,
+          0.75
+         ],
+         [
+          79.562,
+          0.125
+         ],
+         [
+          78.644,
+          -1.438
+         ],
+         [
+          78.469,
+          -2.531
+         ]
+        ]
+       },
+       "mb4": {
+        "body": [
+         [
+          80.0,
+          0.75
+         ],
+         [
+          80.438,
+          0.125
+         ],
+         [
+          81.356,
+          -1.438
+         ],
+         [
+          81.531,
+          -2.531
+         ]
+        ]
+       },
+       "mb5": {
+        "m": 1.5625
+       }
+      },
+      "tempo": 2.6
+     },
+     "kamera": [
+      80,
+      -0.35,
+      5.4,
+      5.3
+     ]
+    },
+    {
+     "zmeny": {
+      "mb1": {
+       "videt": 0
+      },
+      "mb2": {
+       "videt": 0
+      },
+      "mb3": {
+       "videt": 0
+      },
+      "mb4": {
+       "videt": 0
+      },
+      "mb5": {
+       "videt": 0
+      },
+      "sh1": {
+       "videt": 1
+      },
+      "sh2": {
+       "videt": 1
+      },
+      "mc1": {
+       "videt": 1
+      },
+      "mc2": {
+       "videt": 1
+      },
+      "mc3": {
+       "videt": 1
+      },
+      "mc4": {
+       "videt": 1
+      },
+      "mc5": {
+       "videt": 1
+      },
+      "md1": {
+       "videt": 1
+      },
+      "md2": {
+       "videt": 1
+      },
+      "md3": {
+       "videt": 1
+      },
+      "md4": {
+       "videt": 1
+      },
+      "md5": {
+       "videt": 1
+      },
+      "fj": {
+       "videt": 1
+      },
+      "kj": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      100,
+      -0.3,
+      6,
+      6
+     ]
+    },
+    {
+     "zmeny": {
+      "sh1": {
+       "videt": 0
+      },
+      "sh2": {
+       "videt": 0
+      },
+      "mc1": {
+       "videt": 0
+      },
+      "mc2": {
+       "videt": 0
+      },
+      "mc3": {
+       "videt": 0
+      },
+      "mc4": {
+       "videt": 0
+      },
+      "mc5": {
+       "videt": 0
+      },
+      "md1": {
+       "videt": 0
+      },
+      "md2": {
+       "videt": 0
+      },
+      "md3": {
+       "videt": 0
+      },
+      "md4": {
+       "videt": 0
+      },
+      "md5": {
+       "videt": 0
+      },
+      "fj": {
+       "videt": 0
+      },
+      "kj": {
+       "videt": 0
+      },
+      "p1a": {
+       "videt": 1
+      },
+      "p1b": {
+       "videt": 1
+      },
+      "p2a": {
+       "videt": 1
+      },
+      "p2b": {
+       "videt": 1
+      },
+      "si6": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      120,
+      0.0,
+      6.6,
+      4.4
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "smyčka",
+      "en": "loop"
+     },
+     "u": [
+      18.0,
+      1.65
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "volný konec",
+      "en": "free end"
+     },
+     "u": [
+      18.0,
+      -1.45
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "tření drží uzel",
+      "en": "friction holds the knot"
+     },
+     "u": [
+      20,
+      2.15
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "uzel povolí",
+      "en": "the knot loosens"
+     },
+     "u": [
+      41.45,
+      1.9
+     ],
+     "od": 1,
+     "do": 1,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "konce letí dopředu",
+      "en": "ends fly forward"
+     },
+     "u": [
+      61.9,
+      2.6
+     ],
+     "od": 2,
+     "do": 2,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "smyčky mizí",
+      "en": "loops shrink"
+     },
+     "u": [
+      80,
+      2.05
+     ],
+     "od": 3,
+     "do": 3,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "konce rostou",
+      "en": "ends grow"
+     },
+     "u": [
+      80,
+      -2.65
+     ],
+     "od": 3,
+     "do": 3,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "napříč: drží déle",
+      "en": "across: holds longer"
+     },
+     "u": [
+      98.55,
+      2.7
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "podél: povolí brzy",
+      "en": "along: fails soon"
+     },
+     "u": [
+      101.55,
+      2.7
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "dosud",
+      "en": "until now"
+     },
+     "u": [
+      118.15,
+      -1.8
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "zkus obráceně",
+      "en": "try it reversed"
+     },
+     "u": [
+      121.9,
+      -1.8
+     ],
+     "od": 5,
+     "do": 5
+    }
+   ]
+  },
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Mašle má dvě smyčky a dva volné konce. Uprostřed ji drží jen tření: tkanička tlačí na tkaničku. Když tlak zeslábne, začne klouzat.",
+     "en": "A bow has two loops and two free ends. In the middle only friction holds it: lace pressing on lace. When the pressure drops, it starts to slip."
+    },
+    "lenoch": {
+     "cs": "Uzel drží jen tření uprostřed.",
+     "en": "Only friction in the middle holds the knot."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Bota dopadne na zem a prudce zastaví. Uzel při tom dostane ránu 6 až 8 g, tedy několikanásobek vlastní váhy. Pokaždé se o kousek uvolní.",
+     "en": "The shoe hits the ground and stops sharply. The knot takes a jolt of 6 to 8 g, several times its own weight. Each time it loosens a little."
+    },
+    "lenoch": {
+     "cs": "Každý dopad nohy uzel trochu povolí.",
+     "en": "Every impact loosens the knot a little."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Noha švihne dopředu a zase zastaví. Volné konce tkaničky letí ještě chvíli dál (setrvačnost). Táhnou za uzel, jako by je držela neviditelná ruka.",
+     "en": "The leg swings forward and stops. The free ends fly on for a moment (inertia). They tug at the knot as if held by an invisible hand."
+    },
+    "lenoch": {
+     "cs": "Při švihu letí konce dál a tahají za uzel.",
+     "en": "During the swing the ends fly on and tug at the knot."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Když konec o kousek vyklouzne, je delší a těžší. Proto příště zatáhne víc. Smyčky se zkracují a celý uzel povolí během jednoho až dvou kroků.",
+     "en": "Once an end slips a little, it is longer and heavier, so next time it pulls harder. The loops shrink and the knot fails within one or two strides."
+    },
+    "lenoch": {
+     "cs": "Čím delší konec, tím víc táhne. Pak je konec rychle.",
+     "en": "The longer the end, the harder it pulls. Then it goes fast."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Podívej se na svou mašli shora. Pevnější uzel leží napříč botou. Slabší se stočí a míří od špičky ke kotníku. V pokusech povoloval mnohem rychleji.",
+     "en": "Look at your bow from above. The stronger knot lies across the shoe. The weaker one twists and points from toe to ankle. In tests it failed much faster."
+    },
+    "lenoch": {
+     "cs": "Mašle napříč drží líp než mašle podél boty.",
+     "en": "A bow across the shoe holds better than one along it."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Míří ti mašle podél boty? Stačí změnit první krok. Při prvním uzlíku dej pravou tkaničku pod levou místo nad ni, nebo naopak. Smyčky pak važ jako vždy.",
+     "en": "Does your bow point along the shoe? Change the first crossing: put the right lace under the left instead of over, or vice versa. Then tie the loops as usual."
+    },
+    "lenoch": {
+     "cs": "Otoč první překřížení. Zbytek zavaž jako vždy.",
+     "en": "Reverse the first crossing. Tie the rest as usual."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Otázka, kterou nikdo neměřil",
+    "en": "A question nobody had measured"
+   },
+   "p": [
+    {
+     "cs": "Oliver O’Reilly učí mechaniku na univerzitě v Berkeley. Když učil dceru vázat boty, došlo mu, že neví, proč se rozvazují. Zadal to dvěma studentům, Christopheru Daily-Diamondovi a Christine Greggové.",
+     "en": "Oliver O’Reilly teaches mechanics at the University of California, Berkeley. While teaching his daughter to tie her shoes, he realised he did not know why they come undone. He gave the question to two students, Christopher Daily-Diamond and Christine Gregg."
+    },
+    {
+     "cs": "Greggová si stoupla na běžecký pás a běžela, dokud se jí tkanička nerozvázala. Kamera to snímala 900krát za vteřinu. Studie vyšla v roce 2017.",
+     "en": "Gregg got on a treadmill and ran until her lace came undone. A camera filmed it at 900 frames per second. The study was published in 2017."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0.1,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "p": {
+      "typ": "bezpas",
+      "dily": [
+       [
+        "obdelnik",
+        "#1b2559",
+        -2.4,
+        -1.55,
+        3.6,
+        0.32,
+        0.14
+       ],
+       [
+        "obdelnik",
+        "#8d94a8",
+        1.0,
+        -1.5,
+        0.18,
+        2.7,
+        0.05
+       ]
+      ],
+      "pos": [
+       -0.2,
+       0
+      ]
+     },
+     "b": {
+      "typ": "beh",
+      "pos": [
+       -1.0,
+       -1.2
+      ],
+      "m": 1.55,
+      "vrstva": 3
+     },
+     "k": {
+      "typ": "kamerka",
+      "dily": [
+       [
+        "obdelnik",
+        "#5b6483",
+        -0.55,
+        -0.36,
+        1.1,
+        0.72,
+        0.1
+       ],
+       [
+        "obdelnik",
+        "#8d94a8",
+        -0.9,
+        -0.18,
+        0.36,
+        0.36,
+        0.05
+       ],
+       [
+        "kruh",
+        "#ff4a5f",
+        0.32,
+        0.2,
+        0.08
+       ]
+      ],
+      "pos": [
+       2.25,
+       -0.6
+      ],
+      "m": 1.0
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "900 snímků za vteřinu",
+       "en": "900 frames per second"
+      },
+      "u": [
+       2.25,
+       -1.35
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Víc než horská dráha",
+    "en": "More than a roller coaster"
+   },
+   "p": [
+    {
+     "cs": "Měřák na tkaničce ukázal při dopadu asi 7 g. Jedno g je běžná tíha, kterou cítíš teď. Na nejprudší horské dráze to bývá 6,3 g. Tvoje tkanička to zažije při každém kroku.",
+     "en": "A sensor on the lace showed about 7 g on impact. One g is the normal weight you feel right now. The strongest roller coaster gives 6.3 g. Your lace goes through more than that at every step."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "a": {
+      "typ": "mnohouhelnik",
+      "body": [
+       [
+        -1.9,
+        -1.3
+       ],
+       [
+        -0.7,
+        -1.3
+       ],
+       [
+        -0.7,
+        1.05
+       ],
+       [
+        -1.9,
+        1.05
+       ]
+      ],
+      "barva": "#5ab8ff",
+      "vrstva": 1
+     },
+     "b": {
+      "typ": "mnohouhelnik",
+      "body": [
+       [
+        0.7,
+        -1.3
+       ],
+       [
+        1.9,
+        -1.3
+       ],
+       [
+        1.9,
+        1.31
+       ],
+       [
+        0.7,
+        1.31
+       ]
+      ],
+      "barva": "#ff9d3c",
+      "vrstva": 1
+     },
+     "z": {
+      "typ": "cara",
+      "body": [
+       [
+        -2.7,
+        -1.3
+       ],
+       [
+        2.7,
+        -1.3
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#1b2559",
+      "vrstva": 2
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "horská dráha 6,3 g",
+       "en": "roller coaster 6.3 g"
+      },
+      "u": [
+       -1.3,
+       -1.62
+      ]
+     },
+     {
+      "text": {
+       "cs": "tkanička 7 g",
+       "en": "shoelace 7 g"
+      },
+      "u": [
+       1.35,
+       -1.62
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Neviditelná ruka",
+    "en": "The invisible hand"
+   },
+   "p": [
+    {
+     "cs": "Jak doopravdy rozvazuješ mašli? Vezmeš volný konec a zatáhneš. Přesně to dělá i chůze, jen místo prstů táhne setrvačnost. Noha zabrzdí, tkanička by chtěla letět dál a uzel ji drží.",
+     "en": "How do you really untie a bow? You take a free end and pull. Walking does exactly that, except that inertia pulls instead of fingers. The foot brakes, the lace wants to fly on, and the knot holds it back."
+    },
+    {
+     "cs": "Smyčky táhnou taky, ale na opačnou stranu. Dokud jsou obě strany podobně těžké, uzel to vyrovná.",
+     "en": "The loops pull too, but the other way. As long as both sides are about equally heavy, the knot balances them out."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0.05,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "za1": {
+      "typ": "cara",
+      "body": [
+       [
+        -0.6,
+        0.4
+       ],
+       [
+        -0.96,
+        0.8
+       ],
+       [
+        -1.56,
+        0.976
+       ],
+       [
+        -1.896,
+        0.6
+       ],
+       [
+        -1.6,
+        0.24
+       ],
+       [
+        -1.0,
+        0.256
+       ],
+       [
+        -0.6,
+        0.4
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.17,
+      "barva": "#ff4a5f",
+      "vrstva": 3,
+      "videt": 1
+     },
+     "za2": {
+      "typ": "cara",
+      "body": [
+       [
+        -0.6,
+        0.4
+       ],
+       [
+        -0.24,
+        0.8
+       ],
+       [
+        0.36,
+        0.976
+       ],
+       [
+        0.696,
+        0.6
+       ],
+       [
+        0.4,
+        0.24
+       ],
+       [
+        -0.2,
+        0.256
+       ],
+       [
+        -0.6,
+        0.4
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.17,
+      "barva": "#ff4a5f",
+      "vrstva": 3,
+      "videt": 1
+     },
+     "za3": {
+      "typ": "cara",
+      "body": [
+       [
+        -0.6,
+        0.4
+       ],
+       [
+        -0.95,
+        -0.1
+       ],
+       [
+        -1.437,
+        -0.95
+       ],
+       [
+        -1.545,
+        -1.625
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.17,
+      "barva": "#ff4a5f",
+      "vrstva": 2.9,
+      "videt": 1
+     },
+     "za4": {
+      "typ": "cara",
+      "body": [
+       [
+        -0.6,
+        0.4
+       ],
+       [
+        -0.25,
+        -0.1
+       ],
+       [
+        0.237,
+        -0.95
+       ],
+       [
+        0.345,
+        -1.625
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.17,
+      "barva": "#ff4a5f",
+      "vrstva": 2.9,
+      "videt": 1
+     },
+     "za5": {
+      "typ": "uzlik",
+      "dily": [
+       [
+        "hladky",
+        "#d9304a",
+        [
+         [
+          -0.3,
+          0.02
+         ],
+         [
+          -0.2,
+          0.24
+         ],
+         [
+          0.2,
+          0.24
+         ],
+         [
+          0.3,
+          0.02
+         ],
+         [
+          0.2,
+          -0.24
+         ],
+         [
+          -0.2,
+          -0.24
+         ]
+        ]
+       ],
+       [
+        "cara",
+        "#a81f35",
+        [
+         [
+          -0.08,
+          0.2
+         ],
+         [
+          0.06,
+          -0.2
+         ]
+        ],
+        0.04
+       ]
+      ],
+      "pos": [
+       -0.6,
+       0.4
+      ],
+      "rot": 0,
+      "m": 1.0,
+      "vrstva": 4,
+      "kolebani": 4,
+      "videt": 1
+     },
+     "s": {
+      "typ": "sipky",
+      "od": [
+       [
+        -1.4,
+        -1.05
+       ],
+       [
+        0.2,
+        -1.05
+       ]
+      ],
+      "do": [
+       [
+        -1.75,
+        -1.75
+       ],
+       [
+        0.55,
+        -1.75
+       ]
+      ],
+      "tl": 0.13,
+      "barva": "#5ab8ff",
+      "vrstva": 5
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "jako by někdo tahal",
+       "en": "as if someone pulled"
+      },
+      "u": [
+       2.15,
+       -1.3
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Dlouho nic, pak najednou",
+    "en": "Nothing for ages, then all at once"
+   },
+   "p": [
+    {
+     "cs": "Uzel může držet hodiny. Pak se volný konec poprvé pohne a začne lavina. Delší konec táhne silněji, silnější tah ho prodlouží ještě víc. Zvenku to skoro nic neohlásí.",
+     "en": "A knot can hold for hours. Then a free end moves for the first time and an avalanche begins. A longer end pulls harder, and a harder pull makes it longer still. From the outside there is almost no warning until it is over."
+    },
+    {
+     "cs": "Vědci si to ověřili na kyvadle, na které připevnili zavázanou tkaničku. Na konce jí přidali závaží. Se třemi gramy na každém konci povolil slabý uzel vždycky. Pevný v osmi pokusech z patnácti.",
+     "en": "The researchers checked this on a pendulum with a tied lace attached to it. They added weights to its ends. With three grams on each end, the weak knot failed every time. The strong one failed in eight tests out of fifteen."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "zb1": {
+      "typ": "cara",
+      "body": [
+       [
+        0.0,
+        0.55
+       ],
+       [
+        -0.45,
+        1.05
+       ],
+       [
+        -1.2,
+        1.27
+       ],
+       [
+        -1.62,
+        0.8
+       ],
+       [
+        -1.25,
+        0.35
+       ],
+       [
+        -0.5,
+        0.37
+       ],
+       [
+        0.0,
+        0.55
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.17,
+      "barva": "#ff4a5f",
+      "vrstva": 3,
+      "videt": 1
+     },
+     "zb2": {
+      "typ": "cara",
+      "body": [
+       [
+        0.0,
+        0.55
+       ],
+       [
+        0.45,
+        1.05
+       ],
+       [
+        1.2,
+        1.27
+       ],
+       [
+        1.62,
+        0.8
+       ],
+       [
+        1.25,
+        0.35
+       ],
+       [
+        0.5,
+        0.37
+       ],
+       [
+        0.0,
+        0.55
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.17,
+      "barva": "#ff4a5f",
+      "vrstva": 3,
+      "videt": 1
+     },
+     "zb3": {
+      "typ": "cara",
+      "body": [
+       [
+        0.0,
+        0.55
+       ],
+       [
+        -0.35,
+        0.05
+       ],
+       [
+        -0.62,
+        -0.45
+       ],
+       [
+        -0.7,
+        -0.95
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.17,
+      "barva": "#ff4a5f",
+      "vrstva": 2.9,
+      "videt": 1
+     },
+     "zb4": {
+      "typ": "cara",
+      "body": [
+       [
+        0.0,
+        0.55
+       ],
+       [
+        0.35,
+        0.05
+       ],
+       [
+        0.62,
+        -0.45
+       ],
+       [
+        0.7,
+        -0.95
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.17,
+      "barva": "#ff4a5f",
+      "vrstva": 2.9,
+      "videt": 1
+     },
+     "zb5": {
+      "typ": "uzlik",
+      "dily": [
+       [
+        "hladky",
+        "#d9304a",
+        [
+         [
+          -0.3,
+          0.02
+         ],
+         [
+          -0.2,
+          0.24
+         ],
+         [
+          0.2,
+          0.24
+         ],
+         [
+          0.3,
+          0.02
+         ],
+         [
+          0.2,
+          -0.24
+         ],
+         [
+          -0.2,
+          -0.24
+         ]
+        ]
+       ],
+       [
+        "cara",
+        "#a81f35",
+        [
+         [
+          -0.08,
+          0.2
+         ],
+         [
+          0.06,
+          -0.2
+         ]
+        ],
+        0.04
+       ]
+      ],
+      "pos": [
+       0,
+       0.55
+      ],
+      "rot": 0,
+      "m": 1.0,
+      "vrstva": 4,
+      "kolebani": 4,
+      "videt": 1
+     },
+     "w1": {
+      "typ": "zavazi",
+      "dily": [
+       [
+        "kruh",
+        "#8d94a8",
+        0,
+        0,
+        0.3
+       ]
+      ],
+      "pos": [
+       -0.72,
+       -1.2
+      ],
+      "vrstva": 5
+     },
+     "w2": {
+      "typ": "zavazi",
+      "dily": [
+       [
+        "kruh",
+        "#8d94a8",
+        0,
+        0,
+        0.3
+       ]
+      ],
+      "pos": [
+       0.72,
+       -1.2
+      ],
+      "vrstva": 5
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "závaží 3 gramy",
+       "en": "3-gram weight"
+      },
+      "u": [
+       1.95,
+       -1.2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Dva uzly, které si pleteme",
+    "en": "Two knots we mix up"
+   },
+   "p": [
+    {
+     "cs": "Mašle jsou vlastně dva uzlíky na sobě: první překřížení a pak smyčky. Když oba stočíš stejným směrem, vznikne uzel, který se kroutí. Když je stočíš opačně, drží rovně a pevněji.",
+     "en": "A bow is really two knots on top of each other: the first crossing and then the loops. Turn both the same way and you get a knot that twists. Turn them opposite ways and it lies flat and holds better."
+    },
+    {
+     "cs": "Na pohled jsou skoro stejné, a tak si roky nemusíš všimnout, že vážeš ten horší. Věčně ale nevydrží ani ten lepší.",
+     "en": "They look almost the same, so for years you may not notice you are tying the worse one. But even the better one does not last forever."
+    }
+   ],
+   "obr": {
+    "krok": 4,
+    "u": 1,
+    "kamera": [
+     100,
+     0.1,
+     7.6,
+     5
+    ],
+    "popisky": []
+   }
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Jak poznat, že musí působit obojí",
+   "en": "How to tell that it takes both"
+  },
+  "p": [
+   {
+    "cs": "Dopad a švih přicházejí při chůzi vždycky spolu. Kdo jen kouká, nepozná, který z nich za to může. Vědci je proto oddělili.",
+    "en": "While walking, impact and swing always come together. Just by looking you cannot tell which one is to blame. So the researchers separated them."
+   },
+   {
+    "cs": "Sedli si na stůl a kývali nohou ve vzduchu. Uzel vydržel. Pak stáli a dupali na místě. Uzel zase vydržel. Rozvázal se jen tehdy, když uzel dostal ránu a konce se u toho hýbaly. Stejný postup se hodí doma i v dílně: měň vždycky jen jednu věc.",
+    "en": "They sat on a table and swung a foot in the air. The knot held. Then they stood and stomped on the spot. The knot held again. It came undone only when the knot took a jolt while the ends were moving. The same approach works at home or in a workshop: change just one thing at a time."
+   }
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0,
+    6.4,
+    4.2
+   ],
+   "prvky": {
+    "a": {
+     "typ": "boticka",
+     "dily": [
+      [
+       "cara",
+       "#3a4a8c",
+       [
+        [
+         -0.62,
+         1.0
+        ],
+        [
+         -0.62,
+         2.6
+        ]
+       ],
+       0.72
+      ],
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.02,
+         1.15
+        ],
+        [
+         -1.12,
+         0.2
+        ],
+        [
+         -1.05,
+         -0.35
+        ],
+        [
+         1.35,
+         -0.35
+        ],
+        [
+         1.62,
+         -0.12
+        ],
+        [
+         1.45,
+         0.22
+        ],
+        [
+         0.75,
+         0.42
+        ],
+        [
+         0.2,
+         0.82
+        ],
+        [
+         -0.2,
+         1.18
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5ab8ff",
+       -1.18,
+       -0.62,
+       2.85,
+       0.34,
+       0.14
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.02,
+         0.72
+        ],
+        [
+         0.3,
+         0.98
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         0.28,
+         0.44
+        ],
+        [
+         0.6,
+         0.72
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      -1.65,
+      -0.25
+     ],
+     "m": 0.72,
+     "rot": 0,
+     "videt": 1,
+     "vrstva": 2
+    },
+    "x": {
+     "typ": "krizek",
+     "pos": [
+      -1.65,
+      -1.35
+     ],
+     "m": 0.45,
+     "vrstva": 4
+    },
+    "b": {
+     "typ": "boticka",
+     "dily": [
+      [
+       "cara",
+       "#3a4a8c",
+       [
+        [
+         -0.62,
+         1.0
+        ],
+        [
+         -0.62,
+         2.6
+        ]
+       ],
+       0.72
+      ],
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.02,
+         1.15
+        ],
+        [
+         -1.12,
+         0.2
+        ],
+        [
+         -1.05,
+         -0.35
+        ],
+        [
+         1.35,
+         -0.35
+        ],
+        [
+         1.62,
+         -0.12
+        ],
+        [
+         1.45,
+         0.22
+        ],
+        [
+         0.75,
+         0.42
+        ],
+        [
+         0.2,
+         0.82
+        ],
+        [
+         -0.2,
+         1.18
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5ab8ff",
+       -1.18,
+       -0.62,
+       2.85,
+       0.34,
+       0.14
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.02,
+         0.72
+        ],
+        [
+         0.3,
+         0.98
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         0.28,
+         0.44
+        ],
+        [
+         0.6,
+         0.72
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      1.45,
+      -0.25
+     ],
+     "m": 0.72,
+     "rot": 18,
+     "videt": 1,
+     "vrstva": 2
+    },
+    "y": {
+     "typ": "krizek",
+     "pos": [
+      1.6,
+      -1.35
+     ],
+     "m": 0.45,
+     "vrstva": 4
+    },
+    "o": {
+     "typ": "sipka",
+     "od": [
+      -2.95,
+      0.6
+     ],
+     "do": [
+      -2.95,
+      -0.6
+     ],
+     "tl": 0.1,
+     "barva": "#ff9d3c"
+    },
+    "q": {
+     "typ": "oblouk",
+     "pos": [
+      1.45,
+      1.6
+     ],
+     "r": 1.55,
+     "uhly": [
+      235,
+      310
+     ],
+     "tl": 0.1,
+     "barva": "#5ab8ff"
+    }
+   },
+   "popisky": [
+    {
+     "text": {
+      "cs": "jen dupat",
+      "en": "stomping only"
+     },
+     "u": [
+      -1.65,
+      -1.85
+     ]
+    },
+    {
+     "text": {
+      "cs": "jen kývat",
+      "en": "swinging only"
+     },
+     "u": [
+      1.6,
+      -1.85
+     ]
+    }
+   ]
+  }
+ },
+ "pohled": [
+  {
+   "cs": "Studie má i slabší místa. Rychlou kamerou natočili jen jednu běžkyni. Nezkoušeli různé materiály, takže nevíme, jestli hladké kulaté tkaničky povolují jinak než ploché bavlněné. Dvojitý uzel neměřili vůbec. Podle Greggové povolí méně často, ale občas taky.",
+   "en": "The study has its weak spots. Only one runner was filmed with the fast camera. Different materials were not tested, so we do not know whether smooth round laces behave differently from flat cotton ones. Double knots were not measured at all. Gregg says they fail less often, but sometimes still do."
+  },
+  {
+   "cs": "Přesně taky neumí říct, kdy uzel povolí. Autoři to berou jako první krok. Podobně se podle nich mohou chovat i jiné zamotané věci, třeba vlákna DNA.",
+   "en": "Nor can it say exactly when a knot will fail. The authors see it as a first step. They think other tangled things, such as strands of DNA, may behave in a similar way."
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "Proč se uzel rozváže tak náhle, když předtím dlouho držel?",
+    "en": "Why does a knot come undone so suddenly after holding for so long?"
+   },
+   "a": [
+    {
+     "cs": "Delší konec táhne čím dál víc",
+     "en": "A longer end pulls harder and harder"
+    },
+    {
+     "cs": "Tkanička se po hodině unaví a praskne",
+     "en": "The lace tires after an hour and snaps"
+    },
+    {
+     "cs": "Bota se zahřeje a uzel se rozpustí",
+     "en": "The shoe warms up and the knot melts"
+    }
+   ],
+   "proc": {
+    "cs": "Každé vyklouznutí konec prodlouží a příští švih zatáhne víc. Je to jako lavina: začne kouskem a pak už se nezastaví.",
+    "en": "Each slip makes the end longer, and the next swing pulls harder. It is like an avalanche: it starts small and then does not stop."
+   }
+  },
+  {
+   "q": {
+    "cs": "Sedíš na houpačce a celou dobu jen kýveš nohama. Co tkaničky?",
+    "en": "You sit on a swing and just move your legs back and forth. What about your laces?"
+   },
+   "a": [
+    {
+     "cs": "Nejspíš vydrží, chybí nárazy",
+     "en": "They will probably hold, there are no jolts"
+    },
+    {
+     "cs": "Povolí ještě rychleji než při chůzi",
+     "en": "They will fail even faster than when walking"
+    },
+    {
+     "cs": "Povolí jen ty, které jsou dvojité",
+     "en": "Only the double ones will come undone"
+    }
+   ],
+   "proc": {
+    "cs": "Švih sám nestačí. Uzel musí nejdřív povolit od nárazů, jinak konce nemají jak vyklouznout.",
+    "en": "Swinging alone is not enough. Jolts must first loosen the knot, otherwise the ends cannot slip out."
+   }
+  },
+  {
+   "q": {
+    "cs": "Na konce tkaniček si navlékneš těžké korálky. Co se stane?",
+    "en": "You thread heavy beads onto the ends of your laces. What happens?"
+   },
+   "a": [
+    {
+     "cs": "Uzel se bude rozvazovat častěji",
+     "en": "The knot will come undone more often"
+    },
+    {
+     "cs": "Uzel bude držet pevněji než předtím",
+     "en": "The knot will hold better than before"
+    },
+    {
+     "cs": "Nic, protože na váze konců nezáleží",
+     "en": "Nothing, the weight of the ends does not matter"
+    }
+   ],
+   "proc": {
+    "cs": "Těžší konec letí při švihu dál s větší silou. V pokusu stačily tři gramy a slabý uzel povolil pokaždé.",
+    "en": "A heavier end flies on with more force during the swing. In the tests three grams were enough to make the weak knot fail every time."
+   }
+  },
+  {
+   "q": {
+    "cs": "Mašle ti míří od špičky ke kotníku. Co to znamená?",
+    "en": "Your bow points from toe to ankle. What does that mean?"
+   },
+   "a": [
+    {
+     "cs": "Oba uzlíky jsou stočené stejným směrem",
+     "en": "Both parts are turned the same way"
+    },
+    {
+     "cs": "Tkaničky jsou na botu moc krátké",
+     "en": "The laces are too short for the shoe"
+    },
+    {
+     "cs": "Utáhl jsi jednu stranu víc než druhou",
+     "en": "You pulled one side tighter than the other"
+    }
+   ],
+   "proc": {
+    "cs": "Stejně stočené uzlíky se kroutí a mašle se otočí podél boty. Otoč první překřížení a bude ležet napříč.",
+    "en": "Parts turned the same way twist, and the bow swings along the shoe. Reverse the first crossing and it will lie across."
+   }
+  },
+  {
+   "q": {
+    "cs": "Šroub na kole se pořád povoluje. Jezdíš po kostkách a visí na něm přívěsek. Jak zjistíš proč?",
+    "en": "A bolt on your bike keeps loosening. You ride on cobbles and a charm hangs from it. How do you find out why?"
+   },
+   "a": [
+    {
+     "cs": "Změním vždy jen jednu věc",
+     "en": "Change just one thing at a time"
+    },
+    {
+     "cs": "Sundám přívěsek a začnu jezdit jinudy",
+     "en": "Remove the charm and take another road"
+    },
+    {
+     "cs": "Utáhnu šroub a budu to sledovat",
+     "en": "Tighten the bolt and keep watching"
+    }
+   ],
+   "proc": {
+    "cs": "Když změníš obojí naráz, nepoznáš, co pomohlo. Vědci taky zvlášť dupali a zvlášť kývali nohou.",
+    "en": "If you change both at once, you cannot tell what helped. The researchers also stomped and swung separately."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Zavaž si boty jako vždycky a podívej se na mašli shora. Leží napříč botou, nebo míří ke kotníku? Pokud míří ke kotníku, příště otoč první překřížení. Druhou botu nech postaru a sleduj, která povolí dřív.",
+   "en": "Tie your shoes as usual and look at the bow from above. Does it lie across the shoe or point to the ankle? If it points to the ankle, reverse the first crossing next time. Leave the other shoe as before and see which comes undone first."
+  },
+  "postup": [
+   {
+    "cs": "Zavaž si boty jako vždycky.",
+    "en": "Tie your shoes as usual."
+   },
+   {
+    "cs": "Podívej se shora: leží mašle napříč, nebo podél?",
+    "en": "Look from above: does the bow lie across or along?"
+   },
+   {
+    "cs": "Když podél, otoč na jedné botě první překřížení.",
+    "en": "If along, reverse the first crossing on one shoe."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "q0": {
+     "typ": "boticka",
+     "dily": [
+      [
+       "cara",
+       "#3a4a8c",
+       [
+        [
+         -0.62,
+         1.0
+        ],
+        [
+         -0.62,
+         2.6
+        ]
+       ],
+       0.72
+      ],
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.02,
+         1.15
+        ],
+        [
+         -1.12,
+         0.2
+        ],
+        [
+         -1.05,
+         -0.35
+        ],
+        [
+         1.35,
+         -0.35
+        ],
+        [
+         1.62,
+         -0.12
+        ],
+        [
+         1.45,
+         0.22
+        ],
+        [
+         0.75,
+         0.42
+        ],
+        [
+         0.2,
+         0.82
+        ],
+        [
+         -0.2,
+         1.18
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#5ab8ff",
+       -1.18,
+       -0.62,
+       2.85,
+       0.34,
+       0.14
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.02,
+         0.72
+        ],
+        [
+         0.3,
+         0.98
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         0.28,
+         0.44
+        ],
+        [
+         0.6,
+         0.72
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      -0.1,
+      -0.55
+     ],
+     "m": 1.05,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "t0": {
+     "typ": "tkan",
+     "dily": [
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0.12,
+         0.95
+        ],
+        [
+         -0.12,
+         1.35
+        ],
+        [
+         0.28,
+         1.45
+        ],
+        [
+         0.12,
+         0.95
+        ]
+       ],
+       0.1
+      ],
+      [
+       "krivka",
+       "#ff4a5f",
+       [
+        [
+         0.12,
+         0.95
+        ],
+        [
+         0.5,
+         1.42
+        ],
+        [
+         0.72,
+         1.12
+        ],
+        [
+         0.12,
+         0.95
+        ]
+       ],
+       0.1
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0.12,
+       0.95,
+       0.12
+      ]
+     ],
+     "pos": [
+      -0.1,
+      -0.55
+     ],
+     "m": 1.05,
+     "rot": 0,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "z0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -4,
+       -1.2
+      ],
+      [
+       4,
+       -1.2
+      ],
+      [
+       4,
+       -3.0
+      ],
+      [
+       -4,
+       -3.0
+      ]
+     ],
+     "barva": "#c9cfe0",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "sA": {
+     "typ": "shora",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -0.95,
+         -2.0
+        ],
+        [
+         -1.15,
+         -0.6
+        ],
+        [
+         -1.12,
+         0.9
+        ],
+        [
+         -0.75,
+         1.9
+        ],
+        [
+         0,
+         2.2
+        ],
+        [
+         0.75,
+         1.9
+        ],
+        [
+         1.12,
+         0.9
+        ],
+        [
+         1.15,
+         -0.6
+        ],
+        [
+         0.95,
+         -2.0
+        ],
+        [
+         0,
+         -2.25
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#dfe4f2",
+       [
+        [
+         -0.6,
+         -1.9
+        ],
+        [
+         -0.68,
+         -0.5
+        ],
+        [
+         -0.45,
+         0.75
+        ],
+        [
+         0,
+         0.95
+        ],
+        [
+         0.45,
+         0.75
+        ],
+        [
+         0.68,
+         -0.5
+        ],
+        [
+         0.6,
+         -1.9
+        ],
+        [
+         0,
+         -2.05
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.55,
+         0.45
+        ],
+        [
+         0.55,
+         0.1
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         0.55,
+         0.45
+        ],
+        [
+         -0.55,
+         0.1
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      18.7,
+      -0.15
+     ],
+     "m": 0.78,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "sB": {
+     "typ": "shora",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -0.95,
+         -2.0
+        ],
+        [
+         -1.15,
+         -0.6
+        ],
+        [
+         -1.12,
+         0.9
+        ],
+        [
+         -0.75,
+         1.9
+        ],
+        [
+         0,
+         2.2
+        ],
+        [
+         0.75,
+         1.9
+        ],
+        [
+         1.12,
+         0.9
+        ],
+        [
+         1.15,
+         -0.6
+        ],
+        [
+         0.95,
+         -2.0
+        ],
+        [
+         0,
+         -2.25
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#dfe4f2",
+       [
+        [
+         -0.6,
+         -1.9
+        ],
+        [
+         -0.68,
+         -0.5
+        ],
+        [
+         -0.45,
+         0.75
+        ],
+        [
+         0,
+         0.95
+        ],
+        [
+         0.45,
+         0.75
+        ],
+        [
+         0.68,
+         -0.5
+        ],
+        [
+         0.6,
+         -1.9
+        ],
+        [
+         0,
+         -2.05
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         -0.55,
+         0.45
+        ],
+        [
+         0.55,
+         0.1
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#8d94a8",
+       [
+        [
+         0.55,
+         0.45
+        ],
+        [
+         -0.55,
+         0.1
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      21.3,
+      -0.15
+     ],
+     "m": 0.78,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "ea1": {
+     "typ": "cara",
+     "body": [
+      [
+       18.7,
+       0.0
+      ],
+      [
+       18.475,
+       0.25
+      ],
+      [
+       18.1,
+       0.36
+      ],
+      [
+       17.89,
+       0.125
+      ],
+      [
+       18.075,
+       -0.1
+      ],
+      [
+       18.45,
+       -0.09
+      ],
+      [
+       18.7,
+       0.0
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.085,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "ea2": {
+     "typ": "cara",
+     "body": [
+      [
+       18.7,
+       0.0
+      ],
+      [
+       18.925,
+       0.25
+      ],
+      [
+       19.3,
+       0.36
+      ],
+      [
+       19.51,
+       0.125
+      ],
+      [
+       19.325,
+       -0.1
+      ],
+      [
+       18.95,
+       -0.09
+      ],
+      [
+       18.7,
+       0.0
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.085,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "ea3": {
+     "typ": "cara",
+     "body": [
+      [
+       18.7,
+       0.0
+      ],
+      [
+       18.525,
+       -0.25
+      ],
+      [
+       18.39,
+       -0.5
+      ],
+      [
+       18.35,
+       -0.75
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.085,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "ea4": {
+     "typ": "cara",
+     "body": [
+      [
+       18.7,
+       0.0
+      ],
+      [
+       18.875,
+       -0.25
+      ],
+      [
+       19.01,
+       -0.5
+      ],
+      [
+       19.05,
+       -0.75
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.085,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "ea5": {
+     "typ": "uzlik",
+     "dily": [
+      [
+       "hladky",
+       "#d9304a",
+       [
+        [
+         -0.3,
+         0.02
+        ],
+        [
+         -0.2,
+         0.24
+        ],
+        [
+         0.2,
+         0.24
+        ],
+        [
+         0.3,
+         0.02
+        ],
+        [
+         0.2,
+         -0.24
+        ],
+        [
+         -0.2,
+         -0.24
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#a81f35",
+       [
+        [
+         -0.08,
+         0.2
+        ],
+        [
+         0.06,
+         -0.2
+        ]
+       ],
+       0.04
+      ]
+     ],
+     "pos": [
+      18.7,
+      0
+     ],
+     "rot": 0,
+     "m": 0.5,
+     "vrstva": 4,
+     "kolebani": 4,
+     "videt": 0
+    },
+    "eb1": {
+     "typ": "cara",
+     "body": [
+      [
+       21.3,
+       0.0
+      ],
+      [
+       20.993,
+       -0.137
+      ],
+      [
+       20.772,
+       -0.459
+      ],
+      [
+       20.931,
+       -0.732
+      ],
+      [
+       21.202,
+       -0.625
+      ],
+      [
+       21.308,
+       -0.266
+      ],
+      [
+       21.3,
+       0.0
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.085,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "eb2": {
+     "typ": "cara",
+     "body": [
+      [
+       21.3,
+       0.0
+      ],
+      [
+       21.132,
+       0.291
+      ],
+      [
+       21.143,
+       0.682
+      ],
+      [
+       21.431,
+       0.809
+      ],
+      [
+       21.588,
+       0.564
+      ],
+      [
+       21.463,
+       0.21
+      ],
+      [
+       21.3,
+       0.0
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.085,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "eb3": {
+     "typ": "cara",
+     "body": [
+      [
+       21.3,
+       0.0
+      ],
+      [
+       21.484,
+       -0.244
+      ],
+      [
+       21.68,
+       -0.449
+      ],
+      [
+       21.905,
+       -0.565
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.085,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "eb4": {
+     "typ": "cara",
+     "body": [
+      [
+       21.3,
+       0.0
+      ],
+      [
+       21.592,
+       0.089
+      ],
+      [
+       21.871,
+       0.14
+      ],
+      [
+       22.121,
+       0.101
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.085,
+     "barva": "#ff4a5f",
+     "vrstva": 2.9,
+     "videt": 0
+    },
+    "eb5": {
+     "typ": "uzlik",
+     "dily": [
+      [
+       "hladky",
+       "#d9304a",
+       [
+        [
+         -0.3,
+         0.02
+        ],
+        [
+         -0.2,
+         0.24
+        ],
+        [
+         0.2,
+         0.24
+        ],
+        [
+         0.3,
+         0.02
+        ],
+        [
+         0.2,
+         -0.24
+        ],
+        [
+         -0.2,
+         -0.24
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#a81f35",
+       [
+        [
+         -0.08,
+         0.2
+        ],
+        [
+         0.06,
+         -0.2
+        ]
+       ],
+       0.04
+      ]
+     ],
+     "pos": [
+      21.3,
+      0
+     ],
+     "rot": 72,
+     "m": 0.5,
+     "vrstva": 4,
+     "kolebani": 4,
+     "videt": 0
+    },
+    "p2a": {
+     "typ": "cara",
+     "body": [
+      [
+       37.3,
+       -1.25
+      ],
+      [
+       38.35,
+       -0.2
+      ],
+      [
+       38.7,
+       0.2
+      ],
+      [
+       39.65,
+       1.25
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.22,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "p2b": {
+     "typ": "cara",
+     "body": [
+      [
+       39.7,
+       -1.25
+      ],
+      [
+       38.7,
+       -0.2
+      ],
+      [
+       38.35,
+       0.2
+      ],
+      [
+       37.35,
+       1.25
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.22,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "p3a": {
+     "typ": "cara",
+     "body": [
+      [
+       40.4,
+       -1.25
+      ],
+      [
+       41.45,
+       -0.2
+      ],
+      [
+       41.8,
+       0.2
+      ],
+      [
+       42.75,
+       1.25
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.22,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "p3b": {
+     "typ": "cara",
+     "body": [
+      [
+       42.8,
+       -1.25
+      ],
+      [
+       41.8,
+       -0.2
+      ],
+      [
+       41.45,
+       0.2
+      ],
+      [
+       40.45,
+       1.25
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.22,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "s6": {
+     "typ": "sipka",
+     "od": [
+      39.7,
+      0
+     ],
+     "do": [
+      40.4,
+      0
+     ],
+     "tl": 0.13,
+     "barva": "#1b2559",
+     "videt": 0
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0.1,
+     5.8,
+     3.9
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "q0": {
+       "videt": 1
+      },
+      "t0": {
+       "videt": 1
+      },
+      "z0": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0,
+      0.25,
+      5.8,
+      3.9
+     ]
+    },
+    {
+     "zmeny": {
+      "q0": {
+       "videt": 0
+      },
+      "t0": {
+       "videt": 0
+      },
+      "z0": {
+       "videt": 0
+      },
+      "sA": {
+       "videt": 1
+      },
+      "sB": {
+       "videt": 1
+      },
+      "ea1": {
+       "videt": 1
+      },
+      "ea2": {
+       "videt": 1
+      },
+      "ea3": {
+       "videt": 1
+      },
+      "ea4": {
+       "videt": 1
+      },
+      "ea5": {
+       "videt": 1
+      },
+      "eb1": {
+       "videt": 1
+      },
+      "eb2": {
+       "videt": 1
+      },
+      "eb3": {
+       "videt": 1
+      },
+      "eb4": {
+       "videt": 1
+      },
+      "eb5": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      -0.2,
+      6,
+      4
+     ]
+    },
+    {
+     "zmeny": {
+      "sA": {
+       "videt": 0
+      },
+      "sB": {
+       "videt": 0
+      },
+      "ea1": {
+       "videt": 0
+      },
+      "ea2": {
+       "videt": 0
+      },
+      "ea3": {
+       "videt": 0
+      },
+      "ea4": {
+       "videt": 0
+      },
+      "ea5": {
+       "videt": 0
+      },
+      "eb1": {
+       "videt": 0
+      },
+      "eb2": {
+       "videt": 0
+      },
+      "eb3": {
+       "videt": 0
+      },
+      "eb4": {
+       "videt": 0
+      },
+      "eb5": {
+       "videt": 0
+      },
+      "p2a": {
+       "videt": 1
+      },
+      "p2b": {
+       "videt": 1
+      },
+      "p3a": {
+       "videt": 1
+      },
+      "p3b": {
+       "videt": 1
+      },
+      "s6": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40.05,
+      -0.05,
+      6.2,
+      4.1
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "napříč",
+      "en": "across"
+     },
+     "u": [
+      18.7,
+      -2.0
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "podél",
+      "en": "along"
+     },
+     "u": [
+      21.3,
+      -2.0
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "první uzlík",
+      "en": "first crossing"
+     },
+     "u": [
+      38.5,
+      -1.65
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "obráceně",
+      "en": "reversed"
+     },
+     "u": [
+      41.6,
+      -1.65
+     ],
+     "od": 2,
+     "do": 2
+    }
+   ]
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Který uzel drží nejlíp ze všech?",
+     "en": "Which knot holds best of all?"
+    },
+    "hledej": {
+     "cs": "nejpevnější uzly námořnické horolezecké",
+     "en": "strongest knots climbing sailing explained"
+    }
+   },
+   {
+    "q": {
+     "cs": "Proč se kabely od sluchátek samy zamotají?",
+     "en": "Why do headphone cables tangle by themselves?"
+    },
+    "hledej": {
+     "cs": "proč se zamotávají kabely sluchátek výzkum uzly",
+     "en": "why cords tangle spontaneously knots study"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jak si poradí s uzly buňka?",
+     "en": "How does a cell deal with knots?"
+    },
+    "hledej": {
+     "cs": "uzly na DNA topoizomeráza",
+     "en": "DNA knots topoisomerase"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Kolik g vydrží člověk",
+     "en": "How many g a person can take"
+    },
+    "proc": {
+     "cs": "Proč pilot stíhačky omdlí a tkanička ne?",
+     "en": "Why does a fighter pilot faint when a lace does not?"
+    },
+    "hledej": {
+     "cs": "přetížení g pilot stíhačky limit",
+     "en": "g force limits fighter pilot"
+    }
+   },
+   {
+    "t": {
+     "cs": "Šrouby, které se samy povolí",
+     "en": "Bolts that loosen themselves"
+    },
+    "proc": {
+     "cs": "Jak stroje chrání šrouby před otřesy?",
+     "en": "How do machines protect bolts from vibration?"
+    },
+    "hledej": {
+     "cs": "samovolné povolování šroubů vibrace",
+     "en": "bolt self loosening vibration"
+    }
+   },
+   {
+    "t": {
+     "cs": "Suchý zip",
+     "en": "Velcro"
+    },
+    "proc": {
+     "cs": "Kdo a proč vymyslel zapínání podle bodláku?",
+     "en": "Who invented a fastener modelled on a burr, and why?"
+    },
+    "hledej": {
+     "cs": "suchý zip vynález lopuch",
+     "en": "Velcro invention burdock"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "Why do your shoelaces come untied?",
+    "url": "https://www.youtube.com/watch?v=_-aiynIphTw",
+    "jazyk": "en",
+    "kanal": "UC Berkeley",
+    "delka": "0:50",
+    "proc": {
+     "cs": "Krátké video od autorů výzkumu.",
+     "en": "A short video from the university behind the study."
+    }
+   },
+   {
+    "nazev": "How to tie your shoes | Terry Moore",
+    "url": "https://www.youtube.com/watch?v=zAFcV7zuUDA",
+    "jazyk": "en",
+    "kanal": "TED",
+    "delka": "2:59",
+    "proc": {
+     "cs": "Tři minuty o tom, jak změnit jeden pohyb a zavázat si boty líp.",
+     "en": "Three minutes on changing one move to tie your shoes better."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "The roles of impact and inertia in the failure of a shoelace knot (Proceedings of the Royal Society A)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Celá studie zdarma, i s fotkami rozvazujícího se uzlu.",
+     "en": "The full study for free, with photographs of a knot coming undone."
+    }
+   },
+   {
+    "nazev": "The science behind why your shoelace knot is doomed to fail (PBS)",
+    "url": "https://www.pbs.org/newshour/science/science-behind-shoelace-knot-doomed-fail",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Srozumitelné vyprávění o tom, jak výzkum vznikl.",
+     "en": "An easy account of how the research came about."
+    }
+   },
+   {
+    "nazev": "Physics trips up efforts to keep shoelaces tied (Science News)",
+    "url": "https://www.sciencenews.org/article/physics-trips-efforts-keep-shoelaces-tied",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Kratší článek i s názorem dalších vědců.",
+     "en": "A shorter article that includes the view of another scientist."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Opakované dopady uzel uvolní, švihání volných konců pak tkaničku vytahuje",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684",
+   "citace": "during walking serves to loosen the knot"
+  },
+  {
+   "tvrzeni": "Kamera 900 snímků za vteřinu, slabý uzel povolil během jednoho až dvou kroků; nárazy při chůzi 6 až 8 g; samotné kývání ani dupání nestačilo",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Se 3 g na koncích povolil slabý uzel vždy, pevný v 8 z 15 pokusů při nárazu zezadu",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Pevný uzel leží rovně, protože je druhý uzlík stočený opačně; slabý se kroutí; jedna dobrovolnice, materiál se nezkoumal",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Asi 7 g proti 6,3 g na horské dráze; výzkum začal, když O’Reilly učil dceru vázat boty; na pásu běžela Greggová; dvojitý uzel se neměřil",
+   "zdroj": "https://www.pbs.org/newshour/science/science-behind-shoelace-knot-doomed-fail",
+   "citace": "the highest g on a roller coaster are 6.3"
+  },
+  {
+   "tvrzeni": "Tkaničky mohou držet dlouho a pak se spustí lavina",
+   "zdroj": "https://news.berkeley.edu/?p=61875",
+   "citace": "it’s not until you get one little bit of motion to cause loosening"
+  },
+  {
+   "tvrzeni": "Bez nárazu i tahu konců uzel nepovolí; konce táhne setrvačnost nohy",
+   "zdroj": "https://me.berkeley.edu/news/me-graduate-students-team-oreilly-lab-test-their-shoe-string-theory/",
+   "citace": "the inertial forces of the leg swinging back and forth"
+  },
+  {
+   "tvrzeni": "Doporučení zavázat každou botu jiným uzlem a porovnat",
+   "zdroj": "https://www.scientificamerican.com/article/unravelling-why-shoelace-knots-fail/",
+   "citace": "They could tie one shoe with a granny knot"
+  },
+  {
+   "tvrzeni": "O’Reilly radí plochý uzel, ale povolit může i ten; jiný vědec mluví o dobrém prvním kroku",
+   "zdroj": "https://www.sciencenews.org/article/physics-trips-efforts-keep-shoelaces-tied",
+   "citace": "a very good first step"
+  },
+  {
+   "tvrzeni": "Mašle slabšího uzlu se otočí podél boty, pomůže změnit první překřížení",
+   "zdroj": "https://www.youtube.com/watch?v=zAFcV7zuUDA",
+   "citace": ""
+  }
+ ]
+}

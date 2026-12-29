@@ -87,3 +87,7 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 - `index.html`, `vzhled.css` a soubory `.js` jsou zdroj. Po každé změně spusť `JAKTOZE=$PWD python3 vyroba/verze.py` a `JAKTOZE=$PWD python3 vyroba/stranky.py`. Soubory s otiskem v názvu (`platno-1a2b3c4d.js`, `styl-….css`) neupravuj, vznikají samy.
 - Vždycky vyzkoušej mobil (390 i 320 px) i počítač.
 - Klíče, hesla ani tokeny do projektu nikdy nepatří.
+
+## Hotové vzory
+
+Ve složce `vyroba/pomucky/` je `spol.py` (společné zkratky a uložení lekce) a skripty, kterými vznikly hotové lekce. Nejrychlejší je jeden zkopírovat, přepsat na nové téma a spustit. Pak projít kontroly podle postupu výše.
