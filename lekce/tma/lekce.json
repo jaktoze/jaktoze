@@ -3834,7 +3834,282 @@
      "cs": "Jenže v noci je tma. V roce 1823 o tom psal německý astronom Heinrich Olbers. Přemýšleli o tom ale i lidé před ním, třeba Johannes Kepler v roce 1610.",
      "en": "But the night is dark. The German astronomer Heinrich Olbers wrote about this in 1823. Others had wondered before him, such as Johannes Kepler in 1610."
     }
-   ]
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     1.0,
+     6,
+     4
+    ],
+    "prvky": {
+     "le": {
+      "typ": "smrk",
+      "m": 1,
+      "pos": [
+       0,
+       -0.55
+      ],
+      "kopie": [
+       [
+        -3.42,
+        1.26,
+        0.64
+       ],
+       [
+        -2.8,
+        1.26,
+        0.64
+       ],
+       [
+        -2.18,
+        1.26,
+        0.64
+       ],
+       [
+        -1.56,
+        1.26,
+        0.64
+       ],
+       [
+        -0.94,
+        1.26,
+        0.64
+       ],
+       [
+        -0.32,
+        1.26,
+        0.64
+       ],
+       [
+        0.3,
+        1.26,
+        0.64
+       ],
+       [
+        0.92,
+        1.26,
+        0.64
+       ],
+       [
+        1.54,
+        1.26,
+        0.64
+       ],
+       [
+        2.16,
+        1.26,
+        0.64
+       ],
+       [
+        2.78,
+        1.26,
+        0.64
+       ],
+       [
+        3.4,
+        1.26,
+        0.64
+       ],
+       [
+        4.02,
+        1.26,
+        0.64
+       ],
+       [
+        -3.72,
+        0.84,
+        0.81
+       ],
+       [
+        -3.1,
+        0.84,
+        0.81
+       ],
+       [
+        -2.48,
+        0.84,
+        0.81
+       ],
+       [
+        -1.86,
+        0.84,
+        0.81
+       ],
+       [
+        -1.24,
+        0.84,
+        0.81
+       ],
+       [
+        -0.62,
+        0.84,
+        0.81
+       ],
+       [
+        0.0,
+        0.84,
+        0.81
+       ],
+       [
+        0.62,
+        0.84,
+        0.81
+       ],
+       [
+        1.24,
+        0.84,
+        0.81
+       ],
+       [
+        1.86,
+        0.84,
+        0.81
+       ],
+       [
+        2.48,
+        0.84,
+        0.81
+       ],
+       [
+        3.1,
+        0.84,
+        0.81
+       ],
+       [
+        3.72,
+        0.84,
+        0.81
+       ],
+       [
+        -3.42,
+        0.42,
+        0.98
+       ],
+       [
+        -2.8,
+        0.42,
+        0.98
+       ],
+       [
+        -2.18,
+        0.42,
+        0.98
+       ],
+       [
+        -1.56,
+        0.42,
+        0.98
+       ],
+       [
+        -0.94,
+        0.42,
+        0.98
+       ],
+       [
+        0.92,
+        0.42,
+        0.98
+       ],
+       [
+        1.54,
+        0.42,
+        0.98
+       ],
+       [
+        2.16,
+        0.42,
+        0.98
+       ],
+       [
+        2.78,
+        0.42,
+        0.98
+       ],
+       [
+        3.4,
+        0.42,
+        0.98
+       ],
+       [
+        4.02,
+        0.42,
+        0.98
+       ],
+       [
+        -3.72,
+        0.0,
+        1.15
+       ],
+       [
+        -3.1,
+        0.0,
+        1.15
+       ],
+       [
+        -2.48,
+        0.0,
+        1.15
+       ],
+       [
+        -1.86,
+        0.0,
+        1.15
+       ],
+       [
+        -1.24,
+        0.0,
+        1.15
+       ],
+       [
+        1.24,
+        0.0,
+        1.15
+       ],
+       [
+        1.86,
+        0.0,
+        1.15
+       ],
+       [
+        2.48,
+        0.0,
+        1.15
+       ],
+       [
+        3.1,
+        0.0,
+        1.15
+       ],
+       [
+        3.72,
+        0.0,
+        1.15
+       ]
+      ]
+     },
+     "cl": {
+      "typ": "clovek",
+      "pos": [
+       0,
+       -0.75
+      ],
+      "m": 0.95,
+      "vrstva": 3
+     },
+     "ze": {
+      "typ": "kopce",
+      "pos": [
+       0,
+       -0.6
+      ],
+      "vlna": 0.06,
+      "delka": 2,
+      "barva": "#5fbf7a",
+      "vrstva": -1
+     }
+    }
+   }
   },
   {
    "h": {
@@ -3850,7 +4125,17 @@
      "cs": "Dvakrát dál se jich ale vejde čtyřikrát víc. Čtyřikrát víc hvězd, každá čtyřikrát slabší: světla je nakonec stejně. Každá další vrstva hvězd přidá stejný díl. Kdyby vrstvy nikdy nekončily, obloha by se zaplnila.",
      "en": "But twice as far out there is room for four times as many. Four times more stars, each four times fainter: the light comes out the same. Every further layer of stars adds an equal share. If the layers never ended, the sky would fill up."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 1,
+    "kamera": [
+     0.35,
+     2.95,
+     10.8,
+     7.2
+    ],
+    "kraj": 1
+   }
   },
   {
    "h": {
@@ -3862,7 +4147,18 @@
      "cs": "Olbers si myslel, že světlo cestou něco pohltí. Prach mezi hvězdami opravdu je. Když ale světlo pohltí, zahřeje se. Kdyby hvězdy svítily věčně, prach by se rozpálil a nakonec by svítil také.",
      "en": "Olbers thought something swallows the light on its way. There really is dust between the stars. But when it swallows light, it warms up. If stars shone for ever, the dust would get so hot that it would glow as well."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 3,
+    "u": 1,
+    "kamera": [
+     0,
+     2.45,
+     8.1,
+     5.4
+    ],
+    "kraj": 1
+   }
   },
   {
    "h": {
@@ -3882,7 +4178,17 @@
      "cs": "Je to, jako bys stál v malém lesíku. Mezi kmeny vidíš ven. Další hvězdy za okrajem existovat můžou, jen o nich ještě nevíme. Totéž napadlo už v roce 1848 spisovatele Edgara Allana Poea.",
      "en": "It is like standing in a small wood. You can see out between the trunks. There may be more stars beyond the edge, we just do not know about them yet. The writer Edgar Allan Poe had the same idea back in 1848."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 4,
+    "kamera": [
+     0,
+     -19.8,
+     11.7,
+     7.8
+    ],
+    "kraj": 1
+   }
   },
   {
    "h": {
@@ -3898,7 +4204,17 @@
      "cs": "Vesmír se ale rozpíná a vlny toho světla se natáhly asi 1 100krát. Staly se z nich mikrovlny (záření jako v mikrovlnné troubě). Oko je nevidí, přístroje ano.",
      "en": "But the universe is expanding, and the waves of that light have stretched about 1,100 times. They became microwaves (as in a microwave oven). The eye cannot see them, instruments can."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 5,
+    "kamera": [
+     0,
+     -20,
+     11.1,
+     7.4
+    ],
+    "kraj": 1
+   }
   }
  ],
  "priklad": {
@@ -3919,7 +4235,161 @@
     "cs": "Zbylo velmi slabé světlo. Zhruba odpovídalo tomu, co k nám mají posílat vzdálené galaxie. Obloha plná hvězd podobných Slunci by byla víc než milion miliardkrát jasnější.",
     "en": "What was left was very faint light. It roughly matched what distant galaxies should send us. A sky full of stars like the Sun would be more than a million billion times brighter."
    }
-  ]
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0,
+    6,
+    4
+   ],
+   "kraj": 1,
+   "prvky": {
+    "no": {
+     "typ": "pozadi",
+     "barva": "#34449c",
+     "vrstva": -9
+    },
+    "hv": {
+     "typ": "hvezdy",
+     "barva": "#fff3c0",
+     "n": 60,
+     "kam": 1,
+     "vrstva": -7
+    },
+    "pl": {
+     "typ": "kruh",
+     "r": 0.95,
+     "pos": [
+      -1.9,
+      -0.75
+     ],
+     "barva": "#d9b48f"
+    },
+    "sl": {
+     "typ": "bod",
+     "r": 0.1,
+     "pos": [
+      -2.3,
+      1.35
+     ],
+     "barva": "#ffd21f"
+    },
+    "so": {
+     "typ": "sonda",
+     "dily": [
+      [
+       "obdelnik",
+       "#aeb7c9",
+       -0.35,
+       -0.25,
+       0.7,
+       0.5,
+       0.05
+      ],
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -0.6,
+         0.35
+        ],
+        [
+         0,
+         0.2
+        ],
+        [
+         0.6,
+         0.35
+        ],
+        [
+         0.45,
+         0.62
+        ],
+        [
+         0,
+         0.75
+        ],
+        [
+         -0.45,
+         0.62
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#aeb7c9",
+       [
+        [
+         0.35,
+         0
+        ],
+        [
+         1.25,
+         -0.15
+        ]
+       ],
+       0.16
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0.7
+        ],
+        [
+         0,
+         1.0
+        ]
+       ],
+       0.05
+      ]
+     ],
+     "pos": [
+      1.2,
+      0.15
+     ],
+     "m": 1.05,
+     "vznaseni": 0.07,
+     "kolebani": 3
+    }
+   },
+   "popisky": [
+    {
+     "text": {
+      "cs": "Slunce",
+      "en": "Sun"
+     },
+     "u": [
+      -1.65,
+      1.35
+     ]
+    },
+    {
+     "text": {
+      "cs": "Pluto",
+      "en": "Pluto"
+     },
+     "u": [
+      -1.9,
+      -0.75
+     ]
+    },
+    {
+     "text": {
+      "cs": "New Horizons",
+      "en": "New Horizons"
+     },
+     "u": [
+      1.3,
+      -0.6
+     ]
+    }
+   ]
+  }
  },
  "otazky": [
   {

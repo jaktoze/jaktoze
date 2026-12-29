@@ -2779,7 +2779,106 @@
      "cs": "Všimni si, co je místo ní. Žádná díra, jen bílý papír. Oko přitom z toho místa mozku nic neposlalo, ani o tečce, ani o papíru.",
      "en": "Notice what is there instead. No hole, just white paper. Yet the eye sent the brain nothing from that place, neither about the dot nor about the paper."
     }
-   ]
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6,
+     4
+    ],
+    "prvky": {
+     "pa": {
+      "typ": "list_p",
+      "dily": [
+       [
+        "obdelnik",
+        "#ffffff",
+        -2.5,
+        -1.45,
+        5,
+        2.9,
+        0.05
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          -1.75,
+          -0.05
+         ],
+         [
+          -1.25,
+          0.45
+         ]
+        ],
+        0.11
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          -1.75,
+          0.45
+         ],
+         [
+          -1.25,
+          -0.05
+         ]
+        ],
+        0.11
+       ],
+       [
+        "kruh",
+        "#1b2559",
+        1.5,
+        0.2,
+        0.24
+       ]
+      ]
+     },
+     "si": {
+      "typ": "sipky",
+      "od": [
+       [
+        0,
+        -0.65
+       ],
+       [
+        0,
+        -0.65
+       ]
+      ],
+      "do": [
+       [
+        -1.5,
+        -0.65
+       ],
+       [
+        1.5,
+        -0.65
+       ]
+      ],
+      "tl": 0.06,
+      "barva": "#5ab8ff",
+      "vrstva": 2
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "8 cm",
+       "en": "8 cm"
+      },
+      "u": [
+       0,
+       -1.0
+      ]
+     }
+    ]
+   }
   },
   {
    "h": {
@@ -2795,7 +2894,16 @@
      "cs": "Čekal bys, že buňky budou vepředu, kudy světlo přichází. V lidském oku je to obráceně. Světlo nejdřív projde mezi dráty a teprve za nimi narazí na buňky.",
      "en": "You would expect the cells to be in front, where the light comes in. In the human eye it is the other way round. Light first passes the wires and only then reaches the cells."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 1,
+    "kamera": [
+     19.95,
+     -0.15,
+     6.4,
+     4.27
+    ]
+   }
   },
   {
    "h": {
@@ -2815,7 +2923,16 @@
      "cs": "Na délku natažené ruky zakryje slepá skvrna plochu asi 5 krát 7 centimetrů. Schová se do ní celá mince.",
      "en": "At arm's length the blind spot covers an area of about 5 by 7 centimetres. A whole coin fits inside."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 2,
+    "kamera": [
+     20.4,
+     -3.45,
+     6,
+     4
+    ]
+   }
   },
   {
    "h": {
@@ -2831,7 +2948,38 @@
      "cs": "Postará se o to mozek. Vezme barvu a vzor z okraje díry a protáhne je přes ni. Když přes skvrnu vede čára a na obou stranách pokračuje, uvidíš ji celou. Když ale malá věc leží celá uvnitř, mozek o ní neví. Proto ti tečka zmizela.",
      "en": "Your brain takes care of it. It takes the colour and pattern from the edge of the hole and stretches them across. If a line crosses the spot and continues on both sides, you see it whole. But if a small thing lies entirely inside, the brain does not know about it. That is why your dot vanished."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 5,
+    "kamera": [
+     60.5,
+     0.85,
+     9.0,
+     6.0
+    ],
+    "popisky": [
+     {
+      "text": {
+       "cs": "sem se díváš",
+       "en": "you look here"
+      },
+      "u": [
+       58.95,
+       -0.42
+      ]
+     },
+     {
+      "text": {
+       "cs": "mozek díru vyplní",
+       "en": "the brain fills the hole"
+      },
+      "u": [
+       62.6,
+       2.75
+      ]
+     }
+    ]
+   }
   },
   {
    "h": {
@@ -2847,7 +2995,50 @@
      "cs": "Obě oči totiž vznikají jinak. Naše sítnice roste u nenarozeného dítěte z výběžku mozku. Oko chobotnice začíná jako ztluštělé místo na povrchu těla.",
      "en": "That is because the two eyes form differently. In an unborn baby our retina grows out of the brain. An octopus eye starts as a thickened patch on the surface of the body."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 3,
+    "z": [
+     "chob",
+     "dbu",
+     "dst0",
+     "dd0",
+     "dd1",
+     "dd2",
+     "dd3",
+     "dd4",
+     "o0",
+     "o1"
+    ],
+    "kamera": [
+     39.95,
+     -1.6,
+     5.4,
+     3.6
+    ],
+    "popisky": [
+     {
+      "text": {
+       "cs": "chobotnice",
+       "en": "octopus"
+      },
+      "u": [
+       38.5,
+       -0.35
+      ]
+     },
+     {
+      "text": {
+       "cs": "dráty vzadu",
+       "en": "wires behind"
+      },
+      "u": [
+       41.7,
+       -2.95
+      ]
+     }
+    ]
+   }
   }
  ],
  "priklad": {
@@ -2868,7 +3059,247 @@
     "cs": "Lidé dělali opak. Kdyby vybírali náhodně, zvolili by kruh na skvrně v 50 případech ze 100. Vyšlo to zhruba na 65. Proč, to vědci zatím jistě nevědí. Doplněný obraz ale zjevně působí stejně skutečně jako pravý.",
     "en": "People did the opposite. Choosing at random, they would have picked the circle on the blind spot 50 times out of 100. It came out at roughly 65. The scientists are not yet sure why. But the filled-in picture clearly feels as real as the true one."
    }
-  ]
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0,
+    6,
+    4
+   ],
+   "prvky": {
+    "k1": {
+     "typ": "kruh_p",
+     "dily": [
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       0,
+       0.95
+      ],
+      [
+       "cara",
+       "#5ab8ff",
+       [
+        [
+         -0.6,
+         -0.66
+        ],
+        [
+         0.6,
+         -0.66
+        ]
+       ],
+       0.13
+      ],
+      [
+       "cara",
+       "#5ab8ff",
+       [
+        [
+         -0.83,
+         -0.33
+        ],
+        [
+         0.83,
+         -0.33
+        ]
+       ],
+       0.13
+      ],
+      [
+       "cara",
+       "#5ab8ff",
+       [
+        [
+         -0.89,
+         0
+        ],
+        [
+         0.89,
+         0
+        ]
+       ],
+       0.13
+      ],
+      [
+       "cara",
+       "#5ab8ff",
+       [
+        [
+         -0.83,
+         0.33
+        ],
+        [
+         0.83,
+         0.33
+        ]
+       ],
+       0.13
+      ],
+      [
+       "cara",
+       "#5ab8ff",
+       [
+        [
+         -0.6,
+         0.66
+        ],
+        [
+         0.6,
+         0.66
+        ]
+       ],
+       0.13
+      ]
+     ],
+     "pos": [
+      -1.75,
+      0.1
+     ]
+    },
+    "k2": {
+     "typ": "kruh_p2",
+     "dily": [
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       0,
+       0.95
+      ],
+      [
+       "cara",
+       "#ff9d3c",
+       [
+        [
+         -0.6,
+         -0.66
+        ],
+        [
+         0.6,
+         -0.66
+        ]
+       ],
+       0.13
+      ],
+      [
+       "cara",
+       "#ff9d3c",
+       [
+        [
+         -0.83,
+         -0.33
+        ],
+        [
+         0.83,
+         -0.33
+        ]
+       ],
+       0.13
+      ],
+      [
+       "cara",
+       "#ff9d3c",
+       [
+        [
+         -0.89,
+         0
+        ],
+        [
+         0.89,
+         0
+        ]
+       ],
+       0.13
+      ],
+      [
+       "cara",
+       "#ff9d3c",
+       [
+        [
+         -0.83,
+         0.33
+        ],
+        [
+         0.83,
+         0.33
+        ]
+       ],
+       0.13
+      ],
+      [
+       "cara",
+       "#ff9d3c",
+       [
+        [
+         -0.6,
+         0.66
+        ],
+        [
+         0.6,
+         0.66
+        ]
+       ],
+       0.13
+      ]
+     ],
+     "pos": [
+      1.75,
+      0.1
+     ]
+    },
+    "kr": {
+     "typ": "krizek",
+     "rot": 45,
+     "barva": "#1b2559",
+     "pos": [
+      0,
+      0.1
+     ]
+    },
+    "ob": {
+     "typ": "oblouk",
+     "pos": [
+      1.75,
+      0.1
+     ],
+     "r": 0.48,
+     "uhly": [
+      0,
+      359.9
+     ],
+     "tl": 0.06,
+     "barva": "#ff4a5f",
+     "bezHrotu": 1,
+     "carkovana": 1,
+     "vrstva": 3
+    }
+   },
+   "popisky": [
+    {
+     "text": {
+      "cs": "vidělo oko",
+      "en": "seen by the eye"
+     },
+     "u": [
+      -1.75,
+      -1.35
+     ]
+    },
+    {
+     "text": {
+      "cs": "střed domyslel mozek",
+      "en": "brain made up the middle"
+     },
+     "u": [
+      1.55,
+      -1.35
+     ]
+    }
+   ]
+  }
  },
  "otazky": [
   {

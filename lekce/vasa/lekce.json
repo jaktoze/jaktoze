@@ -3619,7 +3619,80 @@
      "cs": "Vál slabý vítr. První závan loď naklonil a ona se pomalu narovnala. Druhý byl silnější a voda natekla otevřenými okny pro děla. Loď urazila asi 1 300 metrů a potopila se. Na palubě bylo 150 až 200 lidí. Zahynulo jich 30 až 50, přesně se to neví.",
      "en": "The wind was light. The first gust tipped the ship and she slowly came back. The second was stronger, and water poured in through the open gun windows. She had travelled about 1,300 metres when she sank. There were 150 to 200 people on board. Between 30 and 50 died, nobody knows exactly."
     }
-   ]
+   ],
+   "obr": {
+    "z": [
+     "lodka",
+     "more"
+    ],
+    "kamera": [
+     0,
+     1.3,
+     6.9,
+     4.6
+    ],
+    "prvky": {
+     "lodka": {
+      "rot": -13,
+      "pos": [
+       0.1,
+       0.55
+      ]
+     },
+     "v1": {
+      "typ": "proud",
+      "body": [
+       [
+        -2.9,
+        2.3
+       ],
+       [
+        -2.2,
+        2.4
+       ],
+       [
+        -1.4,
+        2.3
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#c9d3e6",
+      "rychlost": 0.9
+     },
+     "v2": {
+      "typ": "proud",
+      "body": [
+       [
+        -2.9,
+        1.7
+       ],
+       [
+        -2.2,
+        1.8
+       ],
+       [
+        -1.6,
+        1.7
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#c9d3e6",
+      "rychlost": 0.9
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "vítr",
+       "en": "wind"
+      },
+      "u": [
+       -2.3,
+       2.75
+      ]
+     }
+    ]
+   }
   },
   {
    "h": {
@@ -3635,7 +3708,17 @@
      "cs": "Teď ji vítr nakloní doleva. Levý bok klesne hlouběji a pravý se zčásti vynoří. Voda proto tlačí nahoru víc na levé straně. Váha dál táhne dolů blíž ke středu. Tyhle dvě síly spolu loď otočí zpátky.",
      "en": "Now the wind tips her to the left. The left side sinks deeper and the right side partly rises out. So the water pushes up more on the left. Her weight still pulls down nearer the middle. Together the two forces turn her back."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 1,
+    "u": 1,
+    "kamera": [
+     0,
+     0.2,
+     8.1,
+     5.4
+    ]
+   }
   },
   {
    "h": {
@@ -3651,7 +3734,233 @@
      "cs": "Když je loď těžká nahoře, vykloní se její váha skoro tak daleko jako síla vody. Loď se pak vrací jen slabě. A když se váha vykloní ještě dál než síla vody, loď se převrátí.",
      "en": "If a ship is heavy on top, her weight swings out almost as far as the push of the water. Then she comes back only weakly. And if the weight swings out farther than the push of the water, she rolls over."
     }
-   ]
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     1.3,
+     6.6,
+     4.4
+    ],
+    "prvky": {
+     "st": {
+      "typ": "cara",
+      "hladka": 0,
+      "body": [
+       [
+        -2.8,
+        -0.06
+       ],
+       [
+        2.8,
+        -0.06
+       ]
+      ],
+      "tl": 0.09,
+      "barva": "#c9cfe6",
+      "vrstva": -1
+     },
+     "l0": {
+      "typ": "lahev_a",
+      "dily": [
+       [
+        "hladky",
+        "#dfe4ee",
+        [
+         [
+          -0.42,
+          0
+         ],
+         [
+          -0.45,
+          1.0
+         ],
+         [
+          -0.4,
+          1.25
+         ],
+         [
+          -0.16,
+          1.65
+         ],
+         [
+          -0.15,
+          2.2
+         ],
+         [
+          0.15,
+          2.2
+         ],
+         [
+          0.16,
+          1.65
+         ],
+         [
+          0.4,
+          1.25
+         ],
+         [
+          0.45,
+          1.0
+         ],
+         [
+          0.42,
+          0
+         ]
+        ]
+       ],
+       [
+        "obdelnik",
+        "#d3213b",
+        -0.19,
+        2.15,
+        0.38,
+        0.24,
+        0.05
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        -0.44,
+        0.4,
+        0.88,
+        0.5,
+        0.02
+       ]
+      ],
+      "pos": [
+       -0.4,
+       0
+      ],
+      "a": 0.45
+     },
+     "l1": {
+      "typ": "lahev_b",
+      "dily": [
+       [
+        "hladky",
+        "#5fcb6d",
+        [
+         [
+          -0.42,
+          0
+         ],
+         [
+          -0.45,
+          1.0
+         ],
+         [
+          -0.4,
+          1.25
+         ],
+         [
+          -0.16,
+          1.65
+         ],
+         [
+          -0.15,
+          2.2
+         ],
+         [
+          0.15,
+          2.2
+         ],
+         [
+          0.16,
+          1.65
+         ],
+         [
+          0.4,
+          1.25
+         ],
+         [
+          0.45,
+          1.0
+         ],
+         [
+          0.42,
+          0
+         ]
+        ]
+       ],
+       [
+        "obdelnik",
+        "#d3213b",
+        -0.19,
+        2.15,
+        0.38,
+        0.24,
+        0.05
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        -0.44,
+        0.4,
+        0.88,
+        0.5,
+        0.02
+       ]
+      ],
+      "pos": [
+       0,
+       0
+      ],
+      "rot": -24,
+      "vrstva": 2
+     },
+     "s1": {
+      "typ": "sipka",
+      "od": [
+       -0.1,
+       2.65
+      ],
+      "do": [
+       1.05,
+       2.65
+      ],
+      "tl": 0.13,
+      "barva": "#ff4a5f",
+      "vrstva": 4
+     },
+     "s2": {
+      "typ": "sipka",
+      "od": [
+       0.65,
+       0.2
+      ],
+      "do": [
+       0.95,
+       0.2
+      ],
+      "tl": 0.09,
+      "barva": "#ff4a5f",
+      "vrstva": 4
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "nahoře velký posun",
+       "en": "top moves a lot"
+      },
+      "u": [
+       -0.2,
+       2.95
+      ]
+     },
+     {
+      "text": {
+       "cs": "dole malý",
+       "en": "bottom moves little"
+      },
+      "u": [
+       1.85,
+       0.25
+      ]
+     }
+    ]
+   }
   },
   {
    "h": {
@@ -3667,7 +3976,101 @@
      "cs": "Na dně leželo asi 120 tun kamene, aby loď lépe držela. Víc se ho dovnitř nevešlo. Těžší loď by navíc seděla hlouběji a okna pro děla by byla ještě blíž k vodě.",
      "en": "About 120 tonnes of stone lay in the bottom to steady her. There was no room for more. A heavier ship would also have sat deeper, with her gun windows even closer to the water."
     }
-   ]
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0.5,
+     6,
+     3.4
+    ],
+    "pomer": 1.77,
+    "prvky": {
+     "ze": {
+      "typ": "cara",
+      "hladka": 0,
+      "body": [
+       [
+        -2.8,
+        -0.05
+       ],
+       [
+        2.8,
+        -0.05
+       ]
+      ],
+      "tl": 0.09,
+      "barva": "#c9cfe6",
+      "vrstva": -1
+     },
+     "d1": {
+      "typ": "delo",
+      "pos": [
+       -1.7,
+       0
+      ],
+      "m": 1.15
+     },
+     "ka": {
+      "typ": "kamen",
+      "m": 0.62,
+      "pos": [
+       1.4,
+       0
+      ],
+      "kopie": [
+       [
+        -1.1,
+        0
+       ],
+       [
+        0,
+        0,
+        1.1
+       ],
+       [
+        1.1,
+        0
+       ],
+       [
+        -0.55,
+        0.5
+       ],
+       [
+        0.5,
+        0.55
+       ],
+       [
+        0,
+        1.02,
+        0.9
+       ]
+      ]
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "děla: přes 60 tun",
+       "en": "guns: over 60 tonnes"
+      },
+      "u": [
+       -1.55,
+       1.35
+      ]
+     },
+     {
+      "text": {
+       "cs": "kámen: 120 tun",
+       "en": "stone: 120 tonnes"
+      },
+      "u": [
+       1.4,
+       1.6
+      ]
+     }
+    ]
+   }
   },
   {
    "h": {
@@ -3683,7 +4086,29 @@
      "cs": "Nikdo tehdy neuměl spočítat, jak moc je loď vratká. Matematika na to vznikla až o víc než sto let později. Stavitelé se řídili zkušeností s loděmi, které už plavaly.",
      "en": "Nobody then could calculate how unsteady a ship was. The mathematics for that came more than a hundred years later. Shipbuilders relied on their experience with ships that already sailed."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 3,
+    "u": 1,
+    "kamera": [
+     0,
+     1.35,
+     5.4,
+     3.6
+    ],
+    "popisky": [
+     {
+      "text": {
+       "cs": "třicet mužů běhá",
+       "en": "thirty men running"
+      },
+      "u": [
+       0,
+       2.85
+      ]
+     }
+    ]
+   }
   }
  ],
  "priklad": {
@@ -3704,7 +4129,16 @@
     "cs": "Äpplet dokončili v roce 1629. Převezla do války asi tisíc lidí a v námořnictvu zůstala do roku 1658. Úplně bez potíží nebyla, nahoru musela dostat lehčí děla. Nakonec ji potopili schválně, aby pomohla zahradit průliv nepřátelům. Její vrak našli archeologové v roce 2021.",
     "en": "Äpplet was finished in 1629. She carried about a thousand people to war and stayed in the navy until 1658. She was not free of trouble: her upper guns had to be swapped for lighter ones. In the end she was sunk on purpose to help block a strait against enemies. Archaeologists found her wreck in 2021."
    }
-  ]
+  ],
+  "obr": {
+   "krok": 5,
+   "kamera": [
+    20,
+    0.1,
+    8.1,
+    5.4
+   ]
+  }
  },
  "otazky": [
   {

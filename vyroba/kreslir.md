@@ -19,6 +19,17 @@ Vyrobíš dvě věci:
 - Žádné skutečné osoby, značky, loga ani známé postavy.
 - Hybátko dej do 2 až 4 kroků nákresu tam, kde pohyb ukazuje příčinu a následek.
 
+## Ilustrace u textu
+
+Každý oddíl v `text` a `priklad` dostane malý obrázek na šířku (`obr`) nebo jednoduchý graf (`graf`), klidně obojí. Kreslí jednu věc, o které oddíl mluví, a neopakuje celý nákres.
+
+- `"obr":{"kamera":[0,0,6,4],"prvky":{…},"popisky":[…]}` je nová kresba. Popisky nejvýš čtyři.
+- `"obr":{"krok":2,"u":1,"kamera":[…]}` ukáže výřez z nákresu po kroku 2 (od nuly), `u` 1 je konec hybátka. `z` vybere jen některé prvky, `prvky` je doplní nebo přepíše.
+- `"kraj":1` zaoblí rohy, když kresba vybarvuje celou plochu. `"pomer":1.8` změní poměr stran.
+- `"graf":{"typ":"podil","nadpis":{},"casti":[{"t":{},"p":{},"k":49,"barva":"#ff9d3c"}]}` jsou díly celku. `"typ":"slo"` porovná délky pruhů. Čísla musí být ve `fakta`.
+- `znak` je malá ikona lekce do horní lišty: `{"typ":"mesic"}` nebo `{"typ":"jmeno","dily":[…]}`.
+- Úvodní scéna běží přes celou obrazovku za textem: hladina a kopce sahají do krajů samy, ostatní věci patří do výřezu `kamera`. Noční scéna má v `uvod` navíc `"noc":1`.
+
 ## Formát `kresba` i `pokus`
 
 ```json

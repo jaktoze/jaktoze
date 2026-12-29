@@ -2313,7 +2313,16 @@
      "cs": "U rovníku přitom rostou pralesy, i když tam slunce svítí nejpříměji. Samotné horko tedy sucho nedělá. Nestačí ani vzdálenost od moře: pouště Atacama a Namib začínají hned na pobřeží.",
      "en": "Yet rainforests grow at the equator, where the sun shines most directly. So heat alone does not make a place dry. Distance from the sea is not enough either: the Atacama and Namib deserts start right on the coast."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 0,
+    "kamera": [
+     0.35,
+     0,
+     6.2,
+     4.13
+    ]
+   }
   },
   {
    "h": {
@@ -2329,7 +2338,38 @@
      "cs": "Kolem 12 kilometrů je asi −53 °C a ve vzduchu tam nezbude skoro žádná voda.",
      "en": "At about 12 kilometres it is around −53 °C, and there is almost no water left in the air."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 1,
+    "kamera": [
+     18.65,
+     0.75,
+     6.2,
+     4.13
+    ],
+    "popisky": [
+     {
+      "text": {
+       "cs": "teplý vzduch stoupá",
+       "en": "warm air rises"
+      },
+      "u": [
+       18.5,
+       2.6
+      ]
+     },
+     {
+      "text": {
+       "cs": "prší",
+       "en": "rain"
+      },
+      "u": [
+       19.45,
+       0.35
+      ]
+     }
+    ]
+   }
   },
   {
    "h": {
@@ -2345,7 +2385,39 @@
      "cs": "Teplejší vzduch udrží víc páry, jenže žádná nová nepřibyla. Vzduch je proto čím dál sušší a mraky v něm zmizí. Bez mraků pak slunce celý den ohřívá zem.",
      "en": "Warmer air can hold more vapour, but no new vapour has been added. So the air gets drier and drier, and the clouds in it vanish. With no clouds, the sun heats the ground all day."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 3,
+    "u": 1,
+    "kamera": [
+     40,
+     -1.0,
+     6,
+     4
+    ],
+    "popisky": [
+     {
+      "text": {
+       "cs": "okolní vzduch stlačí",
+       "en": "surrounding air squeezes it"
+      },
+      "u": [
+       39.7,
+       0.4
+      ]
+     },
+     {
+      "text": {
+       "cs": "u země 34 °C",
+       "en": "at ground 34 °C"
+      },
+      "u": [
+       41.65,
+       -1.0
+      ]
+     }
+    ]
+   }
   },
   {
    "h": {
@@ -2361,7 +2433,16 @@
      "cs": "Vzduch si rychlost od rovníku nese s sebou, a tak zem pod sebou předbíhá. Stáčí se na východ a k pólu se skoro neposouvá. Dole se pak část vzduchu vrací k rovníku a nad mořem nabere novou vodu.",
      "en": "The air carries its speed from the equator with it, so it overtakes the ground below. It bends east and barely moves towards the pole. Near the ground, part of the air then flows back to the equator and picks up new water over the sea."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 4,
+    "kamera": [
+     60,
+     -0.1,
+     7.2,
+     4.8
+    ]
+   }
   },
   {
    "h": {
@@ -2377,7 +2458,59 @@
      "cs": "Pouště tu nejsou odjakživa. Sahara má dnešní podobu asi 5 000 let. Předtím tam víc pršelo a byla zelenější.",
      "en": "Deserts have not always been there. The Sahara has looked the way it does for about 5,000 years. Before that it rained more and it was greener."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 5,
+    "z": [
+     "g_mo",
+     "g_ze",
+     "g_po",
+     "g_ho",
+     "g_mr",
+     "g_de",
+     "g_v1",
+     "g_v2"
+    ],
+    "kamera": [
+     80,
+     1.75,
+     5.4,
+     3.3
+    ],
+    "pomer": 1.63,
+    "popisky": [
+     {
+      "text": {
+       "cs": "prší tady",
+       "en": "rain falls here"
+      },
+      "u": [
+       79.3,
+       2.95
+      ]
+     },
+     {
+      "text": {
+       "cs": "sucho",
+       "en": "dry"
+      },
+      "u": [
+       81.9,
+       1.55
+      ]
+     },
+     {
+      "text": {
+       "cs": "poušť Gobi",
+       "en": "Gobi desert"
+      },
+      "u": [
+       81.75,
+       0.86
+      ]
+     }
+    ]
+   }
   }
  ],
  "priklad": {
@@ -2398,7 +2531,57 @@
     "cs": "Pod pokličkou vzniknou jen tenké nízké mraky. Aby pořádně pršelo, musel by vzduch vystoupat o kilometry výš. Skrz teplou vrstvu se ale nedostane.",
     "en": "Under the lid only thin, low clouds form. For proper rain the air would have to rise kilometres higher. But it cannot get through the warm layer."
    }
-  ]
+  ],
+  "obr": {
+   "krok": 5,
+   "z": [
+    "a_mo",
+    "a_po",
+    "a_ka",
+    "a_mr",
+    "a_tv",
+    "a_si"
+   ],
+   "kamera": [
+    80,
+    -1.55,
+    5.4,
+    3.3
+   ],
+   "pomer": 1.63,
+   "popisky": [
+    {
+     "text": {
+      "cs": "teplý vzduch jako poklička",
+      "en": "warm air like a lid"
+     },
+     "u": [
+      80,
+      -0.95
+     ]
+    },
+    {
+     "text": {
+      "cs": "studené moře",
+      "en": "cold sea"
+     },
+     "u": [
+      78.4,
+      -2.62
+     ]
+    },
+    {
+     "text": {
+      "cs": "poušť Atacama",
+      "en": "Atacama desert"
+     },
+     "u": [
+      81.5,
+      -2.45
+     ]
+    }
+   ]
+  }
  },
  "otazky": [
   {

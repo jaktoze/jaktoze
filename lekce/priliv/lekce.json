@@ -1706,7 +1706,423 @@
      "cs": "Kdyby vodu jen přitáhl k sobě, byl by příliv jednou za den. Přílivy jsou ale dva. Musíme tedy vysvětlit i vodu na straně, která je od Měsíce odvrácená.",
      "en": "If it simply pulled water towards itself, there would be one high tide a day. There are two. So we also have to explain the water on the side facing away from the Moon."
     }
-   ]
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0.1,
+     6,
+     4
+    ],
+    "prvky": {
+     "osa": {
+      "typ": "cara",
+      "hladka": 0,
+      "body": [
+       [
+        -2.6,
+        -1.75
+       ],
+       [
+        2.6,
+        -1.75
+       ]
+      ],
+      "tl": 0.09,
+      "barva": "#c9cfe6",
+      "vrstva": -1
+     },
+     "hl": {
+      "typ": "cara",
+      "body": [
+       [
+        -2.5,
+        -0.13
+       ],
+       [
+        -2.429,
+        -0.14
+       ],
+       [
+        -2.357,
+        -0.17
+       ],
+       [
+        -2.286,
+        -0.218
+       ],
+       [
+        -2.214,
+        -0.283
+       ],
+       [
+        -2.143,
+        -0.363
+       ],
+       [
+        -2.071,
+        -0.456
+       ],
+       [
+        -2.0,
+        -0.558
+       ],
+       [
+        -1.929,
+        -0.667
+       ],
+       [
+        -1.857,
+        -0.778
+       ],
+       [
+        -1.786,
+        -0.888
+       ],
+       [
+        -1.714,
+        -0.994
+       ],
+       [
+        -1.643,
+        -1.092
+       ],
+       [
+        -1.571,
+        -1.178
+       ],
+       [
+        -1.5,
+        -1.252
+       ],
+       [
+        -1.429,
+        -1.309
+       ],
+       [
+        -1.357,
+        -1.348
+       ],
+       [
+        -1.286,
+        -1.368
+       ],
+       [
+        -1.214,
+        -1.368
+       ],
+       [
+        -1.143,
+        -1.348
+       ],
+       [
+        -1.071,
+        -1.309
+       ],
+       [
+        -1.0,
+        -1.252
+       ],
+       [
+        -0.929,
+        -1.178
+       ],
+       [
+        -0.857,
+        -1.092
+       ],
+       [
+        -0.786,
+        -0.994
+       ],
+       [
+        -0.714,
+        -0.888
+       ],
+       [
+        -0.643,
+        -0.778
+       ],
+       [
+        -0.571,
+        -0.667
+       ],
+       [
+        -0.5,
+        -0.558
+       ],
+       [
+        -0.429,
+        -0.456
+       ],
+       [
+        -0.357,
+        -0.363
+       ],
+       [
+        -0.286,
+        -0.283
+       ],
+       [
+        -0.214,
+        -0.218
+       ],
+       [
+        -0.143,
+        -0.17
+       ],
+       [
+        -0.071,
+        -0.14
+       ],
+       [
+        0.0,
+        -0.13
+       ],
+       [
+        0.071,
+        -0.14
+       ],
+       [
+        0.143,
+        -0.17
+       ],
+       [
+        0.214,
+        -0.218
+       ],
+       [
+        0.286,
+        -0.283
+       ],
+       [
+        0.357,
+        -0.363
+       ],
+       [
+        0.429,
+        -0.456
+       ],
+       [
+        0.5,
+        -0.558
+       ],
+       [
+        0.571,
+        -0.667
+       ],
+       [
+        0.643,
+        -0.778
+       ],
+       [
+        0.714,
+        -0.888
+       ],
+       [
+        0.786,
+        -0.994
+       ],
+       [
+        0.857,
+        -1.092
+       ],
+       [
+        0.929,
+        -1.178
+       ],
+       [
+        1.0,
+        -1.252
+       ],
+       [
+        1.071,
+        -1.309
+       ],
+       [
+        1.143,
+        -1.348
+       ],
+       [
+        1.214,
+        -1.368
+       ],
+       [
+        1.286,
+        -1.368
+       ],
+       [
+        1.357,
+        -1.348
+       ],
+       [
+        1.429,
+        -1.309
+       ],
+       [
+        1.5,
+        -1.252
+       ],
+       [
+        1.571,
+        -1.178
+       ],
+       [
+        1.643,
+        -1.092
+       ],
+       [
+        1.714,
+        -0.994
+       ],
+       [
+        1.786,
+        -0.888
+       ],
+       [
+        1.857,
+        -0.778
+       ],
+       [
+        1.929,
+        -0.667
+       ],
+       [
+        2.0,
+        -0.558
+       ],
+       [
+        2.071,
+        -0.456
+       ],
+       [
+        2.143,
+        -0.363
+       ],
+       [
+        2.214,
+        -0.283
+       ],
+       [
+        2.286,
+        -0.218
+       ],
+       [
+        2.357,
+        -0.17
+       ],
+       [
+        2.429,
+        -0.14
+       ],
+       [
+        2.5,
+        -0.13
+       ]
+      ],
+      "tl": 0.13,
+      "barva": "#5ab8ff",
+      "vrstva": 2
+     },
+     "m1": {
+      "typ": "mesic",
+      "pos": [
+       -2.5,
+       1.1
+      ],
+      "m": 0.85,
+      "vznaseni": 0.04
+     },
+     "m2": {
+      "typ": "mesic",
+      "pos": [
+       2.5,
+       1.1
+      ],
+      "m": 0.85,
+      "vznaseni": 0.04
+     },
+     "spoj": {
+      "typ": "cara",
+      "hladka": 0,
+      "body": [
+       [
+        -1.9,
+        1.1
+       ],
+       [
+        1.9,
+        1.1
+       ]
+      ],
+      "carkovana": 1,
+      "tl": 0.04,
+      "barva": "#aeb7c9"
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "Měsíc se vrátí za 24 h 50 min",
+       "en": "Moon returns after 24 h 50 min"
+      },
+      "u": [
+       0,
+       1.45
+      ]
+     },
+     {
+      "text": {
+       "cs": "příliv",
+       "en": "high tide"
+      },
+      "u": [
+       -2.35,
+       0.22
+      ]
+     },
+     {
+      "text": {
+       "cs": "příliv",
+       "en": "high tide"
+      },
+      "u": [
+       0,
+       0.22
+      ]
+     },
+     {
+      "text": {
+       "cs": "příliv",
+       "en": "high tide"
+      },
+      "u": [
+       2.35,
+       0.22
+      ]
+     },
+     {
+      "text": {
+       "cs": "odliv",
+       "en": "low tide"
+      },
+      "u": [
+       -1.25,
+       -1.05
+      ]
+     },
+     {
+      "text": {
+       "cs": "odliv",
+       "en": "low tide"
+      },
+      "u": [
+       1.25,
+       -1.05
+      ]
+     }
+    ]
+   }
   },
   {
    "h": {
@@ -1726,7 +2142,186 @@
      "cs": "Prostřední koule je Země. Krajní koule jsou voda na jejích dvou stranách. Země na Měsíc nespadne, protože se zároveň pohybuje do strany a pořád ho míjí.",
      "en": "The middle ball is the Earth. The outer balls are the water on its two sides. The Earth does not crash into the Moon because it also moves sideways and keeps missing it."
     }
-   ]
+   ],
+   "obr": {
+    "kamera": [
+     0.25,
+     0,
+     6,
+     4
+    ],
+    "prvky": {
+     "hv": {
+      "typ": "mesic",
+      "pos": [
+       2.55,
+       0
+      ],
+      "m": 1.25
+     },
+     "k0": {
+      "typ": "kruh",
+      "r": 0.3,
+      "pos": [
+       -2.1,
+       0
+      ],
+      "barva": "#5ab8ff",
+      "vrstva": 3
+     },
+     "k1": {
+      "typ": "kruh",
+      "r": 0.3,
+      "pos": [
+       -0.75,
+       0
+      ],
+      "barva": "#ffffff",
+      "vrstva": 3
+     },
+     "k2": {
+      "typ": "kruh",
+      "r": 0.3,
+      "pos": [
+       0.6000000000000001,
+       0
+      ],
+      "barva": "#5ab8ff",
+      "vrstva": 3
+     },
+     "s0": {
+      "typ": "sipka",
+      "od": [
+       -2.1,
+       -0.65
+      ],
+      "do": [
+       -1.5,
+       -0.65
+      ],
+      "tl": 0.13,
+      "barva": "#ff4a5f",
+      "vrstva": 4
+     },
+     "s1": {
+      "typ": "sipka",
+      "od": [
+       -0.75,
+       -0.65
+      ],
+      "do": [
+       -0.03,
+       -0.65
+      ],
+      "tl": 0.13,
+      "barva": "#ff4a5f",
+      "vrstva": 4
+     },
+     "s2": {
+      "typ": "sipka",
+      "od": [
+       0.6,
+       -0.65
+      ],
+      "do": [
+       1.46,
+       -0.65
+      ],
+      "tl": 0.13,
+      "barva": "#ff4a5f",
+      "vrstva": 4
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "208 m",
+       "en": "208 m"
+      },
+      "u": [
+       -1.85,
+       -1.15
+      ]
+     },
+     {
+      "text": {
+       "cs": "215 m",
+       "en": "215 m"
+      },
+      "u": [
+       -0.4,
+       -1.15
+      ]
+     },
+     {
+      "text": {
+       "cs": "222 m",
+       "en": "222 m"
+      },
+      "u": [
+       1.0,
+       -1.15
+      ]
+     },
+     {
+      "text": {
+       "cs": "vzadu",
+       "en": "far"
+      },
+      "u": [
+       -2.0,
+       0.72
+      ]
+     },
+     {
+      "text": {
+       "cs": "Země",
+       "en": "Earth"
+      },
+      "u": [
+       -0.7,
+       0.72
+      ]
+     },
+     {
+      "text": {
+       "cs": "vpředu",
+       "en": "near"
+      },
+      "u": [
+       0.75,
+       0.72
+      ]
+     }
+    ],
+    "hybatko": {
+     "co": {
+      "cs": "Pusť je",
+      "en": "Let go"
+     },
+     "zmeny": {
+      "k0": {
+       "pos": [
+        -1.72,
+        0
+       ]
+      },
+      "k1": {
+       "pos": [
+        -0.25,
+        0
+       ]
+      },
+      "k2": {
+       "pos": [
+        1.22,
+        0
+       ]
+      }
+     },
+     "tempo": 2.6
+    }
+   }
   },
   {
    "h": {
@@ -1742,7 +2337,17 @@
      "cs": "Do strany ale vodu nic tak silně nedrží. Slabý tah ji posouvá po povrchu, dokud se hladina trochu nenakloní. Náklon je nepatrný, nejvýš asi 8 centimetrů na 1 000 kilometrů. Moře je ale obrovské, a tak se to nasčítá. Na Zemi celé pokryté klidnou vodou by byl rozdíl mezi přílivem a odlivem asi půl metru.",
      "en": "Nothing holds the water that firmly sideways, though. The weak pull slides it along the surface until the sea tilts a little. The tilt is tiny, at most about 8 centimetres per 1,000 kilometres. But the sea is huge, so it adds up. On an Earth covered in calm water, high and low tide would differ by about half a metre."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 3,
+    "u": 1,
+    "kamera": [
+     0.7,
+     0,
+     5.9,
+     3.93
+    ]
+   }
   },
   {
    "h": {
@@ -1758,7 +2363,39 @@
      "cs": "Voda se proto v různých částech oceánu rozhoupe a příliv v nich krouží dokola. Kolem Nového Zélandu je na jedné straně příliv, když je na druhé odliv. V Mexickém zálivu přijde na mnoha místech jen jednou za den.",
      "en": "So the water in each part of the ocean starts to rock, and the tide travels around in circles. New Zealand has high tide on one side while the other has low tide. In many places in the Gulf of Mexico it comes only once a day."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 5,
+    "kamera": [
+     40.0,
+     0,
+     6.6,
+     4.4
+    ],
+    "kraj": 1,
+    "popisky": [
+     {
+      "text": {
+       "cs": "světle: příliv",
+       "en": "light: high tide"
+      },
+      "u": [
+       39.87,
+       1.55
+      ]
+     },
+     {
+      "text": {
+       "cs": "tmavě: odliv",
+       "en": "dark: low tide"
+      },
+      "u": [
+       39.87,
+       -1.45
+      ]
+     }
+    ]
+   }
   },
   {
    "h": {
@@ -1774,7 +2411,215 @@
      "cs": "V novu a v úplňku stojí Slunce, Země a Měsíc skoro v jedné přímce. Oba přílivy se sečtou a moře stoupá nejvíc.",
      "en": "At new moon and full moon the Sun, Earth and Moon stand almost in a line. The two tides add up and the sea rises most."
     }
-   ]
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.6,
+     4.4
+    ],
+    "prvky": {
+     "sl": {
+      "typ": "slunce",
+      "pos": [
+       -2.15,
+       0
+      ],
+      "m": 1.1,
+      "kolebani": 3
+     },
+     "me": {
+      "typ": "mesic",
+      "pos": [
+       0.05,
+       0
+      ],
+      "m": 0.62
+     },
+     "vo": {
+      "typ": "mnohouhelnik",
+      "hladky": 1,
+      "body": [
+       [
+        3.07,
+        0.0
+       ],
+       [
+        3.044,
+        0.134
+       ],
+       [
+        2.969,
+        0.26
+       ],
+       [
+        2.847,
+        0.374
+       ],
+       [
+        2.686,
+        0.469
+       ],
+       [
+        2.493,
+        0.541
+       ],
+       [
+        2.277,
+        0.585
+       ],
+       [
+        2.05,
+        0.6
+       ],
+       [
+        1.823,
+        0.585
+       ],
+       [
+        1.607,
+        0.541
+       ],
+       [
+        1.414,
+        0.469
+       ],
+       [
+        1.253,
+        0.374
+       ],
+       [
+        1.131,
+        0.26
+       ],
+       [
+        1.056,
+        0.134
+       ],
+       [
+        1.03,
+        -0.0
+       ],
+       [
+        1.056,
+        -0.134
+       ],
+       [
+        1.131,
+        -0.26
+       ],
+       [
+        1.253,
+        -0.374
+       ],
+       [
+        1.414,
+        -0.469
+       ],
+       [
+        1.607,
+        -0.541
+       ],
+       [
+        1.823,
+        -0.585
+       ],
+       [
+        2.05,
+        -0.6
+       ],
+       [
+        2.277,
+        -0.585
+       ],
+       [
+        2.493,
+        -0.541
+       ],
+       [
+        2.686,
+        -0.469
+       ],
+       [
+        2.847,
+        -0.374
+       ],
+       [
+        2.969,
+        -0.26
+       ],
+       [
+        3.044,
+        -0.134
+       ]
+      ],
+      "barva": "#8fd3ff"
+     },
+     "ze": {
+      "typ": "zeme",
+      "pos": [
+       2.05,
+       0
+      ],
+      "r": 0.56,
+      "lon": 10,
+      "lat": 30,
+      "toceni": 6,
+      "vrstva": 2
+     },
+     "li": {
+      "typ": "cara",
+      "hladka": 0,
+      "body": [
+       [
+        -1.05,
+        0
+       ],
+       [
+        0.95,
+        0
+       ]
+      ],
+      "carkovana": 1,
+      "tl": 0.04,
+      "barva": "#aeb7c9",
+      "vrstva": -1
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "Slunce",
+       "en": "Sun"
+      },
+      "u": [
+       -2.15,
+       -1.4
+      ]
+     },
+     {
+      "text": {
+       "cs": "Měsíc",
+       "en": "Moon"
+      },
+      "u": [
+       0.05,
+       -0.6
+      ]
+     },
+     {
+      "text": {
+       "cs": "nejvyšší příliv",
+       "en": "highest tide"
+      },
+      "u": [
+       2.05,
+       -1.0
+      ]
+     }
+    ]
+   }
   }
  ],
  "priklad": {
@@ -1799,7 +2644,97 @@
     "cs": "Měsíc tedy určuje, kdy voda přijde. Jak vysoko vystoupá, určuje tady hlavně tvar a velikost zálivu.",
     "en": "So the Moon sets when the water comes. How high it gets here depends mostly on the shape and size of the bay."
    }
-  ]
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    1.5,
+    6,
+    4
+   ],
+   "prvky": {
+    "ze": {
+     "typ": "cara",
+     "hladka": 0,
+     "body": [
+      [
+       -2.8,
+       -0.05
+      ],
+      [
+       2.8,
+       -0.05
+      ]
+     ],
+     "tl": 0.09,
+     "barva": "#c9cfe6",
+     "vrstva": -1
+    },
+    "v1": {
+     "typ": "obdelnik",
+     "w": 1.1,
+     "h": 0.21,
+     "pos": [
+      -1.7,
+      0.1
+     ],
+     "barva": "#5ab8ff"
+    },
+    "v2": {
+     "typ": "obdelnik",
+     "w": 1.5,
+     "h": 3.2,
+     "pos": [
+      1.4,
+      1.6
+     ],
+     "barva": "#5ab8ff"
+    },
+    "cl": {
+     "typ": "clovek",
+     "m": 0.27,
+     "pos": [
+      0.2,
+      0
+     ],
+     "vrstva": 2
+    }
+   },
+   "popisky": [
+    {
+     "text": {
+      "cs": "90 cm",
+      "en": "90 cm"
+     },
+     "u": [
+      -1.7,
+      0.55
+     ],
+     "velky": 1
+    },
+    {
+     "text": {
+      "cs": "13,6 m",
+      "en": "13.6 m"
+     },
+     "u": [
+      1.4,
+      1.7
+     ],
+     "velky": 1
+    },
+    {
+     "text": {
+      "cs": "člověk",
+      "en": "a person"
+     },
+     "u": [
+      -0.1,
+      0.75
+     ]
+    }
+   ]
+  }
  },
  "otazky": [
   {

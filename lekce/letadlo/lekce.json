@@ -1409,7 +1409,17 @@
      "cs": "Vzduch nahoře opravdu letí rychleji. Nic ho ale nenutí ten spodní dohnat. Vědci to zkusili s kouřem. Před křídlo pustili obláčky ve stejný okamžik. Horní byl za křídlem dřív než spodní.",
      "en": "The air on top really is faster. But nothing forces it to catch up with the lower air. Scientists tried it with smoke. They released puffs in front of the wing at the same moment. The upper one was past the wing before the lower one."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 1,
+    "u": 1,
+    "kamera": [
+     -0.1,
+     -0.05,
+     5.7,
+     3.8
+    ]
+   }
   },
   {
    "h": {
@@ -1425,7 +1435,16 @@
      "cs": "Když něco tlačíš jedním směrem, tlačí to stejně silně na tebe zpátky. Popsal to Isaac Newton. Křídlo tlačí vzduch dolů, a vzduch proto tlačí křídlo nahoru.",
      "en": "When you push something one way, it pushes back on you just as hard. Isaac Newton described this. The wing pushes the air down, so the air pushes the wing up."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 2,
+    "kamera": [
+     0.1,
+     0.05,
+     5.4,
+     3.6
+    ]
+   }
   },
   {
    "h": {
@@ -1441,7 +1460,16 @@
      "cs": "Nejsou to dvě různé síly. Je to jedna síla popsaná dvěma způsoby.",
      "en": "These are not two different forces. It is one force described in two ways."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 3,
+    "kamera": [
+     0,
+     -0.2,
+     5.7,
+     3.8
+    ]
+   }
   },
   {
    "h": {
@@ -1457,7 +1485,17 @@
      "cs": "Má to ale mez. Obvykle asi při 15 stupních už vzduch nestačí sledovat povrch křídla a odtrhne se od něj. Křídlo pak najednou zvedá mnohem méně.",
      "en": "But there is a limit. Usually at about 15 degrees the air can no longer follow the surface and breaks away from it. The wing then suddenly lifts much less."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 4,
+    "u": 1,
+    "kamera": [
+     0.1,
+     0.1,
+     7.2,
+     4.8
+    ]
+   }
   },
   {
    "h": {
@@ -1473,7 +1511,16 @@
      "cs": "Pilot musí křídlo víc natočit, aby vzduch zase odcházel dolů. Křídlu z obrázku by normálně stačilo 5 stupňů, na zádech potřebuje asi 13. Letadla, která mají takhle létat dobře, proto mívají křídlo nahoře i dole stejné.",
      "en": "The pilot has to tilt the wing more so that the air leaves downwards again. The wing in our picture would normally need 5 degrees, upside down about 13. Planes built to fly this way well often have wings with the same shape on top and bottom."
     }
-   ]
+   ],
+   "obr": {
+    "krok": 5,
+    "kamera": [
+     0.1,
+     0.35,
+     6.9,
+     4.6
+    ]
+   }
   }
  ],
  "priklad": {
@@ -1494,7 +1541,241 @@
     "cs": "A kolik vzduchu musí křídlo ohnout dolů? Dva američtí odborníci to odhadli pro rychlost 204 kilometrů za hodinu. Vyšlo jim asi 2,2 tuny každou sekundu, tedy dvakrát víc, než váží celé letadlo. Je to hrubý odhad, podle nich to může být i dvakrát tolik.",
     "en": "And how much air must the wing bend down? Two American experts estimated it for a speed of 204 kilometres per hour. They got about 2.2 tonnes every second, twice the weight of the whole plane. It is a rough estimate, and they say it could be up to twice as much."
    }
-  ]
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0.55,
+    6,
+    4
+   ],
+   "prvky": {
+    "ce": {
+     "typ": "cessna",
+     "dily": [
+      [
+       "cara",
+       "#3a4256",
+       [
+        [
+         -0.75,
+         -0.45
+        ],
+        [
+         -1.0,
+         -0.95
+        ]
+       ],
+       0.08
+      ],
+      [
+       "cara",
+       "#3a4256",
+       [
+        [
+         0.35,
+         -0.45
+        ],
+        [
+         0.1,
+         -0.95
+        ]
+       ],
+       0.08
+      ],
+      [
+       "kruh",
+       "#3a4256",
+       -1.0,
+       -1.0,
+       0.2
+      ],
+      [
+       "kruh",
+       "#3a4256",
+       0.05,
+       -1.0,
+       0.2
+      ],
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.7,
+         -0.05
+        ],
+        [
+         -1.55,
+         0.18
+        ],
+        [
+         -0.85,
+         0.28
+        ],
+        [
+         -0.45,
+         0.72
+        ],
+        [
+         0.45,
+         0.72
+        ],
+        [
+         0.9,
+         0.3
+        ],
+        [
+         2.3,
+         0.18
+        ],
+        [
+         2.35,
+         0.0
+        ],
+        [
+         0.8,
+         -0.42
+        ],
+        [
+         -1.0,
+         -0.45
+        ],
+        [
+         -1.6,
+         -0.3
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#ff4a5f",
+       [
+        [
+         1.85,
+         0.2
+        ],
+        [
+         2.25,
+         1.0
+        ],
+        [
+         2.6,
+         1.0
+        ],
+        [
+         2.4,
+         0.1
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#5ab8ff",
+       [
+        [
+         -0.75,
+         0.3
+        ],
+        [
+         -0.42,
+         0.64
+        ],
+        [
+         -0.02,
+         0.64
+        ],
+        [
+         -0.02,
+         0.3
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#5ab8ff",
+       [
+        [
+         0.08,
+         0.3
+        ],
+        [
+         0.08,
+         0.64
+        ],
+        [
+         0.42,
+         0.64
+        ],
+        [
+         0.66,
+         0.3
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#ffd21f",
+       -0.95,
+       0.7,
+       1.75,
+       0.17,
+       0.08
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -1.5,
+         -0.12
+        ],
+        [
+         2.2,
+         0.08
+        ]
+       ],
+       0.08
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -1.78,
+         -0.65
+        ],
+        [
+         -1.78,
+         0.55
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      -0.25,
+      0.55
+     ],
+     "m": 1.05,
+     "vznaseni": 0.07,
+     "kolebani": 1.5
+    }
+   },
+   "popisky": [
+    {
+     "text": {
+      "cs": "1 043 kg",
+      "en": "1,043 kg"
+     },
+     "u": [
+      -0.2,
+      -1.0
+     ],
+     "velky": 1
+    }
+   ]
+  }
  },
  "otazky": [
   {
