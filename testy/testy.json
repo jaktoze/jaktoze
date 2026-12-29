@@ -43,7 +43,8 @@
     "dvanáctiletý čtenář lekci nepochopil: krok 1: čtenář vidí „Zem s červenou osou, která je nakloněná. Šipka říká, že směr osy se nemění. Vidím číslo 23,4°. Věta říká, že Země je nakloněná a osa ukazuje pořád stejně.“. Chce: Vysvětli slovo osa a co znamená 23,4°, třeba jednou větou u obrázku.; krok 2: čtenář vidí „Země obíhá kolem Slunce. U jedné polohy je u severu napsáno léto a sever ke Slunci. Osa se ale mezi snímky nemění, mění se je",
     "závěrečná kontrola: scéna je skoro celá nehybná"
    ],
-   "zobrazit": true
+   "zobrazit": true,
+   "cena_skutecna": 0.52
   }
  ],
  "ceka": [
