@@ -1,0 +1,7 @@
+anthropic==2.25.0
+playwright
+pillow
+numpy
+requests
+trafilatura
+pypdf

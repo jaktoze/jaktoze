@@ -1,0 +1,1013 @@
+{
+ "id": "leto-a-zima",
+ "barvy": {
+  "pozadi": "#0d1f1b",
+  "pozadi2": "#2f5e50",
+  "akcent": "#e6b95f"
+ },
+ "datum": "2027-01-05",
+ "obor": {
+  "cs": "vesmír a matematika",
+  "en": "space and mathematics"
+ },
+ "titul": {
+  "cs": "Loď, která plula dvacet minut",
+  "en": "The ship that sailed for twenty minutes"
+ },
+ "uvod": {
+  "cs": "V srpnu 1628 se ve stockholmském přístavu převrátila nová válečná loď švédského krále, a to za slabého větru a asi dvacet minut po vyplutí.",
+  "en": "In August 1628 the Swedish king's new warship capsized in Stockholm harbour, in a light wind and about twenty minutes after setting off."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Vítr loď nakloní a pak poleví. Co ji narovná?",
+   "en": "Wind tips a ship over, then drops. What brings it upright again?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Voda víc zvedá ponořenější bok",
+     "en": "Water pushes up harder on the deeper side"
+    }
+   },
+   {
+    "t": {
+     "cs": "Stáhne ji zátěž na dně",
+     "en": "Ballast in the bottom pulls it down"
+    },
+    "proc": {
+     "cs": "Zátěž pomáhá tím, že drží váhu lodi níž. Vysoká loď ji má ale i tak nahoře a po naklonění ji samotná tíha překlápí dál.",
+     "en": "Ballast helps by keeping the ship's weight lower. But a tall ship still carries much of it high up, and once she leans, weight alone tips her further."
+    }
+   },
+   {
+    "t": {
+     "cs": "Dno se opře o vodu",
+     "en": "The bottom braces against the water"
+    },
+    "proc": {
+     "cs": "Dno houpání brzdí jen tehdy, když se trup zrovna pohybuje. Když loď v náklonu stojí, dno ji zpátky netlačí.",
+     "en": "The bottom slows rolling only while the hull is moving. If the ship is sitting still at an angle, the bottom has nothing to push her back with."
+    }
+   },
+   {
+    "t": {
+     "cs": "Posádka přeběhne na druhý bok",
+     "en": "The crew run to the other side"
+    },
+    "proc": {
+     "cs": "Na malé plachetnici to funguje. Třicet mužů ale váží asi dvě tuny a Vasa vážila přes tisíc tun. Loď se navíc narovná i prázdná.",
+     "en": "That works on a small sailing boat. But thirty men weigh about two tonnes and the Vasa weighed over a thousand. A ship also comes upright with nobody on board."
+    }
+   },
+   {
+    "t": {
+     "cs": "Kormidlo ji stočí zpátky",
+     "en": "The rudder steers it back"
+    },
+    "proc": {
+     "cs": "Kormidlo působí jen při plavbě a hlavně mění směr. Po rozhoupání se narovná i loď, která stojí na kotvě.",
+     "en": "A rudder works only when the ship is moving, and mainly changes her direction. A ship lying at anchor also comes upright after a roll."
+    }
+   },
+   {
+    "t": {
+     "cs": "Vysoké stěžně ji vyváží",
+     "en": "The tall masts balance it"
+    },
+    "proc": {
+     "cs": "Provazochodec tyč drží a hýbe s ní. Stěžně jsou pevné a jejich váha je vysoko, takže návrat z náklonu ztěžují.",
+     "en": "A tightrope walker holds the pole and moves it. Masts are fixed and their weight is high up, so they make it harder to come back from a lean."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Vasa měla na dně asi 120 tun kamene, a přesto se po druhém poryvu nenarovnala.",
+    "en": "The Vasa carried about 120 tons of stone in her bottom and still did not come back after the second gust."
+   },
+   {
+    "cs": "Po rozhoupání se narovná i loď na kotvě, bez plachet a bez lidí. Síla, která ji vrací, nepotřebuje jízdu ani posádku.",
+    "en": "A ship at anchor, with no sails set and nobody aboard, also comes upright after a roll. Whatever brings her back needs neither speed nor a crew."
+   },
+   {
+    "cs": "Nakloněná loď váží pořád stejně. Změní se ale, která část trupu je pod hladinou.",
+    "en": "A leaning ship weighs the same as before. What changes is which part of the hull is under water."
+   },
+   {
+    "cs": "Když se trup nakloní doleva, levý bok vytlačuje víc vody než pravý.",
+    "en": "When a hull leans to the left, its left side pushes aside more water than its right."
+   }
+  ],
+  "odpoved": {
+   "cs": "Nakloněná loď ponoří jeden bok hlouběji a voda ho víc zvedá. Vasa byla nahoře tak těžká, že to nestačilo.",
+   "en": "A tilted ship sinks one side deeper and the water pushes it up harder. The Vasa was so top-heavy that this was not enough."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Když se loď nakloní, jeden bok je hlouběji ve vodě. Voda ho víc zvedá a loď se narovná.",
+   "en": "When a ship leans, one side sits deeper in the water. The water lifts it more and the ship comes upright."
+  },
+  {
+   "cs": "Vasa byla nahoře moc těžká. Její váha se při náklonu vyklonila do strany, a tak se loď narovnávala jen slabě.",
+   "en": "The Vasa was too heavy on top. When she leaned, her weight swung out to the side, so she came back only weakly."
+  },
+  {
+   "cs": "Stačil silnější závan větru. Loď se naklonila a voda natekla otevřenými okny pro děla.",
+   "en": "One stronger gust was enough. The ship leaned over and water poured in through the open gun windows."
+  }
+ ],
+ "nakres": {
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Průřez obyčejnou lodí. Tíha ji táhne dolů, vztlak (síla vody, která nadnáší loď) nahoru. Obě síly leží přesně nad sebou, a proto loď stojí rovně. Tvar trupu je zjednodušený.",
+     "en": "A ship cut across. Weight pulls her down, buoyancy (the upward push of the water) pushes her up. The two forces line up exactly, so she sits upright. Simplified hull."
+    },
+    "lenoch": {
+     "cs": "Tíha táhne loď dolů, voda ji tlačí nahoru.",
+     "en": "Weight pulls the ship down, water pushes her up."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Vítr loď naklonil. Levý bok (na obrázku vpravo) je hlouběji, a proto ho voda zvedá víc. Tíha a síla vody spolu trup otáčejí zpátky. Posun je zvětšený.",
+     "en": "Wind has tipped the ship. Her port side (right) sits deeper, so the water lifts it more. Weight and water together turn her back upright. The shift is enlarged."
+    },
+    "lenoch": {
+     "cs": "Při náklonu voda víc zvedá potopenější bok. Loď se narovná.",
+     "en": "When she leans, water lifts the deeper side more. She comes upright."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Vasa byla nad vodou příliš těžká, zde oranžově. Při náklonu se její váha vyklání skoro tak daleko jako síla vody. Vrací se proto jen slabě. Posun je zvětšený.",
+     "en": "The Vasa was too heavy above water, shown in orange. When she leans, her weight swings out almost as far as the water's push. She returns weakly. Enlarged."
+    },
+    "lenoch": {
+     "cs": "Vasa byla nahoře moc těžká, a tak se narovnávala jen slabě.",
+     "en": "The Vasa was too heavy on top, so she came back only weakly."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Zkouška před plavbou. Třicet mužů běhá z boku na bok a loď se houpe čím dál víc. Po třetím přeběhnutí viceadmirál zkoušku zastavil. Velikost náklonu není doložená.",
+     "en": "The test before sailing. Thirty men run side to side and the ship rolls more each time. After three runs the vice admiral stopped it. The angle is a guess."
+    },
+    "lenoch": {
+     "cs": "Třicet běžících mužů ji málem převrátilo. Přesto pak vyplula.",
+     "en": "Thirty running men nearly tipped her over. She sailed anyway."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Silnější poryv stlačil pod hladinu okraj otevřených oken pro děla. Voda se hromadí na nižší straně a naklání loď ještě víc. Tvar trupu je zjednodušený, velikost náklonu odhadnutá.",
+     "en": "A stronger gust pushed the open gun windows under. Water collects on the low side and tips her further. The hull is simplified and the angle is an estimate."
+    },
+    "lenoch": {
+     "cs": "O něco silnější závan ji naklonil a voda natekla otevřenými okny pro děla.",
+     "en": "A slightly stronger gust tipped her and water poured in through open gun windows."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Vlevo Vasa, vpravo její sesterská loď Äpplet, asi o metr širší. Stejný vítr ji nakloní méně, protože se u ní vztlak posune dál. Trupy zjednodušené, výška těžkých částí odhadnutá.",
+     "en": "Left, the Vasa; right, her sister Äpplet, about a metre wider. The same wind tips Äpplet less, because buoyancy moves further out. Hulls simplified, weight heights estimated."
+    },
+    "lenoch": {
+     "cs": "Další loď postavili širší. Širší trup se ve stejném větru nakloní méně.",
+     "en": "The next ship was wider. In the same wind, a wider hull leans less."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Dvacet minut plavby",
+    "en": "Twenty minutes at sea"
+   },
+   "p": [
+    {
+     "cs": "Vasa byla nová válečná loď švédského krále. Vyplula v neděli 10. srpna 1628 ze Stockholmu a měla 64 děl. Muzeum o ní píše, že byla nejsilněji vyzbrojenou lodí na Baltském moři.",
+     "en": "The Vasa was the Swedish king's new warship. She left Stockholm on Sunday 10 August 1628 with 64 guns. Her museum calls her the most heavily armed ship on the Baltic Sea."
+    },
+    {
+     "cs": "Vál slabý vítr. První závan loď naklonil a ona se pomalu narovnala. Druhý byl silnější a voda natekla otevřenými okny pro děla. Loď urazila asi 1 300 metrů a potopila se. Na palubě bylo 150 až 200 lidí. Zahynulo jich 30 až 50, přesně se to neví.",
+     "en": "The wind was light. The first gust tipped the ship and she slowly came back. The second was stronger, and water poured in through the open gun windows. She had travelled about 1,300 metres when she sank. There were 150 to 200 people on board. Between 30 and 50 died, nobody knows exactly."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Co loď narovná",
+    "en": "What brings a ship upright"
+   },
+   "p": [
+    {
+     "cs": "Na loď působí dvě velké síly. Její váha ji táhne dolů. Voda ji tlačí nahoru. Když loď stojí rovně, leží obě síly přesně nad sebou.",
+     "en": "Two big forces act on a ship. Her weight pulls her down. The water pushes her up. When she sits upright, the two line up exactly."
+    },
+    {
+     "cs": "Teď ji vítr nakloní doleva. Levý bok klesne hlouběji a pravý se zčásti vynoří. Voda proto tlačí nahoru víc na levé straně. Váha dál táhne dolů blíž ke středu. Tyhle dvě síly spolu loď otočí zpátky.",
+     "en": "Now the wind tips her to the left. The left side sinks deeper and the right side partly rises out. So the water pushes up more on the left. Her weight still pulls down nearer the middle. Together the two forces turn her back."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Proč vadí váha nahoře",
+    "en": "Why weight up high is a problem"
+   },
+   "p": [
+    {
+     "cs": "Nakloň láhev na stole. Hrdlo se posune o velký kus do strany, místo u dna jen o kousek. U lodi je to podobné: co je vysoko, vykloní se nejdál.",
+     "en": "Tilt a bottle on a table. The neck moves a long way sideways, the part near the bottom only a little. A ship is similar: whatever is high up swings out farthest."
+    },
+    {
+     "cs": "Když je loď těžká nahoře, vykloní se její váha skoro tak daleko jako síla vody. Loď se pak vrací jen slabě. A když se váha vykloní ještě dál než síla vody, loď se převrátí.",
+     "en": "If a ship is heavy on top, her weight swings out almost as far as the push of the water. Then she comes back only weakly. And if the weight swings out farther than the push of the water, she rolls over."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Chyba Vasy",
+    "en": "What was wrong with the Vasa"
+   },
+   "p": [
+    {
+     "cs": "Část nad vodou byla moc vysoká a těžká na to, jak malá část byla pod hladinou. Archeologové proměřili každý kus dřeva a zjistili, že paluby byly těžší, než musely být. Děla za to tolik nemohla. Tvořila jen asi pět procent váhy lodi.",
+     "en": "The part above the water was too tall and heavy for the small part below. Archaeologists measured every piece of timber and found that the decks were heavier than they needed to be. The guns were less to blame. They made up only about five per cent of her weight."
+    },
+    {
+     "cs": "Na dně leželo asi 120 tun kamene, aby loď lépe držela. Víc se ho dovnitř nevešlo. Těžší loď by navíc seděla hlouběji a okna pro děla by byla ještě blíž k vodě.",
+     "en": "About 120 tonnes of stone lay in the bottom to steady her. There was no room for more. A heavier ship would also have sat deeper, with her gun windows even closer to the water."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Věděli to předem",
+    "en": "They knew beforehand"
+   },
+   "p": [
+    {
+     "cs": "Ještě u břehu nechal kapitán běhat třicet mužů po palubě z boku na bok. Loď se rozhoupala tak, že viceadmirál po třetím přeběhnutí zkoušku zastavil. Králi ale o výsledku nenapsal.",
+     "en": "While she was still at the quay, the captain had thirty men run from side to side across the deck. She rolled so badly that the vice admiral stopped the test after three runs. But he did not write to the king about it."
+    },
+    {
+     "cs": "Nikdo tehdy neuměl spočítat, jak moc je loď vratká. Matematika na to vznikla až o víc než sto let později. Stavitelé se řídili zkušeností s loděmi, které už plavaly.",
+     "en": "Nobody then could calculate how unsteady a ship was. The mathematics for that came more than a hundred years later. Shipbuilders relied on their experience with ships that already sailed."
+    }
+   ]
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Äpplet, sestra o metr širší",
+   "en": "Äpplet, the sister a metre wider"
+  },
+  "p": [
+   {
+    "cs": "Hein Jacobsson, který Vasu dokončil, postavil další velkou loď. Jmenovala se Äpplet, tedy Jablko, a byla asi o metr širší.",
+    "en": "Hein Jacobsson, who finished the Vasa, built another big ship. She was called Äpplet, the Apple, and was about a metre wider."
+   },
+   {
+    "cs": "Metr vypadá na loď širokou skoro 12 metrů jako málo. U širší lodi se ale síla vody při náklonu posune dál do strany. Loď se pak narovnává silněji.",
+    "en": "A metre seems little on a ship almost 12 metres wide. But in a wider ship the push of the water moves farther sideways when she leans. So she comes back more strongly."
+   },
+   {
+    "cs": "Äpplet dokončili v roce 1629. Převezla do války asi tisíc lidí a v námořnictvu zůstala do roku 1658. Úplně bez potíží nebyla, nahoru musela dostat lehčí děla. Nakonec ji potopili schválně, aby pomohla zahradit průliv nepřátelům. Její vrak našli archeologové v roce 2021.",
+    "en": "Äpplet was finished in 1629. She carried about a thousand people to war and stayed in the navy until 1658. She was not free of trouble: her upper guns had to be swapped for lighter ones. In the end she was sunk on purpose to help block a strait against enemies. Archaeologists found her wreck in 2021."
+   }
+  ]
+ },
+ "otazky": [
+  {
+   "q": {
+    "cs": "Rybářská loď má vysoko na palubě naskládané těžké koše na kraby. Proč se snáz převrátí?",
+    "en": "A fishing boat has heavy crab pots stacked high on deck. Why does it tip over more easily?"
+   },
+   "a": [
+    {
+     "cs": "Její váha je výš a při náklonu se vykloní dál",
+     "en": "Its weight is higher and swings out farther"
+    },
+    {
+     "cs": "Voda ji zvedá slaběji, protože veze víc nákladu",
+     "en": "Water lifts it less because it carries more"
+    },
+    {
+     "cs": "Voda ji při náklonu přestane zvedat",
+     "en": "Water stops lifting it when it leans"
+    }
+   ],
+   "proc": {
+    "cs": "S nákladem loď klesne a voda ji zvedá víc, ne méně. Jenže vysoko položená váha se při náklonu vykloní daleko a loď se vrací slabě nebo vůbec.",
+    "en": "With cargo the boat sits lower and water lifts it more, not less. But weight stacked high swings out far when it leans, so the boat comes back weakly or not at all."
+   }
+  },
+  {
+   "q": {
+    "cs": "Dva vory váží stejně a náklad mají stejně vysoko. Jeden je úzký, druhý široký. Který se po malém náklonu vrátí silněji?",
+    "en": "Two rafts weigh the same and carry their load at the same height. One is narrow, one wide. Which comes back more strongly after a small tilt?"
+   },
+   "a": [
+    {
+     "cs": "Široký, síla vody se posune dál do strany",
+     "en": "The wide one, the push of the water moves farther out"
+    },
+    {
+     "cs": "Úzký, protože je hlouběji a voda ho drží",
+     "en": "The narrow one, it sits deeper and water holds it"
+    },
+    {
+     "cs": "Oba stejně, protože stejně váží",
+     "en": "Both the same, since they weigh the same"
+    }
+   ],
+   "proc": {
+    "cs": "Voda zvedá oba stejně silně. Záleží ale na tom, jak daleko od středu na ně tlačí. U širokého voru je to dál, proto ho narovná silněji. Hloubka sama nepomůže.",
+    "en": "Water lifts both equally hard. What matters is how far from the middle it pushes. With the wide raft it is farther out, so it rights it more strongly. Depth alone does not help."
+   }
+  },
+  {
+   "q": {
+    "cs": "Jsi kapitán Vasy po zkoušce s třiceti muži. Zítra musíš vyplout. Co pomůže nejvíc?",
+    "en": "You are captain of the Vasa after the test with thirty men. You must sail tomorrow. What helps most?"
+   },
+   "a": [
+    {
+     "cs": "Zavřít spodní okna a sundat děla nahoře",
+     "en": "Close the lower windows, remove the top guns"
+    },
+    {
+     "cs": "Přidat kamení a okna nechat otevřená",
+     "en": "Add more stone, leave the windows open"
+    },
+    {
+     "cs": "Přivázat všechna děla k jednomu boku",
+     "en": "Tie all the guns to one side"
+    }
+   ],
+   "proc": {
+    "cs": "Loď bude nahoře lehčí a zavřenými okny voda jen tak nenateče. S dalším kamenem by seděla hlouběji a otevřená okna by byla blíž k hladině. Děla u jednoho boku by ji naklonila hned.",
+    "en": "The ship gets lighter on top, and water cannot easily come in through closed windows. More stone would make her sit deeper, with the open windows closer to the water. Guns on one side would tip her at once."
+   }
+  }
+ ],
+ "dal": {
+  "videa": [
+   {
+    "nazev": "How Europe's Greatest Warship Was Destroyed by a Breeze",
+    "url": "https://www.youtube.com/watch?v=6UDsVi5m0HE",
+    "jazyk": "en",
+    "kanal": "RealLifeLore",
+    "delka": "11:23",
+    "proc": {
+     "cs": "Politické pozadí stavby a průběh katastrofy. Podle videa chtěl král 72 děl, při plavbě jich loď nesla 64.",
+     "en": "The politics behind the ship and the course of the disaster. According to the video the king demanded 72 guns; she sailed with 64."
+    }
+   },
+   {
+    "nazev": "On board the Vasa - Episode 1",
+    "url": "https://www.youtube.com/watch?v=yknLUNgMqOI",
+    "jazyk": "en",
+    "kanal": "Vasamuseet",
+    "delka": "12:13",
+    "proc": {
+     "cs": "Vedoucí výzkumu muzea Fred Hocker provádí přímo po lodi. První díl ukazuje záďovou nástavbu.",
+     "en": "The museum's director of research, Fred Hocker, takes you on board the ship itself. This first episode covers the stern castle."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "The inquest (Vasamuseet)",
+    "url": "https://www.vasamuseet.se/en/vasa-history/inquest",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Podrobný průběh vyšetřování a co kdo vypověděl.",
+     "en": "How the inquiry unfolded and who said what."
+    }
+   },
+   {
+    "nazev": "The Vasa story (Britannia Naval Research Association)",
+    "url": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Stavba, výzbroj a rozbor viny s odkazy na odborné knihy.",
+     "en": "Construction, guns and a discussion of blame, with references to specialist books."
+    }
+   },
+   {
+    "nazev": "New Clues Emerge in Centuries-Old Swedish Shipwreck",
+    "url": "https://www.wgbh.org/news/2016-10-11/new-clues-emerge-in-centuries-old-swedish-shipwreck",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Fred Hocker popisuje, co zjistil proměřením každého trámu.",
+     "en": "Fred Hocker describes what he learned by measuring every timber."
+    }
+   },
+   {
+    "nazev": "Äpplet (Vrak, Museum of Wrecks)",
+    "url": "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/applet",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Jak archeologové našli a poznali vrak sesterské lodi.",
+     "en": "How archaeologists found and identified the wreck of the sister ship."
+    }
+   },
+   {
+    "nazev": "Slavná švédská válečná loď Vasa praská, muzeum chystá výměnu podpůrné konstrukce",
+    "url": "https://www.novinky.cz/clanek/cestovani-slavna-svedska-valecna-lod-vasa-praska-muzeum-chysta-vymenu-podpurne-konstrukce-40455524",
+    "jazyk": "cs",
+    "proc": {
+     "cs": "Proč se zachráněná loď v muzeu pomalu deformuje a jak ji chtějí podepřít.",
+     "en": "In Czech: why the preserved ship is slowly deforming and how the museum plans to support it."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "neděle 10. 8. 1628",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "citace": "10 August 1628 was a Sunday"
+  },
+  {
+   "tvrzeni": "vyplutí mezi 4. a 5. hodinou od paláce",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "citace": "Vasa cast off from the palace between four and five o'clock."
+  },
+  {
+   "tvrzeni": "nejsilněji vyzbrojená loď na Baltu",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/machine-of-war",
+   "citace": "the most powerfully armed ship in the Baltic, if not the world"
+  },
+  {
+   "tvrzeni": "64 bronzových děl",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "She carried 64 bronze cannon."
+  },
+  {
+   "tvrzeni": "48 čtyřiadvacetiliberních, 24 na každé palubě",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "24 on each gundeck"
+  },
+  {
+   "tvrzeni": "48 čtyřiadvacetiliberních (druhý zdroj)",
+   "zdroj": "https://www.andrew.cmu.edu/course/67-325/vasa.html",
+   "citace": "forty-eight 24-pounders"
+  },
+  {
+   "tvrzeni": "slabý vítr",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "there was a light south-westerly breeze"
+  },
+  {
+   "tvrzeni": "čtyři z deseti plachet",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "citace": "four of the ten sails were set, and a salute was fired."
+  },
+  {
+   "tvrzeni": "první poryv, pomalý návrat",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "citace": "the ship heeled to port, but slowly, agonizingly recovered."
+  },
+  {
+   "tvrzeni": "druhý poryv, voda",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "citace": "a much stronger gust pushed the ship so far over on its port side"
+  },
+  {
+   "tvrzeni": "hloubka 32 m za několik minut",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "citace": "on the sea bed at a depth of 32 metres"
+  },
+  {
+   "tvrzeni": "asi 1 300 m, dvacet minut",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "covering barely 1300 metres"
+  },
+  {
+   "tvrzeni": "150 až 200 lidí na palubě",
+   "zdroj": "https://faq.vasamuseet.se/category/45/article/1282?lang=en",
+   "citace": "there was between 150-200 people onboard Vasa when the ship sank"
+  },
+  {
+   "tvrzeni": "30 až 50 mrtvých; jiné zdroje 30, 50 nebo 53",
+   "zdroj": "https://faq.vasamuseet.se/category/45/article/1282?lang=en",
+   "citace": "Around 30-50 of them died"
+  },
+  {
+   "tvrzeni": "vztlak působí ve středu vytlačené vody; metacentrum pod těžištěm = převrácení",
+   "zdroj": "https://engines.egr.uh.edu/episode/1854",
+   "citace": "if the metacenter should fall below the ship's center of gravity, it will capsize"
+  },
+  {
+   "tvrzeni": "střed vztlaku se při náklonu posouvá do strany",
+   "zdroj": "https://en.wikipedia.org/wiki/Metacenter",
+   "citace": "the centre of buoyancy of the ship moves laterally"
+  },
+  {
+   "tvrzeni": "střed vztlaku se při natočení posouvá",
+   "zdroj": "https://www-mdp.eng.cam.ac.uk/web/library/enginfo/aerothermal_dvd_only/aero/fprops/statics/node24.html",
+   "citace": "as the body rotates responding to any disturbance the center of buoyancy can shift"
+  },
+  {
+   "tvrzeni": "stabilní i s těžištěm nad středem ponořené části",
+   "zdroj": "https://www-mdp.eng.cam.ac.uk/web/library/enginfo/aerothermal_dvd_only/aero/fprops/statics/node24.html",
+   "citace": "stable even though the center of gravity is above the center of buoyancy"
+  },
+  {
+   "tvrzeni": "metacentrická výška jako míra počáteční stability",
+   "zdroj": "https://en.wikipedia.org/wiki/Metacenter",
+   "citace": "The metacentric height (GM) is a measurement of the initial static stability"
+  },
+  {
+   "tvrzeni": "výtlak při vyplutí 1 200 až 1 250 t",
+   "zdroj": "https://faq.vasamuseet.se/category/45/article/1262?lang=en",
+   "citace": "On departure, Vasa's displacement was 1 200 000–1 250 000 kg."
+  },
+  {
+   "tvrzeni": "příliš vysoká a těžká horní část proti malé ponořené",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "citace": "the upperworks of the hull are too tall and heavily built"
+  },
+  {
+   "tvrzeni": "podvodní část příliš malá (druhý zdroj)",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "the underwater part of the hull was too small"
+  },
+  {
+   "tvrzeni": "těžiště příliš vysoko",
+   "zdroj": "https://www.vasamuseet.se/besok/audioguide/audioguide-english/textversion/3.-the-shipwreck",
+   "citace": "The ship was unstable owing to the center of gravity being too high."
+  },
+  {
+   "tvrzeni": "Hocker: změřen každý kus dřeva",
+   "zdroj": "https://www.wgbh.org/news/2016-10-11/new-clues-emerge-in-centuries-old-swedish-shipwreck",
+   "citace": "measured every single piece of the wood in the ship"
+  },
+  {
+   "tvrzeni": "Hocker: paluby příliš těžké",
+   "zdroj": "https://theworld.org/stories/2013/08/15/swedish-preservationists-document-likely-cause-sinking-ancient-sailing-ship",
+   "citace": "It's heavier than it needs to be to carry the guns"
+  },
+  {
+   "tvrzeni": "děla něco přes 60 tun",
+   "zdroj": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+   "citace": "The guns weighed little over 60 tonnes"
+  },
+  {
+   "tvrzeni": "24liberní dělo vážilo asi 1 200 kg, 48 kusů je 57,6 t",
+   "zdroj": "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/1628-vasa",
+   "citace": "weighing about 1,200 kilograms each"
+  },
+  {
+   "tvrzeni": "48 čtyřiadvacetiliberních, koule 10 kg",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/machine-of-war",
+   "citace": "round shot weighing ten kilograms each"
+  },
+  {
+   "tvrzeni": "48 děl po 1,2 t",
+   "zdroj": "vypocet: 48*1,2 = 57,6",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "60 t z 1 200 až 1 250 t je asi 5 %",
+   "zdroj": "vypocet: 60/1200 = 0,050; 60/1250 = 0,048",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "lodě běžně pluly se zavřenou spodní řadou",
+   "zdroj": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+   "citace": "Ships with multiple tiers of gunports normally sailed with the lowest tier closed"
+  },
+  {
+   "tvrzeni": "střílny otevřené kvůli salutování",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "Her gun ports were open so that she could fire a salute."
+  },
+  {
+   "tvrzeni": "zavřené střílny, možná by se narovnala",
+   "zdroj": "https://www.vasamuseet.se/besok/audioguide/audioguide-english/textversion/3.-the-shipwreck",
+   "citace": "had the gunports been closed, the ship may have righted itself"
+  },
+  {
+   "tvrzeni": "Brown: nepotopila by se",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "closed on the lee side the ship would not have sunk"
+  },
+  {
+   "tvrzeni": "120 tun kamene, snižuje těžiště",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "120 tons of stone in the bottom of the ship to lower the centre"
+  },
+  {
+   "tvrzeni": "nebylo místo na další zátěž",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "There was no room for extra ballast"
+  },
+  {
+   "tvrzeni": "spodní střílny blíž k hladině nebo pod ní",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "brought the lower gun ports even nearer, or below, the waterline"
+  },
+  {
+   "tvrzeni": "totéž, druhý zdroj",
+   "zdroj": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
+   "citace": "would have placed the lower-deck gun portals near or below the waterline"
+  },
+  {
+   "tvrzeni": "odstranění horních děl nepřijatelné",
+   "zdroj": "https://www.yacht.de/en/yachts/classics/vasa-the-biggest-misconstruction-of-modern-times/",
+   "citace": "out of the question for military reasons"
+  },
+  {
+   "tvrzeni": "třicet mužů běhalo po horní palubě",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "thirty men ran back and forth over the upper deck"
+  },
+  {
+   "tvrzeni": "po třetím přeběhnutí zastaveno",
+   "zdroj": "https://www.vasamuseet.se/besok/audioguide/audioguide-english/textversion/8.-the-inquiry",
+   "citace": "After three rounds"
+  },
+  {
+   "tvrzeni": "třikrát (druhý zdroj)",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "thirty men ran from side to side three times"
+  },
+  {
+   "tvrzeni": "zkouška nejspíš 8. nebo 9. července",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "probably on the 8th or 9th of July"
+  },
+  {
+   "tvrzeni": "30 mužů po 70 kg je 2,1 t, asi 0,2 % váhy lodi",
+   "zdroj": "vypocet: 30*70/1225000 = 0,0017",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Flemingův povzdech",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "If only His Majesty were at home!"
+  },
+  {
+   "tvrzeni": "náklon 0,4 stupně",
+   "zdroj": "vypocet: atan(2,1*4/(1225*1)) = 0,39 stupně",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "poryv 8 uzlů",
+   "zdroj": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
+   "citace": "the wind gust of 8 knots that caused the ship to capsize"
+  },
+  {
+   "tvrzeni": "převod uzlů",
+   "zdroj": "vypocet: 8*1,852 = 14,8",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "skoro třicet let služby",
+   "zdroj": "vypocet: 1658-1629 = 29",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Fleming králi nenapsal",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "Fleming did not send word to the King"
+  },
+  {
+   "tvrzeni": "matematika stability o více než století později",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "citace": "mathematics we now use to predict stability and speed were more than a century"
+  },
+  {
+   "tvrzeni": "kapitán: střízliví, děla přivázaná",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "He swore that the crew had been sober and the guns properly lashed."
+  },
+  {
+   "tvrzeni": "komise 5. září, 17 členů",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "The inquest was called to order on 5 September"
+  },
+  {
+   "tvrzeni": "Jacobsson: podle návrhu schváleného králem",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "the ship was built according to Master Henrik's design, which the king had approved."
+  },
+  {
+   "tvrzeni": "Hybertsson zemřel na jaře 1627",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "Hybertsson became ill and died in the spring of 1627"
+  },
+  {
+   "tvrzeni": "Fleming nevyslechnut",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "Klas Fleming was not even questioned"
+  },
+  {
+   "tvrzeni": "nikdo potrestán",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "In the end, no one was officially blamed or punished"
+  },
+  {
+   "tvrzeni": "Hocker: chyba v původním návrhu, žádný doklad o změně rozměrů králem",
+   "zdroj": "https://theworld.org/stories/2013/08/15/swedish-preservationists-document-likely-cause-sinking-ancient-sailing-ship",
+   "citace": "the design was simply flawed from the beginning."
+  },
+  {
+   "tvrzeni": "král chtěl 24liberní děla na obou palubách",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "He had originally specified 24-pdrs on both gundecks."
+  },
+  {
+   "tvrzeni": "žádný doklad, že rozměry změnil král",
+   "zdroj": "https://www.wgbh.org/news/2016-10-11/new-clues-emerge-in-centuries-old-swedish-shipwreck",
+   "citace": "Hocker's measurements offered no evidence to support that theory."
+  },
+  {
+   "tvrzeni": "Hybertsson nestavěl dvě dělové paluby",
+   "zdroj": "https://www.wgbh.org/news/2016-10-11/new-clues-emerge-in-centuries-old-swedish-shipwreck",
+   "citace": "had never built a ship with two gun decks or with so many guns."
+  },
+  {
+   "tvrzeni": "komise 17 členů",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "A special commission of 17 councillors and naval officers was formed"
+  },
+  {
+   "tvrzeni": "málo „břicha“ pod těžkým vrškem",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "belly"
+  },
+  {
+   "tvrzeni": "Jacobsson pochyboval o šířce",
+   "zdroj": "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/applet",
+   "citace": "that Vasa had been built too narrow"
+  },
+  {
+   "tvrzeni": "víc dřeva na levém boku",
+   "zdroj": "https://www.wgbh.org/news/2016-10-11/new-clues-emerge-in-centuries-old-swedish-shipwreck",
+   "citace": "There is more ship structure on the port side of the hull"
+  },
+  {
+   "tvrzeni": "dvě různé stopy",
+   "zdroj": "https://www.wgbh.org/news/2016-10-11/new-clues-emerge-in-centuries-old-swedish-shipwreck",
+   "citace": "Amsterdam feet, which had eleven inches in a foot."
+  },
+  {
+   "tvrzeni": "Jacobsson rozšířil Vasu asi o 40 cm",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "citace": "he had widened the ship slightly (around 40 centimetres)"
+  },
+  {
+   "tvrzeni": "totéž, 1 stopa 5 palců",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "adding just 1’ 5” to her beam"
+  },
+  {
+   "tvrzeni": "Äpplet o 3 stopy 7 palců širší (1,06 až 1,09 m podle stopy)",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "so that the ship was 3’ 7” wider than Vasa."
+  },
+  {
+   "tvrzeni": "Äpplet široká 12,6 m, dokončena 1629",
+   "zdroj": "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/applet",
+   "citace": "12,6 metres"
+  },
+  {
+   "tvrzeni": "Äpplet o 1,07 m širší, víc místa na zátěž",
+   "zdroj": "https://www.yacht.de/en/yachts/classics/vasa-the-biggest-misconstruction-of-modern-times/",
+   "citace": "three feet and seven thumbs – that is, 1.07 metres – wider"
+  },
+  {
+   "tvrzeni": "Vasa široká 11,7 m",
+   "zdroj": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+   "citace": "Beam: 11.7 m (38 ft)"
+  },
+  {
+   "tvrzeni": "rozdíl 0,9 až 1,1 m",
+   "zdroj": "vypocet: 12,6-11,7 = 0,9; 3 stopy 7 palců = 1,09",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "u kvádru roste metacentrická vzdálenost s druhou mocninou šířky",
+   "zdroj": "https://arxiv.org/pdf/0906.1112",
+   "citace": "metacentric distance is equal to the ratio of the moment of inertia"
+  },
+  {
+   "tvrzeni": "o 18 % víc",
+   "zdroj": "vypocet: (12,7/11,7)^2 = 1,178",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "širší trup dal místo na zátěž",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "gave more space for ballast"
+  },
+  {
+   "tvrzeni": "asi 1 000 lidí, 900 vojáků do třicetileté války",
+   "zdroj": "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/applet",
+   "citace": "She had about 1,000 men on board, of which 900 were soldiers."
+  },
+  {
+   "tvrzeni": "lehčí děla na horní palubě o 25 %",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "replaced by 12-pdrs, weighing 25% less"
+  },
+  {
+   "tvrzeni": "služba do 1658",
+   "zdroj": "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/applet",
+   "citace": "the ship was in active service until 1658."
+  },
+  {
+   "tvrzeni": "dlouhá služba",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "had a long career"
+  },
+  {
+   "tvrzeni": "Artnet: úprava nestačila",
+   "zdroj": "https://news.artnet.com/art-world/vrak-museum-of-wrecks-applet-sweden-warship-wreck-2199959",
+   "citace": "the adjustments still proved unsuccessful"
+  },
+  {
+   "tvrzeni": "vrak nalezen v prosinci 2021",
+   "zdroj": "https://xray-mag.com/content/vasas-sister-ship-discovered",
+   "citace": "In December 2021, a huge shipwreck was discovered there."
+  },
+  {
+   "tvrzeni": "krabí lodě s vysoko naloženými koši se převracely",
+   "zdroj": "https://engines.egr.uh.edu/episode/1854",
+   "citace": "Alaskan crab boats sometimes stack too many heavy crab pots on their decks."
+  },
+  {
+   "tvrzeni": "počasí: klid, jihozápadní vítr, občasné poryvy",
+   "zdroj": "https://faq.vasamuseet.se/category/45/article/1312?lang=en",
+   "citace": "calm weather with a wind from the southwest"
+  },
+  {
+   "tvrzeni": "zavřené střílny: možná by vydržela aspoň o něco déle",
+   "zdroj": "https://www.vasamuseet.se/globalassets/vasamuseet/dokument/skola/2026/t_teachers-guide-to-the-vasa-museum.pdf",
+   "citace": "Vasa might have survived, at least for a little while longer."
+  },
+  {
+   "tvrzeni": "zavřené střílny (druhá stránka muzea)",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "citace": "water could not have poured in, and the ship might have survived long enough"
+  },
+  {
+   "tvrzeni": "zkouška na jaře 1628 (jiné datování)",
+   "zdroj": "https://www.yacht.de/en/yachts/classics/vasa-the-biggest-misconstruction-of-modern-times/",
+   "citace": "In the spring of 1628"
+  },
+  {
+   "tvrzeni": "zkouška v pozdním létě 1628 (jiné datování)",
+   "zdroj": "https://www.andrew.cmu.edu/course/67-325/vasa.html",
+   "citace": "In late summer Admiral Klas Fleming conducted a stability test"
+  },
+  {
+   "tvrzeni": "Fleming králi nenapsal (druhý zdroj)",
+   "zdroj": "https://www.yacht.de/en/yachts/classics/vasa-the-biggest-misconstruction-of-modern-times/",
+   "citace": "decided to keep this information to himself"
+  },
+  {
+   "tvrzeni": "král schválil rozměry a spěchal",
+   "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+   "citace": "He put pressure on the builders for early completion."
+  },
+  {
+   "tvrzeni": "Äpplet v roce 1658 nestála za opravu, potopena koncem 1658 nebo 1659",
+   "zdroj": "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/applet",
+   "citace": "no longer in such condition that it would be worth repairing"
+  },
+  {
+   "tvrzeni": "video 1: král požadoval 72 děl",
+   "zdroj": "https://rosetta.to/u/reallifelore/how-europe-s-greatest-warship-was-destroyed-by-a-breeze",
+   "citace": "the king demanded that the number be doubled up to 72 cannons"
+  },
+  {
+   "tvrzeni": "video 2: název, délka 12:13, první díl o zádi",
+   "zdroj": "https://www.youtube.com/watch?v=yknLUNgMqOI",
+   "citace": "In the first episode, we take you to the Stern Castle."
+  },
+  {
+   "tvrzeni": "Vasu vyzvedli 24. dubna 1961 po 333 letech",
+   "zdroj": "https://www.vasamuseet.se/en/vasa-history/salvage",
+   "citace": "when Vasa finally rose from the deep after 333 years in darkness"
+  }
+ ],
+ "pohled": [
+  {
+   "cs": "Často se píše, že loď pokazil král, protože během stavby měnil její rozměry. Archeolog Fred Hocker pro to ve dřevě lodi doklad nenašel. Chyba byla podle něj už v prvním plánu. Král ale chtěl těžká děla na dvou palubách a na stavbu spěchal.",
+   "en": "People often write that the king ruined the ship by changing her size during building. Archaeologist Fred Hocker found no proof of that in her timbers. He thinks the mistake was already in the first plan. But the king did want heavy guns on two decks, and he was in a hurry."
+  },
+  {
+   "cs": "Neshoda je i o oknech pro děla. Jeden odborník tvrdí, že se zavřenými by se loď nepotopila. Muzeum si tím jisté není.",
+   "en": "There is disagreement about the gun windows too. One expert says that with them closed the ship would not have sunk. The museum is not so sure."
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Dej na vodu krabičku od svačiny a na dno polož pár mincí. Nakloň ji a pusť. Potom do krabičky postav kelímek, mince přilep nahoru na něj a zkus to znovu. Kdy se převrátí snáz?",
+   "en": "Float a lunch box and put a few coins on the bottom. Tilt it and let go. Then stand a cup in the box, tape the coins on top of it and try again. When does it tip over more easily?"
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Proč plave loď ze železa?",
+     "en": "Why does an iron ship float?"
+    },
+    "hledej": {
+     "cs": "proč plave loď ze železa",
+     "en": "why does a steel ship float"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jak Vasu po 333 letech vytáhli z moře?",
+     "en": "How was the Vasa raised after 333 years?"
+    },
+    "hledej": {
+     "cs": "vyzvednutí lodi Vasa 1961",
+     "en": "how was the vasa ship raised 1961"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jak se dnes zkouší, že se loď nepřevrátí?",
+     "en": "How do we test today that a ship will not roll over?"
+    },
+    "hledej": {
+     "cs": "zkouška stability lodi",
+     "en": "ship stability test how"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Proč věci plavou",
+     "en": "Why things float"
+    },
+    "proc": {
+     "cs": "Proč malý kamínek klesne ke dnu a obrovský kmen plave?",
+     "en": "Why does a small pebble sink while a huge log floats?"
+    },
+    "hledej": {
+     "cs": "Archimédův zákon proč věci plavou",
+     "en": "why do things float archimedes"
+    }
+   },
+   {
+    "t": {
+     "cs": "Titanic",
+     "en": "The Titanic"
+    },
+    "proc": {
+     "cs": "Také první plavba, ale úplně jiná chyba. Jaká?",
+     "en": "Also a first voyage, but a very different mistake. Which one?"
+    },
+    "hledej": {
+     "cs": "proč se potopil Titanic",
+     "en": "why did the titanic sink"
+    }
+   },
+   {
+    "t": {
+     "cs": "Třicetiletá válka",
+     "en": "The Thirty Years' War"
+    },
+    "proc": {
+     "cs": "Proč švédský král potřeboval tak silnou loď a co to mělo společného s českými zeměmi?",
+     "en": "Why did the Swedish king need such a powerful ship?"
+    },
+    "hledej": {
+     "cs": "třicetiletá válka Švédové v Čechách",
+     "en": "sweden in the thirty years war"
+    }
+   }
+  ],
+  "postup": [
+   {
+    "cs": "Dej na vodu krabičku a na dno polož pár mincí.",
+    "en": "Float a lunch box and put a few coins on the bottom."
+   },
+   {
+    "cs": "Nakloň ji a pusť. Narovná se.",
+    "en": "Tilt it and let go. It swings back upright."
+   },
+   {
+    "cs": "Postav do ní kelímek a mince přilep nahoru. Nakloň ji znovu.",
+    "en": "Stand a cup in it and tape the coins on top. Tilt it again."
+   }
+  ]
+ },
+ "styl": "skicak"
+}

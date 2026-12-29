@@ -1,0 +1,15 @@
+{
+ "pokus": 1,
+ "sady": [
+  "haiku",
+  "deepseek-flash"
+ ],
+ "tema": {
+  "tema": "Proč je v létě tepleji než v zimě. Většina lidí si myslí, že je to tím, že je Země v létě blíž Slunci.",
+  "obor": {
+   "cs": "vesmír a matematika",
+   "en": "space and mathematics"
+  },
+  "id": "leto-a-zima"
+ }
+}

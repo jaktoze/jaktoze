@@ -1,0 +1,64 @@
+{
+ "sada": "sonnet",
+ "zasoba_dni": 7,
+ "klic_dni": 30,
+ "max_tokens": 64000,
+ "kol_kresby": 3,
+ "usili": {
+  "autor": "medium",
+  "overovatel": "medium",
+  "kreslir": "medium"
+ },
+ "sady": {
+  "haiku": {
+   "rozpocet": 1.0,
+   "model": {
+    "tema": "claude-haiku-5-5",
+    "autor": "claude-haiku-5-5",
+    "overovatel": "claude-haiku-5-5",
+    "kreslir": "claude-haiku-5-5",
+    "ctenar": "claude-haiku-5-5"
+   }
+  },
+  "sonnet": {
+   "rozpocet": 2.2,
+   "model": {
+    "tema": "claude-sonnet-5-6",
+    "autor": "claude-sonnet-5-6",
+    "overovatel": "claude-sonnet-5-6",
+    "kreslir": "claude-sonnet-5-6",
+    "ctenar": "claude-sonnet-5-6"
+   }
+  },
+  "opus": {
+   "rozpocet": 3.5,
+   "model": {
+    "tema": "claude-opus-5-6",
+    "autor": "claude-opus-5-6",
+    "overovatel": "claude-opus-5-6",
+    "kreslir": "claude-opus-5-6",
+    "ctenar": "claude-opus-5-6"
+   }
+  },
+  "deepseek-flash": {
+   "rozpocet": 0.8,
+   "model": {
+    "tema": "deepseek-flash",
+    "autor": "deepseek-flash",
+    "overovatel": "deepseek-flash",
+    "kreslir": "deepseek-flash",
+    "ctenar": "deepseek-flash"
+   }
+  },
+  "deepseek-pro": {
+   "rozpocet": 1.2,
+   "model": {
+    "tema": "deepseek-v4-pro",
+    "autor": "deepseek-v4-pro",
+    "overovatel": "deepseek-v4-pro",
+    "kreslir": "deepseek-flash",
+    "ctenar": "deepseek-flash"
+   }
+  }
+ }
+}

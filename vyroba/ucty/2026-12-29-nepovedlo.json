@@ -1,0 +1,36 @@
+{
+ "vysledek": {
+  "kdy": "2026-12-29",
+  "ok": false,
+  "proc": "RuntimeError: chyba v kontrole: FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/vyvoj/vyroba/lekce/leto-a-zima/lekce.json'",
+  "cena": 0.018
+ },
+ "modely": {
+  "tema": "deepseek-v4-pro",
+  "autor": "deepseek-v4-pro",
+  "overovatel": "deepseek-v4-pro",
+  "kreslir": "deepseek-flash",
+  "ctenar": "deepseek-flash"
+ },
+ "volani": [
+  {
+   "kdo": "autor",
+   "cena": 0.00924,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  },
+  {
+   "kdo": "autor",
+   "cena": 0.00924,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  }
+ ],
+ "denik": []
+}

@@ -1,0 +1,55 @@
+# Porovnání modelů: spustí se, když se změní vyroba/test.json. Každý model vyrobí lekci na stejné téma do vlastní větve, na web nic nejde.
+name: Porovnání modelů
+on:
+  push:
+    branches: [main]
+    paths: [vyroba/test.json]
+permissions:
+  contents: read
+jobs:
+  sady:
+    runs-on: ubuntu-latest
+    outputs:
+      sady: ${{ steps.s.outputs.sady }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - id: s
+        run: echo "sady=$(jq -c .sady vyroba/test.json)" >> "$GITHUB_OUTPUT"
+  model:
+    needs: sady
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        sada: ${{ fromJson(needs.sady.outputs.sady) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12', cache: pip, cache-dependency-path: vyroba/requirements.txt }
+      - run: pip install -q -r vyroba/requirements.txt && python -m playwright install --with-deps chromium
+      - name: Výroba
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          SADA: ${{ matrix.sada }}
+          JAKTOZE: ${{ github.workspace }}
+        run: |
+          mkdir -p prace
+          set -o pipefail
+          python -u vyroba/vyrob.py --porovnani 2>&1 | tee vyroba/vypis.txt
+      - name: Uložit do větve
+        if: always()
+        env:
+          TOKEN: ${{ github.token }}
+          SADA: ${{ matrix.sada }}
+        run: |
+          rm -rf prace _*.html
+          git checkout -q -b "test/$SADA"
+          git add -A
+          git -c user.name="Jaktože" -c user.email="jaktoze@users.noreply.github.com" commit -qm "Test $SADA" || true
+          git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" "test/$SADA"

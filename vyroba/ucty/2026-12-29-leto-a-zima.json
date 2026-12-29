@@ -1,0 +1,242 @@
+{
+ "vysledek": {
+  "kdy": "2026-12-29",
+  "ok": true,
+  "id": "leto-a-zima",
+  "cena": 0.011
+ },
+ "modely": {
+  "tema": "claude-haiku-5-5",
+  "autor": "claude-haiku-5-5",
+  "overovatel": "claude-haiku-5-5",
+  "kreslir": "claude-haiku-5-5",
+  "ctenar": "claude-haiku-5-5"
+ },
+ "volani": [
+  {
+   "kdo": "autor",
+   "cena": 0.0011,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  },
+  {
+   "kdo": "autor",
+   "cena": 0.0011,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  },
+  {
+   "kdo": "autor",
+   "cena": 0.0011,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  },
+  {
+   "kdo": "overovatel",
+   "cena": 0.0011,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  },
+  {
+   "kdo": "kreslir",
+   "cena": 0.0011,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  },
+  {
+   "kdo": "kreslir",
+   "cena": 0.0011,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  },
+  {
+   "kdo": "kreslir",
+   "cena": 0.0011,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  },
+  {
+   "kdo": "ctenar",
+   "cena": 0.0011,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  },
+  {
+   "kdo": "kreslir",
+   "cena": 0.0011,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  },
+  {
+   "kdo": "ctenar",
+   "cena": 0.0011,
+   "hledani": 0,
+   "vstup": 1000,
+   "z_pameti": 0,
+   "do_pameti": 0,
+   "vystup": 2000
+  }
+ ],
+ "denik": [
+  {
+   "overovatel": {
+    "opravy": [
+     {
+      "cesta": [
+       "fakta",
+       "+"
+      ],
+      "hodnota": {
+       "tvrzeni": "a",
+       "zdroj": "https://a.cz",
+       "citace": "b"
+      }
+     }
+    ],
+    "nejiste": []
+   }
+  },
+  {
+   "ctenar": {
+    "kroky": [
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 3,
+      "vzhled": 5,
+      "oprava": "větší"
+     },
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 3,
+      "vzhled": 5,
+      "oprava": "větší"
+     },
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 3,
+      "vzhled": 5,
+      "oprava": "větší"
+     },
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 3,
+      "vzhled": 5,
+      "oprava": "větší"
+     },
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 3,
+      "vzhled": 5,
+      "oprava": "větší"
+     },
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 3,
+      "vzhled": 5,
+      "oprava": "větší"
+     }
+    ],
+    "odpoved": "F",
+    "myslenka": "",
+    "pokus": {
+     "jasny": true
+    }
+   },
+   "vytky": [
+    "krok 1: čtenář vidí „x“. Chce: větší",
+    "krok 2: čtenář vidí „x“. Chce: větší",
+    "krok 3: čtenář vidí „x“. Chce: větší",
+    "krok 4: čtenář vidí „x“. Chce: větší",
+    "krok 5: čtenář vidí „x“. Chce: větší",
+    "krok 6: čtenář vidí „x“. Chce: větší"
+   ]
+  },
+  {
+   "ctenar": {
+    "kroky": [
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 5,
+      "vzhled": 5,
+      "oprava": "větší"
+     },
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 5,
+      "vzhled": 5,
+      "oprava": "větší"
+     },
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 5,
+      "vzhled": 5,
+      "oprava": "větší"
+     },
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 5,
+      "vzhled": 5,
+      "oprava": "větší"
+     },
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 5,
+      "vzhled": 5,
+      "oprava": "větší"
+     },
+     {
+      "vidim": "x",
+      "sedi": true,
+      "srozumitelnost": 5,
+      "vzhled": 5,
+      "oprava": "větší"
+     }
+    ],
+    "odpoved": "F",
+    "myslenka": "",
+    "pokus": {
+     "jasny": true
+    }
+   },
+   "vytky": []
+  }
+ ]
+}
