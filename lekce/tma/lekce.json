@@ -4465,6 +4465,465 @@
      "en": "how does the james webb telescope work"
     }
    }
-  ]
+  ],
+  "postup": [
+   {
+    "cs": "Posviť ve tmě baterkou na zeď z jednoho metru.",
+    "en": "In the dark, shine a torch at a wall from one metre."
+   },
+   {
+    "cs": "Ustup na dva metry. Kruh je dvakrát širší a slabší.",
+    "en": "Step back to two metres. The circle is twice as wide and dimmer."
+   },
+   {
+    "cs": "Stejné světlo teď pokrývá čtyřikrát větší plochu.",
+    "en": "The same light now covers four times the area."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "z0": {
+     "typ": "obdelnik",
+     "w": 0.35,
+     "h": 3.2,
+     "barva": "#e8b48c",
+     "pos": [
+      2.2800000000000002,
+      0
+     ],
+     "vrstva": 2,
+     "videt": 0
+    },
+    "b0": {
+     "typ": "baterka",
+     "dily": [
+      [
+       "obdelnik",
+       "#3a4256",
+       -0.95,
+       -0.17,
+       0.75,
+       0.34,
+       0.04
+      ],
+      [
+       "tvar",
+       "#ff4a5f",
+       [
+        [
+         -0.25,
+         -0.17
+        ],
+        [
+         0.0,
+         -0.32
+        ],
+        [
+         0.0,
+         0.32
+        ],
+        [
+         -0.25,
+         0.17
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      0.4,
+      0
+     ],
+     "vrstva": 3,
+     "videt": 0
+    },
+    "s0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       0.4,
+       0.18
+      ],
+      [
+       2.1,
+       0.61
+      ],
+      [
+       2.1,
+       -0.61
+      ],
+      [
+       0.4,
+       -0.18
+      ]
+     ],
+     "barva": "#ffd21f",
+     "a": 0.95,
+     "rovne": 1,
+     "bez": 1,
+     "vrstva": 1,
+     "videt": 0
+    },
+    "m0": {
+     "typ": "sipky",
+     "od": [
+      [
+       1.25,
+       -1.15
+      ],
+      [
+       1.25,
+       -1.15
+      ]
+     ],
+     "do": [
+      [
+       0.4,
+       -1.15
+      ],
+      [
+       2.1,
+       -1.15
+      ]
+     ],
+     "tl": 0.05,
+     "barva": "#5fcb6d",
+     "vrstva": 2,
+     "videt": 0
+    },
+    "z1": {
+     "typ": "obdelnik",
+     "w": 0.35,
+     "h": 3.2,
+     "barva": "#e8b48c",
+     "pos": [
+      22.28,
+      0
+     ],
+     "vrstva": 2,
+     "videt": 0
+    },
+    "b1": {
+     "typ": "baterka",
+     "dily": [
+      [
+       "obdelnik",
+       "#3a4256",
+       -0.95,
+       -0.17,
+       0.75,
+       0.34,
+       0.04
+      ],
+      [
+       "tvar",
+       "#ff4a5f",
+       [
+        [
+         -0.25,
+         -0.17
+        ],
+        [
+         0.0,
+         -0.32
+        ],
+        [
+         0.0,
+         0.32
+        ],
+        [
+         -0.25,
+         0.17
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      18.7,
+      0
+     ],
+     "vrstva": 3,
+     "videt": 0
+    },
+    "s1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       18.7,
+       0.18
+      ],
+      [
+       22.1,
+       1.22
+      ],
+      [
+       22.1,
+       -1.22
+      ],
+      [
+       18.7,
+       -0.18
+      ]
+     ],
+     "barva": "#ffd21f",
+     "a": 0.5,
+     "rovne": 1,
+     "bez": 1,
+     "vrstva": 1,
+     "videt": 0
+    },
+    "m1": {
+     "typ": "sipky",
+     "od": [
+      [
+       20.400000000000002,
+       -1.15
+      ],
+      [
+       20.400000000000002,
+       -1.15
+      ]
+     ],
+     "do": [
+      [
+       18.7,
+       -1.15
+      ],
+      [
+       22.1,
+       -1.15
+      ]
+     ],
+     "tl": 0.05,
+     "barva": "#5fcb6d",
+     "vrstva": 2,
+     "videt": 0
+    },
+    "c1": {
+     "typ": "mrizka",
+     "n": 1,
+     "m": 1.1,
+     "pos": [
+      38.0,
+      -0.5
+     ],
+     "barva": "#ffd21f",
+     "videt": 0
+    },
+    "c2": {
+     "typ": "mrizka",
+     "n": 2,
+     "m": 1.1,
+     "pos": [
+      40.2,
+      -1.05
+     ],
+     "barva": "#fff0a8",
+     "videt": 0
+    },
+    "s3": {
+     "typ": "sipka",
+     "od": [
+      39.25,
+      0
+     ],
+     "do": [
+      39.95,
+      0
+     ],
+     "tl": 0.1,
+     "barva": "#5fcb6d",
+     "videt": 0
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0.1,
+     0,
+     5.6,
+     3.7
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "z0": {
+       "videt": 1
+      },
+      "b0": {
+       "videt": 1
+      },
+      "s0": {
+       "videt": 1
+      },
+      "m0": {
+       "videt": 1
+      },
+      "z1": {
+       "videt": 0
+      },
+      "b1": {
+       "videt": 0
+      },
+      "s1": {
+       "videt": 0
+      },
+      "m1": {
+       "videt": 0
+      },
+      "c1": {
+       "videt": 0
+      },
+      "c2": {
+       "videt": 0
+      },
+      "s3": {
+       "videt": 0
+      }
+     },
+     "kamera": [
+      0.1,
+      0,
+      5.6,
+      3.7
+     ]
+    },
+    {
+     "zmeny": {
+      "z0": {
+       "videt": 0
+      },
+      "b0": {
+       "videt": 0
+      },
+      "s0": {
+       "videt": 0
+      },
+      "m0": {
+       "videt": 0
+      },
+      "z1": {
+       "videt": 1
+      },
+      "b1": {
+       "videt": 1
+      },
+      "s1": {
+       "videt": 1
+      },
+      "m1": {
+       "videt": 1
+      },
+      "c1": {
+       "videt": 0
+      },
+      "c2": {
+       "videt": 0
+      },
+      "s3": {
+       "videt": 0
+      }
+     },
+     "kamera": [
+      20.1,
+      0,
+      5.6,
+      3.7
+     ]
+    },
+    {
+     "zmeny": {
+      "z0": {
+       "videt": 0
+      },
+      "b0": {
+       "videt": 0
+      },
+      "s0": {
+       "videt": 0
+      },
+      "m0": {
+       "videt": 0
+      },
+      "z1": {
+       "videt": 0
+      },
+      "b1": {
+       "videt": 0
+      },
+      "s1": {
+       "videt": 0
+      },
+      "m1": {
+       "videt": 0
+      },
+      "c1": {
+       "videt": 1
+      },
+      "c2": {
+       "videt": 1
+      },
+      "s3": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40.15,
+      0.05,
+      5.6,
+      3.7
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "1 metr",
+      "en": "1 metre"
+     },
+     "u": [
+      1.25,
+      -1.5
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "2 metry",
+      "en": "2 metres"
+     },
+     "u": [
+      20.4,
+      -1.5
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "z 1 metru",
+      "en": "from 1 metre"
+     },
+     "u": [
+      38.5,
+      1.0
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "ze 2 metrů",
+      "en": "from 2 metres"
+     },
+     "u": [
+      41.3,
+      1.5
+     ],
+     "od": 2,
+     "do": 2
+    }
+   ]
+  }
  }
 }

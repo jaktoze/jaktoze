@@ -3382,8 +3382,8 @@
  ],
  "badej": {
   "zkus": {
-   "cs": "Nakresli přes papír dlouhou čáru a místo tečky v ní nech malou mezeru. Dívej se jedním okem na křížek a najdi vzdálenost, ve které mezera zmizí a čára je celá.",
-   "en": "Draw a long line across the paper and leave a small gap where the dot was. Look at the cross with one eye and find the distance where the gap disappears and the line looks whole."
+   "cs": "Nakresli křížek a asi 8 cm vpravo od něj čáru s malou mezerou. Zakryj si levé oko a pravým se dívej jen na křížek. Pomalu přibližuj papír. Asi 30 cm od oka mezera zmizí a čára je celá.",
+   "en": "Draw a cross and, about 8 cm to its right, a line with a small gap. Cover your left eye and look only at the cross with your right. Slowly bring the paper closer. About 30 cm away the gap vanishes and the line looks whole."
   },
   "ptej": [
    {
@@ -3460,6 +3460,746 @@
      "en": "how animals see the world"
     }
    }
-  ]
+  ],
+  "postup": [
+   {
+    "cs": "Nakresli křížek. Asi 8 cm vpravo od něj udělej čáru s malou mezerou.",
+    "en": "Draw a cross. About 8 cm to its right draw a line with a small gap."
+   },
+   {
+    "cs": "Zakryj si levé oko. Pravým se dívej jen na křížek.",
+    "en": "Cover your left eye. Look only at the cross with your right."
+   },
+   {
+    "cs": "Pomalu přibližuj papír. Asi 30 cm od oka mezera zmizí.",
+    "en": "Slowly bring the paper closer. About 30 cm away the gap vanishes."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "p1": {
+     "typ": "papir_a",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -2.1,
+       -1.25,
+       4.2,
+       2.5,
+       0.04
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -1.55,
+         -0.2
+        ],
+        [
+         -1.15,
+         0.2
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -1.55,
+         0.2
+        ],
+        [
+         -1.15,
+         -0.2
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         1.25,
+         0.95
+        ],
+        [
+         1.25,
+         0.17
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         1.25,
+         -0.17
+        ],
+        [
+         1.25,
+         -0.95
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "videt": 0
+    },
+    "mira": {
+     "typ": "sipky",
+     "od": [
+      [
+       -0.1,
+       -0.72
+      ],
+      [
+       -0.1,
+       -0.72
+      ]
+     ],
+     "do": [
+      [
+       -1.35,
+       -0.72
+      ],
+      [
+       1.1,
+       -0.72
+      ]
+     ],
+     "tl": 0.05,
+     "barva": "#ffd21f",
+     "vrstva": 2,
+     "videt": 0
+    },
+    "tvar": {
+     "typ": "oblicej",
+     "dily": [
+      [
+       "kruh",
+       "#ffd9b8",
+       0,
+       0,
+       1.35
+      ],
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -1.4,
+         0.1
+        ],
+        [
+         -1.3,
+         1.0
+        ],
+        [
+         -0.5,
+         1.55
+        ],
+        [
+         0.5,
+         1.55
+        ],
+        [
+         1.3,
+         1.0
+        ],
+        [
+         1.4,
+         0.1
+        ],
+        [
+         0.9,
+         0.75
+        ],
+        [
+         0,
+         0.9
+        ],
+        [
+         -0.9,
+         0.75
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.5,
+       0.15,
+       0.27
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       -0.5,
+       0.15,
+       0.13
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         -0.35,
+         -0.7
+        ],
+        [
+         0,
+         -0.8
+        ],
+        [
+         0.35,
+         -0.7
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0.05
+        ],
+        [
+         -0.06,
+         -0.25
+        ]
+       ],
+       0.05
+      ]
+     ],
+     "pos": [
+      20,
+      -0.1
+     ],
+     "videt": 0
+    },
+    "ruka": {
+     "typ": "dlan",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffd9b8",
+       -0.4,
+       -1.6,
+       0.6,
+       1.3,
+       0.15
+      ],
+      [
+       "hladky",
+       "#ffd9b8",
+       [
+        [
+         -0.55,
+         -0.5
+        ],
+        [
+         -0.5,
+         0.45
+        ],
+        [
+         -0.05,
+         0.6
+        ],
+        [
+         0.4,
+         0.45
+        ],
+        [
+         0.45,
+         -0.4
+        ],
+        [
+         0,
+         -0.65
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.22,
+         0.1
+        ],
+        [
+         -0.2,
+         0.5
+        ]
+       ],
+       0.03
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.06,
+         0.1
+        ],
+        [
+         0.08,
+         0.55
+        ]
+       ],
+       0.03
+      ]
+     ],
+     "pos": [
+      20.62,
+      0.12
+     ],
+     "rot": -8,
+     "vrstva": 2,
+     "videt": 0
+    },
+    "hl": {
+     "typ": "hlava",
+     "dily": [
+      [
+       "kruh",
+       "#ffd9b8",
+       0,
+       0,
+       0.95
+      ],
+      [
+       "tvar",
+       "#ffd9b8",
+       [
+        [
+         0.86,
+         0.2
+        ],
+        [
+         1.22,
+         -0.12
+        ],
+        [
+         0.86,
+         -0.3
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -0.95,
+         -0.35
+        ],
+        [
+         -1.02,
+         0.5
+        ],
+        [
+         -0.35,
+         1.12
+        ],
+        [
+         0.55,
+         0.98
+        ],
+        [
+         0.82,
+         0.55
+        ],
+        [
+         0.1,
+         0.5
+        ],
+        [
+         -0.35,
+         0.1
+        ],
+        [
+         -0.5,
+         -0.4
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.52,
+       0.15,
+       0.17
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.6,
+       0.15,
+       0.08
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         0.82,
+         -0.47
+        ]
+       ],
+       0.05
+      ]
+     ],
+     "pos": [
+      38.1,
+      -0.6
+     ],
+     "videt": 0
+    },
+    "p3": {
+     "typ": "obdelnik",
+     "w": 0.1,
+     "h": 1.9,
+     "barva": "#ffffff",
+     "pos": [
+      42.4,
+      -0.45
+     ],
+     "vrstva": 2,
+     "videt": 0
+    },
+    "pohl": {
+     "typ": "cara",
+     "hladka": 0,
+     "body": [
+      [
+       38.75,
+       -0.45
+      ],
+      [
+       42.3,
+       -0.45
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.04,
+     "barva": "#ff4a5f",
+     "vrstva": 1,
+     "videt": 0
+    },
+    "vid": {
+     "typ": "papir_b",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -1.3,
+       -0.6,
+       2.6,
+       1.2,
+       0.04
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.95,
+         -0.12
+        ],
+        [
+         -0.71,
+         0.12
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.95,
+         0.12
+        ],
+        [
+         -0.71,
+         -0.12
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0.75,
+         0.48
+        ],
+        [
+         0.75,
+         0.12
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0.75,
+         -0.12
+        ],
+        [
+         0.75,
+         -0.48
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      41.2,
+      1.3
+     ],
+     "vrstva": 2,
+     "videt": 0
+    },
+    "vidc": {
+     "typ": "cara",
+     "hladka": 0,
+     "body": [
+      [
+       41.95,
+       1.78
+      ],
+      [
+       41.95,
+       0.82
+      ]
+     ],
+     "tl": 0.09,
+     "barva": "#ff4a5f",
+     "vrstva": 3,
+     "videt": 0
+    },
+    "sm": {
+     "typ": "sipka",
+     "od": [
+      42.2,
+      -1.65
+     ],
+     "do": [
+      41.0,
+      -1.65
+     ],
+     "tl": 0.1,
+     "barva": "#5fcb6d",
+     "vrstva": 2,
+     "videt": 0
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0,
+     5.6,
+     3.7
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "p1": {
+       "videt": 1
+      },
+      "mira": {
+       "videt": 1
+      },
+      "tvar": {
+       "videt": 0
+      },
+      "ruka": {
+       "videt": 0
+      },
+      "hl": {
+       "videt": 0
+      },
+      "p3": {
+       "videt": 0
+      },
+      "pohl": {
+       "videt": 0
+      },
+      "vid": {
+       "videt": 0
+      },
+      "vidc": {
+       "videt": 0
+      },
+      "sm": {
+       "videt": 0
+      }
+     },
+     "kamera": [
+      0,
+      0,
+      5.6,
+      3.7
+     ]
+    },
+    {
+     "zmeny": {
+      "p1": {
+       "videt": 0
+      },
+      "mira": {
+       "videt": 0
+      },
+      "tvar": {
+       "videt": 1
+      },
+      "ruka": {
+       "videt": 1
+      },
+      "hl": {
+       "videt": 0
+      },
+      "p3": {
+       "videt": 0
+      },
+      "pohl": {
+       "videt": 0
+      },
+      "vid": {
+       "videt": 0
+      },
+      "vidc": {
+       "videt": 0
+      },
+      "sm": {
+       "videt": 0
+      }
+     },
+     "kamera": [
+      20,
+      -0.1,
+      5.6,
+      3.7
+     ]
+    },
+    {
+     "zmeny": {
+      "p1": {
+       "videt": 0
+      },
+      "mira": {
+       "videt": 0
+      },
+      "tvar": {
+       "videt": 0
+      },
+      "ruka": {
+       "videt": 0
+      },
+      "hl": {
+       "videt": 1
+      },
+      "p3": {
+       "videt": 1
+      },
+      "pohl": {
+       "videt": 1
+      },
+      "vid": {
+       "videt": 1
+      },
+      "vidc": {
+       "videt": 0
+      },
+      "sm": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40,
+      0.05,
+      6.2,
+      4.1
+     ],
+     "hybatko": {
+      "co": {
+       "cs": "Pohni",
+       "en": "Move it"
+      },
+      "zmeny": {
+       "p3": {
+        "pos": [
+         40.75,
+         -0.45
+        ]
+       },
+       "pohl": {
+        "body": [
+         [
+          38.75,
+          -0.45
+         ],
+         [
+          40.6,
+          -0.45
+         ]
+        ]
+       },
+       "vidc": {
+        "videt": 1
+       }
+      },
+      "tempo": 2.8
+     }
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "8 cm",
+      "en": "8 cm"
+     },
+     "u": [
+      0,
+      -0.45
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "co vidíš",
+      "en": "what you see"
+     },
+     "u": [
+      39.15,
+      1.45
+     ],
+     "od": 2,
+     "do": 2
+    }
+   ]
+  }
  }
 }

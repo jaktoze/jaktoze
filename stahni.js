@@ -10,6 +10,9 @@ const skript = {}, nacti = s => skript[s] ??= new Promise((ok, ne) => { const e 
 const micha = (n, klic) => { let s = 7; for (const c of klic) s = (s * 31 + c.charCodeAt(0)) >>> 0; const a = [...Array(n).keys()]; for (let i = n - 1; i; i--) { s = (s * 1664525 + 1013904223) >>> 0; const j = s % (i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const PISM = 'ABCDEF', zdroje = L => [...new Set(L.fakta.map(f => f.zdroj).filter(z => /^https:\/\//.test(z)))];
 
+const popisky = (x, q, l, plochy, L) => { x.textAlign = 'center'; x.textBaseline = 'middle';
+  for (const p of q.popisky) { if (p.videt < .3 || p.d.style.display === 'none' || +p.d.style.opacity < .3) continue; const [a, b, sir, vys] = p.misto; x.font = `650 ${p.def?.velky || p.d.classList.contains('velky') ? 28 : 19}px Onest,system-ui,sans-serif`; x.fillStyle = plochy ? '#fdfdfbe8' : L.barvy.pozadi + 'cc'; x.beginPath(); x.roundRect(a - sir + 2, b - vys, 2 * sir - 4, 2 * vys, 8); x.fill(); x.fillStyle = plochy ? '#1b2559' : '#f6f9fa'; x.fillText(p.text[l], a, b + 1); }
+};
 export async function obrazky(L, l) { // obálka a všechny kroky i s popisky
   const el = document.createElement('div'); el.className = 'jev vyvoz'; if (!document.getElementById('vyvoz-styl')) { const y = document.createElement('style'); y.id = 'vyvoz-styl'; y.textContent = '.vyvoz .popisky span{font:650 19px/1.2 Onest,system-ui,sans-serif!important;padding:2px 8px!important}.vyvoz .popisky .velky{font-size:28px!important}'; document.head.append(y); } el.style.cssText = `position:fixed;left:-3000px;top:0;width:${V}px;height:${H}px`; document.body.append(el);
   try {
@@ -21,17 +24,23 @@ export async function obrazky(L, l) { // obálka a všechny kroky i s popisky
       const c = document.createElement('canvas'); c.width = V * R; c.height = H * R; const x = c.getContext('2d'); x.scale(R, R);
       if (plochy) x.fillStyle = '#fdfdfb'; else { const g = x.createRadialGradient(V / 2, H * .42, 0, V / 2, H * .42, H * .74); g.addColorStop(0, L.barvy.pozadi2); g.addColorStop(1, L.barvy.pozadi); x.fillStyle = g; } x.fillRect(0, 0, V, H);
       x.drawImage(plochy ? q.c : q.r.domElement, 0, 0, V, H); x.textAlign = 'center'; x.textBaseline = 'middle';
-      for (const p of q.popisky) { if (p.videt < .3 || p.d.style.display === 'none' || +p.d.style.opacity < .3) continue; const [a, b, sir, vys] = p.misto; x.font = `650 ${p.def?.velky || p.d.classList.contains('velky') ? 28 : 19}px Onest,system-ui,sans-serif`; x.fillStyle = plochy ? '#fdfdfbe8' : L.barvy.pozadi + 'cc'; x.beginPath(); x.roundRect(a - sir + 2, b - vys, 2 * sir - 4, 2 * vys, 8); x.fill(); x.fillStyle = plochy ? '#1b2559' : '#f6f9fa'; x.fillText(p.text[l], a, b + 1); }
+      popisky(x, q, l, plochy, L);
       ven.push(c.toDataURL('image/jpeg', .88)); await new Promise(r => setTimeout(r)); // ať telefon mezi obrázky dýchá
     }
     if (!plochy) { q.r.dispose(); q.r.forceContextLoss(); } return ven;
   } finally { el.remove(); }
 }
+export async function pokus(L, l) { // tři nakreslené kroky pokusu
+  const k = L.badej.kresba; if (!k) return []; const { Platno } = await import('./platno.js'), w = 480, h = 320, el = document.createElement('div'); el.className = 'jev vyvoz'; el.style.cssText = `position:fixed;left:-3000px;top:0;width:${w}px;height:${h}px`; document.body.append(el);
+  try { const q = new Platno(el); q.jazyk = l; q.aktivni = false; q.io.disconnect(); q.ro.disconnect(); await q.nahraj(k, L.barvy); Object.assign(q, { w, h, dpr: R }); q.c.width = w * R; q.c.height = h * R; const ven = [];
+    for (let i = 0; i < k.kroky.length; i++) { q.p = q.cil = i; q.t = 2; q.u = q.hyb() ? 1 : 0; q.kresli(); q.kresli(); const c = document.createElement('canvas'); c.width = w * R; c.height = h * R; const x = c.getContext('2d'); x.scale(R, R); x.fillStyle = '#fdfdfb'; x.fillRect(0, 0, w, h); x.drawImage(q.c, 0, 0, w, h); popisky(x, q, l, 1, L); ven.push(c.toDataURL('image/jpeg', .88)); }
+    return ven; } finally { el.remove(); }
+}
 const barva = L => L.styl === 'skicak' ? '#d3203a' : L.barvy.pozadi2;
 const datum = (L, l) => { const [r, m, d] = L.datum.split('-'); return l === 'cs' ? `${+d}. ${+m}. ${r}` : `${+d}/${+m}/${r}`; };
 
 export async function prezentace(L, l) {
-  const [O] = await Promise.all([obrazky(L, l), nacti('pptxgen.bundle.js')]), k = T[l], c = o => o[l], P = new globalThis.PptxGenJS(), B = barva(L).slice(1), INK = '1B2559', F = 'Arial';
+  const [O, Po] = await Promise.all([obrazky(L, l), pokus(L, l), nacti('pptxgen.bundle.js')]), k = T[l], c = o => o[l], P = new globalThis.PptxGenJS(), B = barva(L).slice(1), INK = '1B2559', F = 'Arial';
   P.layout = 'LAYOUT_WIDE'; P.title = c(L.titul); P.author = P.company = k.web; // 13,33 × 7,5 palce
   const S = 7.5 * V / H, snimek = (n, pozn) => { const s = P.addSlide(); s.background = { color: 'FFFFFF' }; if (n) s.addText(n, { x: .7, y: .45, w: 11.9, h: .95, fontFace: F, fontSize: 32, bold: true, color: B, valign: 'middle', margin: 0, fit: 'shrink' }); s.addText(k.web, { x: 11.2, y: 6.98, w: 1.7, h: .3, fontFace: F, fontSize: 11, color: '8890A8', align: 'right', margin: 0 }); if (pozn) s.addNotes(pozn); return s; };
   const obr = (n, i, pozn) => { const s = snimek('', pozn); s.addImage({ data: O[i], x: 0, y: 0, w: S, h: 7.5, altText: n }); return s; }, vpravo = { x: S + .6, w: 13.33 - S - 1.2, fontFace: F, margin: 0 };
@@ -43,7 +52,7 @@ export async function prezentace(L, l) {
   body(k.struc, L.kratce.map(c), L.text.map(o => `${c(o.h)}\n${o.p.map(c).join('\n')}`).join('\n\n'), 26);
   body(c(L.priklad.h), L.priklad.p.map(c)); body(k.pohled, L.pohled.map(c));
   L.otazky.forEach((q, i) => { const o = micha(q.a.length, L.id + i); volby(snimek(`${k.ot1} ${i + 1}`, `${k.spr}: ${PISM[o.indexOf(0)]}. ${c(q.a[0])}\n${c(q.proc)}`), c(q.q), o.map(j => c(q.a[j])), 3.05); });
-  body(k.zkus, [c(L.badej.zkus)], '', 26); body(k.ptej, L.badej.ptej.map(x => c(x.q)), '', 26);
+  if (Po.length) { const s = snimek(k.zkus, c(L.badej.zkus)); Po.forEach((o, i) => { const x = .7 + i * 4.05; s.addImage({ data: o, x, y: 1.6, w: 3.8, h: 3.8 * 2 / 3, altText: c(L.badej.postup[i]) }); s.addText([{ text: `${i + 1}  `, options: { bold: true, color: B } }, { text: c(L.badej.postup[i]), options: { color: INK } }], { x, y: 4.35, w: 3.8, h: 2.3, fontFace: F, fontSize: 20, valign: 'top', margin: 0, fit: 'shrink' }); }); } else body(k.zkus, [c(L.badej.zkus)], '', 26); body(k.ptej, L.badej.ptej.map(x => c(x.q)), '', 26);
   const Z = zdroje(L), N = 18; for (let q = 0; q < Z.length; q += N) { const C = Z.slice(q, q + N); s = snimek(k.zdr); s.addText(C.map((u, i) => ({ text: u.length > 120 ? u.slice(0, 117) + '…' : u, options: { hyperlink: { url: u }, breakLine: i < C.length - 1 } })), { x: .7, y: 1.5, w: 11.9, h: 5.2, fontFace: F, fontSize: 12, valign: 'top', margin: 0 }); }
   body(k.pravo, [k.lic, k.ai], '', 22);
   return P.write({ outputType: 'blob' });
@@ -51,7 +60,7 @@ export async function prezentace(L, l) {
 
 export async function pdf(L, l) {
   const pis = n => fetch(new URL(`./pismo-${n}.ttf`, import.meta.url)).then(r => { if (!r.ok) throw Error('Nenačteno písmo'); return r.arrayBuffer(); });
-  const [O, a, b] = await Promise.all([obrazky(L, l), pis('text'), pis('tucne'), nacti('pdf-lib.min.js'), nacti('fontkit.umd.min.js')]), { PDFDocument, rgb, PDFString } = globalThis.PDFLib, k = T[l], c = o => o[l];
+  const [O, Po, a, b] = await Promise.all([obrazky(L, l), pokus(L, l), pis('text'), pis('tucne'), nacti('pdf-lib.min.js'), nacti('fontkit.umd.min.js')]), { PDFDocument, rgb, PDFString } = globalThis.PDFLib, k = T[l], c = o => o[l];
   const D = await PDFDocument.create(); D.registerFontkit(globalThis.fontkit); const f = await D.embedFont(a), F = await D.embedFont(b), hx = h => rgb(...[1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255)), B = hx(barva(L)), INK = hx('#1b2559'), SED = hx('#5b6480'), KR = 50, SIR = 595 - 2 * KR; D.setTitle(c(L.titul), { showInWindowTitleBar: true }); D.setAuthor(k.web); D.setLanguage(l);
   let s, y; const nova = () => { s = D.addPage([595, 842]); y = 842 - 52; }, misto = h => { if (y - h < 58) nova(); };
   const lam = (t, p, v, w) => { const r = []; for (const od of String(t).split('\n')) { let q = ''; for (const x of od.split(' ')) { const n = q ? q + ' ' + x : x; if (p.widthOfTextAtSize(n, v) > w && q) { r.push(q); q = x; } else q = n; } r.push(q); } return r; }; // zalomení řádků
@@ -63,7 +72,7 @@ export async function pdf(L, l) {
   const z = L.zahada, zo = micha(z.moznosti.length, L.id + 'z'); nadpis(k.tip, 17, 150); text(c(z.otazka), { p: F, v: 13 }); moznosti(zo.map(i => c(z.moznosti[i].t)), 1);
   nadpis(k.struc); L.kratce.forEach(x => text(c(x), { v: 13, za: 7 }));
   nova(); nadpis(k.nakres); { const w = 186, h = w * H / V, x = KR + w + 22, W = SIR - w - 22; L.nakres.kroky.forEach((q, i) => { misto(h + 14); const y0 = y; s.drawImage(I[i + 1], { x: KR, y: y0 - h, width: w, height: h }); y = y0 - 26; text(`${i + 1}. ${c(q.lenoch)}`, { p: F, v: 14, x, w: W, r: 1.3 }); text(c(q.popis), { x, w: W, b: SED }); y = y0 - h - 14; }); }
-  nova(); for (const o of L.text) { nadpis(c(o.h), 15); o.p.forEach(p => text(c(p))); } nadpis(c(L.priklad.h), 15); L.priklad.p.forEach(p => text(c(p))); nadpis(k.pohled, 15); L.pohled.forEach(p => text(c(p))); nadpis(k.zkus, 15); text(c(L.badej.zkus));
+  nova(); for (const o of L.text) { nadpis(c(o.h), 15); o.p.forEach(p => text(c(p))); } nadpis(c(L.priklad.h), 15); L.priklad.p.forEach(p => text(c(p))); nadpis(k.pohled, 15); L.pohled.forEach(p => text(c(p))); nadpis(k.zkus, 15, 190); if (Po.length) { const w = (SIR - 24) / 3, h = w * 2 / 3, N = L.badej.postup.map((x, i) => lam(`${i + 1}. ${c(x)}`, f, 10.5, w)), v = h + 10 + Math.max(...N.map(r => r.length)) * 14.5; misto(v); for (const [i, o] of Po.entries()) { const x = KR + i * (w + 12); s.drawImage(await D.embedJpg(o), { x, y: y - h, width: w, height: h }); N[i].forEach((q, j) => s.drawText(q, { x, y: y - h - 15 - j * 14.5, size: 10.5, font: f, color: INK })); } y -= v + 8; } else text(c(L.badej.zkus));
   nova(); nadpis(k.ot); L.otazky.forEach((q, i) => { const o = micha(q.a.length, L.id + i); misto(100); text(`${i + 1}. ${c(q.q)}`, { p: F, za: 4 }); moznosti(o.map(j => c(q.a[j]))); });
   nova(); nadpis(k.odp); text(`${k.tipo} ${PISM[zo.indexOf(0)]}. ${c(z.moznosti[0].t)}`, { p: F, za: 3 }); text(c(z.odpoved)); for (const i of zo.filter(i => i)) text(`${PISM[zo.indexOf(i)]}: ${c(z.moznosti[i].proc)}`, { v: 10, za: 4, b: SED }); y -= 8;
   L.otazky.forEach((q, i) => { const o = micha(q.a.length, L.id + i); text(`${i + 1}. ${PISM[o.indexOf(0)]}. ${c(q.a[0])}`, { p: F, za: 3 }); text(c(q.proc), { v: 10.5 }); });

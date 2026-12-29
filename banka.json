@@ -1,18 +1,7 @@
 {
- "kdy": "2026-12-29T09:40",
+ "kdy": "2026-12-29T10:30",
  "modelu": 297,
  "dny": [
-  {
-   "id": "priliv",
-   "datum": "2026-12-28",
-   "text": true,
-   "obraz": true,
-   "overeno": true,
-   "zdroju": 19,
-   "fakt": 67,
-   "vady": [],
-   "nove": []
-  },
   {
    "id": "slepa-skvrna",
    "datum": "2026-12-29",
@@ -38,7 +27,15 @@
    "zdroju": 27,
    "fakt": 94,
    "vady": [],
-   "nove": []
+   "nove": [
+    "delo2",
+    "delo2",
+    "vasa_lod",
+    "delo2",
+    "delo2",
+    "delo2",
+    "delo2"
+   ]
   },
   {
    "id": "pouste",
@@ -60,7 +57,27 @@
    "zdroju": 19,
    "fakt": 77,
    "vady": [],
-   "nove": []
+   "nove": [
+    "velka_lod",
+    "stara_lod",
+    "nosic",
+    "nosic",
+    "nosic",
+    "lod_k",
+    "portal",
+    "pruhledna",
+    "kamion_prazdny",
+    "lodka_mala",
+    "lodka_mala",
+    "lodka_mala",
+    "lodka_mala",
+    "lodka_mala",
+    "lod4",
+    "kam4",
+    "vag4",
+    "bedna4",
+    "bedna4"
+   ]
   },
   {
    "id": "tma",
@@ -82,7 +99,19 @@
    "zdroju": 16,
    "fakt": 93,
    "vady": [],
-   "nove": []
+   "nove": [
+    "zaludek_velky",
+    "spiralova",
+    "hlen_sit",
+    "bunky_steny",
+    "spiralova",
+    "bunky_steny_z",
+    "bila_krvinka",
+    "panacek",
+    "panacek_c",
+    "panacek",
+    "panacek_c"
+   ]
   },
   {
    "id": "letadlo",
