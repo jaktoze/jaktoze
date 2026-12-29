@@ -16,6 +16,7 @@ try: GC = json.load(open(K / 'nastaveni.json')).get('goatcounter', '')
 except Exception: GC = ''
 GC = GC if re.fullmatch(r'[a-z0-9-]{2,50}', GC or '') else ''
 POCET = f'''<script>(()=>{{const n=navigator;if(n.webdriver||n.globalPrivacyControl||n.doNotTrack==='1')return;try{{if(localStorage.getItem('spravce-klic'))return}}catch{{}}let r='';try{{const u=new URL(document.referrer);if(u.host!==location.host)r=u.origin}}catch{{}}fetch('https://{GC}.goatcounter.com/count?p='+encodeURIComponent(location.pathname)+(r?'&r='+encodeURIComponent(r):'')+'&rnd='+Math.random().toString(36).slice(2),{{mode:'no-cors',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer'}}).catch(()=>{{}})}})()</script>''' if GC else ''
+STYL = re.search(r'href="((?:styl|vzhled)\.css[^"]*)"', open(K / 'index.html', encoding='utf-8').read())[1]
 PISMO = re.search(r'<style>(@font-face.*?)</style>', open(K / 'index.html', encoding='utf-8').read(), re.S)[1].replace('url(pisma/', 'url(/pisma/')
 def stranka(l, titul, popis, cesta, telo, obr='/og.jpg', druha=None, ld=None, typ='article'):
     return f'''<!DOCTYPE html>
@@ -25,7 +26,7 @@ def stranka(l, titul, popis, cesta, telo, obr='/og.jpg', druha=None, ld=None, ty
 <meta property="og:site_name" content="Jaktože…?"><meta property="og:type" content="{typ}"><meta property="og:url" content="{WEB}{cesta}"><meta property="og:title" content="{e(titul)}"><meta property="og:description" content="{e(kratky(popis))}"><meta property="og:image" content="{WEB}{obr}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/ikona-180.png" type="image/png"><link rel="apple-touch-icon" href="/ikona-180.png"><meta name="theme-color" content="#ffffff">
 {f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}</script>' if ld else ''}
-<style>{PISMO}</style><link rel="stylesheet" href="/vzhled.css"></head><body class="ctu">
+<style>{PISMO}</style><link rel="stylesheet" href="/{STYL}"></head><body class="ctu">
 <header class="hl"><a class="zn" href="/" aria-label="Jaktože…?"><i>jak</i><i>to</i><i>že</i><b>…?</b></a><nav><a href="/lekce/{'en/' if l == 'en' else ''}">{T[l]['cely']}</a>{f'<a href="{druha[1 if l == "cs" else 0][1]}" hreflang="{"en" if l == "cs" else "cs"}">{T[l]["jiny"]}</a>' if druha else ''}</nav></header>
 {telo}{POCET}
 </body></html>
