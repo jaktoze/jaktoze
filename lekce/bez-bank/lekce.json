@@ -1,0 +1,5196 @@
+{
+ "id": "bez-bank",
+ "datum": "2027-01-01",
+ "styl": "skicak",
+ "znak": {
+  "typ": "jmeno",
+  "dily": [
+   [
+    "obdelnik",
+    "#d9f0ff",
+    -0.55,
+    -0.3,
+    1.1,
+    0.62,
+    0.05
+   ],
+   [
+    "cara",
+    "#7f93b8",
+    [
+     [
+      -0.4,
+      0.12
+     ],
+     [
+      0.1,
+      0.12
+     ]
+    ],
+    0.06
+   ],
+   [
+    "krivka",
+    "#1b2559",
+    [
+     [
+      0.0,
+      -0.14
+     ],
+     [
+      0.12,
+      -0.04
+     ],
+     [
+      0.24,
+      -0.16
+     ],
+     [
+      0.4,
+      -0.08
+     ]
+    ],
+    0.06
+   ]
+  ]
+ },
+ "obor": {
+  "cs": "peníze a společnost",
+  "en": "money and society"
+ },
+ "barvy": {
+  "pozadi": "#06231a",
+  "pozadi2": "#17694a",
+  "akcent": "#ffd98a"
+ },
+ "titul": {
+  "cs": "Půl roku bez bank",
+  "en": "Half a year without banks"
+ },
+ "uvod": {
+  "cs": "V květnu 1970 zavřely v Irsku hlavní banky a zůstaly zavřené přes půl roku. Obchody ale dál prodávaly a továrny vyráběly.",
+  "en": "In May 1970 the main banks in Ireland closed and stayed shut for over half a year. Yet shops kept selling and factories kept working."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Čím Irové v roce 1970 většinou platili, když jim hlavní banky půl roku nevydaly ani libru?",
+   "en": "How did the Irish mostly pay in 1970, when the main banks gave out no money for half a year?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Papírovými sliby, že zaplatí později",
+     "en": "With paper promises to pay later"
+    }
+   },
+   {
+    "t": {
+     "cs": "Novými bankovkami od státu",
+     "en": "With new banknotes from the state"
+    },
+    "proc": {
+     "cs": "Centrální banka neměla jak dostat mezi lidi víc bankovek. Rozdávaly je právě ty zavřené banky.",
+     "en": "The central bank had no practical way to get more notes to people. The closed banks were the ones that handed them out."
+    }
+   },
+   {
+    "t": {
+     "cs": "Britskými librami ze Severního Irska",
+     "en": "With British pounds from Northern Ireland"
+    },
+    "proc": {
+     "cs": "Britských liber v oběhu přibylo z 5 na asi 40 milionů. Pomohly, ale na většinu plateb nestačily.",
+     "en": "British pounds in circulation rose from 5 to about 40 million. They helped, but were not enough for most payments."
+    }
+   },
+   {
+    "t": {
+     "cs": "Výměnou zboží za zboží",
+     "en": "By swapping goods for goods"
+    },
+    "proc": {
+     "cs": "Pekař by musel najít někoho, kdo chce chleba a zrovna má to, co on potřebuje. Irové měli pohodlnější cestu.",
+     "en": "A baker would have to find someone who wants bread and happens to have what he needs. The Irish had an easier way."
+    }
+   },
+   {
+    "t": {
+     "cs": "Přes účty na poště",
+     "en": "Through post office accounts"
+    },
+    "proc": {
+     "cs": "Poštovní spořitelna fungovala a vklady v ní rostly. Běžné účty na placení ale nevedla.",
+     "en": "The post office savings bank was open and its deposits grew. But it did not offer full current accounts for payments."
+    }
+   },
+   {
+    "t": {
+     "cs": "Půjčkami od zahraničních bank",
+     "en": "With loans from foreign banks"
+    },
+    "proc": {
+     "cs": "Zahraniční banky pomáhaly hlavně firmám s dovozem a vývozem. Nákup v krámě neřešily.",
+     "en": "Foreign banks mostly helped companies with imports and exports. They did not deal with everyday shopping."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Hotovost nezmizela, jen jí nebylo dost.",
+    "en": "Cash did not vanish, there was just not enough of it."
+   },
+   {
+    "cs": "Lidé měli doma knížku lístků, na které psali bance, komu má kolik vyplatit.",
+    "en": "People had a booklet of slips at home, on which they told the bank whom to pay and how much."
+   },
+   {
+    "cs": "Kdo takový lístek přijal, musel čekat, až banka otevře.",
+    "en": "Whoever accepted such a slip had to wait until the bank opened."
+   },
+   {
+    "cs": "Nejlíp poznal dobrý lístek hostinský, který zákazníka znal roky.",
+    "en": "The best judge of a slip was a publican who had known the customer for years."
+   }
+  ],
+  "odpoved": {
+   "cs": "Psali si dál šeky (lístky, kterými bance nařizuješ, ať někomu vyplatí peníze). Banka je proplatit nemohla, a tak kolovaly jako slib. Lidé je brali, protože se znali.",
+   "en": "They went on writing cheques (slips that tell a bank to pay someone). The bank could not pay them out, so they circulated as promises. People took them because they knew each other."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Hlavní irské banky se zavřely od 1. května do 17. listopadu 1970. Zaměstnanci se s vedením přeli o platy.",
+   "en": "Ireland’s main banks were closed from 1 May to 17 November 1970. Staff and management were in dispute over pay."
+  },
+  {
+   "cs": "Lidé si dál psali šeky, i když je nikdo neproplácel. Šek koloval jako slib, že se jednou zaplatí.",
+   "en": "People kept writing cheques although nobody paid them out. A cheque passed around as a promise to pay one day."
+  },
+  {
+   "cs": "Obchod se nezastavil. Přibylo ale podvodů a nesplacených dluhů a tlak s každým měsícem rostl.",
+   "en": "Trade did not stop. But fraud and unpaid debts went up, and the strain grew month by month."
+  }
+ ],
+ "nakres": {
+  "kresba": {
+   "prvky": {
+    "kop": {
+     "typ": "kopce",
+     "pos": [
+      0,
+      -1.6
+     ],
+     "vlna": 0.22,
+     "delka": 1,
+     "barva": "#8fd18b"
+    },
+    "mr": {
+     "typ": "mrak",
+     "pos": [
+      -1.55,
+      2.2
+     ],
+     "m": 0.6,
+     "vznaseni": 0.05
+    },
+    "b0": {
+     "typ": "banka",
+     "dily": [
+      [
+       "obdelnik",
+       "#dfe4f2",
+       -1.25,
+       0,
+       2.5,
+       0.18,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#f4f6fc",
+       -1.1,
+       0.18,
+       2.2,
+       1.15,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#8a5a34",
+       -0.24,
+       0.18,
+       0.48,
+       0.82,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -1.0,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.58,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.38,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.8,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "tvar",
+       "#5ab8ff",
+       [
+        [
+         -1.35,
+         1.33
+        ],
+        [
+         1.35,
+         1.33
+        ],
+        [
+         0,
+         1.95
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       1.55,
+       0.13
+      ]
+     ],
+     "pos": [
+      0.35,
+      -1.5
+     ],
+     "m": 1.35,
+     "videt": 1,
+     "vrstva": 1
+    },
+    "p0": {
+     "typ": "prkna",
+     "dily": [
+      [
+       "cara",
+       "#8a5a34",
+       [
+        [
+         -0.55,
+         0.3
+        ],
+        [
+         0.55,
+         1.15
+        ]
+       ],
+       0.17
+      ],
+      [
+       "cara",
+       "#8a5a34",
+       [
+        [
+         -0.55,
+         1.15
+        ],
+        [
+         0.55,
+         0.3
+        ]
+       ],
+       0.17
+      ]
+     ],
+     "pos": [
+      0.35,
+      -1.35
+     ],
+     "m": 1.35,
+     "videt": 1,
+     "vrstva": 2
+    },
+    "c0": {
+     "typ": "clovek",
+     "pos": [
+      -1.75,
+      -1.75
+     ],
+     "m": 1.05,
+     "barva": "#ff4a5f",
+     "videt": 1,
+     "vrstva": 3,
+     "kolebani": 1.5
+    },
+    "s0": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      -1.05,
+      -0.35
+     ],
+     "m": 0.55,
+     "videt": 1,
+     "vrstva": 5,
+     "kolebani": 4,
+     "vznaseni": 0.04
+    },
+    "z1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       16,
+       -3.3
+      ],
+      [
+       16,
+       -1.5
+      ],
+      [
+       24,
+       -1.5
+      ],
+      [
+       24,
+       -3.3
+      ]
+     ],
+     "barva": "#a9dca4",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "c1": {
+     "typ": "clovek",
+     "pos": [
+      18.0,
+      -1.5
+     ],
+     "m": 1.1,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "c2": {
+     "typ": "clovek",
+     "pos": [
+      19.95,
+      -1.5
+     ],
+     "m": 1.1,
+     "barva": "#5fcb6d",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b1": {
+     "typ": "banka",
+     "dily": [
+      [
+       "obdelnik",
+       "#dfe4f2",
+       -1.25,
+       0,
+       2.5,
+       0.18,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#f4f6fc",
+       -1.1,
+       0.18,
+       2.2,
+       1.15,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#8a5a34",
+       -0.24,
+       0.18,
+       0.48,
+       0.82,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -1.0,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.58,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.38,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.8,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "tvar",
+       "#5ab8ff",
+       [
+        [
+         -1.35,
+         1.33
+        ],
+        [
+         1.35,
+         1.33
+        ],
+        [
+         0,
+         1.95
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       1.55,
+       0.13
+      ]
+     ],
+     "pos": [
+      21.7,
+      -1.5
+     ],
+     "m": 0.72,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "a1": {
+     "typ": "sipka",
+     "od": [
+      18.4,
+      0.75
+     ],
+     "do": [
+      19.6,
+      0.75
+     ],
+     "tl": 0.13,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "a2": {
+     "typ": "sipka",
+     "od": [
+      20.3,
+      0.75
+     ],
+     "do": [
+      21.5,
+      0.75
+     ],
+     "tl": 0.13,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "s1": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      19.0,
+      1.35
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 5,
+     "kolebani": 3
+    },
+    "s2": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      20.9,
+      1.35
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 5,
+     "kolebani": 3,
+     "faze": 1
+    },
+    "mi": {
+     "typ": "mince",
+     "n": 5,
+     "pos": [
+      20.7,
+      -1.5
+     ],
+     "m": 0.5,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "z2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       36,
+       -3.3
+      ],
+      [
+       36,
+       -1.5
+      ],
+      [
+       44,
+       -1.5
+      ],
+      [
+       44,
+       -3.3
+      ]
+     ],
+     "barva": "#a9dca4",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "b2": {
+     "typ": "banka",
+     "dily": [
+      [
+       "obdelnik",
+       "#dfe4f2",
+       -1.25,
+       0,
+       2.5,
+       0.18,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#f4f6fc",
+       -1.1,
+       0.18,
+       2.2,
+       1.15,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#8a5a34",
+       -0.24,
+       0.18,
+       0.48,
+       0.82,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -1.0,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.58,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.38,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.8,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "tvar",
+       "#5ab8ff",
+       [
+        [
+         -1.35,
+         1.33
+        ],
+        [
+         1.35,
+         1.33
+        ],
+        [
+         0,
+         1.95
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       1.55,
+       0.13
+      ]
+     ],
+     "pos": [
+      40.5,
+      -1.5
+     ],
+     "m": 1.35,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "p2": {
+     "typ": "prkna",
+     "dily": [
+      [
+       "cara",
+       "#8a5a34",
+       [
+        [
+         -0.55,
+         0.3
+        ],
+        [
+         0.55,
+         1.15
+        ]
+       ],
+       0.17
+      ],
+      [
+       "cara",
+       "#8a5a34",
+       [
+        [
+         -0.55,
+         1.15
+        ],
+        [
+         0.55,
+         0.3
+        ]
+       ],
+       0.17
+      ]
+     ],
+     "pos": [
+      40.5,
+      -1.35
+     ],
+     "m": 1.35,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "c3": {
+     "typ": "clovek",
+     "pos": [
+      38.35,
+      -1.5
+     ],
+     "m": 1.1,
+     "barva": "#5fcb6d",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "s3": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      38.95,
+      -0.15
+     ],
+     "m": 0.75,
+     "videt": 0,
+     "vrstva": 5,
+     "kolebani": 3
+    },
+    "z3": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       56,
+       -3.3
+      ],
+      [
+       56,
+       -1.5
+      ],
+      [
+       64,
+       -1.5
+      ],
+      [
+       64,
+       -3.3
+      ]
+     ],
+     "barva": "#a9dca4",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "d1": {
+     "typ": "clovek",
+     "pos": [
+      57.95,
+      -1.5
+     ],
+     "m": 1.05,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "d2": {
+     "typ": "clovek",
+     "pos": [
+      59.35,
+      -1.5
+     ],
+     "m": 1.05,
+     "barva": "#5fcb6d",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "d3": {
+     "typ": "clovek",
+     "pos": [
+      60.7,
+      -1.5
+     ],
+     "m": 1.05,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "d4": {
+     "typ": "clovek",
+     "pos": [
+      62.05,
+      -1.5
+     ],
+     "m": 1.05,
+     "barva": "#a98bf0",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "s4": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      57.95,
+      0.85
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "dr": {
+     "typ": "cara",
+     "body": [
+      [
+       57.95,
+       0.85
+      ],
+      [
+       62.05,
+       0.85
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.05,
+     "barva": "#8f97b3",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "z4": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       76,
+       -3.5
+      ],
+      [
+       76,
+       -1.7
+      ],
+      [
+       84,
+       -1.7
+      ],
+      [
+       84,
+       -3.5
+      ]
+     ],
+     "barva": "#a9dca4",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "h1": {
+     "typ": "hospoda",
+     "dily": [
+      [
+       "obdelnik",
+       "#e9c48f",
+       -0.95,
+       0,
+       1.9,
+       1.15,
+       0.02
+      ],
+      [
+       "tvar",
+       "#5fcb6d",
+       [
+        [
+         -1.12,
+         1.15
+        ],
+        [
+         1.12,
+         1.15
+        ],
+        [
+         0.85,
+         1.65
+        ],
+        [
+         -0.85,
+         1.65
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#8a5a34",
+       -0.7,
+       0,
+       0.42,
+       0.78,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#fff3c4",
+       0.02,
+       0.35,
+       0.62,
+       0.46,
+       0.03
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.95,
+         1.05
+        ],
+        [
+         1.35,
+         1.05
+        ]
+       ],
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#ffd21f",
+       1.12,
+       0.55,
+       0.3,
+       0.38,
+       0.04
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       1.1,
+       0.87,
+       0.34,
+       0.12,
+       0.05
+      ]
+     ],
+     "pos": [
+      80.1,
+      -1.7
+     ],
+     "m": 1.95,
+     "videt": 0,
+     "vrstva": 0.7,
+     "a": 0.35
+    },
+    "pu": {
+     "typ": "pult",
+     "dily": [
+      [
+       "obdelnik",
+       "#8a5a34",
+       -1.5,
+       0,
+       3,
+       0.95,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#b98048",
+       -1.65,
+       0.9,
+       3.3,
+       0.2,
+       0.04
+      ]
+     ],
+     "pos": [
+      80.75,
+      -1.7
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "ho": {
+     "typ": "clovek",
+     "pos": [
+      81.2,
+      -1.35
+     ],
+     "m": 1.25,
+     "barva": "#5fcb6d",
+     "videt": 0,
+     "vrstva": 3,
+     "vlasy": "#c9cfe0"
+    },
+    "ko": {
+     "typ": "korbel",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffd21f",
+       -0.2,
+       0,
+       0.4,
+       0.5,
+       0.05
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.23,
+       0.45,
+       0.46,
+       0.16,
+       0.07
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.2,
+         0.4
+        ],
+        [
+         0.38,
+         0.36
+        ],
+        [
+         0.38,
+         0.14
+        ],
+        [
+         0.2,
+         0.1
+        ]
+       ],
+       0.05
+      ]
+     ],
+     "pos": [
+      80.2,
+      -0.68
+     ],
+     "m": 0.9,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "zk": {
+     "typ": "clovek",
+     "pos": [
+      78.35,
+      -1.7
+     ],
+     "m": 1.2,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.5
+    },
+    "s5": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      79.35,
+      0.0
+     ],
+     "m": 0.75,
+     "videt": 0,
+     "vrstva": 5,
+     "kolebani": 3
+    },
+    "bu": {
+     "typ": "bublina",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -0.95,
+         0.1
+        ],
+        [
+         -0.8,
+         0.5
+        ],
+        [
+         0,
+         0.62
+        ],
+        [
+         0.8,
+         0.5
+        ],
+        [
+         0.95,
+         0.1
+        ],
+        [
+         0.8,
+         -0.3
+        ],
+        [
+         0,
+         -0.42
+        ],
+        [
+         -0.8,
+         -0.3
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.35,
+       -0.62,
+       0.12
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.45,
+       -0.85,
+       0.07
+      ]
+     ],
+     "pos": [
+      80.55,
+      1.75
+     ],
+     "m": 1.0,
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.04
+    },
+    "fa": {
+     "typ": "fajfka",
+     "pos": [
+      80.55,
+      1.85
+     ],
+     "m": 0.6,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "z5": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       96,
+       -3.3
+      ],
+      [
+       96,
+       -1.5
+      ],
+      [
+       104,
+       -1.5
+      ],
+      [
+       104,
+       -3.3
+      ]
+     ],
+     "barva": "#a9dca4",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "hr": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      100.35,
+      -1.25
+     ],
+     "m": 0.78,
+     "kopie": [
+      [
+       -2.04,
+       0.0,
+       1
+      ],
+      [
+       -1.02,
+       0.05,
+       1
+      ],
+      [
+       0.0,
+       0.0,
+       1
+      ],
+      [
+       1.02,
+       0.05,
+       1
+      ],
+      [
+       2.04,
+       0.0,
+       1
+      ],
+      [
+       -2.04,
+       0.41,
+       1
+      ],
+      [
+       -1.02,
+       0.36,
+       1
+      ],
+      [
+       0.0,
+       0.41,
+       1
+      ],
+      [
+       1.02,
+       0.36,
+       1
+      ],
+      [
+       2.04,
+       0.41,
+       1
+      ],
+      [
+       -2.04,
+       0.72,
+       1
+      ],
+      [
+       -1.02,
+       0.77,
+       1
+      ],
+      [
+       0.0,
+       0.72,
+       1
+      ],
+      [
+       1.02,
+       0.77,
+       1
+      ],
+      [
+       2.04,
+       0.72,
+       1
+      ],
+      [
+       -2.04,
+       1.13,
+       1
+      ],
+      [
+       -1.02,
+       1.08,
+       1
+      ],
+      [
+       0.0,
+       1.13,
+       1
+      ],
+      [
+       1.02,
+       1.08,
+       1
+      ],
+      [
+       2.04,
+       1.13,
+       1
+      ],
+      [
+       -2.04,
+       1.44,
+       1
+      ],
+      [
+       -1.02,
+       1.49,
+       1
+      ],
+      [
+       0.0,
+       1.44,
+       1
+      ],
+      [
+       1.02,
+       1.49,
+       1
+      ],
+      [
+       2.04,
+       1.44,
+       1
+      ],
+      [
+       -2.04,
+       1.85,
+       1
+      ],
+      [
+       -1.02,
+       1.8,
+       1
+      ],
+      [
+       0.0,
+       1.85,
+       1
+      ],
+      [
+       1.02,
+       1.8,
+       1
+      ],
+      [
+       2.04,
+       1.85,
+       1
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 4,
+     "postup": 0.17
+    },
+    "h5": {
+     "typ": "hodiny",
+     "pos": [
+      97.95,
+      1.6
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "kolebani": 2,
+     "vrstva": 3
+    },
+    "c5": {
+     "typ": "clovek",
+     "pos": [
+      97.9,
+      -1.5
+     ],
+     "m": 1.1,
+     "barva": "#5fcb6d",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "z6": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       116,
+       -3.3
+      ],
+      [
+       116,
+       -1.5
+      ],
+      [
+       124,
+       -1.5
+      ],
+      [
+       124,
+       -3.3
+      ]
+     ],
+     "barva": "#a9dca4",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "b6": {
+     "typ": "banka",
+     "dily": [
+      [
+       "obdelnik",
+       "#dfe4f2",
+       -1.25,
+       0,
+       2.5,
+       0.18,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#f4f6fc",
+       -1.1,
+       0.18,
+       2.2,
+       1.15,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#8a5a34",
+       -0.24,
+       0.18,
+       0.48,
+       0.82,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -1.0,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.58,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.38,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.8,
+       0.18,
+       0.2,
+       1.15,
+       0.03
+      ],
+      [
+       "tvar",
+       "#5ab8ff",
+       [
+        [
+         -1.35,
+         1.33
+        ],
+        [
+         1.35,
+         1.33
+        ],
+        [
+         0,
+         1.95
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       1.55,
+       0.13
+      ]
+     ],
+     "pos": [
+      120,
+      -1.5
+     ],
+     "m": 1.05,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "s6": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      118.3,
+      0.95
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 5,
+     "kolebani": 3
+    },
+    "s7": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      118.3,
+      -0.35
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 5,
+     "kolebani": 3,
+     "faze": 1
+    },
+    "s8": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      118.3,
+      -1.15
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "s9": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      121.75,
+      -0.45
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 5,
+     "kolebani": 3
+    },
+    "kr": {
+     "typ": "krizek",
+     "pos": [
+      121.75,
+      -0.45
+     ],
+     "m": 0.65,
+     "videt": 0,
+     "vrstva": 6
+    },
+    "m6": {
+     "typ": "mince",
+     "n": 8,
+     "pos": [
+      121.75,
+      -1.5
+     ],
+     "m": 0.75,
+     "videt": 0,
+     "vrstva": 4
+    }
+   },
+   "uvod": {
+    "kamera": [
+     -0.15,
+     0.1,
+     5,
+     5.2
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "b0": {
+       "videt": 0
+      },
+      "p0": {
+       "videt": 0
+      },
+      "c0": {
+       "videt": 0
+      },
+      "s0": {
+       "videt": 0
+      },
+      "kop": {
+       "videt": 0
+      },
+      "mr": {
+       "videt": 0
+      },
+      "z1": {
+       "videt": 1
+      },
+      "c1": {
+       "videt": 1
+      },
+      "c2": {
+       "videt": 1
+      },
+      "b1": {
+       "videt": 1
+      },
+      "a1": {
+       "videt": 1
+      },
+      "a2": {
+       "videt": 1
+      },
+      "s1": {
+       "videt": 1
+      },
+      "s2": {
+       "videt": 1
+      },
+      "mi": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      0.0,
+      5.4,
+      4.6
+     ]
+    },
+    {
+     "zmeny": {
+      "z1": {
+       "videt": 0
+      },
+      "c1": {
+       "videt": 0
+      },
+      "c2": {
+       "videt": 0
+      },
+      "b1": {
+       "videt": 0
+      },
+      "a1": {
+       "videt": 0
+      },
+      "a2": {
+       "videt": 0
+      },
+      "s1": {
+       "videt": 0
+      },
+      "s2": {
+       "videt": 0
+      },
+      "mi": {
+       "videt": 0
+      },
+      "z2": {
+       "videt": 1
+      },
+      "b2": {
+       "videt": 1
+      },
+      "c3": {
+       "videt": 1
+      },
+      "s3": {
+       "videt": 1
+      },
+      "p2": {
+       "m": 0.05
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Zavři banku",
+       "en": "Close the bank"
+      },
+      "zmeny": {
+       "p2": {
+        "videt": 1,
+        "m": 1.35
+       }
+      },
+      "tempo": 1.4
+     },
+     "kamera": [
+      40,
+      -0.05,
+      5.4,
+      4.6
+     ]
+    },
+    {
+     "zmeny": {
+      "z2": {
+       "videt": 0
+      },
+      "b2": {
+       "videt": 0
+      },
+      "p2": {
+       "videt": 0
+      },
+      "c3": {
+       "videt": 0
+      },
+      "s3": {
+       "videt": 0
+      },
+      "z3": {
+       "videt": 1
+      },
+      "d1": {
+       "videt": 1
+      },
+      "d2": {
+       "videt": 1
+      },
+      "d3": {
+       "videt": 1
+      },
+      "d4": {
+       "videt": 1
+      },
+      "s4": {
+       "videt": 1
+      },
+      "dr": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Pošli šek dál",
+       "en": "Pass the cheque on"
+      },
+      "zmeny": {
+       "s4": {
+        "pos": [
+         62.05,
+         0.85
+        ]
+       }
+      },
+      "tempo": 3.4
+     },
+     "kamera": [
+      60,
+      -0.1,
+      5.6,
+      4.4
+     ]
+    },
+    {
+     "zmeny": {
+      "z3": {
+       "videt": 0
+      },
+      "d1": {
+       "videt": 0
+      },
+      "d2": {
+       "videt": 0
+      },
+      "d3": {
+       "videt": 0
+      },
+      "d4": {
+       "videt": 0
+      },
+      "s4": {
+       "videt": 0
+      },
+      "dr": {
+       "videt": 0
+      },
+      "z4": {
+       "videt": 1
+      },
+      "pu": {
+       "videt": 1
+      },
+      "ho": {
+       "videt": 1
+      },
+      "ko": {
+       "videt": 1
+      },
+      "zk": {
+       "videt": 1
+      },
+      "s5": {
+       "videt": 1
+      },
+      "bu": {
+       "videt": 1
+      },
+      "fa": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      80,
+      0.1,
+      5.4,
+      4.9
+     ]
+    },
+    {
+     "zmeny": {
+      "z4": {
+       "videt": 0
+      },
+      "pu": {
+       "videt": 0
+      },
+      "ho": {
+       "videt": 0
+      },
+      "ko": {
+       "videt": 0
+      },
+      "zk": {
+       "videt": 0
+      },
+      "s5": {
+       "videt": 0
+      },
+      "bu": {
+       "videt": 0
+      },
+      "fa": {
+       "videt": 0
+      },
+      "z5": {
+       "videt": 1
+      },
+      "hr": {
+       "videt": 1
+      },
+      "h5": {
+       "videt": 1
+      },
+      "c5": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Nech běžet měsíce",
+       "en": "Let months pass"
+      },
+      "zmeny": {
+       "hr": {
+        "postup": 1
+       },
+       "h5": {
+        "rot": -360
+       }
+      },
+      "tempo": 3.4
+     },
+     "kamera": [
+      100,
+      0.0,
+      5.6,
+      4.9
+     ]
+    },
+    {
+     "zmeny": {
+      "z5": {
+       "videt": 0
+      },
+      "hr": {
+       "videt": 0
+      },
+      "h5": {
+       "videt": 0
+      },
+      "c5": {
+       "videt": 0
+      },
+      "z6": {
+       "videt": 1
+      },
+      "b6": {
+       "videt": 1
+      },
+      "s6": {
+       "videt": 1
+      },
+      "s7": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Otevři banku",
+       "en": "Open the bank"
+      },
+      "zmeny": {
+       "s6": {
+        "pos": [
+         120,
+         -0.8
+        ],
+        "m": 0.1,
+        "a": 0
+       },
+       "s7": {
+        "pos": [
+         120,
+         -1.0
+        ],
+        "m": 0.1,
+        "a": 0
+       },
+       "m6": {
+        "videt": 1
+       },
+       "s9": {
+        "videt": 1
+       },
+       "kr": {
+        "videt": 1
+       }
+      },
+      "tempo": 2.4
+     },
+     "kamera": [
+      120,
+      -0.1,
+      5.4,
+      4.6
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "zákazník",
+      "en": "customer"
+     },
+     "u": [
+      18.0,
+      -1.8
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "obchodník",
+      "en": "shopkeeper"
+     },
+     "u": [
+      19.95,
+      -1.8
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "banka",
+      "en": "bank"
+     },
+     "u": [
+      21.7,
+      -1.8
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "šek",
+      "en": "cheque"
+     },
+     "u": [
+      19.95,
+      1.95
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "obchodník",
+      "en": "shopkeeper"
+     },
+     "u": [
+      38.4,
+      -1.8
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "zavřeno",
+      "en": "closed"
+     },
+     "u": [
+      40.5,
+      1.6
+     ],
+     "od": 1,
+     "do": 1,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "zákazník",
+      "en": "customer"
+     },
+     "u": [
+      57.95,
+      -1.8
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "hospoda",
+      "en": "pub"
+     },
+     "u": [
+      59.35,
+      -1.8
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "pekař",
+      "en": "baker"
+     },
+     "u": [
+      60.7,
+      -1.8
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "dělník",
+      "en": "worker"
+     },
+     "u": [
+      62.05,
+      -1.8
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "„toho znám“",
+      "en": "“I know him”"
+     },
+     "u": [
+      80.55,
+      2.62
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "šek",
+      "en": "cheque"
+     },
+     "u": [
+      79.3,
+      -0.55
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "neproplacené šeky",
+      "en": "unpaid cheques"
+     },
+     "u": [
+      100.35,
+      -1.75
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "proplaceno",
+      "en": "paid out"
+     },
+     "u": [
+      121.75,
+      -1.95
+     ],
+     "od": 5,
+     "do": 5,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "nekrytý šek",
+      "en": "bad cheque"
+     },
+     "u": [
+      121.75,
+      0.1
+     ],
+     "od": 5,
+     "do": 5,
+     "jen": 1
+    }
+   ]
+  },
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Za běžných časů zákazník napíše šek a dá ho obchodníkovi. Ten ho zanese do banky. Banka mu vyplatí peníze ze zákazníkova účtu.",
+     "en": "In normal times a customer writes a cheque and gives it to the shopkeeper. He takes it to the bank. The bank pays him from the customer’s account."
+    },
+    "lenoch": {
+     "cs": "Šek je lístek, za který banka vyplatí peníze.",
+     "en": "A cheque is a slip the bank exchanges for money."
+    }
+   },
+   {
+    "popis": {
+     "cs": "V květnu 1970 hlavní banky zavřely. Obchodník drží šek, ale nemá ho kde vyměnit za peníze. Neví ani, kdy to půjde.",
+     "en": "In May 1970 the main banks closed. The shopkeeper holds a cheque but has nowhere to exchange it for money. He does not even know when he will."
+    },
+    "lenoch": {
+     "cs": "Banka zavřela a šek nikdo neproplatí.",
+     "en": "The bank has closed and nobody pays out the cheque."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Lidé si začali pomáhat sami. Kdo šek dostal, mohl jím zaplatit někomu dalšímu. Jeden lístek tak zaplatil několik nákupů, i když banka nevydala nic.",
+     "en": "People found their own way. Whoever got a cheque could use it to pay someone else. One slip paid for several purchases, although the bank gave out nothing."
+    },
+    "lenoch": {
+     "cs": "Šek šel z ruky do ruky a platilo se jím jako penězi.",
+     "en": "The cheque went from hand to hand and worked like money."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Pokud za šekem nejsou peníze, prodělá ten, kdo ho drží. Hostinský své hosty znal roky. Věděl, čí šek vzít a čí radši ne.",
+     "en": "If there is no money behind a cheque, its holder loses out. A publican had known his regulars for years and knew whose cheque to take."
+    },
+    "lenoch": {
+     "cs": "Hostinský věděl, čí šek je dobrý, protože hosty znal.",
+     "en": "The publican knew whose cheque was good, because he knew his guests."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Nikdo šeky neproplácel, a tak se hromadily. Podle odhadu jich bylo kolem deseti milionů, za tři až pět miliard liber. S hromadou rostlo i riziko.",
+     "en": "Nobody paid the cheques out, so they piled up. Estimates speak of around ten million, worth three to five billion pounds. The risk grew with the pile."
+    },
+    "lenoch": {
+     "cs": "Neproplacené šeky se měsíce hromadily.",
+     "en": "Unpaid cheques piled up for months."
+    }
+   },
+   {
+    "popis": {
+     "cs": "V listopadu banky otevřely a začaly hromadu třídit. Za kryté šeky vyplatily peníze, nekryté vrátily. Hotovo měly až v únoru 1971.",
+     "en": "In November the banks opened and began to sort the pile. They paid out good cheques and returned bad ones. They finished only in February 1971."
+    },
+    "lenoch": {
+     "cs": "Banky otevřely. Kryté šeky proplatily, nekryté vrátily.",
+     "en": "The banks opened, paid good cheques and returned bad ones."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Proč se zavřelo",
+    "en": "Why they closed"
+   },
+   "p": [
+    {
+     "cs": "Bankovní úředníci chtěli vyšší platy a s vedením se nedohodli. Nejdřív se zkrátila otevírací doba a od 1. května 1970 bylo zavřeno úplně. Hlavní banky měly 640 poboček a ležela v nich většina vkladů. Otevřeno zůstalo jen několik menších bank, hlavně v Dublinu.",
+     "en": "Bank clerks wanted higher pay and could not agree with management. First the opening hours were cut, and from 1 May 1970 everything was shut. The main banks had 640 branches and held most deposits. Only a few smaller banks stayed open, mostly in Dublin."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     -0.1,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "z": {
+      "typ": "mnohouhelnik",
+      "body": [
+       [
+        -4,
+        -3.3
+       ],
+       [
+        -4,
+        -1.5
+       ],
+       [
+        4,
+        -1.5
+       ],
+       [
+        4,
+        -3.3
+       ]
+      ],
+      "barva": "#a9dca4",
+      "rovne": 1,
+      "videt": 1,
+      "vrstva": 0.5
+     },
+     "b": {
+      "typ": "banka",
+      "dily": [
+       [
+        "obdelnik",
+        "#dfe4f2",
+        -1.25,
+        0,
+        2.5,
+        0.18,
+        0.02
+       ],
+       [
+        "obdelnik",
+        "#f4f6fc",
+        -1.1,
+        0.18,
+        2.2,
+        1.15,
+        0.02
+       ],
+       [
+        "obdelnik",
+        "#8a5a34",
+        -0.24,
+        0.18,
+        0.48,
+        0.82,
+        0.03
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        -1.0,
+        0.18,
+        0.2,
+        1.15,
+        0.03
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        -0.58,
+        0.18,
+        0.2,
+        1.15,
+        0.03
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        0.38,
+        0.18,
+        0.2,
+        1.15,
+        0.03
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        0.8,
+        0.18,
+        0.2,
+        1.15,
+        0.03
+       ],
+       [
+        "tvar",
+        "#5ab8ff",
+        [
+         [
+          -1.35,
+          1.33
+         ],
+         [
+          1.35,
+          1.33
+         ],
+         [
+          0,
+          1.95
+         ]
+        ]
+       ],
+       [
+        "kruh",
+        "#ffd21f",
+        0,
+        1.55,
+        0.13
+       ]
+      ],
+      "pos": [
+       0.7,
+       -1.5
+      ],
+      "m": 1.45,
+      "videt": 1,
+      "vrstva": 1
+     },
+     "p": {
+      "typ": "prkna",
+      "dily": [
+       [
+        "cara",
+        "#8a5a34",
+        [
+         [
+          -0.55,
+          0.3
+         ],
+         [
+          0.55,
+          1.15
+         ]
+        ],
+        0.17
+       ],
+       [
+        "cara",
+        "#8a5a34",
+        [
+         [
+          -0.55,
+          1.15
+         ],
+         [
+          0.55,
+          0.3
+         ]
+        ],
+        0.17
+       ]
+      ],
+      "pos": [
+       0.7,
+       -1.35
+      ],
+      "m": 1.45,
+      "videt": 1,
+      "vrstva": 2
+     },
+     "k": {
+      "typ": "kalendarik",
+      "dily": [
+       [
+        "obdelnik",
+        "#ffffff",
+        -0.55,
+        -0.6,
+        1.1,
+        1.2,
+        0.08
+       ],
+       [
+        "obdelnik",
+        "#ff4a5f",
+        -0.55,
+        0.35,
+        1.1,
+        0.28,
+        0.06
+       ]
+      ],
+      "pos": [
+       -2.1,
+       0.35
+      ],
+      "m": 1.15,
+      "vrstva": 3
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "1. května",
+       "en": "1 May"
+      },
+      "u": [
+       -2.1,
+       0.2
+      ]
+     },
+     {
+      "text": {
+       "cs": "zavřeno do listopadu",
+       "en": "closed until November"
+      },
+      "u": [
+       0.7,
+       -1.8
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Lístek místo peněz",
+    "en": "A slip instead of money"
+   },
+   "p": [
+    {
+     "cs": "Šek je papír s podpisem. Říká bance: vyplať z mého účtu tolik a tolik. Dnes se s ním skoro nepotkáš, v Irsku ho tehdy znal každý. Asi čtvrtina zaměstnanců jím dostávala výplatu.",
+     "en": "A cheque is a signed piece of paper. It tells the bank: pay this much from my account. In Ireland at that time everybody knew cheques. About a quarter of workers were paid their wages by cheque."
+    },
+    {
+     "cs": "Když banky zavřely, změnil se jeho význam. Už to nebyl příkaz bance, ale slib od člověka: až to půjde, zaplatím.",
+     "en": "When the banks closed, its meaning changed. It was no longer an order to a bank but a promise from a person: I will pay when it becomes possible."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "s": {
+      "typ": "sek",
+      "dily": [
+       [
+        "obdelnik",
+        "#d9f0ff",
+        -0.62,
+        -0.34,
+        1.24,
+        0.68,
+        0.05
+       ],
+       [
+        "cara",
+        "#7f93b8",
+        [
+         [
+          -0.48,
+          0.14
+         ],
+         [
+          0.1,
+          0.14
+         ]
+        ],
+        0.045
+       ],
+       [
+        "cara",
+        "#7f93b8",
+        [
+         [
+          -0.48,
+          -0.03
+         ],
+         [
+          0.22,
+          -0.03
+         ]
+        ],
+        0.045
+       ],
+       [
+        "krivka",
+        "#1b2559",
+        [
+         [
+          0.05,
+          -0.2
+         ],
+         [
+          0.17,
+          -0.1
+         ],
+         [
+          0.26,
+          -0.22
+         ],
+         [
+          0.36,
+          -0.12
+         ],
+         [
+          0.48,
+          -0.2
+         ]
+        ],
+        0.045
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        0.27,
+        0.03,
+        0.26,
+        0.18,
+        0.02
+       ]
+      ],
+      "pos": [
+       0,
+       0.1
+      ],
+      "m": 2.6,
+      "videt": 1,
+      "vrstva": 5,
+      "kolebani": 1
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "komu a kolik",
+       "en": "who and how much"
+      },
+      "u": [
+       -0.95,
+       0.95
+      ]
+     },
+     {
+      "text": {
+       "cs": "podpis",
+       "en": "signature"
+      },
+      "u": [
+       0.8,
+       -1.05
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Hospoda místo banky",
+    "en": "A pub instead of a bank"
+   },
+   "p": [
+    {
+     "cs": "Banka běžně hlídá, jestli má člověk na účtu dost. Teď to musel odhadnout každý sám. Irsko mělo asi tři miliony obyvatel, 11 000 hospod a 12 000 obchodů. Lidé se v nich potkávali denně.",
+     "en": "A bank normally checks whether someone has enough in the account. Now everybody had to guess. Ireland had about three million people, 11,000 pubs and 12,000 shops. People met there every day."
+    },
+    {
+     "cs": "Ekonom Antoin Murphy to vysvětlil jednoduše. Kdo někomu roky nalévá, ten ví, jak na tom je s penězi. Hostinští a prodavači proto měnili lidem šeky za hotové.",
+     "en": "The economist Antoin Murphy explained it simply. Someone who has served a person drinks for years knows how that person stands with money. So publicans and shopkeepers cashed people’s cheques."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     -0.1,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "z": {
+      "typ": "mnohouhelnik",
+      "body": [
+       [
+        -4,
+        -3.4000000000000004
+       ],
+       [
+        -4,
+        -1.6
+       ],
+       [
+        4,
+        -1.6
+       ],
+       [
+        4,
+        -3.4000000000000004
+       ]
+      ],
+      "barva": "#a9dca4",
+      "rovne": 1,
+      "videt": 1,
+      "vrstva": 0.5
+     },
+     "h": {
+      "typ": "hospoda",
+      "dily": [
+       [
+        "obdelnik",
+        "#e9c48f",
+        -0.95,
+        0,
+        1.9,
+        1.15,
+        0.02
+       ],
+       [
+        "tvar",
+        "#5fcb6d",
+        [
+         [
+          -1.12,
+          1.15
+         ],
+         [
+          1.12,
+          1.15
+         ],
+         [
+          0.85,
+          1.65
+         ],
+         [
+          -0.85,
+          1.65
+         ]
+        ]
+       ],
+       [
+        "obdelnik",
+        "#8a5a34",
+        -0.7,
+        0,
+        0.42,
+        0.78,
+        0.03
+       ],
+       [
+        "obdelnik",
+        "#fff3c4",
+        0.02,
+        0.35,
+        0.62,
+        0.46,
+        0.03
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          0.95,
+          1.05
+         ],
+         [
+          1.35,
+          1.05
+         ]
+        ],
+        0.05
+       ],
+       [
+        "obdelnik",
+        "#ffd21f",
+        1.12,
+        0.55,
+        0.3,
+        0.38,
+        0.04
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        1.1,
+        0.87,
+        0.34,
+        0.12,
+        0.05
+       ]
+      ],
+      "pos": [
+       -0.4,
+       -1.6
+      ],
+      "m": 1.75,
+      "vrstva": 1
+     },
+     "c": {
+      "typ": "clovek",
+      "pos": [
+       2.35,
+       -1.7
+      ],
+      "m": 1.15,
+      "barva": "#ff4a5f",
+      "videt": 1,
+      "vrstva": 3,
+      "kolebani": 1.5
+     },
+     "s": {
+      "typ": "sek",
+      "dily": [
+       [
+        "obdelnik",
+        "#d9f0ff",
+        -0.62,
+        -0.34,
+        1.24,
+        0.68,
+        0.05
+       ],
+       [
+        "cara",
+        "#7f93b8",
+        [
+         [
+          -0.48,
+          0.14
+         ],
+         [
+          0.1,
+          0.14
+         ]
+        ],
+        0.045
+       ],
+       [
+        "cara",
+        "#7f93b8",
+        [
+         [
+          -0.48,
+          -0.03
+         ],
+         [
+          0.22,
+          -0.03
+         ]
+        ],
+        0.045
+       ],
+       [
+        "krivka",
+        "#1b2559",
+        [
+         [
+          0.05,
+          -0.2
+         ],
+         [
+          0.17,
+          -0.1
+         ],
+         [
+          0.26,
+          -0.22
+         ],
+         [
+          0.36,
+          -0.12
+         ],
+         [
+          0.48,
+          -0.2
+         ]
+        ],
+        0.045
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        0.27,
+        0.03,
+        0.26,
+        0.18,
+        0.02
+       ]
+      ],
+      "pos": [
+       1.95,
+       0.75
+      ],
+      "m": 0.7,
+      "videt": 1,
+      "vrstva": 5,
+      "vznaseni": 0.05
+     }
+    },
+    "popisky": []
+   }
+  },
+  {
+   "h": {
+    "cs": "Kde to skřípalo",
+    "en": "Where it creaked"
+   },
+   "p": [
+    {
+     "cs": "Obchodům chyběly mince a továrny těžko sháněly hotové na výplaty. Policie řešila 750 případů podvodů, asi desetkrát víc než obvykle. Většinou šlo o malé částky. Hodně firem mělo víc nesplacených dluhů než jindy.",
+     "en": "Shops ran short of coins and factories struggled to find cash for wages. Police dealt with 750 fraud cases, about ten times the usual number. Most of them involved only small sums. Many firms had more unpaid debts than normal."
+    },
+    {
+     "cs": "Přesto podle svazu průmyslu žádná továrna kvůli zavřeným bankám nezastavila výrobu. Murphy nenašel důkaz, že by kvůli chybějícím penězům klesly tržby obchodů.",
+     "en": "Even so, the industry association heard of no factory that stopped production because of the closed banks. Murphy found no evidence that shop sales fell for lack of money."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "m": {
+      "typ": "mince",
+      "n": 3,
+      "pos": [
+       -1.75,
+       -0.8
+      ],
+      "m": 1.6,
+      "vrstva": 2
+     },
+     "s": {
+      "typ": "sek",
+      "dily": [
+       [
+        "obdelnik",
+        "#d9f0ff",
+        -0.62,
+        -0.34,
+        1.24,
+        0.68,
+        0.05
+       ],
+       [
+        "cara",
+        "#7f93b8",
+        [
+         [
+          -0.48,
+          0.14
+         ],
+         [
+          0.1,
+          0.14
+         ]
+        ],
+        0.045
+       ],
+       [
+        "cara",
+        "#7f93b8",
+        [
+         [
+          -0.48,
+          -0.03
+         ],
+         [
+          0.22,
+          -0.03
+         ]
+        ],
+        0.045
+       ],
+       [
+        "krivka",
+        "#1b2559",
+        [
+         [
+          0.05,
+          -0.2
+         ],
+         [
+          0.17,
+          -0.1
+         ],
+         [
+          0.26,
+          -0.22
+         ],
+         [
+          0.36,
+          -0.12
+         ],
+         [
+          0.48,
+          -0.2
+         ]
+        ],
+        0.045
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        0.27,
+        0.03,
+        0.26,
+        0.18,
+        0.02
+       ]
+      ],
+      "pos": [
+       1.0,
+       0.1
+      ],
+      "m": 1.9,
+      "videt": 1,
+      "vrstva": 5
+     },
+     "k": {
+      "typ": "krizek",
+      "pos": [
+       1.0,
+       0.1
+      ],
+      "m": 1.15,
+      "vrstva": 6
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "chyběly mince",
+       "en": "coins ran short"
+      },
+      "u": [
+       -1.75,
+       -1.45
+      ]
+     },
+     {
+      "text": {
+       "cs": "nekrytý šek",
+       "en": "bad cheque"
+      },
+      "u": [
+       1.0,
+       -1.15
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Kdo to nakonec zaplatil",
+    "en": "Who paid in the end"
+   },
+   "p": [
+    {
+     "cs": "Banky otevřely 17. listopadu. Hromada šeků byla podle centrální banky skoro třikrát větší než to, co Irsko vydělá za rok. Ne proto, že by lidé tolik utráceli. Každý šek byl jednou z mnoha plateb, které se jindy vyrovnají během pár dní.",
+     "en": "The banks reopened on 17 November. According to the central bank, the pile of cheques was worth almost three times what Ireland earned in a year. That was not because people spent so much. Each cheque was one of many payments that would normally be settled within days."
+    },
+    {
+     "cs": "Úředníci dostali přidáno. Banky si z toho vzaly jiné ponaučení: začaly víc investovat do bankomatů a strojů, aby na lidech tolik nezávisely.",
+     "en": "The clerks got their pay rise. The banks drew a different lesson: they put more money into cash machines and other technology, so that they would depend less on people."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "a": {
+      "typ": "automat",
+      "dily": [
+       [
+        "obdelnik",
+        "#c9cfe0",
+        -0.95,
+        -1.5,
+        1.9,
+        3.0,
+        0.1
+       ],
+       [
+        "obdelnik",
+        "#5ab8ff",
+        -0.68,
+        0.45,
+        1.36,
+        0.72,
+        0.06
+       ],
+       [
+        "obdelnik",
+        "#5b6483",
+        -0.68,
+        -0.05,
+        1.36,
+        0.2,
+        0.04
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        -0.68,
+        -0.95,
+        0.72,
+        0.68,
+        0.05
+       ],
+       [
+        "obdelnik",
+        "#5b6483",
+        0.25,
+        -0.5,
+        0.45,
+        0.12,
+        0.03
+       ]
+      ],
+      "pos": [
+       0.9,
+       0
+      ],
+      "m": 1.15,
+      "vrstva": 2
+     },
+     "p": {
+      "typ": "bankovka",
+      "dily": [
+       [
+        "obdelnik",
+        "#9fe0a8",
+        -0.42,
+        -0.24,
+        0.84,
+        0.48,
+        0.04
+       ],
+       [
+        "kruh",
+        "#ffffff",
+        0,
+        0,
+        0.13
+       ]
+      ],
+      "pos": [
+       0.62,
+       -1.1
+      ],
+      "m": 0.9,
+      "vrstva": 3,
+      "vznaseni": 0.05
+     },
+     "c": {
+      "typ": "clovek",
+      "pos": [
+       -1.6,
+       -1.75
+      ],
+      "m": 1.35,
+      "barva": "#ff4a5f",
+      "videt": 1,
+      "vrstva": 3,
+      "kolebani": 1.5
+     }
+    },
+    "popisky": []
+   }
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Jeden šek, tři nákupy",
+   "en": "One cheque, three purchases"
+  },
+  "p": [
+   {
+    "cs": "Představ si vymyšlenou Mary. V hospodě zaplatí šekem na pět liber. Hostinský jím zaplatí pekaři za chleba a pekař mlynáři za mouku. Jeden papír zaplatil tři věci a žádná libra se nepohnula.",
+    "en": "Imagine a made-up woman called Mary. She pays in the pub with a five-pound cheque. The publican uses it to pay the baker for bread, and the baker pays the miller for flour. One piece of paper paid for three things and not a single pound moved."
+   },
+   {
+    "cs": "Není to tak daleko od dneška. Anglická centrální banka popisuje peníze jako zvláštní druh dluhu, kterému všichni věří. I číslo na tvém účtu je slib banky, že ti peníze vydá.",
+    "en": "This is not so far from today. The Bank of England describes money as a special kind of IOU that everyone trusts. Even the number in your account is the bank’s promise to pay you."
+   }
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    -0.1,
+    6.4,
+    4.2
+   ],
+   "prvky": {
+    "a": {
+     "typ": "clovek",
+     "pos": [
+      -2.3,
+      -1.5
+     ],
+     "m": 1.15,
+     "barva": "#ff4a5f",
+     "videt": 1,
+     "vrstva": 3
+    },
+    "b": {
+     "typ": "clovek",
+     "pos": [
+      -0.75,
+      -1.5
+     ],
+     "m": 1.15,
+     "barva": "#5fcb6d",
+     "videt": 1,
+     "vrstva": 3
+    },
+    "c": {
+     "typ": "clovek",
+     "pos": [
+      0.8,
+      -1.5
+     ],
+     "m": 1.15,
+     "barva": "#ff9d3c",
+     "videt": 1,
+     "vrstva": 3
+    },
+    "d": {
+     "typ": "clovek",
+     "pos": [
+      2.35,
+      -1.5
+     ],
+     "m": 1.15,
+     "barva": "#a98bf0",
+     "videt": 1,
+     "vrstva": 3
+    },
+    "z": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -4,
+       -3.3
+      ],
+      [
+       -4,
+       -1.5
+      ],
+      [
+       4,
+       -1.5
+      ],
+      [
+       4,
+       -3.3
+      ]
+     ],
+     "barva": "#a9dca4",
+     "rovne": 1,
+     "videt": 1,
+     "vrstva": 0.5
+    },
+    "x": {
+     "typ": "sipky",
+     "od": [
+      [
+       -2.0,
+       0.55
+      ],
+      [
+       -0.45,
+       0.55
+      ],
+      [
+       1.1,
+       0.55
+      ]
+     ],
+     "do": [
+      [
+       -1.05,
+       0.55
+      ],
+      [
+       0.5,
+       0.55
+      ],
+      [
+       2.05,
+       0.55
+      ]
+     ],
+     "tl": 0.12,
+     "barva": "#5ab8ff",
+     "vrstva": 3
+    },
+    "s": {
+     "typ": "sek",
+     "dily": [
+      [
+       "obdelnik",
+       "#d9f0ff",
+       -0.62,
+       -0.34,
+       1.24,
+       0.68,
+       0.05
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         0.14
+        ],
+        [
+         0.1,
+         0.14
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#7f93b8",
+       [
+        [
+         -0.48,
+         -0.03
+        ],
+        [
+         0.22,
+         -0.03
+        ]
+       ],
+       0.045
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.05,
+         -0.2
+        ],
+        [
+         0.17,
+         -0.1
+        ],
+        [
+         0.26,
+         -0.22
+        ],
+        [
+         0.36,
+         -0.12
+        ],
+        [
+         0.48,
+         -0.2
+        ]
+       ],
+       0.045
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       0.27,
+       0.03,
+       0.26,
+       0.18,
+       0.02
+      ]
+     ],
+     "pos": [
+      0,
+      1.25
+     ],
+     "m": 0.95,
+     "videt": 1,
+     "vrstva": 5,
+     "kolebani": 3
+    }
+   },
+   "popisky": [
+    {
+     "text": {
+      "cs": "Mary",
+      "en": "Mary"
+     },
+     "u": [
+      -2.3,
+      -1.8
+     ]
+    },
+    {
+     "text": {
+      "cs": "hostinský",
+      "en": "publican"
+     },
+     "u": [
+      -0.75,
+      -1.8
+     ]
+    },
+    {
+     "text": {
+      "cs": "pekař",
+      "en": "baker"
+     },
+     "u": [
+      0.8,
+      -1.8
+     ]
+    },
+    {
+     "text": {
+      "cs": "mlynář",
+      "en": "miller"
+     },
+     "u": [
+      2.35,
+      -1.8
+     ]
+    }
+   ]
+  }
+ },
+ "pohled": [
+  {
+   "cs": "Příběh se často vypráví jako důkaz, že banky nepotřebujeme. Ekonom Malte Krueger s tím nesouhlasí. Obchod podle něj držela právě víra, že banky zase otevřou a šeky vyřídí. Dluhy přitom rostly a dlouho by to už nevydrželo.",
+   "en": "The story is often told as proof that we do not need banks. The economist Malte Krueger disagrees. He says trade survived precisely because people believed the banks would reopen and settle the cheques. Debts kept growing, and it could not have lasted much longer."
+  },
+  {
+   "cs": "Důvěra navíc nebyla pro všechny. Kdo v místě nikoho neznal, měl smůlu. A když v roce 1976 hrozila další stávka, visely na mnoha obchodech cedule, že šeky neberou.",
+   "en": "Trust did not cover everyone either. Those who knew nobody locally were out of luck. And when another strike loomed in 1976, many businesses put up signs saying they took no cheques."
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "Proč lidé brali šeky, které zrovna nešlo proplatit?",
+    "en": "Why did people accept cheques that could not be paid out at the time?"
+   },
+   "a": [
+    {
+     "cs": "Věřili, že je banka jednou proplatí",
+     "en": "They trusted the bank would pay one day"
+    },
+    {
+     "cs": "Stát jim nařídil, že je musí přijmout",
+     "en": "The state ordered them to accept them"
+    },
+    {
+     "cs": "Dostávali za ně hned mince na poště",
+     "en": "The post office gave them coins at once"
+    }
+   ],
+   "proc": {
+    "cs": "Šek měl cenu jen díky víře, že banky zase otevřou a na účtu budou peníze.",
+    "en": "A cheque was worth something only because people believed the banks would reopen and the money would be there."
+   }
+  },
+  {
+   "q": {
+    "cs": "Pekař dostal Maryin šek od hostinského. Mary ale nemá na účtu nic. Kdo má problém jako první?",
+    "en": "The baker got Mary’s cheque from the publican. But Mary’s account is empty. Who has the problem first?"
+   },
+   "a": [
+    {
+     "cs": "Pekař, protože šek zrovna drží",
+     "en": "The baker, because he holds the cheque"
+    },
+    {
+     "cs": "Hostinský, protože ho přijal první",
+     "en": "The publican, because he took it first"
+    },
+    {
+     "cs": "Banka, protože měla zavřeno",
+     "en": "The bank, because it was closed"
+    }
+   ],
+   "proc": {
+    "cs": "Banka za prázdný účet nic nevyplatí. Pekař se pak musí dohodnout s hostinským nebo s Mary.",
+    "en": "The bank pays nothing for an empty account. The baker then has to sort it out with the publican or with Mary."
+   }
+  },
+  {
+   "q": {
+    "cs": "Co by se nejspíš stalo, kdyby banky zůstaly zavřené tři roky?",
+    "en": "What would probably have happened if the banks had stayed closed for three years?"
+   },
+   "a": [
+    {
+     "cs": "Lidé by šeky postupně přestali brát",
+     "en": "People would slowly stop taking cheques"
+    },
+    {
+     "cs": "Šeky by měly každý rok větší cenu",
+     "en": "Cheques would gain value every year"
+    },
+    {
+     "cs": "Nic by se nezměnilo, šeky by stačily",
+     "en": "Nothing would change, cheques would do"
+    }
+   ],
+   "proc": {
+    "cs": "Čím déle se dluhy nevyrovnají, tím větší je riziko, že někdo nezaplatí. Důvěra by se časem vyčerpala.",
+    "en": "The longer debts are not settled, the greater the risk that someone will not pay. Trust would run out in time."
+   }
+  },
+  {
+   "q": {
+    "cs": "V čem byl hostinský lepší než úředník z ciziny?",
+    "en": "In what way was a publican better than a clerk from abroad?"
+   },
+   "a": [
+    {
+     "cs": "Věděl, kdo z hostů platí dluhy",
+     "en": "He knew which guests pay their debts"
+    },
+    {
+     "cs": "Měl v pokladně víc bankovek",
+     "en": "He had more banknotes in the till"
+    },
+    {
+     "cs": "Směl šeky úředně proplácet",
+     "en": "He was officially allowed to pay cheques"
+    }
+   ],
+   "proc": {
+    "cs": "Nešlo o hotovost, ale o informace. Kdo zákazníky zná, umí odhadnout, čí slib platí.",
+    "en": "It was not about cash but about information. Someone who knows the customers can judge whose promise is good."
+   }
+  },
+  {
+   "q": {
+    "cs": "Ve kterém místě by dnes podobné placení nejspíš fungovalo nejlíp?",
+    "en": "Where would this way of paying probably work best today?"
+   },
+   "a": [
+    {
+     "cs": "Ve vesnici, kde se všichni znají",
+     "en": "In a village where everybody knows everybody"
+    },
+    {
+     "cs": "Na letišti mezi cestujícími z celého světa",
+     "en": "At an airport among travellers from everywhere"
+    },
+    {
+     "cs": "V internetovém obchodě s cizími lidmi",
+     "en": "In an online shop among strangers"
+    }
+   ],
+   "proc": {
+    "cs": "Slib má cenu jen tehdy, když víš, kdo ho dal, a můžeš ho zase najít. Mezi cizími lidmi tohle chybí.",
+    "en": "A promise is worth something only if you know who made it and can find them again. Among strangers that is missing."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Napiš na lístek: dlužím jednu čokoládu, a podepiš se. Dej ho kamarádovi za nějakou pomoc. On jím může zaplatit někomu dalšímu. Čokoládu nakonec dáš tomu, kdo ti lístek přinese. Kdo by ho od tebe nevzal, a proč?",
+   "en": "Write on a slip: I owe one bar of chocolate, and sign it. Give it to a friend in return for some help. They can use it to pay someone else. In the end you give the chocolate to whoever brings the slip. Who would refuse it, and why?"
+  },
+  "postup": [
+   {
+    "cs": "Napiš lístek „dlužím čokoládu“ a podepiš ho.",
+    "en": "Write a slip saying “I owe a chocolate” and sign it."
+   },
+   {
+    "cs": "Zaplať jím kamarádovi. Ať s ním zaplatí dál.",
+    "en": "Pay a friend with it. Let them pay someone else."
+   },
+   {
+    "cs": "Kdo ti lístek přinese, dostane čokoládu.",
+    "en": "Whoever brings you the slip gets the chocolate."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "l1": {
+     "typ": "listek",
+     "dily": [
+      [
+       "obdelnik",
+       "#fff3b8",
+       -0.95,
+       -0.62,
+       1.9,
+       1.24,
+       0.05
+      ],
+      [
+       "cara",
+       "#a08a3a",
+       [
+        [
+         -0.7,
+         0.28
+        ],
+        [
+         0.35,
+         0.28
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#a08a3a",
+       [
+        [
+         -0.7,
+         0
+        ],
+        [
+         0.6,
+         0
+        ]
+       ],
+       0.06
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.0,
+         -0.35
+        ],
+        [
+         0.18,
+         -0.2
+        ],
+        [
+         0.32,
+         -0.38
+        ],
+        [
+         0.48,
+         -0.22
+        ],
+        [
+         0.68,
+         -0.34
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      0,
+      -0.05
+     ],
+     "m": 1.55,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "tu": {
+     "typ": "tuzka",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffd21f",
+       -0.1,
+       0.2,
+       0.2,
+       1.3,
+       0.02
+      ],
+      [
+       "tvar",
+       "#ffd9b8",
+       [
+        [
+         -0.1,
+         0.2
+        ],
+        [
+         0.1,
+         0.2
+        ],
+        [
+         0,
+         -0.05
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#1b2559",
+       [
+        [
+         -0.03,
+         0.03
+        ],
+        [
+         0.03,
+         0.03
+        ],
+        [
+         0,
+         -0.05
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      0.35,
+      -0.45
+     ],
+     "rot": -35,
+     "m": 1.1,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "z7": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       16,
+       -3.1500000000000004
+      ],
+      [
+       16,
+       -1.35
+      ],
+      [
+       24,
+       -1.35
+      ],
+      [
+       24,
+       -3.1500000000000004
+      ]
+     ],
+     "barva": "#a9dca4",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "q1": {
+     "typ": "clovek",
+     "pos": [
+      18.1,
+      -1.35
+     ],
+     "m": 1.25,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "q2": {
+     "typ": "clovek",
+     "pos": [
+      20,
+      -1.35
+     ],
+     "m": 1.25,
+     "barva": "#5fcb6d",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "q3": {
+     "typ": "clovek",
+     "pos": [
+      21.9,
+      -1.35
+     ],
+     "m": 1.25,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "l2": {
+     "typ": "listek",
+     "dily": [
+      [
+       "obdelnik",
+       "#fff3b8",
+       -0.95,
+       -0.62,
+       1.9,
+       1.24,
+       0.05
+      ],
+      [
+       "cara",
+       "#a08a3a",
+       [
+        [
+         -0.7,
+         0.28
+        ],
+        [
+         0.35,
+         0.28
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#a08a3a",
+       [
+        [
+         -0.7,
+         0
+        ],
+        [
+         0.6,
+         0
+        ]
+       ],
+       0.06
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.0,
+         -0.35
+        ],
+        [
+         0.18,
+         -0.2
+        ],
+        [
+         0.32,
+         -0.38
+        ],
+        [
+         0.48,
+         -0.22
+        ],
+        [
+         0.68,
+         -0.34
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      18.1,
+      1.0
+     ],
+     "m": 0.6,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "l3": {
+     "typ": "listek",
+     "dily": [
+      [
+       "obdelnik",
+       "#fff3b8",
+       -0.95,
+       -0.62,
+       1.9,
+       1.24,
+       0.05
+      ],
+      [
+       "cara",
+       "#a08a3a",
+       [
+        [
+         -0.7,
+         0.28
+        ],
+        [
+         0.35,
+         0.28
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#a08a3a",
+       [
+        [
+         -0.7,
+         0
+        ],
+        [
+         0.6,
+         0
+        ]
+       ],
+       0.06
+      ],
+      [
+       "krivka",
+       "#1b2559",
+       [
+        [
+         0.0,
+         -0.35
+        ],
+        [
+         0.18,
+         -0.2
+        ],
+        [
+         0.32,
+         -0.38
+        ],
+        [
+         0.48,
+         -0.22
+        ],
+        [
+         0.68,
+         -0.34
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      38.6,
+      0.15
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "k1": {
+     "typ": "cokolada",
+     "dily": [
+      [
+       "obdelnik",
+       "#7a4a2c",
+       -0.7,
+       -0.42,
+       1.4,
+       0.84,
+       0.06
+      ],
+      [
+       "obdelnik",
+       "#93603d",
+       -0.6,
+       -0.32,
+       0.36,
+       0.28,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#93603d",
+       -0.6,
+       0.020000000000000018,
+       0.36,
+       0.28,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#93603d",
+       -0.18,
+       -0.32,
+       0.36,
+       0.28,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#93603d",
+       -0.18,
+       0.020000000000000018,
+       0.36,
+       0.28,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#93603d",
+       0.24,
+       -0.32,
+       0.36,
+       0.28,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#93603d",
+       0.24,
+       0.020000000000000018,
+       0.36,
+       0.28,
+       0.03
+      ]
+     ],
+     "pos": [
+      41.45,
+      0.15
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "sp1": {
+     "typ": "sipka",
+     "od": [
+      39.7,
+      0.45
+     ],
+     "do": [
+      40.4,
+      0.45
+     ],
+     "tl": 0.14,
+     "barva": "#ff4a5f",
+     "videt": 0
+    },
+    "sp2": {
+     "typ": "sipka",
+     "od": [
+      40.4,
+      -0.15
+     ],
+     "do": [
+      39.7,
+      -0.15
+     ],
+     "tl": 0.14,
+     "barva": "#5fcb6d",
+     "videt": 0
+    },
+    "r1": {
+     "typ": "skupina",
+     "videt": 0
+    },
+    "r2": {
+     "typ": "skupina",
+     "videt": 0
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0,
+     5.6,
+     3.7
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "l1": {
+       "videt": 1
+      },
+      "tu": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0,
+      0.05,
+      5.6,
+      3.7
+     ]
+    },
+    {
+     "zmeny": {
+      "l1": {
+       "videt": 0
+      },
+      "tu": {
+       "videt": 0
+      },
+      "l2": {
+       "videt": 1
+      },
+      "q1": {
+       "videt": 1
+      },
+      "q2": {
+       "videt": 1
+      },
+      "q3": {
+       "videt": 1
+      },
+      "z7": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      -0.05,
+      5.8,
+      3.8
+     ],
+     "hybatko": {
+      "co": {
+       "cs": "Zaplať lístkem",
+       "en": "Pay with the note"
+      },
+      "zmeny": {
+       "l2": {
+        "pos": [
+         21.9,
+         1.0
+        ]
+       }
+      },
+      "tempo": 2.6
+     }
+    },
+    {
+     "zmeny": {
+      "l2": {
+       "videt": 0
+      },
+      "q1": {
+       "videt": 0
+      },
+      "q2": {
+       "videt": 0
+      },
+      "q3": {
+       "videt": 0
+      },
+      "z7": {
+       "videt": 0
+      },
+      "l3": {
+       "videt": 1
+      },
+      "k1": {
+       "videt": 1
+      },
+      "sp1": {
+       "videt": 1
+      },
+      "sp2": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40.05,
+      0.1,
+      5.6,
+      3.7
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "dlužím čokoládu",
+      "en": "I owe a chocolate"
+     },
+     "u": [
+      0,
+      -1.35
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "ty",
+      "en": "you"
+     },
+     "u": [
+      18.1,
+      -1.6
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "kamarád",
+      "en": "friend"
+     },
+     "u": [
+      20,
+      -1.6
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "další",
+      "en": "someone else"
+     },
+     "u": [
+      21.9,
+      -1.6
+     ],
+     "od": 1,
+     "do": 1
+    }
+   ]
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Kde se dnes ještě platí šekem?",
+     "en": "Where do people still pay by cheque today?"
+    },
+    "hledej": {
+     "cs": "placení šekem kde se ještě používá",
+     "en": "countries still using cheques today"
+    }
+   },
+   {
+    "q": {
+     "cs": "Kdo vlastně vyrábí peníze na účtech?",
+     "en": "Who actually creates the money in accounts?"
+    },
+    "hledej": {
+     "cs": "jak banky vytvářejí peníze úvěrem",
+     "en": "how banks create money lending"
+    }
+   },
+   {
+    "q": {
+     "cs": "Co se stane, když si všichni jdou vybrat naráz?",
+     "en": "What happens when everybody withdraws at once?"
+    },
+    "hledej": {
+     "cs": "run na banku jak vzniká",
+     "en": "bank run explained"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Zavřené banky v Řecku 2015",
+     "en": "Closed banks in Greece 2015"
+    },
+    "proc": {
+     "cs": "Proč to v Řecku dopadlo jinak než v Irsku?",
+     "en": "Why did it go differently in Greece than in Ireland?"
+    },
+    "hledej": {
+     "cs": "Řecko 2015 zavřené banky limit výběru",
+     "en": "Greece 2015 bank closure capital controls"
+    }
+   },
+   {
+    "t": {
+     "cs": "Kamenné peníze z ostrova Yap",
+     "en": "The stone money of Yap"
+    },
+    "proc": {
+     "cs": "Jak se platí kamenem, který nikdo neunese?",
+     "en": "How do you pay with a stone nobody can carry?"
+    },
+    "hledej": {
+     "cs": "kamenné peníze ostrov Yap",
+     "en": "Yap stone money rai"
+    }
+   },
+   {
+    "t": {
+     "cs": "Místní měny",
+     "en": "Local currencies"
+    },
+    "proc": {
+     "cs": "Proč si některá města tisknou vlastní peníze?",
+     "en": "Why do some towns print their own money?"
+    },
+    "hledej": {
+     "cs": "lokální měny jak fungují",
+     "en": "local currencies how they work"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "How Ireland’s 1970 Bank Strike Really Worked | Financial Historian",
+    "url": "https://www.youtube.com/watch?v=Galxk1bJobM",
+    "jazyk": "en",
+    "kanal": "The Forensic Financial Ledger",
+    "delka": "15:00",
+    "proc": {
+     "cs": "Delší vyprávění o irské stávce z roku 1970.",
+     "en": "A longer account of the Irish strike of 1970."
+    }
+   },
+   {
+    "nazev": "Money in the modern economy: an introduction",
+    "url": "https://www.youtube.com/watch?v=ziTE32hiWdk",
+    "jazyk": "en",
+    "kanal": "Bank of England",
+    "delka": "4:53",
+    "proc": {
+     "cs": "Anglická centrální banka krátce vysvětluje, co jsou dnes peníze.",
+     "en": "The Bank of England briefly explains what money is today."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "The cheque republic: money in a modern economy with no banks (Bank Underground)",
+    "url": "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Dva ekonomové z anglické centrální banky prošli její archiv. Dobrý začátek.",
+     "en": "Two economists at the Bank of England went through its archive. A good place to start."
+    }
+   },
+   {
+    "nazev": "Of course I remember the bank strikes (The Irish Times)",
+    "url": "https://www.irishtimes.com/opinion/2025/01/13/rachel-odwyer-of-course-i-remember-the-irish-bank-strikes-my-mother-says-your-dad-took-to-carrying-a-gun",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Vzpomínky rodiny, která měla v Kilkenny hospodu.",
+     "en": "Memories of a family that ran a pub in Kilkenny."
+    }
+   },
+   {
+    "nazev": "Money and Credit: Lessons of the Irish Bank Strike of 1970 (Malte Krueger)",
+    "url": "https://elibrary.duncker-humblot.com/article/10029/download",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Studie, která opravuje představu, že to šlo úplně hladce.",
+     "en": "A study that corrects the idea that everything went smoothly."
+    }
+   },
+   {
+    "nazev": "Money in the modern economy: an introduction (Bank of England)",
+    "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-in-the-modern-economy-an-introduction",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Co jsou peníze a proč stojí na důvěře. Bez předchozích znalostí.",
+     "en": "What money is and why it rests on trust. No prior knowledge needed."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Stávka od 1. května, banky otevřely 17. listopadu 1970, hromadu šeků vyřídily do února 1971; dva měsíce předtím zkrácená doba",
+   "zdroj": "https://elibrary.duncker-humblot.com/article/10029/download",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Hlavní banky měly 640 poboček a asi 60 procent vkladů, menší banky asi 20 procent a pobočky hlavně v Dublinu; poštovní spořitelna neměla plné běžné účty",
+   "zdroj": "https://elibrary.duncker-humblot.com/article/10029/download",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Asi čtvrtina zaměstnanců dostávala výplatu šekem; britských liber v oběhu přibylo z 5 na asi 40 milionů",
+   "zdroj": "https://elibrary.duncker-humblot.com/article/10029/download",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Centrální banka odhadla neproplacené šeky na 5 miliard liber; 750 případů podvodů, asi desetkrát víc; většina firem měla víc nedobytných dluhů; žádná firma prý nezastavila výrobu",
+   "zdroj": "https://elibrary.duncker-humblot.com/article/10029/download",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Asi 10 milionů šeků za více než 3 miliardy liber; centrální banka neměla jak dostat do oběhu víc hotovosti; Murphy nenašel důkaz o poklesu tržeb",
+   "zdroj": "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/",
+   "citace": "no practical means for the Central Bank of Ireland to get more notes"
+  },
+  {
+   "tvrzeni": "Neproplacené šeky odpovídaly skoro trojnásobku ročního HDP",
+   "zdroj": "https://elibrary.duncker-humblot.com/article/10029/download",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Úředníci dostali přidáno a banky pak investovaly do bankomatů",
+   "zdroj": "https://www.irishtimes.com/opinion/2025/01/13/rachel-odwyer-of-course-i-remember-the-irish-bank-strikes-my-mother-says-your-dad-took-to-carrying-a-gun",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Zahraničním bankám vzrostl obchod, řešily dovoz a vývoz",
+   "zdroj": "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "V Irsku bylo 11 000 hospod a 12 000 obchodů, které nahradily banky",
+   "zdroj": "https://reason.com/2015/07/14/when-the-irish-improvised-a-diy-banking/",
+   "citace": "11,000 pubs in Ireland and 12,000 shops that became substitutes for the banks"
+  },
+  {
+   "tvrzeni": "Hostinský zná peněžní poměry hostů (Murphy)",
+   "zdroj": "https://reason.com/2015/07/14/when-the-irish-improvised-a-diy-banking/",
+   "citace": "without discovering something of his liquid resources"
+  },
+  {
+   "tvrzeni": "Irsko mělo asi 3 miliony obyvatel",
+   "zdroj": "https://wiki.p2pfoundation.net/Irish_Banking_Strike_of_the_1970%27s",
+   "citace": "the population of Ireland was about 3 million at that time"
+  },
+  {
+   "tvrzeni": "Spor o platy a pracovní podmínky; v roce 1976 cedule, že se šeky neberou; důvěra vylučovala lidi zvenčí",
+   "zdroj": "https://www.irishtimes.com/opinion/2025/01/13/rachel-odwyer-of-course-i-remember-the-irish-bank-strikes-my-mother-says-your-dad-took-to-carrying-a-gun",
+   "citace": "Sorry. No Cheques Accepted"
+  },
+  {
+   "tvrzeni": "Krueger: fungovalo to díky důvěře a šekům a dlouho by to nevydrželo",
+   "zdroj": "https://elibrary.duncker-humblot.com/article/10029/download",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Peníze jsou druh dluhu, kterému všichni věří; většina peněz jsou vklady v bankách",
+   "zdroj": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-in-the-modern-economy-an-introduction",
+   "citace": "Most money in the modern economy is in the form of bank deposits"
+  },
+  {
+   "tvrzeni": "Mary, hostinský, pekař a mlynář jsou vymyšlený příklad",
+   "zdroj": "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/",
+   "citace": ""
+  }
+ ]
+}
