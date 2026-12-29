@@ -12,6 +12,10 @@ MEN = 'January February March April May June July August September October Novem
 def den(x, l): r, m, d = map(int, x.split('-')); return f'{d}. {MES[m-1]} {r}' if l == 'cs' else f'{d} {MEN[m-1]} {r}'
 def kratky(x, n=155): return x if len(x) <= n else x[:n].rsplit(' ', 1)[0].rstrip(',.;: ') + '…'
 def adresa(id, l): return f'/lekce/{id}/' + ('en/' if l == 'en' else '')
+try: GC = json.load(open(K / 'nastaveni.json')).get('goatcounter', '')
+except Exception: GC = ''
+GC = GC if re.fullmatch(r'[a-z0-9-]{2,50}', GC or '') else ''
+POCET = f'''<script>(()=>{{const n=navigator;if(n.webdriver||n.globalPrivacyControl||n.doNotTrack==='1')return;try{{if(localStorage.getItem('spravce-klic'))return}}catch{{}}let r='';try{{const u=new URL(document.referrer);if(u.host!==location.host)r=u.origin}}catch{{}}fetch('https://{GC}.goatcounter.com/count?p='+encodeURIComponent(location.pathname)+(r?'&r='+encodeURIComponent(r):'')+'&rnd='+Math.random().toString(36).slice(2),{{mode:'no-cors',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer'}}).catch(()=>{{}})}})()</script>''' if GC else ''
 PISMO = re.search(r'<style>(@font-face.*?)</style>', open(K / 'index.html', encoding='utf-8').read(), re.S)[1].replace('url(pisma/', 'url(/pisma/')
 def stranka(l, titul, popis, cesta, telo, obr='/og.jpg', druha=None, ld=None, typ='article'):
     return f'''<!DOCTYPE html>
@@ -23,7 +27,7 @@ def stranka(l, titul, popis, cesta, telo, obr='/og.jpg', druha=None, ld=None, ty
 {f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}</script>' if ld else ''}
 <style>{PISMO}</style><link rel="stylesheet" href="/vzhled.css"></head><body class="ctu">
 <header class="hl"><a class="zn" href="/" aria-label="Jaktože…?"><i>jak</i><i>to</i><i>že</i><b>…?</b></a><nav><a href="/lekce/{'en/' if l == 'en' else ''}">{T[l]['cely']}</a>{f'<a href="{druha[1 if l == "cs" else 0][1]}" hreflang="{"en" if l == "cs" else "cs"}">{T[l]["jiny"]}</a>' if druha else ''}</nav></header>
-{telo}
+{telo}{POCET}
 </body></html>
 '''
 def zapis(p, x):

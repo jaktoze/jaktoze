@@ -2,7 +2,7 @@
 name: Stránky lekcí
 on:
   schedule: [{cron: '7 22 * * *'}, {cron: '7 23 * * *'}]
-  push: {branches: [main], paths: ['tyden.json', 'lekce/*/lekce.json', 'vyroba/stranky.py', 'vyroba/oznam.py', '.github/workflows/stranky.yml']}
+  push: {branches: [main], paths: ['tyden.json', 'nastaveni.json', 'lekce/*/lekce.json', 'vyroba/stranky.py', 'vyroba/oznam.py', '.github/workflows/stranky.yml']}
   workflow_dispatch:
 permissions: {contents: write}
 concurrency: {group: stranky}

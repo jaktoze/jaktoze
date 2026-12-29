@@ -8,8 +8,14 @@ Uživatel do chatu vloží větu „Vyrob další lekci Jaktože“ (může při
 4. **Ověřovatel:** projde každé tvrzení znovu proti zdrojům, jako by lekci nenapsal. Opraví nebo vypustí, co nejde doložit.
 5. **Kreslíř:** doplní `nakres.kresba`, `badej.kresba`, `obr` nebo `graf` ke každému oddílu a `znak`. Snímky všech kroků si prohlédne a opraví. 3D jen výjimečně, když je opravdu lepší.
 6. **Čtenář naslepo:** zkusí z obrázků a vět `lenoch` pochopit hlavní myšlenku jako člověk, který vědu nestudoval. Když to nejde, kresba se předělá. Podruhé čte jako vědec z jiného oboru: když by řekl „to znám“, téma se vymění.
-7. Kontroly bez jediné chyby: `kontrola.py <id>`, `kontrola_sceny.py <id>`. Potom `obaly.py <id>`, id přidat do `overeno.json`, `banka.py` (všechno s `JAKTOZE=$PWD`, `mkdir -p prace`).
+7. Kontroly bez jediné chyby: `kontrola.py <id>`, `kontrola_sceny.py <id>`. Potom `obaly.py <id>`, `obrazky.py <id>` (obrázky pro vyhledávače a sdílení), id přidat do `overeno.json`, `banka.py` (všechno s `JAKTOZE=$PWD`, `mkdir -p prace`).
 8. V `sw.js` změní číslo verze `V`, nahraje do větve `main`, počká na zveřejnění a ověří živý web https://jaktoze.cz.
 9. Uživateli napíše: na který den je lekce hotová, na kolik dní je zásoba a co zůstalo nejisté.
+
+Když je v zadání víc lekcí, dělej je po jedné: hotovou nahraj a teprve pak začni další.
+
+Stránky pro vyhledávače (`lekce/<id>/index.html`, `sitemap.xml`) vyrábí samo GitHub Actions v den vydání. Ručně je nedělej a budoucí lekce nikde nezveřejňuj.
+
+Texty hotových lekcí může správce měnit na webu, proto před prací vždy stáhni nejnovější stav projektu a cizí úpravy nepřepisuj.
 
 Lekce, která kontrolou neprojde, se nenahraje.
