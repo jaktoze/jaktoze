@@ -12,7 +12,7 @@ Ke kódu appky (`index.html`, soubory `.js` včetně `lekce/*/scena.js` a dalš�
 
 ## Cizí součásti
 
-Three.js, d3, PptxGenJS, JSZip, pdf-lib, fontkit, world-atlas a písma Onest a Caveat Brush mají vlastní licence. Jejich znění je ve složce `licence`.
+Three.js, d3, PptxGenJS, JSZip, pdf-lib, fontkit, qrcode-generator, world-atlas a písma Onest a Caveat Brush mají vlastní licence. Jejich znění je ve složce `licence`.
 
 ---
 
