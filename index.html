@@ -151,6 +151,6 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('button')
  else if('share'in d){const[,m,q]=D.datum.split('-'),x=T[l].share(S.done,`${+q}. ${+m}.`),p=$('#shr');try{await navigator.clipboard.writeText(x);p.textContent=T[l].cp+x}catch{p.textContent=T[l].fail+x}p.hidden=false}});
 addEventListener('keydown',v=>{if(poh==='uvod'||poh==='temata'||!D)return;if(v.key==='Escape')jdi(D.id);if(poh!=='line')return;if(v.key==='ArrowRight'&&lin<D.nakres.kroky.length-1){lin++;linKrok()}if(v.key==='ArrowLeft'&&lin){lin--;linKrok()}});
 addEventListener('hashchange',smer);
-if('serviceWorker'in navigator&&/github\.io$|jaktoze\.cz$/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker'in navigator&&/github\.io$|jaktoze\.cz$/.test(location.hostname)){const mel=!!navigator.serviceWorker.controller;/* po nové verzi webu se stránka jednou sama obnoví, ať se nemíchá staré s novým */navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!mel||performance.now()>20000)return;try{if(Date.now()-+(sessionStorage.getItem('obnova')||0)<30000)return;sessionStorage.setItem('obnova',Date.now())}catch{return}location.reload()});navigator.serviceWorker.register('sw.js').catch(()=>{})}
 Promise.all([fetch('tyden.json').then(r=>r.json()),prihlasen()]).then(([j,a])=>{W=j;ADM=a;return smer()}).catch(x=>{console.error(x);$('#app').innerHTML='<p style="padding:60px 24px">Lekci se nepodařilo načíst. Zkus stránku otevřít znovu.</p>'});
 </script></body></html>
