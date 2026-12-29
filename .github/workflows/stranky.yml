@@ -2,18 +2,22 @@
 name: Stránky lekcí
 on:
   schedule: [{cron: '7 22 * * *'}, {cron: '7 23 * * *'}]
-  push: {branches: [main], paths: ['tyden.json', 'nastaveni.json', 'lekce/*/lekce.json', 'vyroba/stranky.py', 'vyroba/oznam.py', '.github/workflows/stranky.yml']}
+  push: {branches: [main], paths: ['tyden.json', 'nastaveni.json', 'lekce/*/lekce.json', 'vyroba/stranky.py', 'vyroba/oznam.py', 'vyroba/dodelej.py', '.github/workflows/stranky.yml']}
   workflow_dispatch:
 permissions: {contents: write}
 concurrency: {group: stranky}
 jobs:
   stranky:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - run: |
           git config user.name "Jaktože"; git config user.email "jaktoze@users.noreply.github.com"
           uloz() { git add -A; git diff --cached --quiet && return 0; git commit -qm "$1"; for i in 1 2 3; do git pull -q --rebase && git push -q && return 0; sleep 5; done; return 1; }
+          if [ "$(python3 vyroba/dodelej.py --ptej)" = ano ]; then
+            pip install -q playwright pillow numpy && python3 -m playwright install --with-deps chromium >/dev/null
+            python3 vyroba/dodelej.py; rm -rf prace; uloz "Obrázky a kontrola nových lekcí"
+          fi
           python3 vyroba/stranky.py; uloz "Stránky lekcí pro vyhledávače"
           python3 vyroba/oznam.py; uloz "Oznámeno vyhledávačům"
