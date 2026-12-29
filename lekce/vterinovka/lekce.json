@@ -1,0 +1,4092 @@
+{
+ "id": "vterinovka",
+ "datum": "2026-12-29",
+ "styl": "skicak",
+ "znak": {
+  "typ": "hodiny"
+ },
+ "obor": {
+  "cs": "tělo a mozek",
+  "en": "body and brain"
+ },
+ "barvy": {
+  "pozadi": "#0b1030",
+  "pozadi2": "#1d2a63",
+  "akcent": "#ffd21f"
+ },
+ "titul": {
+  "cs": "Proč se vteřinovka na chvíli zastaví",
+  "en": "Why the second hand seems to stop"
+ },
+ "uvod": {
+  "cs": "Podíváš se na hodiny a první sekunda trvá podezřele dlouho. Vědci v roce 2001 změřili, o kolik je delší, a zjistili proč.",
+  "en": "You glance at a clock and the first second takes suspiciously long. In 2001 scientists measured how much longer it feels and found out why."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Podíváš se na tikající hodiny a vteřinovka jako by chvíli stála. Proč?",
+   "en": "You glance at a ticking clock and the second hand seems to stand still. Why?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Mozek první pohled natáhne zpátky v čase",
+     "en": "The brain stretches the first look back in time"
+    }
+   },
+   {
+    "t": {
+     "cs": "Vteřinovka se po tiku opravdu zdrží",
+     "en": "The second hand really lingers after a tick"
+    },
+    "proc": {
+     "cs": "Hodiny tikají pořád stejně. Klam navíc vzniká i u číslic na obrazovce, které svítí přesně odměřenou dobu.",
+     "en": "The clock ticks evenly. The illusion also works with digits on a screen that are shown for an exactly measured time."
+    }
+   },
+   {
+    "t": {
+     "cs": "Oko chvíli ostří a nic nevidí",
+     "en": "The eye needs time to focus"
+    },
+    "proc": {
+     "cs": "Pak by ti kus první sekundy chyběl. Zdála by se kratší, a ona se zdá delší.",
+     "en": "Then part of the first second would be missing. It would seem shorter, yet it seems longer."
+    }
+   },
+   {
+    "t": {
+     "cs": "Pozornost dorazí na hodiny až po očích",
+     "en": "Attention reaches the clock after the eyes"
+    },
+    "proc": {
+     "cs": "Vědci zkusili, aby lidé přesunuli pozornost na počítadlo předem. Klam zůstal zhruba stejně velký.",
+     "en": "Scientists had people move their attention to the counter in advance. The illusion stayed about the same size."
+    }
+   },
+   {
+    "t": {
+     "cs": "Tělo se lekne a čas zpomalí",
+     "en": "The body gets startled and time slows down"
+    },
+    "proc": {
+     "cs": "Kdyby se zpomalil celý čas, protáhl by se delší pohled víc než kratší. V pokusech se ale protáhl pořád o stejný kousek.",
+     "en": "If all time slowed down, a longer look would stretch more than a short one. In experiments it always stretched by the same bit."
+    }
+   },
+   {
+    "t": {
+     "cs": "Chvíli vidíš starý obraz z paměti",
+     "en": "For a while you see an old image from memory"
+    },
+    "proc": {
+     "cs": "V pokusu se číslice změnila až během pohybu očí. Lidé ji předtím nikdy neviděli, a přesto jim připadala delší.",
+     "en": "In the experiment the digit changed only while the eyes were moving. People had never seen it before, yet it still felt longer."
+    }
+   }
+  ],
+  "napovedy": [
+   {
+    "cs": "Oči po světě nejezdí plynule. Skáčou z místa na místo, běžně asi třikrát za sekundu.",
+    "en": "Your eyes do not glide around. They jump from place to place, usually about three times a second."
+   },
+   {
+    "cs": "Během skoku se obraz v oku rozmaže. Ty ale žádnou šmouhu ani mezeru nevnímáš.",
+    "en": "During a jump the image in the eye gets smeared. Yet you notice no smear and no gap."
+   },
+   {
+    "cs": "Čím delší skok oči udělají, tím déle vteřinovka jako by stála.",
+    "en": "The longer the jump your eyes make, the longer the second hand seems to stand still."
+   },
+   {
+    "cs": "Lidé v pokusu tvrdili, že číslici uviděli ještě předtím, než se jejich oči pohnuly.",
+    "en": "People in an experiment said they saw the digit even before their eyes had moved."
+   }
+  ],
+  "odpoved": {
+   "cs": "Při skoku očí vznikne v obrazu mezera. Mozek ji zpětně zaplní tím, co uvidíš po skoku, a první sekunda se tím prodlouží.",
+   "en": "A jump of the eyes leaves a gap in what you see. The brain fills it afterwards with what you see after the jump, and the first second gets longer."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Vědci kolem Kielana Yarrowa v roce 2001 změřili, proč se první sekunda po pohledu na hodiny zdá delší.",
+   "en": "In 2001 Kielan Yarrow and his team measured why the first second after glancing at a clock seems longer."
+  },
+  {
+   "cs": "Oči k hodinám skočí a během skoku nevidíš nic ostrého. Mozek tu mezeru zpětně zaplní obrazem hodin.",
+   "en": "Your eyes jump to the clock, and during the jump you see nothing sharp. The brain fills that gap afterwards with the image of the clock."
+  },
+  {
+   "cs": "Máš proto pocit, že ses na hodiny díval dřív, než tam oči doletěly. O ten kousek je první sekunda delší.",
+   "en": "So you feel you were looking at the clock before your eyes got there. The first second is longer by that bit."
+  }
+ ],
+ "nakres": {
+  "kresba": {
+   "prvky": {
+    "cif": {
+     "typ": "cifernik",
+     "dily": [
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       0,
+       1
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       0,
+       0.82
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         0.62
+        ],
+        [
+         0.0,
+         0.74
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.31,
+         0.537
+        ],
+        [
+         0.37,
+         0.641
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.537,
+         0.31
+        ],
+        [
+         0.641,
+         0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.62,
+         0.0
+        ],
+        [
+         0.74,
+         0.0
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.537,
+         -0.31
+        ],
+        [
+         0.641,
+         -0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.31,
+         -0.537
+        ],
+        [
+         0.37,
+         -0.641
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         -0.62
+        ],
+        [
+         0.0,
+         -0.74
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         -0.537
+        ],
+        [
+         -0.37,
+         -0.641
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.537,
+         -0.31
+        ],
+        [
+         -0.641,
+         -0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.62,
+         -0.0
+        ],
+        [
+         -0.74,
+         -0.0
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.537,
+         0.31
+        ],
+        [
+         -0.641,
+         0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         0.537
+        ],
+        [
+         -0.37,
+         0.641
+        ]
+       ],
+       0.045
+      ]
+     ],
+     "pos": [
+      0,
+      0.95
+     ],
+     "m": 1.45,
+     "vrstva": 2
+    },
+    "ruc": {
+     "typ": "rucicka",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0,
+         -0.14
+        ],
+        [
+         0,
+         0.6
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0,
+       0,
+       0.07
+      ]
+     ],
+     "pos": [
+      0,
+      0.95
+     ],
+     "m": 1.45,
+     "rot": -60,
+     "kolebani": 5,
+     "vrstva": 3
+    },
+    "bel": {
+     "typ": "belmo",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.5,
+         0
+        ],
+        [
+         -0.75,
+         0.63
+        ],
+        [
+         0,
+         0.81
+        ],
+        [
+         0.75,
+         0.63
+        ],
+        [
+         1.5,
+         0
+        ],
+        [
+         0.75,
+         -0.6
+        ],
+        [
+         0,
+         -0.75
+        ],
+        [
+         -0.75,
+         -0.6
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      0,
+      -1.7
+     ],
+     "vrstva": 2
+    },
+    "duh": {
+     "typ": "duhovka",
+     "dily": [
+      [
+       "kruh",
+       "#5ab8ff",
+       0,
+       0,
+       0.52
+      ],
+      [
+       "kruh",
+       "#3a3f6b",
+       0,
+       0,
+       0.25
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.15,
+       0.17,
+       0.09
+      ]
+     ],
+     "pos": [
+      0,
+      -1.6
+     ],
+     "vrstva": 3
+    },
+    "kniha": {
+     "typ": "kniha",
+     "pos": [
+      -1.45,
+      0.75
+     ],
+     "m": 1.12,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "poh": {
+     "typ": "cara",
+     "body": [
+      [
+       -0.5,
+       -0.75
+      ],
+      [
+       -1.3,
+       0.6
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.07,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "ram": {
+     "typ": "ramecek",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.8,
+       -1,
+       1.6,
+       2,
+       0.12
+      ]
+     ],
+     "pos": [
+      20,
+      0
+     ],
+     "kopie": [
+      [
+       -1.72,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1.72,
+       0
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 1
+    },
+    "f1": {
+     "typ": "kniha",
+     "pos": [
+      18.28,
+      -0.28
+     ],
+     "m": 0.74,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "f2": {
+     "typ": "smouha",
+     "dily": [
+      [
+       "cara",
+       "#c9cfe0",
+       [
+        [
+         -0.62,
+         0.62
+        ],
+        [
+         -0.2,
+         0.67
+        ],
+        [
+         0.2,
+         0.58
+        ],
+        [
+         0.62,
+         0.65
+        ]
+       ],
+       0.17
+      ],
+      [
+       "cara",
+       "#dfe4f0",
+       [
+        [
+         -0.62,
+         0.36
+        ],
+        [
+         -0.2,
+         0.41
+        ],
+        [
+         0.2,
+         0.32
+        ],
+        [
+         0.62,
+         0.39
+        ]
+       ],
+       0.2
+      ],
+      [
+       "cara",
+       "#ffd21f",
+       [
+        [
+         -0.62,
+         0.1
+        ],
+        [
+         -0.2,
+         0.15000000000000002
+        ],
+        [
+         0.2,
+         0.060000000000000005
+        ],
+        [
+         0.62,
+         0.13
+        ]
+       ],
+       0.16
+      ],
+      [
+       "cara",
+       "#c9cfe0",
+       [
+        [
+         -0.62,
+         -0.16
+        ],
+        [
+         -0.2,
+         -0.11
+        ],
+        [
+         0.2,
+         -0.2
+        ],
+        [
+         0.62,
+         -0.13
+        ]
+       ],
+       0.22
+      ],
+      [
+       "cara",
+       "#ffe894",
+       [
+        [
+         -0.62,
+         -0.42
+        ],
+        [
+         -0.2,
+         -0.37
+        ],
+        [
+         0.2,
+         -0.45999999999999996
+        ],
+        [
+         0.62,
+         -0.39
+        ]
+       ],
+       0.16
+      ],
+      [
+       "cara",
+       "#c9cfe0",
+       [
+        [
+         -0.62,
+         -0.68
+        ],
+        [
+         -0.2,
+         -0.63
+        ],
+        [
+         0.2,
+         -0.7200000000000001
+        ],
+        [
+         0.62,
+         -0.65
+        ]
+       ],
+       0.18
+      ]
+     ],
+     "pos": [
+      20,
+      0
+     ],
+     "kolebani": 3,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "f3": {
+     "typ": "hodinky",
+     "dily": [
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       0.0,
+       0.58
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       0,
+       0.46
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0,
+         -0.06
+        ],
+        [
+         0,
+         0.34
+        ]
+       ],
+       0.06
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0,
+       0,
+       0.05
+      ]
+     ],
+     "kolebani": 3,
+     "pos": [
+      21.72,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 2
+    },
+    "karta": {
+     "typ": "karta",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.8,
+       -1,
+       1.6,
+       2,
+       0.12
+      ],
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       0.0,
+       0.58
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       0,
+       0.46
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0,
+         -0.06
+        ],
+        [
+         0,
+         0.34
+        ]
+       ],
+       0.06
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0,
+       0,
+       0.05
+      ]
+     ],
+     "pos": [
+      21.72,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 4
+    },
+    "moz": {
+     "typ": "mozek",
+     "vznaseni": 0.05,
+     "pos": [
+      19.0,
+      2.05
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "zpet": {
+     "typ": "sipka",
+     "od": [
+      21.75,
+      1.42
+     ],
+     "do": [
+      20.0,
+      1.42
+     ],
+     "tl": 0.12,
+     "barva": "#a98bf0",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "s0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       37.6,
+       0.59
+      ],
+      [
+       38.355,
+       0.59
+      ],
+      [
+       38.355,
+       1.31
+      ],
+      [
+       37.6,
+       1.31
+      ]
+     ],
+     "barva": "#c9cfe0",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "s1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       38.355,
+       0.59
+      ],
+      [
+       38.6,
+       0.59
+      ],
+      [
+       38.6,
+       1.31
+      ],
+      [
+       38.355,
+       1.31
+      ]
+     ],
+     "barva": "#6b7391",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "s2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       38.6,
+       0.59
+      ],
+      [
+       42,
+       0.59
+      ],
+      [
+       42,
+       1.31
+      ],
+      [
+       38.6,
+       1.31
+      ]
+     ],
+     "barva": "#ffd21f",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "p0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       37.6,
+       -1.1099999999999999
+      ],
+      [
+       38.355,
+       -1.1099999999999999
+      ],
+      [
+       38.355,
+       -0.39
+      ],
+      [
+       37.6,
+       -0.39
+      ]
+     ],
+     "barva": "#c9cfe0",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "p1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       38.355,
+       -1.1099999999999999
+      ],
+      [
+       38.6,
+       -1.1099999999999999
+      ],
+      [
+       38.6,
+       -0.39
+      ],
+      [
+       38.355,
+       -0.39
+      ]
+     ],
+     "barva": "#6b7391",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "p2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       38.6,
+       -1.1099999999999999
+      ],
+      [
+       42,
+       -1.1099999999999999
+      ],
+      [
+       42,
+       -0.39
+      ],
+      [
+       38.6,
+       -0.39
+      ]
+     ],
+     "barva": "#ffd21f",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "h5": {
+     "typ": "hodinky",
+     "dily": [
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       0.0,
+       0.58
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       0,
+       0.46
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0,
+         -0.06
+        ],
+        [
+         0,
+         0.34
+        ]
+       ],
+       0.06
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0,
+       0,
+       0.05
+      ]
+     ],
+     "pos": [
+      40.3,
+      0.95
+     ],
+     "m": 0.52,
+     "kolebani": 6,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "g5": {
+     "typ": "hodinky",
+     "dily": [
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       0.0,
+       0.58
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       0,
+       0.46
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0,
+         -0.06
+        ],
+        [
+         0,
+         0.34
+        ]
+       ],
+       0.06
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0,
+       0,
+       0.05
+      ]
+     ],
+     "pos": [
+      40.3,
+      -0.75
+     ],
+     "m": 0.52,
+     "kolebani": 6,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "kon": {
+     "typ": "cara",
+     "body": [
+      [
+       42,
+       1.6
+      ],
+      [
+       42,
+       -1.4
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.05,
+     "barva": "#8f97b3",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "zac": {
+     "typ": "cara",
+     "body": [
+      [
+       38.355,
+       1.6
+      ],
+      [
+       38.355,
+       -1.4
+      ]
+     ],
+     "carkovana": 1,
+     "tl": 0.05,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 4
+    },
+    "stin": {
+     "typ": "cifernik",
+     "dily": [
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       0,
+       1
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       0,
+       0.82
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         0.62
+        ],
+        [
+         0.0,
+         0.74
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.31,
+         0.537
+        ],
+        [
+         0.37,
+         0.641
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.537,
+         0.31
+        ],
+        [
+         0.641,
+         0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.62,
+         0.0
+        ],
+        [
+         0.74,
+         0.0
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.537,
+         -0.31
+        ],
+        [
+         0.641,
+         -0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.31,
+         -0.537
+        ],
+        [
+         0.37,
+         -0.641
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         -0.62
+        ],
+        [
+         0.0,
+         -0.74
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         -0.537
+        ],
+        [
+         -0.37,
+         -0.641
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.537,
+         -0.31
+        ],
+        [
+         -0.641,
+         -0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.62,
+         -0.0
+        ],
+        [
+         -0.74,
+         -0.0
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.537,
+         0.31
+        ],
+        [
+         -0.641,
+         0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         0.537
+        ],
+        [
+         -0.37,
+         0.641
+        ]
+       ],
+       0.045
+      ]
+     ],
+     "pos": [
+      60.75,
+      1.1
+     ],
+     "a": 0.28,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "c6": {
+     "typ": "cifernik",
+     "dily": [
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       0,
+       1
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       0,
+       0.82
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         0.62
+        ],
+        [
+         0.0,
+         0.74
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.31,
+         0.537
+        ],
+        [
+         0.37,
+         0.641
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.537,
+         0.31
+        ],
+        [
+         0.641,
+         0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.62,
+         0.0
+        ],
+        [
+         0.74,
+         0.0
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.537,
+         -0.31
+        ],
+        [
+         0.641,
+         -0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.31,
+         -0.537
+        ],
+        [
+         0.37,
+         -0.641
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.0,
+         -0.62
+        ],
+        [
+         0.0,
+         -0.74
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         -0.537
+        ],
+        [
+         -0.37,
+         -0.641
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.537,
+         -0.31
+        ],
+        [
+         -0.641,
+         -0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.62,
+         -0.0
+        ],
+        [
+         -0.74,
+         -0.0
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.537,
+         0.31
+        ],
+        [
+         -0.641,
+         0.37
+        ]
+       ],
+       0.045
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.31,
+         0.537
+        ],
+        [
+         -0.37,
+         0.641
+        ]
+       ],
+       0.045
+      ]
+     ],
+     "pos": [
+      60.75,
+      1.1
+     ],
+     "videt": 0,
+     "vrstva": 2
+    },
+    "r6": {
+     "typ": "rucicka",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0,
+         -0.14
+        ],
+        [
+         0,
+         0.6
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0,
+       0,
+       0.07
+      ]
+     ],
+     "pos": [
+      60.75,
+      1.1
+     ],
+     "rot": -60,
+     "kolebani": 5,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b6": {
+     "typ": "belmo",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.5,
+         0
+        ],
+        [
+         -0.75,
+         0.63
+        ],
+        [
+         0,
+         0.81
+        ],
+        [
+         0.75,
+         0.63
+        ],
+        [
+         1.5,
+         0
+        ],
+        [
+         0.75,
+         -0.6
+        ],
+        [
+         0,
+         -0.75
+        ],
+        [
+         -0.75,
+         -0.6
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      60,
+      -1.6
+     ],
+     "videt": 0,
+     "vrstva": 2
+    },
+    "d6": {
+     "typ": "duhovka",
+     "dily": [
+      [
+       "kruh",
+       "#5ab8ff",
+       0,
+       0,
+       0.52
+      ],
+      [
+       "kruh",
+       "#3a3f6b",
+       0,
+       0,
+       0.25
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.15,
+       0.17,
+       0.09
+      ]
+     ],
+     "pos": [
+      59.5,
+      -1.56
+     ],
+     "videt": 0,
+     "vrstva": 3
+    },
+    "uh": {
+     "typ": "sipka",
+     "od": [
+      60.55,
+      2.35
+     ],
+     "do": [
+      59.0,
+      2.35
+     ],
+     "tl": 0.12,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     -0.1,
+     4.9,
+     5.3
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "cif": {
+       "pos": [
+        1.3,
+        1.1
+       ],
+       "m": 1
+      },
+      "ruc": {
+       "pos": [
+        1.3,
+        1.1
+       ],
+       "m": 1
+      },
+      "kniha": {
+       "videt": 1
+      },
+      "poh": {
+       "videt": 1
+      },
+      "bel": {
+       "pos": [
+        0,
+        -1.5
+       ]
+      },
+      "duh": {
+       "pos": [
+        -0.5,
+        -1.46
+       ]
+      }
+     },
+     "kamera": [
+      0,
+      -0.1,
+      5,
+      4.8
+     ]
+    },
+    {
+     "zmeny": {},
+     "hybatko": {
+      "co": {
+       "cs": "Skoč pohledem",
+       "en": "Jump your gaze"
+      },
+      "zmeny": {
+       "duh": {
+        "pos": [
+         0.5,
+         -1.46
+        ]
+       },
+       "poh": {
+        "body": [
+         [
+          0.5,
+          -0.75
+         ],
+         [
+          1.0,
+          0.0
+         ]
+        ]
+       }
+      },
+      "tempo": 1.4
+     },
+     "kamera": [
+      0,
+      -0.1,
+      5,
+      4.8
+     ]
+    },
+    {
+     "zmeny": {
+      "ram": {
+       "videt": 1
+      },
+      "f1": {
+       "videt": 1
+      },
+      "f2": {
+       "videt": 1
+      },
+      "f3": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      0,
+      5.5,
+      3.4
+     ]
+    },
+    {
+     "zmeny": {
+      "moz": {
+       "videt": 1
+      },
+      "zpet": {
+       "videt": 1
+      },
+      "karta": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Zaplň mezeru",
+       "en": "Fill the gap"
+      },
+      "zmeny": {
+       "karta": {
+        "pos": [
+         20,
+         0
+        ]
+       }
+      },
+      "tempo": 3
+     },
+     "kamera": [
+      20,
+      0.75,
+      5.5,
+      4.4
+     ]
+    },
+    {
+     "zmeny": {
+      "s0": {
+       "videt": 1
+      },
+      "s1": {
+       "videt": 1
+      },
+      "s2": {
+       "videt": 1
+      },
+      "p0": {
+       "videt": 1
+      },
+      "p1": {
+       "videt": 1
+      },
+      "p2": {
+       "videt": 1
+      },
+      "zac": {
+       "videt": 1
+      },
+      "kon": {
+       "videt": 1
+      },
+      "h5": {
+       "videt": 1
+      },
+      "g5": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Natáhni sekundu",
+       "en": "Stretch the second"
+      },
+      "zmeny": {
+       "p2": {
+        "body": [
+         [
+          38.185,
+          -1.1099999999999999
+         ],
+         [
+          42,
+          -1.1099999999999999
+         ],
+         [
+          42,
+          -0.39
+         ],
+         [
+          38.185,
+          -0.39
+         ]
+        ]
+       }
+      },
+      "tempo": 3
+     },
+     "kamera": [
+      39.8,
+      0.05,
+      5.2,
+      4.2
+     ]
+    },
+    {
+     "zmeny": {
+      "stin": {
+       "videt": 1
+      },
+      "c6": {
+       "videt": 1
+      },
+      "r6": {
+       "videt": 1
+      },
+      "b6": {
+       "videt": 1
+      },
+      "d6": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Uhni hodinami",
+       "en": "Move the clock"
+      },
+      "zmeny": {
+       "c6": {
+        "pos": [
+         59.0,
+         1.1
+        ]
+       },
+       "r6": {
+        "pos": [
+         59.0,
+         1.1
+        ]
+       },
+       "d6": {
+        "pos": [
+         60.5,
+         -1.56
+        ]
+       },
+       "uh": {
+        "videt": 1
+       }
+      },
+      "tempo": 1.6
+     },
+     "kamera": [
+      60,
+      0.1,
+      5,
+      5
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "sem se díváš",
+      "en": "you look here"
+     },
+     "u": [
+      -1.45,
+      1.95
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "hodiny stranou",
+      "en": "clock off to the side"
+     },
+     "u": [
+      1.3,
+      -0.2
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "sem oči skočí",
+      "en": "eyes jump here"
+     },
+     "u": [
+      1.3,
+      -0.2
+     ],
+     "od": 1,
+     "do": 1,
+     "jen": 0
+    },
+    {
+     "text": {
+      "cs": "před skokem",
+      "en": "before the jump"
+     },
+     "u": [
+      18.28,
+      -1.25
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "skok očí",
+      "en": "eye jump"
+     },
+     "u": [
+      20,
+      -1.25
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "po skoku",
+      "en": "after the jump"
+     },
+     "u": [
+      21.72,
+      -1.25
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "kniha",
+      "en": "book"
+     },
+     "u": [
+      18.28,
+      -1.25
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "mezera je pryč",
+      "en": "the gap is gone"
+     },
+     "u": [
+      20,
+      -1.25
+     ],
+     "od": 3,
+     "do": 3,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "mezera",
+      "en": "gap"
+     },
+     "u": [
+      20,
+      -1.25
+     ],
+     "od": 3,
+     "do": 3,
+     "jen": 0
+    },
+    {
+     "text": {
+      "cs": "hodiny",
+      "en": "clock"
+     },
+     "u": [
+      21.72,
+      -1.25
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "mozek",
+      "en": "brain"
+     },
+     "u": [
+      20.35,
+      2.2
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "skutečná sekunda",
+      "en": "the real second"
+     },
+     "u": [
+      40.3,
+      1.55
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "jak dlouhá ti připadá",
+      "en": "how long it feels"
+     },
+     "u": [
+      40.3,
+      -1.38
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "oči vyrazily",
+      "en": "eyes set off"
+     },
+     "u": [
+      38.35,
+      1.95
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "hodiny uhnuly",
+      "en": "the clock moved"
+     },
+     "u": [
+      59.0,
+      -0.15
+     ],
+     "od": 5,
+     "do": 5,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "hodiny byly tady",
+      "en": "the clock was here"
+     },
+     "u": [
+      61.0,
+      -0.15
+     ],
+     "od": 5,
+     "do": 5,
+     "jen": 1
+    }
+   ]
+  },
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Čteš si v knize. Hodiny jsou stranou, takže je vidíš jen neostře. Oranžová čára ukazuje, kam se oko dívá.",
+     "en": "You are reading a book. The clock is off to the side, so you see it only vaguely. The orange line shows where the eye is looking."
+    },
+    "lenoch": {
+     "cs": "Díváš se do knihy, ne na hodiny.",
+     "en": "You are looking at a book, not at the clock."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Oko přeskočí z knihy na hodiny. V pokusech trval takový skok zhruba 7 až 14 setin sekundy, podle vzdálenosti.",
+     "en": "The eye jumps from the book to the clock. In the experiments such a jump took roughly 7 to 14 hundredths of a second, depending on the distance."
+    },
+    "lenoch": {
+     "cs": "Oči skočí na hodiny. Trvá to asi desetinu sekundy.",
+     "en": "Your eyes jump to the clock. It takes about a tenth of a second."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Tři obrázky za sebou: kniha, skok, hodiny. Při skoku se obraz v oku rozmaže a mozek ho vnímá jen slabě. Šmouha je kreslená, ty ji nevidíš.",
+     "en": "Three pictures in a row: book, jump, clock. During the jump the image smears and the brain barely registers it. The smear is drawn in, you never notice it."
+    },
+    "lenoch": {
+     "cs": "Během skoku se obraz rozmaže. Vznikne mezera.",
+     "en": "During the jump the image smears. That leaves a gap."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Mozek mezeru nenechá prázdnou. Vezme obraz hodin, který přišel až po skoku, a dosadí ho i na dobu skoku.",
+     "en": "The brain does not leave the gap empty. It takes the image of the clock, which came only after the jump, and puts it there."
+    },
+    "lenoch": {
+     "cs": "Mozek mezeru zpětně zaplní obrazem hodin.",
+     "en": "The brain fills the gap afterwards with the clock."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Žlutý pruh nahoře je skutečná sekunda, dole ta, kterou cítíš. Začíná ještě před skokem očí. Délky odpovídají menšímu skoku z pokusu.",
+     "en": "The top yellow bar is the real second, the lower one is what you feel. It starts before the eyes jump. Lengths match the smaller jump."
+    },
+    "lenoch": {
+     "cs": "První sekunda proto začne dřív a připadá ti delší.",
+     "en": "So the first second starts earlier and feels longer to you."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Zkouška: počítadlo během skoku uhnulo jinam. Když si toho lidé všimli, klam zmizel. Místo počítadla jsou tu nakreslené hodiny.",
+     "en": "A test: the counter moved elsewhere during the jump. When people noticed, the illusion vanished. A clock is drawn here instead of the counter."
+    },
+    "lenoch": {
+     "cs": "Když hodiny během skoku uhnou a všimneš si toho, klam zmizí.",
+     "en": "If the clock moves during the jump and you notice, the illusion vanishes."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Zkus si to hned",
+    "en": "Try it right now"
+   },
+   "p": [
+    {
+     "cs": "Najdi hodiny, kterým vteřinovka skáče po sekundách. Chvíli se dívej jinam a pak na ni rychle přeskoč pohledem. První sekunda se často zdá delší než ty další. Někdy to vypadá, že hodiny stojí.",
+     "en": "Find a clock whose second hand moves in one-second ticks. Look elsewhere for a while, then quickly shift your gaze to it. The first second often seems longer than the next ones. Sometimes the clock appears to have stopped."
+    },
+    {
+     "cs": "Hodiny za to nemohou. V pokusech klam vznikal i s číslicemi na obrazovce, které svítily přesně odměřenou dobu. Musí tedy vznikat v hlavě.",
+     "en": "The clock is not to blame. In experiments the illusion also appeared with digits on a screen, shown for an exactly measured time. So it must arise in your head."
+    }
+   ],
+   "obr": {
+    "krok": 1,
+    "u": 1,
+    "kamera": [
+     0,
+     -0.05,
+     7.4,
+     4.9
+    ],
+    "popisky": []
+   }
+  },
+  {
+   "h": {
+    "cs": "Oči skáčou",
+    "en": "Your eyes jump"
+   },
+   "p": [
+    {
+     "cs": "Oči se po okolí neposouvají plynule. Skáčou z místa na místo, běžně asi třikrát za sekundu. Dělají to i teď, když čteš tenhle řádek.",
+     "en": "Your eyes do not glide over the world. They jump from place to place, usually about three times a second. They are doing it now, as you read this line."
+    },
+    {
+     "cs": "Při každém skoku přeletí obraz po zadní stěně oka a rozmaže se. Mozek v tu chvíli navíc vnímá slaběji. Přesto žádnou šmouhu nevidíš a zdá se ti, že ses díval bez přestávky.",
+     "en": "With every jump the image sweeps across the back of the eye and smears. At that moment the brain also perceives less. Yet you see no smear and feel you have been looking without a break."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0.15,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "r": {
+      "typ": "radky",
+      "dily": [
+       [
+        "cara",
+        "#b9c1d8",
+        [
+         [
+          -2.6,
+          1.05
+         ],
+         [
+          2.6,
+          1.05
+         ]
+        ],
+        0.12
+       ],
+       [
+        "cara",
+        "#b9c1d8",
+        [
+         [
+          -2.6,
+          0.1
+         ],
+         [
+          2.6,
+          0.1
+         ]
+        ],
+        0.12
+       ],
+       [
+        "cara",
+        "#b9c1d8",
+        [
+         [
+          -2.6,
+          -0.85
+         ],
+         [
+          2.6,
+          -0.85
+         ]
+        ],
+        0.12
+       ]
+      ],
+      "vrstva": 1
+     },
+     "z": {
+      "typ": "zastavky",
+      "dily": [
+       [
+        "kruh",
+        "#ff9d3c",
+        -2.2,
+        1.05,
+        0.17
+       ],
+       [
+        "kruh",
+        "#ff9d3c",
+        -0.75,
+        1.05,
+        0.17
+       ],
+       [
+        "kruh",
+        "#ff9d3c",
+        0.8,
+        1.05,
+        0.17
+       ],
+       [
+        "kruh",
+        "#ff9d3c",
+        2.2,
+        1.05,
+        0.17
+       ]
+      ],
+      "vrstva": 3
+     },
+     "s1": {
+      "typ": "oblouk",
+      "pos": [
+       -1.475,
+       0.75
+      ],
+      "r": 0.8,
+      "uhly": [
+       150,
+       30
+      ],
+      "tl": 0.07,
+      "barva": "#ff9d3c",
+      "vrstva": 2
+     },
+     "s2": {
+      "typ": "oblouk",
+      "pos": [
+       0.025,
+       0.75
+      ],
+      "r": 0.8,
+      "uhly": [
+       150,
+       30
+      ],
+      "tl": 0.07,
+      "barva": "#ff9d3c",
+      "vrstva": 2
+     },
+     "s3": {
+      "typ": "oblouk",
+      "pos": [
+       1.5,
+       0.75
+      ],
+      "r": 0.8,
+      "uhly": [
+       150,
+       30
+      ],
+      "tl": 0.07,
+      "barva": "#ff9d3c",
+      "vrstva": 2
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "tady se oko zastaví",
+       "en": "the eye stops here"
+      },
+      "u": [
+       -1.6,
+       0.5
+      ]
+     },
+     {
+      "text": {
+       "cs": "skok",
+       "en": "jump"
+      },
+      "u": [
+       1.5,
+       1.95
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "O kolik je první sekunda delší",
+    "en": "How much longer the first second is"
+   },
+   "p": [
+    {
+     "cs": "Kielan Yarrow a jeho kolegové to v roce 2001 změřili. Třicet lidí přeskočilo pohledem na počítadlo a posuzovalo, jestli první číslice svítila déle než sekundu.",
+     "en": "Kielan Yarrow and his colleagues measured it in 2001. Thirty people shifted their gaze to a counter and judged whether the first digit was shown for more than a second."
+    },
+    {
+     "cs": "Po menším skoku stačilo číslici svítit 0,88 sekundy a připadala jim jako celá sekunda. Po velkém skoku stačilo 0,81. Čím déle oči letěly, tím byl klam větší.",
+     "en": "After a smaller jump the digit needed only 0.88 seconds to feel like a full second. After a large jump 0.81 was enough. The longer the eyes were in flight, the bigger the illusion."
+    }
+   ],
+   "graf": {
+    "typ": "slo",
+    "nadpis": {
+     "cs": "Jak dlouho musela číslice svítit, aby působila jako sekunda",
+     "en": "How long the digit had to be shown to feel like one second"
+    },
+    "casti": [
+     {
+      "t": {
+       "cs": "Bez skoku",
+       "en": "No jump"
+      },
+      "p": {
+       "cs": "asi 1 sekunda",
+       "en": "about 1 second"
+      },
+      "k": 100,
+      "barva": "#c9cfe0"
+     },
+     {
+      "t": {
+       "cs": "Menší skok",
+       "en": "Smaller jump"
+      },
+      "p": {
+       "cs": "0,88 sekundy",
+       "en": "0.88 seconds"
+      },
+      "k": 88,
+      "barva": "#ffd21f"
+     },
+     {
+      "t": {
+       "cs": "Velký skok",
+       "en": "Large jump"
+      },
+      "p": {
+       "cs": "0,81 sekundy",
+       "en": "0.81 seconds"
+      },
+      "k": 81,
+      "barva": "#ff9d3c"
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Začátek posunutý před skok",
+    "en": "A start moved to before the jump"
+   },
+   "p": [
+    {
+     "cs": "Menší skok očí trval asi 0,07 sekundy. Klam byl ale větší, asi 0,12 sekundy. Zbylých 0,05 sekundy vysvětlil další pokus.",
+     "en": "The smaller jump took about 0.07 seconds. But the illusion was bigger, about 0.12 seconds. Another experiment explained the remaining 0.05."
+    },
+    {
+     "cs": "Lidé v něm určovali, kdy číslici poprvé uviděli. Vyšlo jim to asi 0,05 sekundy předtím, než oči vyrazily. Mozek tedy první pohled natáhne dozadu přes celý skok a ještě o kousek dál.",
+     "en": "People had to say when they first saw the digit. Their answer came out about 0.05 seconds before the eyes set off. So the brain stretches the first look back across the whole jump and a bit further."
+    },
+    {
+     "cs": "Proto máš pocit, že jsi hodiny viděl dřív, než se na ně tvoje oči podívaly.",
+     "en": "That is why you feel you saw the clock before your eyes were on it."
+    }
+   ],
+   "obr": {
+    "krok": 3,
+    "u": 1,
+    "kamera": [
+     20,
+     0.75,
+     6.6,
+     4.3
+    ],
+    "popisky": [
+     {
+      "text": {
+       "cs": "mozek",
+       "en": "brain"
+      },
+      "u": [
+       20.35,
+       2.2
+      ]
+     },
+     {
+      "text": {
+       "cs": "mezera je pryč",
+       "en": "the gap is gone"
+      },
+      "u": [
+       20,
+       -1.28
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Proč o tom obvykle nevíš",
+    "en": "Why you usually do not notice"
+   },
+   "p": [
+    {
+     "cs": "Podle autorů to mozek dělá při každém skoku očí. Všimneš si toho, jen když máš před sebou něco, co přesně odměřuje čas. Vteřinovka je na to ideální.",
+     "en": "According to the authors, the brain does this with every jump of the eyes. You notice it only when something in front of you measures time exactly. A clock with a second hand is ideal for that."
+    },
+    {
+     "cs": "Podobné klamy vědci popsali i u sluchu a u doteku ruky.",
+     "en": "Scientists have described similar illusions in hearing and in touch."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "t": {
+      "typ": "telefon",
+      "dily": [
+       [
+        "obdelnik",
+        "#3a4160",
+        -1.05,
+        -1.65,
+        2.1,
+        3.3,
+        0.28
+       ],
+       [
+        "obdelnik",
+        "#e3f2ff",
+        -0.92,
+        -1.35,
+        1.84,
+        2.7,
+        0.1
+       ],
+       [
+        "kruh",
+        "#ffffff",
+        0,
+        1.5,
+        0.06
+       ]
+      ],
+      "pos": [
+       -0.9,
+       0
+      ],
+      "vrstva": 2
+     },
+     "n": {
+      "typ": "nota",
+      "dily": [
+       [
+        "obdelnik",
+        "#5fcb6d",
+        -0.55,
+        -0.95,
+        1.1,
+        0.42,
+        0.2
+       ]
+      ],
+      "pos": [
+       -0.9,
+       0
+      ],
+      "vrstva": 3
+     },
+     "a1": {
+      "typ": "oblouk",
+      "pos": [
+       0.2,
+       0
+      ],
+      "r": 0.55,
+      "uhly": [
+       -45,
+       45
+      ],
+      "tl": 0.1,
+      "barva": "#a98bf0",
+      "bezHrotu": 1,
+      "vrstva": 2
+     },
+     "a2": {
+      "typ": "oblouk",
+      "pos": [
+       0.2,
+       0
+      ],
+      "r": 1,
+      "uhly": [
+       -45,
+       45
+      ],
+      "tl": 0.1,
+      "barva": "#a98bf0",
+      "bezHrotu": 1,
+      "vrstva": 2
+     },
+     "a3": {
+      "typ": "oblouk",
+      "pos": [
+       0.2,
+       0
+      ],
+      "r": 1.45,
+      "uhly": [
+       -45,
+       45
+      ],
+      "tl": 0.1,
+      "barva": "#a98bf0",
+      "bezHrotu": 1,
+      "vrstva": 2
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "klame i sluch",
+       "en": "hearing gets fooled too"
+      },
+      "u": [
+       1.1,
+       -1.55
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Počítadlo, které uhne",
+   "en": "The counter that moves away"
+  },
+  "p": [
+   {
+    "cs": "V jednom z pokusů bylo 22 lidí a malý podvod. Zatímco jejich oči letěly k počítadlu, počítadlo se někdy posunulo kousek vedle.",
+    "en": "One of the experiments had 22 people and a small trick. While their eyes were flying to the counter, it sometimes shifted a little to the side."
+   },
+   {
+    "cs": "Když počítadlo zůstalo na místě, klam fungoval jako vždycky. Když se posunulo a lidé si toho všimli, klam zmizel. Vědci zkusili i opak: oči zůstaly v klidu a počítadlo rychle přijelo k nim. Ani tehdy klam nevznikl.",
+    "en": "When the counter stayed put, the illusion worked as always. When it shifted and people noticed, the illusion vanished. The scientists also tried the opposite: the eyes stayed still and the counter moved quickly to them. No illusion appeared then either."
+   },
+   {
+    "cs": "Mozek tedy první pohled natáhne dozadu, jen když bere hodiny jako věc, která stála celou dobu na místě. Pak je rozumné předpokládat, že vypadaly stejně i o okamžik dřív.",
+    "en": "So the brain stretches the first look back only if it takes the clock for a thing that stayed in place all along. Then it is reasonable to assume it looked the same a moment earlier."
+   }
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0.1,
+    7,
+    4.6
+   ],
+   "prvky": {
+    "obr": {
+     "typ": "obrazovka",
+     "pos": [
+      1.6,
+      0.1
+     ],
+     "m": 1.75,
+     "vrstva": 1
+    },
+    "c": {
+     "typ": "cislice",
+     "dily": [
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.18,
+         0.28
+        ],
+        [
+         0.05,
+         0.5
+        ],
+        [
+         0.05,
+         -0.5
+        ]
+       ],
+       0.14
+      ]
+     ],
+     "pos": [
+      1.6,
+      0.72
+     ],
+     "m": 1.05,
+     "vrstva": 3
+    },
+    "b": {
+     "typ": "belmo",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.5,
+         0
+        ],
+        [
+         -0.75,
+         0.63
+        ],
+        [
+         0,
+         0.81
+        ],
+        [
+         0.75,
+         0.63
+        ],
+        [
+         1.5,
+         0
+        ],
+        [
+         0.75,
+         -0.6
+        ],
+        [
+         0,
+         -0.75
+        ],
+        [
+         -0.75,
+         -0.6
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      -1.95,
+      -0.1
+     ],
+     "m": 0.85,
+     "vrstva": 2
+    },
+    "d": {
+     "typ": "duhovka",
+     "dily": [
+      [
+       "kruh",
+       "#5ab8ff",
+       0,
+       0,
+       0.52
+      ],
+      [
+       "kruh",
+       "#3a3f6b",
+       0,
+       0,
+       0.25
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.15,
+       0.17,
+       0.09
+      ]
+     ],
+     "pos": [
+      -1.45,
+      -0.08
+     ],
+     "m": 0.85,
+     "vrstva": 3
+    },
+    "uh": {
+     "typ": "sipka",
+     "od": [
+      2.2,
+      2.1
+     ],
+     "do": [
+      0.9,
+      2.1
+     ],
+     "tl": 0.11,
+     "barva": "#ff4a5f",
+     "vrstva": 3
+    }
+   },
+   "popisky": [
+    {
+     "text": {
+      "cs": "počítadlo uhne",
+      "en": "the counter moves"
+     },
+     "u": [
+      -0.45,
+      2.1
+     ]
+    }
+   ]
+  }
+ },
+ "pohled": [
+  {
+   "cs": "Že první sekunda po skoku očí připadá delší, naměřilo víc týmů. O vysvětlení se ale vedou spory. V roce 2020 pustil David Melcher s kolegy lidem po skoku očí tón. Lidé kladli skok o něco dřív, ale tón zase později, než opravdu zazněl. Podle autorů se tedy natáhne celý čas po skoku, nejen jeho začátek. Měřili ale jen 14 lidí.",
+   "en": "Several teams have measured that the first second after an eye jump feels longer. The explanation is still disputed. In 2020 David Melcher and colleagues played people a tone after an eye jump. People placed the jump a little earlier, but the tone later than it really sounded. The authors conclude that all the time after the jump stretches, not just its start. But they measured only 14 people."
+  },
+  {
+   "cs": "Často se píše, že jsi při skoku očí úplně slepý. To je přehnané. Vidění je při něm zeslabené, některé věci ale zahlédnout jde. Vědci se přou i o to, jestli obraz tlumí mozek, nebo už samo oko.",
+   "en": "You often read that you are completely blind while your eyes jump. That is an exaggeration. Vision is weaker then, but some things can still be glimpsed. Scientists also argue whether the brain dims the image or the eye itself does."
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "Proč se ti první sekunda po pohledu na hodiny zdá delší?",
+    "en": "Why does the first second after you glance at a clock seem longer?"
+   },
+   "a": [
+    {
+     "cs": "Mozek k ní přidá i dobu skoku očí",
+     "en": "The brain adds the time of the eye jump"
+    },
+    {
+     "cs": "Oči po skoku čekají na ostrý obraz",
+     "en": "The eyes wait for a sharp image"
+    },
+    {
+     "cs": "Vteřinovka se rozbíhá pomaleji",
+     "en": "The second hand starts off more slowly"
+    }
+   ],
+   "proc": {
+    "cs": "Mezeru, která vznikne při skoku, mozek zpětně zaplní obrazem hodin. Hodiny tikají pořád stejně. Čekání na ostrý obraz by sekundu naopak zkrátilo.",
+    "en": "The brain fills the gap left by the jump with the image of the clock. The clock ticks evenly. Waiting for a sharp image would make the second shorter instead."
+   }
+  },
+  {
+   "q": {
+    "cs": "Co se stane s obrazem, když oči skočí z knihy na hodiny?",
+    "en": "What happens to the image when your eyes jump from a book to a clock?"
+   },
+   "a": [
+    {
+     "cs": "Rozmaže se, ale ty to nezaznamenáš",
+     "en": "It smears, but you do not notice"
+    },
+    {
+     "cs": "Zůstane ostrý po celou dobu skoku",
+     "en": "It stays sharp during the whole jump"
+    },
+    {
+     "cs": "Zčerná a ty uvidíš krátké mrknutí",
+     "en": "It goes black and you see a short blink"
+    }
+   ],
+   "proc": {
+    "cs": "Při rychlém pohybu obraz přeletí po zadní stěně oka a rozmaže se. Mozek ale šmouhu ani mezeru neohlásí.",
+    "en": "During the fast movement the image sweeps across the back of the eye and smears. But the brain reports neither a smear nor a gap."
+   }
+  },
+  {
+   "q": {
+    "cs": "Na hodiny přeskočíš jednou z knihy hned vedle, podruhé z okna přes celý pokoj. Kdy bude klam větší?",
+    "en": "You shift your gaze to a clock once from a book right beside it, once from a window across the room. When is the illusion bigger?"
+   },
+   "a": [
+    {
+     "cs": "Při skoku od okna",
+     "en": "When jumping from the window"
+    },
+    {
+     "cs": "Při skoku od knihy",
+     "en": "When jumping from the book"
+    },
+    {
+     "cs": "Pokaždé stejný",
+     "en": "The same both times"
+    }
+   ],
+   "proc": {
+    "cs": "Delší skok trvá déle, a mozek proto doplňuje delší mezeru. V pokusu to po velkém skoku bylo asi o 0,07 sekundy víc.",
+    "en": "A longer jump takes more time, so the brain fills a longer gap. In the experiment a large jump added about 0.07 seconds more."
+   }
+  },
+  {
+   "q": {
+    "cs": "Kamarád drží hodiny. Právě když na ně skočíš pohledem, viditelně s nimi ucukne. Co udělá klam?",
+    "en": "A friend is holding a clock. Just as your gaze jumps to it, he visibly jerks it away. What happens to the illusion?"
+   },
+   "a": [
+    {
+     "cs": "Nejspíš zmizí",
+     "en": "It probably vanishes"
+    },
+    {
+     "cs": "Bude mnohem silnější",
+     "en": "It gets much stronger"
+    },
+    {
+     "cs": "Zůstane úplně stejný",
+     "en": "It stays exactly the same"
+    }
+   ],
+   "proc": {
+    "cs": "Mozek natáhne první pohled dozadu, jen když věří, že hodiny celou dobu stály. Když vidíš, že uhnuly, nemá co natahovat.",
+    "en": "The brain stretches the first look back only if it believes the clock stayed still. When you see it moved, there is nothing to stretch."
+   }
+  },
+  {
+   "q": {
+    "cs": "V zrcadle svoje oči skákat nevidíš, na telefonu ano. Čím to je?",
+    "en": "You cannot see your own eyes jump in a mirror, but you can on a phone. Why?"
+   },
+   "a": [
+    {
+     "cs": "Telefon ukáže skok, až když oči stojí",
+     "en": "The phone shows the jump once your eyes are still"
+    },
+    {
+     "cs": "Telefon každý pohyb očí hodně zpomalí",
+     "en": "The phone slows every eye movement down a lot"
+    },
+    {
+     "cs": "Zrcadlo odráží obraz až po chvíli",
+     "en": "The mirror reflects the image after a delay"
+    }
+   ],
+   "proc": {
+    "cs": "Kamera obraz trochu zdrží. Když na displeji oči skočí, ty tvoje už stojí a vidí ostře. Zrcadlo ukazuje skok hned, tedy právě ve chvíli, kdy ho vidět nemůžeš.",
+    "en": "The camera delays the image a little. When the eyes jump on the display, yours are already still and see sharply. A mirror shows the jump at once, exactly when you cannot see it."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Postav se blízko k zrcadlu a dívej se střídavě do levého a do pravého oka. Pohyb očí neuvidíš. Potom zapni na telefonu přední kameru a udělej totéž. Teď oči skákat vidíš.",
+   "en": "Stand close to a mirror and look back and forth between your left and right eye. You will not see your eyes move. Then turn on the front camera of a phone and do the same. Now you see them jump."
+  },
+  "postup": [
+   {
+    "cs": "Dívej se v zrcadle střídavě do levého a pravého oka.",
+    "en": "In a mirror, look back and forth between your left and right eye."
+   },
+   {
+    "cs": "Zapni na telefonu přední kameru a udělej totéž.",
+    "en": "Turn on the front camera of a phone and do the same."
+   },
+   {
+    "cs": "V zrcadle oči stojí. Na telefonu je vidíš skákat.",
+    "en": "In the mirror your eyes stand still. On the phone you see them jump."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "z0": {
+     "typ": "zrcadlo_ram",
+     "dily": [
+      [
+       "obdelnik",
+       "#c98a4b",
+       -1.35,
+       -1.5,
+       2.7,
+       3,
+       0.35
+      ],
+      [
+       "obdelnik",
+       "#e3f2ff",
+       -1.18,
+       -1.33,
+       2.36,
+       2.66,
+       0.25
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 1
+    },
+    "o0": {
+     "typ": "oblicej",
+     "dily": [
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -0.95,
+         0.1
+        ],
+        [
+         -0.9,
+         0.85
+        ],
+        [
+         0,
+         1.18
+        ],
+        [
+         0.9,
+         0.85
+        ],
+        [
+         0.95,
+         0.1
+        ],
+        [
+         0,
+         0.5
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffd9b8",
+       0,
+       0,
+       0.88
+      ],
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -0.86,
+         0.3
+        ],
+        [
+         -0.6,
+         0.82
+        ],
+        [
+         0,
+         0.98
+        ],
+        [
+         0.6,
+         0.82
+        ],
+        [
+         0.86,
+         0.3
+        ],
+        [
+         0.3,
+         0.62
+        ],
+        [
+         -0.3,
+         0.62
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.34,
+       0.05,
+       0.2
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.34,
+       0.05,
+       0.2
+      ],
+      [
+       "cara",
+       "#c75c3c",
+       [
+        [
+         -0.28,
+         -0.4
+        ],
+        [
+         -0.12,
+         -0.5
+        ],
+        [
+         0.12,
+         -0.5
+        ],
+        [
+         0.28,
+         -0.4
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      0,
+      -0.1
+     ],
+     "m": 1.1,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "n0": {
+     "typ": "zornice",
+     "dily": [
+      [
+       "kruh",
+       "#3a3f6b",
+       -0.34,
+       0.05,
+       0.1
+      ],
+      [
+       "kruh",
+       "#3a3f6b",
+       0.34,
+       0.05,
+       0.1
+      ]
+     ],
+     "pos": [
+      0,
+      -0.1
+     ],
+     "m": 1.1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "s": {
+     "typ": "oblouk",
+     "pos": [
+      0,
+      -0.12
+     ],
+     "r": 0.6,
+     "uhly": [
+      140,
+      40
+     ],
+     "tl": 0.09,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 5
+    },
+    "t1": {
+     "typ": "telefon",
+     "dily": [
+      [
+       "obdelnik",
+       "#3a4160",
+       -1.05,
+       -1.65,
+       2.1,
+       3.3,
+       0.28
+      ],
+      [
+       "obdelnik",
+       "#e3f2ff",
+       -0.92,
+       -1.35,
+       1.84,
+       2.7,
+       0.1
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       1.5,
+       0.06
+      ]
+     ],
+     "pos": [
+      20,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 1
+    },
+    "o1": {
+     "typ": "oblicej",
+     "dily": [
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -0.95,
+         0.1
+        ],
+        [
+         -0.9,
+         0.85
+        ],
+        [
+         0,
+         1.18
+        ],
+        [
+         0.9,
+         0.85
+        ],
+        [
+         0.95,
+         0.1
+        ],
+        [
+         0,
+         0.5
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffd9b8",
+       0,
+       0,
+       0.88
+      ],
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -0.86,
+         0.3
+        ],
+        [
+         -0.6,
+         0.82
+        ],
+        [
+         0,
+         0.98
+        ],
+        [
+         0.6,
+         0.82
+        ],
+        [
+         0.86,
+         0.3
+        ],
+        [
+         0.3,
+         0.62
+        ],
+        [
+         -0.3,
+         0.62
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.34,
+       0.05,
+       0.2
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.34,
+       0.05,
+       0.2
+      ],
+      [
+       "cara",
+       "#c75c3c",
+       [
+        [
+         -0.28,
+         -0.4
+        ],
+        [
+         -0.12,
+         -0.5
+        ],
+        [
+         0.12,
+         -0.5
+        ],
+        [
+         0.28,
+         -0.4
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      20,
+      -0.15
+     ],
+     "m": 0.88,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "n1": {
+     "typ": "zornice",
+     "dily": [
+      [
+       "kruh",
+       "#3a3f6b",
+       -0.34,
+       0.05,
+       0.1
+      ],
+      [
+       "kruh",
+       "#3a3f6b",
+       0.34,
+       0.05,
+       0.1
+      ]
+     ],
+     "pos": [
+      20,
+      -0.15
+     ],
+     "m": 0.88,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "z2": {
+     "typ": "zrcadlo_ram",
+     "dily": [
+      [
+       "obdelnik",
+       "#c98a4b",
+       -1.35,
+       -1.5,
+       2.7,
+       3,
+       0.35
+      ],
+      [
+       "obdelnik",
+       "#e3f2ff",
+       -1.18,
+       -1.33,
+       2.36,
+       2.66,
+       0.25
+      ]
+     ],
+     "pos": [
+      38.55,
+      0
+     ],
+     "m": 0.93,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "o2": {
+     "typ": "oblicej",
+     "dily": [
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -0.95,
+         0.1
+        ],
+        [
+         -0.9,
+         0.85
+        ],
+        [
+         0,
+         1.18
+        ],
+        [
+         0.9,
+         0.85
+        ],
+        [
+         0.95,
+         0.1
+        ],
+        [
+         0,
+         0.5
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffd9b8",
+       0,
+       0,
+       0.88
+      ],
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -0.86,
+         0.3
+        ],
+        [
+         -0.6,
+         0.82
+        ],
+        [
+         0,
+         0.98
+        ],
+        [
+         0.6,
+         0.82
+        ],
+        [
+         0.86,
+         0.3
+        ],
+        [
+         0.3,
+         0.62
+        ],
+        [
+         -0.3,
+         0.62
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.34,
+       0.05,
+       0.2
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.34,
+       0.05,
+       0.2
+      ],
+      [
+       "cara",
+       "#c75c3c",
+       [
+        [
+         -0.28,
+         -0.4
+        ],
+        [
+         -0.12,
+         -0.5
+        ],
+        [
+         0.12,
+         -0.5
+        ],
+        [
+         0.28,
+         -0.4
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      38.55,
+      -0.1
+     ],
+     "m": 0.98,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "n2": {
+     "typ": "zornice",
+     "dily": [
+      [
+       "kruh",
+       "#3a3f6b",
+       -0.34,
+       0.05,
+       0.1
+      ],
+      [
+       "kruh",
+       "#3a3f6b",
+       0.34,
+       0.05,
+       0.1
+      ]
+     ],
+     "pos": [
+      38.55,
+      -0.1
+     ],
+     "m": 0.98,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "t2": {
+     "typ": "telefon",
+     "dily": [
+      [
+       "obdelnik",
+       "#3a4160",
+       -1.05,
+       -1.65,
+       2.1,
+       3.3,
+       0.28
+      ],
+      [
+       "obdelnik",
+       "#e3f2ff",
+       -0.92,
+       -1.35,
+       1.84,
+       2.7,
+       0.1
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       1.5,
+       0.06
+      ]
+     ],
+     "pos": [
+      41.45,
+      0
+     ],
+     "m": 0.9,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "o3": {
+     "typ": "oblicej",
+     "dily": [
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -0.95,
+         0.1
+        ],
+        [
+         -0.9,
+         0.85
+        ],
+        [
+         0,
+         1.18
+        ],
+        [
+         0.9,
+         0.85
+        ],
+        [
+         0.95,
+         0.1
+        ],
+        [
+         0,
+         0.5
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffd9b8",
+       0,
+       0,
+       0.88
+      ],
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -0.86,
+         0.3
+        ],
+        [
+         -0.6,
+         0.82
+        ],
+        [
+         0,
+         0.98
+        ],
+        [
+         0.6,
+         0.82
+        ],
+        [
+         0.86,
+         0.3
+        ],
+        [
+         0.3,
+         0.62
+        ],
+        [
+         -0.3,
+         0.62
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.34,
+       0.05,
+       0.2
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.34,
+       0.05,
+       0.2
+      ],
+      [
+       "cara",
+       "#c75c3c",
+       [
+        [
+         -0.28,
+         -0.4
+        ],
+        [
+         -0.12,
+         -0.5
+        ],
+        [
+         0.12,
+         -0.5
+        ],
+        [
+         0.28,
+         -0.4
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      41.45,
+      -0.12
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "n3": {
+     "typ": "zornice",
+     "dily": [
+      [
+       "kruh",
+       "#3a3f6b",
+       -0.34,
+       0.05,
+       0.1
+      ],
+      [
+       "kruh",
+       "#3a3f6b",
+       0.34,
+       0.05,
+       0.1
+      ]
+     ],
+     "pos": [
+      41.36,
+      -0.12
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0,
+     5.6,
+     3.7
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "z0": {
+       "videt": 1
+      },
+      "o0": {
+       "videt": 1
+      },
+      "n0": {
+       "videt": 1
+      },
+      "s": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0,
+      0,
+      5.6,
+      3.7
+     ],
+     "hybatko": {
+      "co": {
+       "cs": "Skoč",
+       "en": "Jump"
+      },
+      "zmeny": {
+       "s": {
+        "uhly": [
+         40,
+         140
+        ]
+       }
+      },
+      "tempo": 1.4
+     }
+    },
+    {
+     "zmeny": {
+      "z0": {
+       "videt": 0
+      },
+      "o0": {
+       "videt": 0
+      },
+      "n0": {
+       "videt": 0
+      },
+      "s": {
+       "videt": 0
+      },
+      "t1": {
+       "videt": 1
+      },
+      "o1": {
+       "videt": 1
+      },
+      "n1": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      0,
+      5.6,
+      3.7
+     ]
+    },
+    {
+     "zmeny": {
+      "t1": {
+       "videt": 0
+      },
+      "o1": {
+       "videt": 0
+      },
+      "n1": {
+       "videt": 0
+      },
+      "z2": {
+       "videt": 1
+      },
+      "o2": {
+       "videt": 1
+      },
+      "n2": {
+       "videt": 1
+      },
+      "t2": {
+       "videt": 1
+      },
+      "o3": {
+       "videt": 1
+      },
+      "n3": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40,
+      0,
+      6.2,
+      4.1
+     ],
+     "hybatko": {
+      "co": {
+       "cs": "Porovnej",
+       "en": "Compare"
+      },
+      "zmeny": {
+       "n3": {
+        "pos": [
+         41.54,
+         -0.12
+        ]
+       }
+      },
+      "tempo": 1
+     }
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "z oka na oko",
+      "en": "eye to eye"
+     },
+     "u": [
+      2.2,
+      0.5
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "přední kamera",
+      "en": "front camera"
+     },
+     "u": [
+      21.95,
+      0.6
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "pohyb nevidíš",
+      "en": "no movement"
+     },
+     "u": [
+      38.55,
+      -1.75
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "pohyb vidíš",
+      "en": "you see it move"
+     },
+     "u": [
+      41.45,
+      -1.75
+     ],
+     "od": 2,
+     "do": 2
+    }
+   ]
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Kolik toho během dne kvůli skokům očí nevidíme?",
+     "en": "How much do we miss each day because of eye jumps?"
+    },
+    "hledej": {
+     "cs": "sakády kolik času denně nevidíme",
+     "en": "how much time per day saccadic suppression"
+    }
+   },
+   {
+    "q": {
+     "cs": "Proč ptáci při chůzi kývou hlavou?",
+     "en": "Why do birds bob their heads when walking?"
+    },
+    "hledej": {
+     "cs": "proč holubi kývou hlavou při chůzi",
+     "en": "why do pigeons bob their heads"
+    }
+   },
+   {
+    "q": {
+     "cs": "Dá se čas v hlavě natáhnout i jinak?",
+     "en": "Can time be stretched in your head in other ways?"
+    },
+    "hledej": {
+     "cs": "vnímání času iluze psychologie",
+     "en": "time perception illusions psychology"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Jak čteme",
+     "en": "How we read"
+    },
+    "proc": {
+     "cs": "Oči při čtení skáčou po řádku. Kolik písmen vidí najednou?",
+     "en": "Our eyes jump along the line. How many letters do they take in at once?"
+    },
+    "hledej": {
+     "cs": "oční pohyby při čtení",
+     "en": "eye movements in reading"
+    }
+   },
+   {
+    "t": {
+     "cs": "Střih ve filmu",
+     "en": "Film editing"
+    },
+    "proc": {
+     "cs": "Proč nám střih v půlce pohybu nevadí?",
+     "en": "Why does a cut in the middle of a movement not bother us?"
+    },
+    "hledej": {
+     "cs": "filmový střih a vnímání diváka",
+     "en": "why film cuts work perception"
+    }
+   },
+   {
+    "t": {
+     "cs": "Atomové hodiny",
+     "en": "Atomic clocks"
+    },
+    "proc": {
+     "cs": "Co přesně odměřuje sekundu, když ne vteřinovka?",
+     "en": "What exactly measures a second, if not a second hand?"
+    },
+    "hledej": {
+     "cs": "jak fungují atomové hodiny",
+     "en": "how do atomic clocks work"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "Stopped Clock Illusion",
+    "url": "https://www.youtube.com/watch?v=nNBTLbw1_2Q",
+    "jazyk": "en",
+    "kanal": "Vsauce",
+    "delka": "3:07",
+    "proc": {
+     "cs": "Krátké a zábavné předvedení klamu s hodinami a vysvětlení, co se při skoku očí děje.",
+     "en": "A short, entertaining demonstration of the clock illusion and of what happens when the eyes jump."
+    }
+   },
+   {
+    "nazev": "Chronostasis: Your Brain’s Time Glitch",
+    "url": "https://www.mos.org/video/chronostasis-your-brains-time-glitch",
+    "jazyk": "en",
+    "kanal": "Museum of Science, Boston",
+    "delka": "",
+    "proc": {
+     "cs": "Ani ne dvouminutové video bostonského muzea vědy o stejném klamu.",
+     "en": "A video under two minutes from the science museum in Boston about the same illusion."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "The Mystery of the Stopped Clock (Discover)",
+    "url": "https://www.discovermagazine.com/mind/the-mystery-of-the-stopped-clock",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Stručný článek z roku 2002 o tom, co Yarrow s kolegy zjistil.",
+     "en": "A brief article from 2002 on what Yarrow and his colleagues found."
+    }
+   },
+   {
+    "nazev": "Can you see while your eyes move? (cogsci.nl)",
+    "url": "https://cogsci.nl/blog/can-you-see-while-your-eyes-move",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Pokus se zrcadlem a telefonem a názor psychologa, že při skoku očí úplně slepí nejsme.",
+     "en": "The mirror and phone experiment, and a psychologist’s view that we are not fully blind while the eyes jump."
+    }
+   },
+   {
+    "nazev": "Why do clock hands seem to slow down? (Popular Science)",
+    "url": "https://www.popsci.com/science/why-do-clock-hands-seem-to-slow-down",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Autor původní studie tu klam vysvětluje běžnými slovy.",
+     "en": "The author of the original study explains the illusion in plain words."
+    }
+   },
+   {
+    "nazev": "Illusory perceptions of space and time preserve cross-saccadic perceptual continuity (PDF)",
+    "url": "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Původní studie z roku 2001 se všemi pokusy, volně ke stažení.",
+     "en": "The original 2001 study with all the experiments, free to download."
+    }
+   },
+   {
+    "nazev": "The role of action intentionality and effector in the subjective expansion of temporal duration after saccadic eye movements (Scientific Reports)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7547063",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Novější studie, která nabízí jiné vysvětlení.",
+     "en": "A newer study that offers a different explanation."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Mozek natahuje obraz cíle zpět v čase těsně před začátek skoku očí",
+   "zdroj": "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf",
+   "citace": "the brain extends the percept of the saccadic target backwards in time"
+  },
+  {
+   "tvrzeni": "Děje se to při každém pohybu očí, vnímáme to jen s vnějším měřítkem času",
+   "zdroj": "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf",
+   "citace": "This occurs every time we move the eyes"
+  },
+  {
+   "tvrzeni": "Když se cíl během skoku nepředvídaně posune, klam zmizí",
+   "zdroj": "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf",
+   "citace": "then the illusion disappears"
+  },
+  {
+   "tvrzeni": "První číslice připadala jako 1 s při 880 ms (skok 22°) a 811 ms (55°), kontroly asi 1020 a 993 ms, 30 lidí",
+   "zdroj": "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf",
+   "citace": "for only 880 ms (22º saccade) or 811 ms (55º saccade)"
+  },
+  {
+   "tvrzeni": "Skok 22° trval asi 72 ms, skok 55° asi 139 ms",
+   "zdroj": "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf",
+   "citace": "lasting on average 72 and 139 ms respectively"
+  },
+  {
+   "tvrzeni": "Začátek pohledu kladli lidé asi 50 ms před pohyb očí",
+   "zdroj": "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf",
+   "citace": "back in time to approximately 50 ms prior to the start"
+  },
+  {
+   "tvrzeni": "Posun pozornosti předem klam nezměnil; počítadlo přijíždějící k oku klam nevyvolalo; pokus s posunem měl 22 lidí",
+   "zdroj": "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf",
+   "citace": "Shifts of attention cannot account for chronostasis"
+  },
+  {
+   "tvrzeni": "Klam po menším skoku: 1000 − 880 = 120 ms, tedy asi 72 + 50 ms",
+   "zdroj": "vypocet: 1000-880=120; 72+50=122",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Velký skok přidal proti menšímu 880 − 811 = 69 ms",
+   "zdroj": "vypocet: 880-811=69",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Klam hodin, které jako by se zastavily, a další vysvětlení",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1266050",
+   "citace": "often initially think that the clock has stopped"
+  },
+  {
+   "tvrzeni": "Podobné klamy byly popsány u sluchu a u doteku ruky",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1266050",
+   "citace": "Auditory chronostasis: Hanging on the telephone"
+  },
+  {
+   "tvrzeni": "Klam je stále stejně velký bez ohledu na délku podnětu, zrychlené vnitřní hodiny ho nevysvětlí",
+   "zdroj": "https://openaccess.city.ac.uk/id/eprint/330/2/Action_arousal_and_subjective_time.pdf",
+   "citace": "the chronostasis effect is constant across a wide range of stimulus durations"
+  },
+  {
+   "tvrzeni": "Lidé dělají asi tři skoky očí za sekundu",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8286912",
+   "citace": "In everyday life we make about three saccades per second"
+  },
+  {
+   "tvrzeni": "Obraz se při skoku rozmaže a vnímání je oslabené",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1266050",
+   "citace": "retinal blur and mechanisms of active suppression degrade visual input"
+  },
+  {
+   "tvrzeni": "Potlačení začíná už v sítnici, mechanismus je sporný",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7181657",
+   "citace": "the mechanisms behind it remain highly controversial"
+  },
+  {
+   "tvrzeni": "Melcher a kolegové 2020: klam nejde vysvětlit jen posunem začátku, 14 započtených lidí",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7547063",
+   "citace": "is not solely dependent on a backward shift"
+  },
+  {
+   "tvrzeni": "V zrcadle pohyb vlastních očí nevidíme, na telefonu ano kvůli zpoždění kamery",
+   "zdroj": "https://cogsci.nl/blog/can-you-see-while-your-eyes-move",
+   "citace": "shows things with a slight delay"
+  },
+  {
+   "tvrzeni": "Vidění se při pohybu očí úplně nevypne",
+   "zdroj": "https://cogsci.nl/blog/can-you-see-while-your-eyes-move",
+   "citace": "vision doesn't really shut down during eye movements"
+  }
+ ]
+}
