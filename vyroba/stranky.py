@@ -19,7 +19,7 @@ except Exception: MAIL = False
 GC = GC if re.fullmatch(r'[a-z0-9-]{2,50}', GC or '') else ''
 POCET = f'''<script>(()=>{{const n=navigator;if(n.webdriver||n.globalPrivacyControl||n.doNotTrack==='1')return;try{{if(localStorage.getItem('spravce'))return}}catch{{}}let r='';try{{const u=new URL(document.referrer);if(u.host!==location.host)r=u.origin}}catch{{}}fetch('https://{GC}.goatcounter.com/count?p='+encodeURIComponent(location.pathname)+(r?'&r='+encodeURIComponent(r):'')+'&rnd='+Math.random().toString(36).slice(2),{{mode:'no-cors',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer'}}).catch(()=>{{}})}})()</script>''' if GC else ''
 OBB = dict(re.findall(r"'([^']+)':'(#[0-9a-f]{6})'", re.search(r'const OBB=\{(.*?)\}', open(K / 'index.html', encoding='utf-8').read())[1])) # barvy oborů jako v knihovně
-STYL = re.search(r'href="((?:styl|vzhled)\.css[^"]*)"', open(K / 'index.html', encoding='utf-8').read())[1]
+STYL = re.search(r'href="((?:styl|vzhled)[^"]*\.css)"', open(K / 'index.html', encoding='utf-8').read())[1]
 PISMO = re.search(r'<style>(@font-face.*?)</style>', open(K / 'index.html', encoding='utf-8').read(), re.S)[1].replace('url(pisma/', 'url(/pisma/')
 def stranka(l, titul, popis, cesta, telo, obr='/og.jpg', druha=None, ld=None, typ='article'):
     return f'''<!DOCTYPE html>
