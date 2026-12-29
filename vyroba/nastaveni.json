@@ -11,6 +11,7 @@
  },
  "sady": {
   "haiku": {
+   "nazev": "Claude Haiku 5.5",
    "rozpocet": 1.0,
    "model": {
     "tema": "claude-haiku-5-5",
@@ -21,6 +22,7 @@
    }
   },
   "sonnet": {
+   "nazev": "Claude Sonnet 5.6",
    "rozpocet": 2.2,
    "model": {
     "tema": "claude-sonnet-5-6",
@@ -31,6 +33,7 @@
    }
   },
   "opus": {
+   "nazev": "Claude Opus 5.6",
    "rozpocet": 3.5,
    "model": {
     "tema": "claude-opus-5-6",
@@ -41,6 +44,7 @@
    }
   },
   "deepseek-flash": {
+   "nazev": "DeepSeek Flash",
    "rozpocet": 0.8,
    "model": {
     "tema": "deepseek-flash",
@@ -51,6 +55,7 @@
    }
   },
   "deepseek-pro": {
+   "nazev": "DeepSeek Pro (kreslí Flash)",
    "rozpocet": 1.2,
    "model": {
     "tema": "deepseek-v4-pro",

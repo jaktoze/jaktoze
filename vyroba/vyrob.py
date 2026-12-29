@@ -3,7 +3,7 @@
 python3 vyroba/vyrob.py            vyrobí jednu lekci, když je zásoba kratší než týden
 python3 vyroba/vyrob.py --porovnani  vyrobí lekci na téma z test.json zvolenou sadou modelů, nic nevydá
 Nastavení je ve vyroba/nastaveni.json."""
-import base64, datetime, hashlib, io, json, os, pathlib, random, re, subprocess, sys, unicodedata
+import base64, datetime, hashlib, io, json, os, pathlib, random, re, shutil, subprocess, sys, time, unicodedata
 
 ZDE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ZDE)); sys.path.insert(0, str(ZDE.parent))
@@ -33,7 +33,7 @@ class VadnyKlic(Exception):
 CENY = {  # dolary za milion tokenů: vstup, zápis do mezipaměti, čtení z mezipaměti, výstup (prosinec 2026)
     "claude-sonnet-5-6": (2, 2.5, .1, 10), "claude-opus-5-6": (4, 5, .2, 20), "claude-haiku-5-5": (.1, .125, .01, .5),
     "deepseek-flash": (.15, 0, .003, .6), "deepseek-v4-pro": (.66, 0, .022, 1.98)}
-UCET, DENIK = [], []
+UCET, DENIK, VADY, POSL = [], [], [], {}  # VADY a POSL: při porovnání modelů se lekce ukáže i s chybami
 
 
 def cena(model, u):
@@ -84,6 +84,12 @@ def utraceno(): return sum(x["cena"] for x in UCET)
 WEB = lambda kdo, h, s: [{"type": "web_search_20250305", "name": "web_search", "max_uses": h}, CTENI] if SADA["model"][kdo].startswith("deepseek") else [{"type": "web_search_20260209", "name": "web_search", "max_uses": h}, {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": s, "max_content_tokens": 12000}]
 
 
+def vzdej(co, v):
+    """V ostrém provozu lekci zastaví, při porovnání modelů si vady jen zapíše."""
+    if not POROVNANI or any("špatný tvar" in x for x in v): raise Dost(co + "; ".join(v)[:300])
+    VADY.append(co + "; ".join(v[:4])[:400])
+
+
 class Hovor:
     """Jedna konverzace. Zadání se ukládá do mezipaměti, takže další zprávy jsou levné."""
 
@@ -100,6 +106,7 @@ class Hovor:
             p = dict(model=s.model, max_tokens=NAS["max_tokens"], system=[{"type": "text", "text": s.zadani}], messages=s.z, output_config={"effort": "high" if s.ds and s.usili == "medium" else s.usili})
             if not s.ds: p["cache_control"] = {"type": "ephemeral"}
             if s.nastroje: p["tools"] = s.nastroje
+            zac = time.time()
             try:
                 with s.c.messages.stream(**p) as proud: r = proud.get_final_message()
             except s.a.AuthenticationError: raise VadnyKlic("API klíč neplatí")
@@ -111,8 +118,8 @@ class Hovor:
                 if e.status_code == 402: raise Dost("na účtu platform.deepseek.com došel kredit")
                 raise
             c, h = cena(s.model, r.usage)
-            UCET.append({"kdo": s.kdo, "cena": c, "hledani": h, "vstup": r.usage.input_tokens, "z_pameti": r.usage.cache_read_input_tokens or 0, "do_pameti": r.usage.cache_creation_input_tokens or 0, "vystup": r.usage.output_tokens})
-            print(f"  {s.kdo}: {c:.3f} $ (celkem {utraceno():.2f} $), výstup {r.usage.output_tokens}, hledání {h}, {r.stop_reason}", flush=True)
+            UCET.append({"kdo": s.kdo, "cena": c, "doba": round(time.time() - zac, 1), "hledani": h, "vstup": r.usage.input_tokens, "z_pameti": r.usage.cache_read_input_tokens or 0, "do_pameti": r.usage.cache_creation_input_tokens or 0, "vystup": r.usage.output_tokens})
+            print(f"  {s.kdo}: {c:.3f} $, {time.time() - zac:.0f} s (celkem {utraceno():.2f} $), výstup {r.usage.output_tokens}, hledání {h}, {r.stop_reason}", flush=True)
             s.z.append({"role": "assistant", "content": [b.model_dump(exclude_none=True) for b in r.content]})
             if r.stop_reason == "pause_turn": continue
             if r.stop_reason == "tool_use":
@@ -238,22 +245,23 @@ def text(T, den):
         print("  text vrácen:", v[:4]); o = h.json("Automatická kontrola našla:\n" + "\n".join(f"- {x}" for x in v[:60]) + '\n\nPošli jen změny: {"opravy":[{"cesta":["text",0,"p",1,"cs"],"hodnota":"…"}]}. Položku na konec seznamu přidáš cestou s "+", smažeš ji přes "smaz":true. Fakta neměň bez zdroje.')
         if "opravy" in o: oprav(L, o["opravy"])
         elif "zahada" in o: L = o
-    raise Dost("text neprošel kontrolou: " + "; ".join(v[:3]))
+    vzdej("text neprošel kontrolou: ", v); return L
 
 
 def over(L):
     h = Hovor("overovatel", cti("overovatel.md"), WEB("overovatel", 5, 10), NAS["usili"]["overovatel"]); o = h.json("LEKCE:\n" + krat(L))
-    if o.get("nevydavat"): raise Dost("ověření neprošlo: " + "; ".join(o.get("nejiste", []))[:300])
+    if o.get("nevydavat") and POROVNANI: VADY.append("ověřovatel by lekci nevydal: " + "; ".join(o.get("nejiste", []))[:300])
+    elif o.get("nevydavat"): raise Dost("ověření neprošlo: " + "; ".join(o.get("nejiste", []))[:300])
     for _ in range(3):
         DENIK.append({"overovatel": o}); zle = oprav(L, o.get("opravy", [])); print(f"  oprav: {len(o.get('opravy', []))}, nejisté: {o.get('nejiste')}"); v = vady_textu(L) + [f"změna nešla provést: {x}" for x in zle]
         if not v: return L, h
         o = h.json("Po tvých opravách automatická kontrola hlásí:\n" + "\n".join(f"- {x}" for x in v[:40]) + "\n\nPošli další `opravy`.")
-    raise Dost("text po ověření neprošel kontrolou: " + "; ".join(v[:3]))
+    vzdej("text po ověření neprošel kontrolou: ", v); return L, h
 
 
 def nahled(b, L, O):
     """Snímky nákresu i pokusu, vady a listy obrázků."""
-    vady = []; n = len(L["nakres"]["kroky"]); listy = []
+    vady = []; n = len(L["nakres"]["kroky"]); listy = []; POSL.update(L=L, O=O)
     for k, w, h, uv, cil in (("kresba", 390, 480, True, n), ("pokus", 420, 280, False, 3)):
         if len(O[k].get("kroky", [])) != cil: vady.append(f"{k}: má mít {cil} kroků, má {len(O[k].get('kroky', []))}"); continue
         S, ch = snimky(b, O[k], L["barvy"], w, h, uv)
@@ -282,7 +290,7 @@ def kresbu_dolad(b, L, O, h, kol, uvod=""):
         if "kresba" in o: O = {**O, **{k: o[k] for k in ("kresba", "pokus") if k in o}}; continue
         if zle := oprav(O, o.get("opravy", []), ("kresba", "pokus")): uvod = "Tyhle změny nešly provést: " + "; ".join(zle[:8]) + "\n\n"
     v, _ = nahled(b, L, O)
-    if v: raise Dost("obrázky neprošly kontrolou: " + "; ".join(v[:3]))
+    if v: vzdej("obrázky neprošly kontrolou: ", v)
     return O
 
 
@@ -306,11 +314,10 @@ def vyrob(den):
         for kolo in range(3):
             v = precti(b, L, O)
             if not v: break
-            if kolo == 2 and POROVNANI: break
-            if kolo == 2: raise Dost("dvanáctiletý čtenář lekci nepochopil: " + "; ".join(v)[:300])
+            if kolo == 2: vzdej("dvanáctiletý čtenář lekci nepochopil: ", v); break
             O = kresbu_dolad(b, L, O, h, 2, "Dvanáctiletý čtenář viděl jen obrázky a věty a tohle mu vadilo:\n- " + "\n- ".join(v) + "\n\nUprav obrázky tak, aby to pochopil.\n\n")
         L["nakres"]["kresba"], L["badej"]["kresba"] = O["kresba"], O["pokus"]
-        if v := vady_textu(L, False) + KS.vady(L["id"], b)[0]: raise Dost("závěrečná kontrola: " + "; ".join(v[:3]))
+        if v := vady_textu(L, False) + KS.vady(L["id"], b)[0]: vzdej("závěrečná kontrola: ", v)
         b.close()
     kod, t = program("obaly.py", L["id"])
     if kod: raise Dost("obálka se nevyrobila: " + t[-300:])
@@ -327,8 +334,25 @@ def stav():
     return s
 
 
+def vysledek(z, doba):
+    """Porovnání modelů: lekci tak, jak vznikla, uloží pro stránku Test modelů."""
+    n = os.environ.get("SADA") or NAS["sada"]; d = K / "testy" / n; shutil.rmtree(d, ignore_errors=True); d.mkdir(parents=True); L, O = POSL.get("L"), POSL.get("O"); vid = False
+    if L and O:
+        L["nakres"]["kresba"] = O.get("kresba"); L["badej"].pop("kresba", None)
+        try:
+            with sync_playwright() as p:
+                b = p.chromium.launch(args=ARG); vid = len(O["kresba"]["kroky"]) == len(L["nakres"]["kroky"]) and not snimky(b, O["kresba"], L["barvy"], 390, 480, True)[1]
+                if len(O["pokus"]["kroky"]) == 3 and not snimky(b, O["pokus"], L["barvy"], 420, 280, False)[1]: L["badej"]["kresba"] = O["pokus"]
+        except Exception as e: VADY.append(f"lekci nejde ukázat: {type(e).__name__}")
+        if vid: (d / "lekce.json").write_text(json.dumps(L, ensure_ascii=False), encoding="utf-8")
+    casti = {}
+    for x in UCET: q = casti.setdefault(x["kdo"], {"doba": 0, "cena": 0, "volani": 0}); q["doba"] = round(q["doba"] + x["doba"], 1); q["cena"] = round(q["cena"] + x["cena"], 4); q["volani"] += 1
+    v = VADY + ([z["proc"]] if z.get("proc") else []); r = {"sada": n, "nazev": SADA["nazev"], "cena": round(utraceno(), 4), "doba": round(doba), "casti": casti, "modely": SADA["model"], "ok": not v, "vady": v, "zobrazit": vid}
+    (d / "vysledek.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8"); (d / "denik.json").write_text(json.dumps({"volani": UCET, "denik": DENIK}, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def main():
-    s = stav(); den = dalsi_den(); zasoba = (den - DNES).days; kod = 0; print("sada:", SADA["model"])
+    zac = time.time(); s = stav(); den = dalsi_den(); zasoba = (den - DNES).days; kod = 0; print("sada:", SADA["model"])
     try:
         if zasoba > NAS["zasoba_dni"] and not POROVNANI: print(f"zásoba stačí na {zasoba} dní")
         else:
@@ -338,8 +362,10 @@ def main():
                 kod = 1; z["proc"] = str(e) if isinstance(e, Dost) else f"{type(e).__name__}: {str(e)[:200]}"; print("NEPOVEDLO SE:", z["proc"])
                 for x in (K / "lekce").iterdir():
                     if x.name not in pred: (ZDE / "odlozene").mkdir(exist_ok=True); x.rename(ZDE / "odlozene" / f"{DNES}-{x.name}-{int(datetime.datetime.now().timestamp())}")
-                if isinstance(e, VadnyKlic): raise
+                if isinstance(e, VadnyKlic) and not POROVNANI: raise
             finally:
+                if POROVNANI:
+                    vysledek(z, time.time() - zac); print(f"cena celkem {utraceno():.2f} $, čas {time.time() - zac:.0f} s"); sys.exit(0)
                 z["cena"] = round(utraceno(), 3); s["historie"] = (s["historie"] + [z])[-400:]
                 if UCET: d = ZDE / "ucty"; d.mkdir(exist_ok=True); (d / f"{DNES}-{z.get('id', 'nepovedlo')}.json").write_text(json.dumps({"vysledek": z, "modely": SADA["model"], "volani": UCET, "denik": DENIK}, ensure_ascii=False, indent=1), encoding="utf-8")
         s["klic"]["ok"] = True

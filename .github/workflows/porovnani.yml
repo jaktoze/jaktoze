@@ -1,9 +1,11 @@
-# Porovnání modelů: spustí se, když se změní vyroba/test.json. Každý model vyrobí lekci na stejné téma do vlastní větve, na web nic nejde.
+# Porovnání modelů: spustí se, když se změní vyroba/test.json. Modely jedou jeden po druhém na stejné téma.
+# Výsledky jdou bez úprav do složky testy/, web je ukáže na stránce Test modelů. Do banky lekcí se nedostanou.
 name: Porovnání modelů
 on:
   push:
     branches: [main]
     paths: [vyroba/test.json]
+concurrency: porovnani
 permissions:
   contents: read
 jobs:
@@ -22,8 +24,10 @@ jobs:
     timeout-minutes: 90
     permissions:
       contents: write
+      pages: write
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         sada: ${{ fromJson(needs.sady.outputs.sady) }}
     steps:
@@ -40,16 +44,18 @@ jobs:
           JAKTOZE: ${{ github.workspace }}
         run: |
           mkdir -p prace
-          set -o pipefail
-          python -u vyroba/vyrob.py --porovnani 2>&1 | tee vyroba/vypis.txt
-      - name: Uložit do větve
+          python -u vyroba/vyrob.py --porovnani 2>&1 | tee /tmp/vypis.txt
+      - name: Ukázat na webu
         if: always()
         env:
           TOKEN: ${{ github.token }}
           SADA: ${{ matrix.sada }}
         run: |
-          rm -rf prace _*.html
-          git checkout -q -b "test/$SADA"
-          git add -A
-          git -c user.name="Jaktože" -c user.email="jaktoze@users.noreply.github.com" commit -qm "Test $SADA" || true
-          git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" "test/$SADA"
+          mkdir -p /tmp/v "testy/$SADA"; cp -r "testy/$SADA/." /tmp/v/; cp /tmp/vypis.txt /tmp/v/ || true
+          for i in 1 2 3 4 5; do
+            git fetch -q "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" main && git reset -q --hard FETCH_HEAD && git clean -qfd
+            rm -rf "testy/$SADA"; mkdir -p "testy/$SADA"; cp -r /tmp/v/. "testy/$SADA/"; python vyroba/testy.py
+            git add testy; git -c user.name="Jaktože" -c user.email="jaktoze@users.noreply.github.com" commit -qm "Test modelů: $SADA"
+            git push -q "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" HEAD:main && break; sleep 5
+          done
+          curl -sf -X POST -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/pages/builds" || true
