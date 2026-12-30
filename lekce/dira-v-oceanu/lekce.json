@@ -61,17 +61,17 @@
   "akcent": "#7fe0d0"
  },
  "titul": {
-  "cs": "Díra v oceánu hluboká sto metrů",
-  "en": "The hundred-metre hole in the ocean"
+  "cs": "Důlek v moři hluboký sto metrů",
+  "en": "The hundred-metre dent in the sea"
  },
  "uvod": {
-  "cs": "Jižně od Indie je hladina oceánu asi o sto metrů níž, než by odpovídalo hladké Zemi. Lodě tudy plují a nikdo si ničeho nevšimne.",
-  "en": "South of India the ocean surface lies about a hundred metres lower than it would on a smooth Earth. Ships sail through and nobody notices."
+  "cs": "Hladina moře není všude stejně vysoko. Jižně od Indie je prohnutá dolů asi o sto metrů, ale tak zvolna, že to na lodi nikdo nepozná.",
+  "en": "The sea is not equally high everywhere. South of India it sags by about a hundred metres, but so gently that nobody on a ship can tell."
  },
  "zahada": {
   "otazka": {
-   "cs": "Hladina je tam o sto metrů níž než na hladkém modelu Země. Proč tam voda nepřiteče a díru nezaplní?",
-   "en": "The sea there is a hundred metres lower than a smooth Earth would have it. Why does water not flow in and fill the hole?"
+   "cs": "Moře jižně od Indie je asi o sto metrů níž, než by mělo být. Proč tam voda nenateče?",
+   "en": "The sea south of India is about a hundred metres lower than it should be. Why does water not flow in?"
   },
   "moznosti": [
    {
@@ -150,22 +150,22 @@
    }
   ],
   "odpoved": {
-   "cs": "Hluboko pod oceánem je tam méně hmoty, a proto přitahuje slaběji. Okolí vodu přetáhlo k sobě a hladina zůstala níž. Zpátky ji už nic netáhne.",
-   "en": "Deep below the ocean there is less mass, so it attracts more weakly. The surroundings drew the water towards themselves and the surface settled lower. Nothing pulls it back."
+   "cs": "Země je tam lehčí a vodu přitahuje slaběji. Okolí si ji stáhlo k sobě a pořád ji drží.",
+   "en": "The Earth is lighter there and pulls the water less. The surroundings drew it in and keep holding it."
   }
  },
  "kratce": [
   {
-   "cs": "Jižně od Indie je hladina až o 106 metrů níž, než by na hladké Zemi měla být.",
-   "en": "South of India the sea surface is up to 106 metres lower than it would be on a smooth Earth."
+   "cs": "Jižně od Indie je hladina moře prohnutá dolů asi o sto metrů.",
+   "en": "South of India the sea surface sags by about a hundred metres."
   },
   {
-   "cs": "V hloubi Země tam chybí hmota a okolí si vodu přetáhlo k sobě.",
-   "en": "Deep in the Earth some mass is missing there, and the surroundings have pulled the water away."
+   "cs": "Země je tam lehčí, a tak vodu přitahuje slaběji než okolí.",
+   "en": "The Earth is lighter there, so it pulls the water less than the surroundings do."
   },
   {
-   "cs": "Podle studie z roku 2023 za to může horká, lehčí hornina.",
-   "en": "A 2023 study blames hot, lighter rock."
+   "cs": "Nejspíš za to může horká hornina, která pod oceán vystoupala.",
+   "en": "The likely cause is hot rock that rose under the ocean."
   }
  ],
  "nakres": {
@@ -847,66 +847,15 @@
      "videt": 0,
      "vrstva": 1.2
     },
-    "k4": {
-     "typ": "sipky",
-     "od": [
-      [
-       38.0,
-       0.762
-      ],
-      [
-       38.95,
-       0.186
-      ],
-      [
-       40,
-       -0.2
-      ],
-      [
-       41.05,
-       0.186
-      ],
-      [
-       42.0,
-       0.762
-      ]
-     ],
-     "do": [
-      [
-       37.617,
-       -0.108
-      ],
-      [
-       38.441,
-       -0.616
-      ],
-      [
-       40.0,
-       -1.15
-      ],
-      [
-       41.559,
-       -0.616
-      ],
-      [
-       42.383,
-       -0.108
-      ]
-     ],
-     "tl": 0.13,
-     "barva": "#ff4a5f",
-     "videt": 0,
-     "vrstva": 3
-    },
     "lo4": {
      "typ": "lod",
      "pos": [
-      38.15,
-      0.72
+      38.7,
+      0.44
      ],
-     "rot": -26,
-     "kolebani": 2,
-     "m": 0.62,
+     "rot": -33,
+     "kolebani": 1.5,
+     "m": 0.66,
      "videt": 0,
      "vrstva": 4
     },
@@ -1459,29 +1408,37 @@
      "videt": 0,
      "vrstva": 2.1
     },
-    "de6": {
-     "typ": "mnohouhelnik",
-     "body": [
-      [
-       81.55,
-       0.6
-      ],
-      [
-       82.75,
-       0.05
-      ],
-      [
-       82.65,
-       -0.25
-      ],
-      [
-       81.4,
-       0.3
-      ]
+    "ta4": {
+     "typ": "sipka",
+     "rodic": "lo4",
+     "od": [
+      -1.25,
+      0.1
      ],
-     "barva": "#a98bf0",
+     "do": [
+      -2.15,
+      0.1
+     ],
+     "tl": 0.22,
+     "barva": "#ff4a5f",
      "videt": 0,
-     "vrstva": 2.3
+     "vrstva": 5
+    },
+    "tb4": {
+     "typ": "sipka",
+     "rodic": "lo4",
+     "od": [
+      1.25,
+      0.1
+     ],
+     "do": [
+      2.4,
+      0.1
+     ],
+     "tl": 0.22,
+     "barva": "#ffd21f",
+     "videt": 0,
+     "vrstva": 5
     }
    },
    "uvod": {
@@ -1760,28 +1717,15 @@
       "z4": {
        "videt": 1
       },
-      "k4": {
-       "videt": 1
-      },
       "lo4": {
        "videt": 1
+      },
+      "ta4": {
+       "videt": 1
+      },
+      "tb4": {
+       "videt": 1
       }
-     },
-     "hybatko": {
-      "co": {
-       "cs": "Popluj s lodí",
-       "en": "Sail the ship"
-      },
-      "zmeny": {
-       "lo4": {
-        "pos": [
-         39.3,
-         0.08
-        ],
-        "rot": -26
-       }
-      },
-      "tempo": 3
      },
      "kamera": [
       40,
@@ -1796,9 +1740,6 @@
        "videt": 0
       },
       "z4": {
-       "videt": 0
-      },
-      "k4": {
        "videt": 0
       },
       "lo4": {
@@ -1821,12 +1762,18 @@
       },
       "pa": {
        "videt": 1
+      },
+      "ta4": {
+       "videt": 0
+      },
+      "tb4": {
+       "videt": 0
       }
      },
      "hybatko": {
       "co": {
-       "cs": "Přeleť díru",
-       "en": "Fly over the hole"
+       "cs": "Přeleť důlek",
+       "en": "Fly over the dent"
       },
       "zmeny": {
        "sa": {
@@ -1897,9 +1844,6 @@
       },
       "ch6": {
        "videt": 1
-      },
-      "de6": {
-       "videt": 1
       }
      },
      "hybatko": {
@@ -1945,26 +1889,6 @@
          [
           79.95,
           -2.25
-         ]
-        ]
-       },
-       "de6": {
-        "body": [
-         [
-          80.95,
-          -1.75
-         ],
-         [
-          82.55,
-          -1.85
-         ],
-         [
-          82.6,
-          -2.2
-         ],
-         [
-          80.85,
-          -2.15
          ]
         ]
        },
@@ -2138,8 +2062,8 @@
     },
     {
      "text": {
-      "cs": "všude stejně hmoty",
-      "en": "same mass everywhere"
+      "cs": "všude stejně těžké",
+      "en": "equally heavy"
      },
      "u": [
       20,
@@ -2163,8 +2087,8 @@
     },
     {
      "text": {
-      "cs": "hladina bez díry",
-      "en": "sea without the hole"
+      "cs": "rovná hladina",
+      "en": "level surface"
      },
      "u": [
       20,
@@ -2175,20 +2099,8 @@
     },
     {
      "text": {
-      "cs": "tudy míří „dolů“",
-      "en": "this way is “down”"
-     },
-     "u": [
-      40,
-      -1.35
-     ],
-     "od": 3,
-     "do": 3
-    },
-    {
-     "text": {
-      "cs": "hladká Země",
-      "en": "smooth Earth"
+      "cs": "rovná hladina",
+      "en": "level surface"
      },
      "u": [
       62.0,
@@ -2199,8 +2111,8 @@
     },
     {
      "text": {
-      "cs": "delší cesta",
-      "en": "longer path"
+      "cs": "letí déle",
+      "en": "takes longer"
      },
      "u": [
       60.95,
@@ -2260,8 +2172,8 @@
     },
     {
      "text": {
-      "cs": "horká hmota",
-      "en": "hot mass"
+      "cs": "horká hornina",
+      "en": "hot rock"
      },
      "u": [
       77.95,
@@ -2272,15 +2184,39 @@
     },
     {
      "text": {
-      "cs": "dávné dno",
-      "en": "ancient seabed"
+      "cs": "okolí táhne ven",
+      "en": "pull outwards"
      },
      "u": [
-      82.0,
-      -1.15
+      38.0,
+      1.85
      ],
-     "od": 5,
-     "do": 5,
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "svah táhne dolů",
+      "en": "slope pulls down"
+     },
+     "u": [
+      40.75,
+      0.5
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "silně zvětšeno",
+      "en": "much exaggerated"
+     },
+     "u": [
+      21.95,
+      -0.45
+     ],
+     "od": 2,
+     "do": 2,
      "jen": 1
     }
    ]
@@ -2288,8 +2224,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Tmavá skvrna má asi tři miliony kilometrů čtverečních, skoro jako celá Indie.",
-     "en": "The dark patch covers about three million square kilometres, almost as much as all of India."
+     "cs": "Tady je ten důlek. Je skoro tak velký jako celá Indie.",
+     "en": "Here is the dent. It is almost as big as the whole of India."
     },
     "lenoch": {
      "cs": "Jižně od Indie je hladina asi o sto metrů níž.",
@@ -2298,52 +2234,52 @@
    },
    {
     "popis": {
-     "cs": "Každá hmota přitahuje vodu. Když je jí pod mořem všude stejně, hladina je rovná.",
-     "en": "All mass attracts water. When there is the same amount everywhere under the sea, the surface is level."
+     "cs": "Země vodu přitahuje. Když je pod mořem všude stejně těžká, táhne všude stejně a hladina je rovná.",
+     "en": "The Earth pulls on water. Where it is equally heavy everywhere under the sea, it pulls equally and the surface is level."
     },
     "lenoch": {
-     "cs": "Stejná hmota táhne vodu na obě strany stejně. Hladina je rovná.",
-     "en": "Equal mass pulls water equally both ways. The surface is flat."
+     "cs": "Země táhne vodu všude stejně, a tak je hladina rovná.",
+     "en": "The Earth pulls equally everywhere, so the sea is level."
     }
    },
    {
     "popis": {
-     "cs": "Uprostřed je lehčí hornina a přitahuje slaběji. Voda se posune do stran. Prohlubeň je silně zvětšená.",
-     "en": "In the middle is lighter rock, which pulls more weakly. The water shifts to the sides. The dip is greatly enlarged."
+     "cs": "Pod důlkem je ale Země lehčí a táhne slaběji. Okolí si vodu stáhlo k sobě a uprostřed jí ubylo.",
+     "en": "Under the dent the Earth is lighter and pulls less. The surroundings drew the water towards them, so there is less in the middle."
     },
     "lenoch": {
-     "cs": "Kde je méně hmoty, tam voda odteče do stran a hladina klesne.",
-     "en": "Where there is less mass, water moves aside and the surface drops."
+     "cs": "Kde je Země lehčí, tam vodu neudrží. Odtáhne ji okolí.",
+     "en": "Where the Earth is lighter, the surroundings draw the water away."
     }
    },
    {
     "popis": {
-     "cs": "Silnější tah okolí natočí i směr dolů. Hladina je na něj všude kolmá, a tak loď do díry nesklouzne.",
-     "en": "The stronger pull around it also tilts the direction of down. The surface is at right angles to it everywhere, so a ship does not slide in."
+     "cs": "Voda ani loď dovnitř nesklouznou. Okolí je táhne ven stejně silně, jako je svah táhne dolů.",
+     "en": "Neither water nor a ship slides in. The surroundings pull them out just as hard as the slope pulls them down."
     },
     "lenoch": {
-     "cs": "Hladina je všude kolmá na směr „dolů“, a tak nic nesklouzne.",
-     "en": "The surface is always at a right angle to “down”, so nothing slides."
+     "cs": "Nic nesklouzne. Okolí táhne ven stejně jako svah dolů.",
+     "en": "Nothing slides in. The pull outwards matches the slope."
     }
    },
    {
     "popis": {
-     "cs": "Družice změří radarem vzdálenost k vodě. Nad prohlubní se signál vrátí o něco později.",
-     "en": "A satellite measures the distance to the water by radar. Above the dip the signal returns slightly later."
+     "cs": "Jak se to pozná? Družice pošle k hladině signál a čeká, až se vrátí. Nad důlkem letí déle.",
+     "en": "How can we tell? A satellite sends a signal to the surface and waits for it to return. Over the dent it takes longer."
     },
     "lenoch": {
-     "cs": "Družice prohlubeň pozná podle delší cesty signálu.",
-     "en": "A satellite spots the dip because its signal travels further."
+     "cs": "Družice pozná důlek podle toho, že signál letí déle.",
+     "en": "A satellite spots the dent because the signal takes longer."
     }
    },
    {
     "popis": {
-     "cs": "Možný původ: dno dávného oceánu Tethys kleslo do hloubky a rozhýbalo horkou hmotu pod Afrikou.",
-     "en": "A possible origin: the floor of the ancient Tethys ocean sank and stirred up hot material under Africa."
+     "cs": "Proč je tam Země lehčí? Nejspíš pod oceán vystoupala horká hornina. Horké věci bývají lehčí, třeba teplý vzduch.",
+     "en": "Why is the Earth lighter there? Most likely hot rock rose under the ocean. Hot things tend to be lighter, like warm air."
     },
     "lenoch": {
-     "cs": "Dávné dno kleslo, horká lehčí hornina stoupla pod oceán.",
-     "en": "The ancient seabed sank and hot, lighter rock rose under the ocean."
+     "cs": "Nejspíš za to může horká, a proto lehčí hornina.",
+     "en": "Hot and therefore lighter rock is the likely cause."
     }
    }
   ]
@@ -2351,13 +2287,13 @@
  "text": [
   {
    "h": {
-    "cs": "Moře není rovné",
-    "en": "The sea is not level"
+    "cs": "Moře má kopce a údolí",
+    "en": "The sea has hills and valleys"
    },
    "p": [
     {
-     "cs": "Hmota je v Zemi rozložená nerovnoměrně, a tak má i klidné moře hrboly a prohlubně. Tomu tvaru se říká geoid (moře bez vln, větru a přílivu). Nad podmořskou horou je hladina o pár metrů výš.",
-     "en": "Mass is spread unevenly inside the Earth, so even a calm sea has bumps and dips. This shape is called the geoid (the sea without waves, wind and tide). Above an undersea mountain the surface is a few metres higher."
+     "cs": "Podobně je to po celém světě, jen v menším. Velká hora na dně stáhne vodu k sobě a hladina nad ní je o pár metrů výš.",
+     "en": "It is the same all over the world, only smaller. A big mountain on the sea floor draws water towards it, so the surface above is a few metres higher."
     }
    ],
    "obr": {
@@ -2633,13 +2569,13 @@
   },
   {
    "h": {
-    "cs": "Kdo díru našel",
-    "en": "Who found the hole"
+    "cs": "Kdo na to přišel",
+    "en": "Who found it"
    },
    "p": [
     {
-     "cs": "Díru objevil v roce 1948 nizozemský geofyzik Felix Vening Meinesz, když z lodi měřil gravitaci.",
-     "en": "The Dutch geophysicist Felix Vening Meinesz discovered the hole in 1948 while measuring gravity from a ship."
+     "cs": "V roce 1948 měřil Nizozemec Felix Vening Meinesz z lodi, jak silně Země přitahuje. Jižně od Indie to bylo slabší než jinde.",
+     "en": "In 1948 the Dutch scientist Felix Vening Meinesz measured from a ship how strongly the Earth pulls. South of India the pull was weaker than elsewhere."
     }
    ],
    "obr": {
@@ -2708,17 +2644,13 @@
   },
   {
    "h": {
-    "cs": "Proč si jí lodě nevšimnou",
-    "en": "Why ships do not notice"
+    "cs": "Proč to na lodi nepoznáš",
+    "en": "Why you cannot tell on a ship"
    },
    "p": [
     {
-     "cs": "Díra je široká asi dva tisíce kilometrů. Kdyby měřila metr, byla by hluboká jen pět setin milimetru. Lodě to nepoznají.",
-     "en": "The hole is about two thousand kilometres wide. If it were one metre across, it would be only five hundredths of a millimetre deep. Ships cannot tell."
-    },
-    {
-     "cs": "Člověku, který váží sedmdesát kilo, by tam váha ukázala asi o 3,5 gramu méně.",
-     "en": "Someone who weighs seventy kilos would show about 3.5 grams less on a scale there."
+     "cs": "Důlek je široký asi dva tisíce kilometrů. Kdyby měřil jen metr, byl by hluboký míň, než je tloušťka papíru.",
+     "en": "The dent is about two thousand kilometres wide. Shrunk to one metre, it would be shallower than the thickness of a sheet of paper."
     }
    ],
    "obr": {
@@ -2885,26 +2817,26 @@
   },
   {
    "h": {
-    "cs": "Co je pod ní",
-    "en": "What lies beneath"
+    "cs": "Jak hledali příčinu",
+    "en": "How they looked for the cause"
    },
    "p": [
     {
-     "cs": "Debanjan Pal a Attreyee Ghoshová z Indie nechali počítač přehrát 140 milionů let v hloubi Země. Z 19 variant vyšla podobná díra v šesti. Ve všech pod oceán stoupala horká hornina.",
-     "en": "Debanjan Pal and Attreyee Ghosh from India had a computer replay 140 million years deep inside the Earth. Of 19 versions, six produced a similar hole. In all six, hot rock rose under the ocean."
+     "cs": "Attreyee Ghoshová a Debanjan Pal z Indie nechali počítač přehrát 140 milionů let v nitru Země. Podobný důlek vyšel, jen když pod oceán stoupala horká hornina.",
+     "en": "Attreyee Ghosh and Debanjan Pal from India had a computer replay 140 million years inside the Earth. A similar dent appeared only when hot rock rose under the ocean."
     }
    ]
   }
  ],
  "priklad": {
   "h": {
-   "cs": "Proč GPS na lodi ukáže minus sto metrů",
-   "en": "Why GPS on a ship can say minus a hundred metres"
+   "cs": "Loď sto metrů pod mořem",
+   "en": "A ship a hundred metres under the sea"
   },
   "p": [
    {
-    "cs": "GPS počítá výšku od hladkého modelu Země. Lodi jižně od Srí Lanky by proto ukázala zhruba minus sto metrů, i když normálně pluje. Číslo se musí opravit podle mapy geoidu.",
-    "en": "GPS counts height from a smooth model of the Earth. South of Sri Lanka it would show a ship at roughly minus one hundred metres, though it is sailing normally. The number must be corrected using a map of the geoid."
+    "cs": "GPS počítá výšku, jako by moře mělo všude stejný, hladký tvar. Na lodi u Srí Lanky by proto ukázala asi sto metrů pod nulou. Přístroje to opravují podle mapy, kde je moře výš a kde níž.",
+    "en": "GPS works out height as if the sea had one smooth shape everywhere. On a ship off Sri Lanka it would show about a hundred metres below zero. Devices correct this with a map of where the sea is higher or lower."
    }
   ],
   "obr": {
@@ -2983,39 +2915,39 @@
  },
  "pohled": [
   {
-   "cs": "Původ díry není uzavřený. Podle Alessandra Forteho v modelu chybí horký proud pod ostrovem Réunion. Vypočtený tvar hladiny se se skutečným shoduje jen asi z 80 procent.",
-   "en": "The origin of the hole is not settled. Alessandro Forte says the model lacks a hot plume under the island of Réunion. The calculated shape of the surface agrees with the real one only by about 80 per cent."
+   "cs": "Jisté to ještě není. Geofyzikovi Alessandru Fortemu v počítačovém modelu chybí jiný proud horké horniny, pod ostrovem Réunion.",
+   "en": "It is not certain yet. The geophysicist Alessandro Forte says the computer model lacks another stream of hot rock, under the island of Réunion."
   }
  ],
  "otazky": [
   {
    "q": {
-    "cs": "Proč hladina v díře nestoupá, i když kolem je voda výš?",
-    "en": "Why does the sea in the hole not rise, although the water around is higher?"
+    "cs": "Proč voda nenateče zpátky do důlku?",
+    "en": "Why does water not flow back into the dent?"
    },
    "a": [
     {
-     "cs": "Nic už vodu netáhne do strany",
-     "en": "Nothing pulls the water sideways any more"
+     "cs": "Okolí ji k sobě pořád táhne",
+     "en": "The surroundings keep pulling it"
     },
     {
-     "cs": "Voda se stihne vypařit dřív, než přiteče",
-     "en": "The water evaporates before it can arrive"
+     "cs": "Stihne se dřív vypařit",
+     "en": "It evaporates before it gets there"
     },
     {
-     "cs": "Kolem díry stojí hráz podmořských hor",
-     "en": "A wall of undersea mountains stands around it"
+     "cs": "Zadrží ji podmořské hory",
+     "en": "Undersea mountains hold it back"
     }
    ],
    "proc": {
-    "cs": "Tah okolí a tah Země pod dírou se vyrovnaly. Hladina je kolmá na směr „dolů“, a tak voda nemá kam téct.",
-    "en": "The pull of the surroundings and the pull from below are balanced. The surface is at a right angle to “down”, so the water has nowhere to flow."
+    "cs": "Tah okolí a sklon hladiny se vyrovnaly. Voda proto zůstává, kde je.",
+    "en": "The pull of the surroundings and the slope balance out. So the water stays where it is."
    }
   },
   {
    "q": {
-    "cs": "Co by udělala hladina, kdyby se pod oceán dostala těžší hornina?",
-    "en": "What would the sea do if denser rock moved in beneath it?"
+    "cs": "Co by udělala hladina, kdyby pod oceánem byla naopak těžší hornina?",
+    "en": "What would the surface do if the rock under the ocean were heavier instead?"
    },
    "a": [
     {
@@ -3032,14 +2964,14 @@
     }
    ],
    "proc": {
-    "cs": "Víc hmoty přitahuje silněji a stáhne k sobě vodu z okolí. Proto je hladina výš i nad podmořskou horou.",
-    "en": "More mass attracts more strongly and draws in water from around. That is why the sea is also higher above an undersea mountain."
+    "cs": "Těžší hornina přitahuje víc a stáhne vodu k sobě. Proto je hladina výš i nad velkou podmořskou horou.",
+    "en": "Heavier rock pulls harder and draws water in. That is why the surface is higher over a big undersea mountain too."
    }
   },
   {
    "q": {
-    "cs": "Loď pluje od okraje díry do středu. Co pozná posádka?",
-    "en": "A ship sails from the edge of the hole to its centre. What does the crew notice?"
+    "cs": "Loď pluje od okraje důlku do středu. Co pozná posádka?",
+    "en": "A ship sails from the edge of the dent to its middle. What does the crew notice?"
    },
    "a": [
     {
@@ -3056,14 +2988,14 @@
     }
    ],
    "proc": {
-    "cs": "„Dolů“ je všude kolmo k hladině, a tak loď nemá odkud sjíždět. Sklon je navíc jen centimetr na sto metrů.",
-    "en": "“Down” is at a right angle to the surface everywhere, so there is no slope to slide down. Besides, the tilt is only a centimetre per hundred metres."
+    "cs": "Svah je nepatrný, klesá asi o centimetr na sto metrů. A loď po něm nesjíždí, protože ji okolí táhne zpátky.",
+    "en": "The slope is tiny, about a centimetre in a hundred metres. And the ship does not slide, because the surroundings pull it back."
    }
   },
   {
    "q": {
-    "cs": "Díra vyšla v počítači jen tehdy, když pod oceán stoupala horká hornina. Co z toho plyne?",
-    "en": "The hole appeared in the computer only when hot rock rose beneath the ocean. What follows?"
+    "cs": "Důlek vyšel v počítači, jen když pod oceán stoupala horká hornina. Co z toho plyne?",
+    "en": "The dent appeared in the computer only when hot rock rose under the ocean. What does that tell us?"
    },
    "a": [
     {
@@ -3080,8 +3012,8 @@
     }
    ],
    "proc": {
-    "cs": "Model ukazuje, co by dírou mohlo pohnout. Skutečnost ale nevystihl úplně, a tak další vědci hledají i jiné příčiny.",
-    "en": "The model shows what could have made the hole. But it did not match reality fully, so other scientists look for further causes."
+    "cs": "Počítač ukazuje, co by důlek mohlo způsobit. Není to ale totéž co změřit, co pod oceánem opravdu je.",
+    "en": "The computer shows what could cause the dent. That is not the same as measuring what is really under the ocean."
    }
   },
   {
@@ -4112,6 +4044,63 @@
    "tvrzeni": "U tajícího ledovce hladina klesá, protože slaběji přitahuje moře",
    "zdroj": "https://sealevel.nasa.gov/resources/78",
    "citace": "as they lose mass, their gravitational pull slackens, and sea water migrates away"
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Geoid a elipsoid",
+    "en": "Geoid and ellipsoid"
+   },
+   "p": [
+    {
+     "cs": "Tvaru klidného moře se říká geoid. Je to plocha, na které má gravitační potenciál (včetně odstředivého) všude stejnou hodnotu, a tíže je na ni kolmá. Porovnává se s hladkým elipsoidem. Odchylky jdou od plus 85 do minus 106 metrů. Proudy, vítr, teplota a slanost přidají nejvýš metr nebo dva.",
+     "en": "The shape of a calm sea is called the geoid. On this surface the gravity potential, including the centrifugal part, is the same everywhere and gravity is perpendicular to it. It is compared with a smooth ellipsoid. Differences run from plus 85 to minus 106 metres. Currents, wind, temperature and salinity add a metre or two at most."
+    }
+   ],
+   "zdroj": "https://courses.ems.psu.edu/geog862/node/1820"
+  },
+  {
+   "h": {
+    "cs": "Studie z roku 2023",
+    "en": "The 2023 study"
+   },
+   "p": [
+    {
+     "cs": "Pal a Ghoshová spustili 19 simulací proudění v plášti od doby před 140 miliony let. Šest z nich dalo prohlubeň podobnou skutečné. Ve všech šesti stoupala horká hornina od okraje obří horké oblasti pod Afrikou. Tu narušily desky dna zaniklého oceánu Tethys, které klesly až na dno pláště. Dnešní tvar vychází asi 20 milionů let starý.",
+     "en": "Pal and Ghosh ran 19 simulations of mantle flow starting 140 million years ago. Six produced a low similar to the real one. In all six, hot rock rose from the edge of a giant hot region under Africa. It had been disturbed by slabs of the vanished Tethys Ocean that sank to the bottom of the mantle. The present shape comes out about 20 million years old."
+    }
+   ],
+   "zdroj": "https://iisc.ac.in/unraveling-the-mystery-behind-the-earths-lowest-geoid-anomaly-in-the-indian-ocean/"
+  },
+  {
+   "h": {
+    "cs": "Co na studii nesedí",
+    "en": "What does not fit"
+   },
+   "p": [
+    {
+     "cs": "Vypočtený geoid se se skutečným shoduje asi z 80 procent. Starší práce vysvětlují prohlubeň lehčí hmotou ve svrchním plášti spolu s těžší ve spodním.",
+     "en": "The computed geoid matches the real one at about 80 percent. Earlier work explains the low by lighter material in the upper mantle together with denser material in the lower mantle."
+    }
+   ],
+   "zdroj": [
+    "https://www.accuweather.com/en/weather-news/there-is-a-gravity-hole-in-the-indian-ocean-and-scientists-now-think-they-know-why/1564099",
+    "https://gfzpublic.gfz-potsdam.de/pubman/item/item_5015790_2/component/file_5015844/5015790.pdf"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Záleží na měřítku",
+    "en": "It depends on the yardstick"
+   },
+   "p": [
+    {
+     "cs": "Geofyzik Petar Glišović a jeho tým srovnali geoid s jiným modelem Země a nejhlubší prohlubeň jim vyšla u Antarktidy. Gravitace je přitom pořád stejná, změnila se jen plocha, od které se měří.",
+     "en": "The geophysicist Petar Glišović and his team compared the geoid with a different model of the Earth, and the deepest low came out near Antarctica. Gravity is the same, only the reference surface changed."
+    }
+   ],
+   "zdroj": "https://eos.org/articles/scientists-remap-earths-gravity"
   }
  ]
 }
