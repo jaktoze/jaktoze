@@ -2224,8 +2224,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Tady je hladina asi o sto metrů níž, než by měla být. To místo je skoro tak velké jako celá Indie.",
-     "en": "Here the sea is about a hundred metres lower than it should be. The area is almost as big as the whole of India."
+     "cs": "Představ si moře úplně klidné, bez vln a bez přílivu. Čekal bys, že hladina bude všude stejně vysoko. Není. Jižně od Indie leží asi o sto metrů níž, než by odpovídalo hladkému tvaru Země. To místo je skoro tak velké jako celá Indie.",
+     "en": "Imagine the sea perfectly calm, with no waves and no tides. You would expect the surface to be equally high everywhere. It is not. South of India it lies about a hundred metres lower than the smooth shape of the Earth would suggest. The place is almost as big as India itself."
     },
     "lenoch": {
      "cs": "Jižně od Indie je hladina asi o sto metrů níž.",
@@ -2234,8 +2234,8 @@
    },
    {
     "popis": {
-     "cs": "Země vodu přitahuje. Když je pod mořem všude stejně těžká, táhne všude stejně a hladina je rovná.",
-     "en": "The Earth pulls on water. Where it is equally heavy everywhere under the sea, it pulls equally and the surface is level."
+     "cs": "Proč by voda někde ležela níž? Nejdřív se podívej, co ji drží na místě. Země ji přitahuje, stejně jako přitahuje tebe. Kde je pod mořem všude stejně těžká hornina, tam táhne všude stejně. Voda nemá proč někam téct a hladina je rovná.",
+     "en": "Why would water lie lower somewhere? First look at what holds it in place. The Earth pulls on it, just as it pulls on you. Where the rock under the sea is equally heavy everywhere, it pulls equally everywhere. The water has no reason to flow anywhere, and the surface is level."
     },
     "lenoch": {
      "cs": "Země táhne vodu všude stejně, a tak je hladina rovná.",
@@ -2244,8 +2244,8 @@
    },
    {
     "popis": {
-     "cs": "Pod tímhle místem je ale Země lehčí a táhne slaběji. Okolí si vodu stáhlo k sobě a uprostřed jí ubylo.",
-     "en": "Under this place the Earth is lighter and pulls less. The surroundings drew the water towards them, so there is less in the middle."
+     "cs": "Jenže Země není uvnitř všude stejná. Pod tímhle místem je hornina lehčí a lehčí věci přitahují slaběji. Okolí, které táhne silněji, si proto část vody stáhlo k sobě. Uprostřed jí ubylo, a hladina je tam níž. Na obrázku je to hodně přehnané.",
+     "en": "But the Earth is not the same everywhere inside. Under this place the rock is lighter, and lighter things pull more weakly. So the surroundings, which pull harder, drew part of the water towards themselves. In the middle there is less of it, and the surface is lower. The picture exaggerates this a lot."
     },
     "lenoch": {
      "cs": "Kde je Země lehčí, tam vodu neudrží. Odtáhne ji okolí.",
@@ -2254,8 +2254,8 @@
    },
    {
     "popis": {
-     "cs": "Voda ani loď dovnitř nesklouznou. Okolí je táhne ven stejně silně, jako je svah táhne dolů.",
-     "en": "Neither water nor a ship slides in. The surroundings pull them out just as hard as the slope pulls them down."
+     "cs": "Nesklouzne tam loď jako do jámy? Ne. Svah ji sice táhne dolů, doprostřed. Těžší okolí ji ale stejnou silou táhne ven. Obojí se vyruší. Ze stejného důvodu tam nenateče ani voda z okolí a hladina zůstává, jak je.",
+     "en": "Would a ship slide in as if into a pit? No. The slope does pull it down towards the middle. But the heavier surroundings pull it outwards just as hard. The two cancel out. For the same reason no water flows in from around, and the surface stays as it is."
     },
     "lenoch": {
      "cs": "Nic nesklouzne. Okolí táhne ven stejně jako svah dolů.",
@@ -2264,8 +2264,8 @@
    },
    {
     "popis": {
-     "cs": "Jak se to pozná? Družice pošle k hladině signál a čeká, až se vrátí. Nad nižší hladinou letí déle.",
-     "en": "How can we tell? A satellite sends a signal to the surface and waits for it to return. Over the lower sea it takes longer."
+     "cs": "Okem to nepoznáš, a tak výšku hladiny měří družice. Pošle dolů signál, ten se od vody odrazí a vrátí se. Družice změří, jak dlouho letěl. Čím déle to trvalo, tím je hladina níž. Nad tímhle místem trvá cesta o kousíček déle.",
+     "en": "You cannot tell by eye, so satellites measure the height of the sea. A satellite sends a signal down, it bounces off the water and comes back. The satellite times how long that took. The longer the trip, the lower the surface. Above this place the trip takes a tiny bit longer."
     },
     "lenoch": {
      "cs": "Družice pozná nižší hladinu podle toho, že signál letí déle.",
@@ -2274,8 +2274,8 @@
    },
    {
     "popis": {
-     "cs": "Proč je tam Země lehčí? Nejspíš pod oceán vystoupala horká hornina. Horké věci bývají lehčí, třeba teplý vzduch.",
-     "en": "Why is the Earth lighter there? Most likely hot rock rose under the ocean. Hot things tend to be lighter, like warm air."
+     "cs": "Zbývá otázka, proč je tam Země lehčí. Nejlepší vysvětlení, které zatím máme, je horká hornina, která hluboko pod oceánem pomalu vystoupala. Když se něco zahřeje, roztáhne se a je lehčí než okolí. Proto také stoupá balon s teplým vzduchem.",
+     "en": "One question remains: why is the Earth lighter there? The best explanation so far is hot rock that slowly rose deep below the ocean. When something heats up, it expands and becomes lighter than what surrounds it. That is also why a hot-air balloon rises."
     },
     "lenoch": {
      "cs": "Nejspíš za to může horká, a proto lehčí hornina.",
@@ -2287,13 +2287,273 @@
  "text": [
   {
    "h": {
+    "cs": "Proč to na lodi nepoznáš",
+    "en": "Why you would not notice on a ship"
+   },
+   "p": [
+    {
+     "cs": "Sto metrů zní jako propast. Jenže to místo je široké asi dva tisíce kilometrů, takže svah je hodně mírný. Na sto metrech cesty klesne hladina asi o centimetr. Kdybys celé místo zmenšil na jeden metr, bylo by hluboké méně, než je tloušťka papíru.",
+     "en": "A hundred metres sounds like an abyss. But the place is about two thousand kilometres wide, so the slope is very gentle. Over a hundred metres of travel the surface drops by about a centimetre. If you shrank the whole place to one metre, it would be shallower than a sheet of paper is thick."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0.1,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "s": {
+      "typ": "stolek",
+      "dily": [
+       [
+        "obdelnik",
+        "#d8a765",
+        -2.6,
+        -0.55,
+        5.2,
+        0.32,
+        0.06
+       ],
+       [
+        "obdelnik",
+        "#b98848",
+        -2.3,
+        -1.9,
+        0.26,
+        1.36,
+        0.03
+       ],
+       [
+        "obdelnik",
+        "#b98848",
+        2.04,
+        -1.9,
+        0.26,
+        1.36,
+        0.03
+       ]
+      ],
+      "vrstva": 1
+     },
+     "l": {
+      "typ": "lupicka",
+      "dily": [
+       [
+        "cara",
+        "#5b6483",
+        [
+         [
+          0.68,
+          -0.68
+         ],
+         [
+          1.35,
+          -1.35
+         ]
+        ],
+        0.24
+       ],
+       [
+        "kruh",
+        "#eaf7ff",
+        0,
+        0,
+        0.95
+       ],
+       [
+        "hladky",
+        "#d8a765",
+        [
+         [
+          -0.8,
+          -0.15
+         ],
+         [
+          -0.4,
+          -0.17
+         ],
+         [
+          0,
+          -0.3
+         ],
+         [
+          0.4,
+          -0.17
+         ],
+         [
+          0.8,
+          -0.15
+         ],
+         [
+          0.55,
+          -0.68
+         ],
+         [
+          0,
+          -0.88
+         ],
+         [
+          -0.55,
+          -0.68
+         ]
+        ]
+       ]
+      ],
+      "pos": [
+       -0.1,
+       0.7
+      ],
+      "vrstva": 3
+     },
+     "k": {
+      "typ": "sipky",
+      "od": [
+       [
+        -0.2,
+        -1.15
+       ],
+       [
+        0.2,
+        -1.15
+       ]
+      ],
+      "do": [
+       [
+        -2.0,
+        -1.15
+       ],
+       [
+        2.0,
+        -1.15
+       ]
+      ],
+      "tl": 0.09,
+      "barva": "#ff4a5f",
+      "vrstva": 2
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "1 metr",
+       "en": "1 metre"
+      },
+      "u": [
+       0,
+       -1.5
+      ]
+     },
+     {
+      "text": {
+       "cs": "0,05 milimetru",
+       "en": "0.05 millimetres"
+      },
+      "u": [
+       2.0,
+       1.3
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Kdo na to přišel",
+    "en": "Who found it"
+   },
+   "p": [
+    {
+     "cs": "V roce 1948 měřil Nizozemec Felix Vening Meinesz z lodi, jak silně Země přitahuje. Jižně od Indie mu to vyšlo slabší než jinde. Rozdíl je nepatrný. Člověk, který váží sedmdesát kilo, by tam byl lehčí jen asi o tři a půl gramu.",
+     "en": "In 1948 the Dutchman Felix Vening Meinesz measured from a ship how strongly the Earth pulls. South of India it came out weaker than elsewhere. The difference is tiny. A person who weighs seventy kilos would be only about three and a half grams lighter there."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0.1,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "m": {
+      "typ": "more",
+      "pos": [
+       0,
+       -0.6
+      ],
+      "vlna": 0.1,
+      "delka": 1.2,
+      "barva": "#5ab8ff",
+      "vrstva": 2
+     },
+     "l": {
+      "typ": "parnik",
+      "pos": [
+       -0.7,
+       -0.55
+      ],
+      "m": 1.05,
+      "kolebani": 2,
+      "vrstva": 1
+     },
+     "d": {
+      "typ": "druzice",
+      "pos": [
+       1.75,
+       1.45
+      ],
+      "m": 0.8,
+      "kolebani": 3,
+      "vrstva": 3
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "1948",
+       "en": "1948"
+      },
+      "u": [
+       -1.7,
+       1.25
+      ]
+     },
+     {
+      "text": {
+       "cs": "dnes",
+       "en": "today"
+      },
+      "u": [
+       1.75,
+       0.65
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Jak se hledá příčina hluboko v Zemi",
+    "en": "Looking for a cause deep in the Earth"
+   },
+   "p": [
+    {
+     "cs": "Tak hluboko do Země se nikdo nepodívá. Attreyee Ghoshová a Debanjan Pal z Indie si proto pomohli počítačem. Ten jim přehrál, jak se hornina pod oceánem pohybovala posledních 140 milionů let. Zkusili to devatenáctkrát, pokaždé trochu jinak. Podobně nízká hladina vyšla jen tehdy, když tam stoupala horká hornina.",
+     "en": "Nobody can look that deep into the Earth. So Attreyee Ghosh and Debanjan Pal from India let a computer replay how the rock under the ocean moved over the past 140 million years. They tried it nineteen times, each time a little differently. A similarly low sea appeared only when hot rock was rising there."
+    }
+   ]
+  },
+  {
+   "h": {
     "cs": "Moře má kopce a údolí",
     "en": "The sea has hills and valleys"
    },
    "p": [
     {
-     "cs": "Podobně je to po celém světě, jen v menším. Velká hora na dně stáhne vodu k sobě a hladina nad ní je o pár metrů výš.",
-     "en": "It is the same all over the world, only smaller. A big mountain on the sea floor draws water towards it, so the surface above is a few metres higher."
+     "cs": "Tohle místo není jediné. Hladina se mírně zvedá a klesá po celém světě. Když je na dně vysoká hora, přitáhne k sobě vodu a hladina nad ní je o pár metrů výš. Vědci toho využívají. Podle výšky hladiny hledají z družic hory na dně, kam ještě žádná loď s měřením nedoplula.",
+     "en": "This place is not the only one. The surface gently rises and falls all over the world. A tall mountain on the seabed pulls water towards itself, and the sea above it is a few metres higher. Scientists make use of that. From the height of the sea, satellites find mountains on the seabed that no survey ship has reached yet."
     }
    ],
    "obr": {
@@ -2566,266 +2826,6 @@
      }
     ]
    }
-  },
-  {
-   "h": {
-    "cs": "Kdo na to přišel",
-    "en": "Who found it"
-   },
-   "p": [
-    {
-     "cs": "V roce 1948 měřil Nizozemec Felix Vening Meinesz z lodi, jak silně Země přitahuje. Jižně od Indie to bylo slabší než jinde.",
-     "en": "In 1948 the Dutch scientist Felix Vening Meinesz measured from a ship how strongly the Earth pulls. South of India the pull was weaker than elsewhere."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0.1,
-     6.4,
-     4.2
-    ],
-    "prvky": {
-     "m": {
-      "typ": "more",
-      "pos": [
-       0,
-       -0.6
-      ],
-      "vlna": 0.1,
-      "delka": 1.2,
-      "barva": "#5ab8ff",
-      "vrstva": 2
-     },
-     "l": {
-      "typ": "parnik",
-      "pos": [
-       -0.7,
-       -0.55
-      ],
-      "m": 1.05,
-      "kolebani": 2,
-      "vrstva": 1
-     },
-     "d": {
-      "typ": "druzice",
-      "pos": [
-       1.75,
-       1.45
-      ],
-      "m": 0.8,
-      "kolebani": 3,
-      "vrstva": 3
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "1948",
-       "en": "1948"
-      },
-      "u": [
-       -1.7,
-       1.25
-      ]
-     },
-     {
-      "text": {
-       "cs": "dnes",
-       "en": "today"
-      },
-      "u": [
-       1.75,
-       0.65
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "Proč to na lodi nepoznáš",
-    "en": "Why you cannot tell on a ship"
-   },
-   "p": [
-    {
-     "cs": "Celé místo je široké asi dva tisíce kilometrů. Kdyby měřilo jen metr, bylo by hluboké míň, než je tloušťka papíru.",
-     "en": "The whole area is about two thousand kilometres wide. Shrunk to one metre, it would be shallower than the thickness of a sheet of paper."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0.1,
-     6.4,
-     4.2
-    ],
-    "prvky": {
-     "s": {
-      "typ": "stolek",
-      "dily": [
-       [
-        "obdelnik",
-        "#d8a765",
-        -2.6,
-        -0.55,
-        5.2,
-        0.32,
-        0.06
-       ],
-       [
-        "obdelnik",
-        "#b98848",
-        -2.3,
-        -1.9,
-        0.26,
-        1.36,
-        0.03
-       ],
-       [
-        "obdelnik",
-        "#b98848",
-        2.04,
-        -1.9,
-        0.26,
-        1.36,
-        0.03
-       ]
-      ],
-      "vrstva": 1
-     },
-     "l": {
-      "typ": "lupicka",
-      "dily": [
-       [
-        "cara",
-        "#5b6483",
-        [
-         [
-          0.68,
-          -0.68
-         ],
-         [
-          1.35,
-          -1.35
-         ]
-        ],
-        0.24
-       ],
-       [
-        "kruh",
-        "#eaf7ff",
-        0,
-        0,
-        0.95
-       ],
-       [
-        "hladky",
-        "#d8a765",
-        [
-         [
-          -0.8,
-          -0.15
-         ],
-         [
-          -0.4,
-          -0.17
-         ],
-         [
-          0,
-          -0.3
-         ],
-         [
-          0.4,
-          -0.17
-         ],
-         [
-          0.8,
-          -0.15
-         ],
-         [
-          0.55,
-          -0.68
-         ],
-         [
-          0,
-          -0.88
-         ],
-         [
-          -0.55,
-          -0.68
-         ]
-        ]
-       ]
-      ],
-      "pos": [
-       -0.1,
-       0.7
-      ],
-      "vrstva": 3
-     },
-     "k": {
-      "typ": "sipky",
-      "od": [
-       [
-        -0.2,
-        -1.15
-       ],
-       [
-        0.2,
-        -1.15
-       ]
-      ],
-      "do": [
-       [
-        -2.0,
-        -1.15
-       ],
-       [
-        2.0,
-        -1.15
-       ]
-      ],
-      "tl": 0.09,
-      "barva": "#ff4a5f",
-      "vrstva": 2
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "1 metr",
-       "en": "1 metre"
-      },
-      "u": [
-       0,
-       -1.5
-      ]
-     },
-     {
-      "text": {
-       "cs": "0,05 milimetru",
-       "en": "0.05 millimetres"
-      },
-      "u": [
-       2.0,
-       1.3
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "h": {
-    "cs": "Jak hledali příčinu",
-    "en": "How they looked for the cause"
-   },
-   "p": [
-    {
-     "cs": "Attreyee Ghoshová a Debanjan Pal z Indie nechali počítač přehrát 140 milionů let v nitru Země. Podobně nízká hladina vyšla, jen když pod oceán stoupala horká hornina.",
-     "en": "Attreyee Ghosh and Debanjan Pal from India had a computer replay 140 million years inside the Earth. A similarly low sea appeared only when hot rock rose under the ocean."
-    }
-   ]
   }
  ],
  "priklad": {
@@ -2835,8 +2835,8 @@
   },
   "p": [
    {
-    "cs": "GPS počítá výšku, jako by moře mělo všude stejný, hladký tvar. Na lodi u Srí Lanky by proto ukázala asi sto metrů pod nulou. Přístroje to opravují podle mapy, kde je moře výš a kde níž.",
-    "en": "GPS works out height as if the sea had one smooth shape everywhere. On a ship off Sri Lanka it would show about a hundred metres below zero. Devices correct this with a map of where the sea is higher or lower."
+    "cs": "Lodě zjišťují svou polohu a výšku podle družic GPS. Ty ale počítají, jako by moře mělo všude stejný, hladký tvar. Na lodi u Srí Lanky by proto GPS ukázala asi sto metrů pod nulou. Loď přitom normálně pluje po hladině. Přístroje to opravují podle mapy, na které je zapsáno, kde je moře výš a kde níž.",
+    "en": "Ships find their position and height from GPS satellites. But these reckon as if the sea had the same smooth shape everywhere. On a ship near Sri Lanka, GPS would therefore show about a hundred metres below zero, even though the ship is floating normally. Devices correct this with a map that records where the sea is higher and where it is lower."
    }
   ],
   "obr": {

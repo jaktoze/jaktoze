@@ -4811,8 +4811,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Na každé kostce jsou jen tři čísla, každé na dvou protějších stěnách. Oba hodí a kdo má víc, bere kolo.",
-     "en": "Each die has only three numbers, each on two opposite sides. Both players roll, and the higher number wins the round."
+     "cs": "Hra je jednoduchá. Každý si vybere kostku a hodí. Kdo má větší číslo, vyhrává kolo. Kostky ale nejsou obyčejné. Na každé jsou jen tři čísla a každé je tam dvakrát, na protějších stěnách. Která z nich je nejlepší?",
+     "en": "The game is simple. Each player picks a die and rolls. The higher number wins the round. But these are not ordinary dice. Each has only three numbers, and each number is there twice, on opposite sides. Which one is the best?"
     },
     "lenoch": {
      "cs": "Tři kostky s divnými čísly. Kdo hodí víc, bere kolo.",
@@ -4821,8 +4821,8 @@
    },
    {
     "popis": {
-     "cs": "Červená proti modré. Může padnout devět dvojic čísel, všechny stejně často. V pěti vyhraje červená, ve čtyřech modrá.",
-     "en": "Red against blue. Nine pairs of numbers can come up, all equally often. Red wins five of them, blue wins four."
+     "cs": "Zkus nejdřív červenou proti modré. Na červené jsou čísla 1, 5 a 9, na modré 3, 4 a 8. Může padnout devět různých dvojic a všechny stejně často. V pěti vyhraje červená, ve čtyřech modrá. Červená je tedy lepší.",
+     "en": "First try red against blue. Red has the numbers 1, 5 and 9, blue has 3, 4 and 8. Nine different pairs can come up, all equally often. Red wins five of them, blue wins four. So red is better."
     },
     "lenoch": {
      "cs": "Z devíti možných dvojic vyhraje červená pět. Je tedy lepší.",
@@ -4831,8 +4831,8 @@
    },
    {
     "popis": {
-     "cs": "Modrá stejným poměrem poráží zelenou. Čekal bys tedy pořadí: první červená, druhá modrá, poslední zelená.",
-     "en": "Blue beats green by the same margin. So you would expect a ranking: red first, blue second, green last."
+     "cs": "Teď modrá proti zelené, na které jsou čísla 2, 6 a 7. Vyhraje modrá, zase pět ku čtyřem. Vypadá to na jasné pořadí: červená první, modrá druhá, zelená poslední. Stačí si tedy vzít červenou, ne?",
+     "en": "Now blue against green, which has the numbers 2, 6 and 7. Blue wins, again five to four. It looks like a clear ranking: red first, blue second, green last. So you just take the red one, right?"
     },
     "lenoch": {
      "cs": "Modrá zase poráží zelenou. Červená by tedy měla být nejlepší.",
@@ -4841,8 +4841,8 @@
    },
    {
     "popis": {
-     "cs": "Jenže zelená porazí červenou, a zase v pěti dvojicích z devíti. Poslední porazila první.",
-     "en": "But green beats red, again in five pairs out of nine. The last one beat the first."
+     "cs": "Ne. Postav zelenou proti červené a vyhraje zelená, znovu v pěti dvojicích z devíti. Poslední kostka porazila první. To je divné. Když je Petr vyšší než Jana a Jana vyšší než Eva, Eva přece nemůže být vyšší než Petr.",
+     "en": "No. Put green against red and green wins, once more in five pairs out of nine. The last die beat the first. That is strange. If Peter is taller than Jane and Jane is taller than Eve, Eve surely cannot be taller than Peter."
     },
     "lenoch": {
      "cs": "Jenže zelená porazí červenou. Poslední porazila první.",
@@ -4851,8 +4851,8 @@
    },
    {
     "popis": {
-     "cs": "Proč? Podívej se na červenou pětku. Na modrou trojku a čtyřku stačí, na zelenou šestku a sedmičku už ne.",
-     "en": "Why? Look at the red five. It is enough for the blue three and four, but not for the green six and seven."
+     "cs": "Jak je to možné? Podívej se na červenou pětku. Proti modré je silná, protože porazí trojku i čtyřku. Proti zelené je slabá, protože na šestku ani na sedmičku nestačí. Stejné číslo jednou vyhrává a jindy prohrává. Záleží na soupeři.",
+     "en": "How is that possible? Look at the red five. Against blue it is strong, because it beats both the three and the four. Against green it is weak, because it loses to both the six and the seven. The same number wins one time and loses another. It depends on the opponent."
     },
     "lenoch": {
      "cs": "Červená pětka stačí na modrá čísla, ale na zelená už ne.",
@@ -4861,8 +4861,8 @@
    },
    {
     "popis": {
-     "cs": "Nejlepší kostka tu není, porážejí se dokola. Kdo vybírá druhý, vezme tu, která poráží kostku prvního.",
-     "en": "There is no best die here, they beat one another in a circle. Whoever picks second takes the one that beats the first pick."
+     "cs": "Nejlepší kostka tu tedy není. Porážejí se dokola jako kámen, nůžky a papír. Proto nechceš vybírat první. Ať vezmeš kteroukoli, soupeř si v klidu vybere tu, která ji poráží.",
+     "en": "So there is no best die here. They beat one another in a circle, like rock, paper, scissors. That is why you do not want first pick. Whichever you take, your opponent calmly chooses the one that beats it."
     },
     "lenoch": {
      "cs": "Porážejí se dokola. Kdo vybírá druhý, má vždycky výhodu.",
@@ -4874,832 +4874,13 @@
  "text": [
   {
    "h": {
-    "cs": "Kdo na to přišel",
-    "en": "Who found it"
-   },
-   "p": [
-    {
-     "cs": "V roce 1959 si toho všimli polští matematici Hugo Steinhaus a Stanisław Trybuła, o kostkách ale nepsali. Ty vymyslel až americký statistik Bradley Efron. V jeho čtveřici každá kostka poráží další ve dvou hodech ze tří.",
-     "en": "The Polish mathematicians Hugo Steinhaus and Stanisław Trybuła noticed it in 1959, but they did not write about dice. Those came later from the American statistician Bradley Efron. In his set of four, each die beats the next in two rolls out of three."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0,
-     6.6,
-     4.3
-    ],
-    "prvky": {
-     "a": {
-      "typ": "kostkar440",
-      "dily": [
-       [
-        "tvar",
-        "#ff97a0",
-        [
-         [
-          -0.69,
-          0.34
-         ],
-         [
-          0.31,
-          0.34
-         ],
-         [
-          0.69,
-          0.76
-         ],
-         [
-          -0.31,
-          0.76
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#e0485a",
-        [
-         [
-          0.31,
-          -0.66
-         ],
-         [
-          0.69,
-          -0.24
-         ],
-         [
-          0.69,
-          0.76
-         ],
-         [
-          0.31,
-          0.34
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#ff6b78",
-        [
-         [
-          -0.69,
-          -0.66
-         ],
-         [
-          0.31,
-          -0.66
-         ],
-         [
-          0.31,
-          0.34
-         ],
-         [
-          -0.69,
-          0.34
-         ]
-        ]
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          -0.091,
-          -0.49
-         ],
-         [
-          -0.091,
-          0.17
-         ],
-         [
-          -0.388,
-          -0.259
-         ],
-         [
-          0.021,
-          -0.259
-         ]
-        ],
-        0.1
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          -0.039,
-          0.393
-         ],
-         [
-          0.246,
-          0.708
-         ],
-         [
-          -0.25,
-          0.503
-         ],
-         [
-          0.178,
-          0.503
-         ]
-        ],
-        0.06
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          0.5,
-          0.35
-         ],
-         [
-          0.437,
-          0.13
-         ],
-         [
-          0.437,
-          -0.17
-         ],
-         [
-          0.5,
-          -0.25
-         ],
-         [
-          0.563,
-          -0.03
-         ],
-         [
-          0.563,
-          0.27
-         ],
-         [
-          0.5,
-          0.35
-         ]
-        ],
-        0.08
-       ]
-      ],
-      "pos": [
-       0,
-       1.15
-      ],
-      "m": 0.9,
-      "videt": 1,
-      "vrstva": 4,
-      "kolebani": 2
-     },
-     "b": {
-      "typ": "kostkam333",
-      "dily": [
-       [
-        "tvar",
-        "#9ad4ff",
-        [
-         [
-          -0.69,
-          0.34
-         ],
-         [
-          0.31,
-          0.34
-         ],
-         [
-          0.69,
-          0.76
-         ],
-         [
-          -0.31,
-          0.76
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#3a98e0",
-        [
-         [
-          0.31,
-          -0.66
-         ],
-         [
-          0.69,
-          -0.24
-         ],
-         [
-          0.69,
-          0.76
-         ],
-         [
-          0.31,
-          0.34
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#5ab8ff",
-        [
-         [
-          -0.69,
-          -0.66
-         ],
-         [
-          0.31,
-          -0.66
-         ],
-         [
-          0.31,
-          0.34
-         ],
-         [
-          -0.69,
-          0.34
-         ]
-        ]
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          -0.355,
-          0.117
-         ],
-         [
-          -0.19,
-          0.17
-         ],
-         [
-          -0.025,
-          0.071
-         ],
-         [
-          -0.058,
-          -0.094
-         ],
-         [
-          -0.19,
-          -0.147
-         ],
-         [
-          -0.025,
-          -0.226
-         ],
-         [
-          -0.005,
-          -0.378
-         ],
-         [
-          -0.157,
-          -0.49
-         ],
-         [
-          -0.368,
-          -0.424
-         ]
-        ],
-        0.1
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          -0.053,
-          0.682
-         ],
-         [
-          0.143,
-          0.708
-         ],
-         [
-          0.272,
-          0.66
-         ],
-         [
-          0.166,
-          0.582
-         ],
-         [
-          0.006,
-          0.556
-         ],
-         [
-          0.144,
-          0.519
-         ],
-         [
-          0.099,
-          0.446
-         ],
-         [
-          -0.108,
-          0.393
-         ],
-         [
-          -0.3,
-          0.424
-         ]
-        ],
-        0.06
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          0.434,
-          0.23
-         ],
-         [
-          0.5,
-          0.35
-         ],
-         [
-          0.566,
-          0.332
-         ],
-         [
-          0.552,
-          0.168
-         ],
-         [
-          0.5,
-          0.062
-         ],
-         [
-          0.566,
-          0.062
-         ],
-         [
-          0.573,
-          -0.067
-         ],
-         [
-          0.513,
-          -0.236
-         ],
-         [
-          0.429,
-          -0.268
-         ]
-        ],
-        0.08
-       ]
-      ],
-      "pos": [
-       1.75,
-       0
-      ],
-      "m": 0.9,
-      "videt": 1,
-      "vrstva": 4,
-      "kolebani": 2
-     },
-     "c": {
-      "typ": "kostkaz262",
-      "dily": [
-       [
-        "tvar",
-        "#97e0a0",
-        [
-         [
-          -0.69,
-          0.34
-         ],
-         [
-          0.31,
-          0.34
-         ],
-         [
-          0.69,
-          0.76
-         ],
-         [
-          -0.31,
-          0.76
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#43ab52",
-        [
-         [
-          0.31,
-          -0.66
-         ],
-         [
-          0.69,
-          -0.24
-         ],
-         [
-          0.69,
-          0.76
-         ],
-         [
-          0.31,
-          0.34
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#5fcb6d",
-        [
-         [
-          -0.69,
-          -0.66
-         ],
-         [
-          0.31,
-          -0.66
-         ],
-         [
-          0.31,
-          0.34
-         ],
-         [
-          -0.69,
-          0.34
-         ]
-        ]
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          -0.355,
-          0.038
-         ],
-         [
-          -0.256,
-          0.17
-         ],
-         [
-          -0.091,
-          0.17
-         ],
-         [
-          -0.005,
-          0.025
-         ],
-         [
-          -0.058,
-          -0.147
-         ],
-         [
-          -0.368,
-          -0.49
-         ],
-         [
-          0.008,
-          -0.49
-         ]
-        ],
-        0.1
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          0.28,
-          0.708
-         ],
-         [
-          0.002,
-          0.629
-         ],
-         [
-          -0.215,
-          0.503
-         ],
-         [
-          -0.211,
-          0.408
-         ],
-         [
-          -0.054,
-          0.399
-         ],
-         [
-          0.124,
-          0.481
-         ],
-         [
-          0.083,
-          0.55
-         ],
-         [
-          -0.088,
-          0.544
-         ],
-         [
-          -0.217,
-          0.493
-         ]
-        ],
-        0.06
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          0.434,
-          0.158
-         ],
-         [
-          0.474,
-          0.321
-         ],
-         [
-          0.539,
-          0.393
-         ],
-         [
-          0.573,
-          0.299
-         ],
-         [
-          0.552,
-          0.12
-         ],
-         [
-          0.429,
-          -0.328
-         ],
-         [
-          0.579,
-          -0.163
-         ]
-        ],
-        0.08
-       ]
-      ],
-      "pos": [
-       0,
-       -1.15
-      ],
-      "m": 0.9,
-      "videt": 1,
-      "vrstva": 4,
-      "kolebani": 2
-     },
-     "d": {
-      "typ": "kostkay515",
-      "dily": [
-       [
-        "tvar",
-        "#ffe680",
-        [
-         [
-          -0.69,
-          0.34
-         ],
-         [
-          0.31,
-          0.34
-         ],
-         [
-          0.69,
-          0.76
-         ],
-         [
-          -0.31,
-          0.76
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#e0b400",
-        [
-         [
-          0.31,
-          -0.66
-         ],
-         [
-          0.69,
-          -0.24
-         ],
-         [
-          0.69,
-          0.76
-         ],
-         [
-          0.31,
-          0.34
-         ]
-        ]
-       ],
-       [
-        "tvar",
-        "#ffd21f",
-        [
-         [
-          -0.69,
-          -0.66
-         ],
-         [
-          0.31,
-          -0.66
-         ],
-         [
-          0.31,
-          0.34
-         ],
-         [
-          -0.69,
-          0.34
-         ]
-        ]
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          -0.025,
-          0.17
-         ],
-         [
-          -0.322,
-          0.17
-         ],
-         [
-          -0.348,
-          -0.107
-         ],
-         [
-          -0.137,
-          -0.081
-         ],
-         [
-          -0.005,
-          -0.226
-         ],
-         [
-          -0.032,
-          -0.411
-         ],
-         [
-          -0.177,
-          -0.49
-         ],
-         [
-          -0.362,
-          -0.424
-         ]
-        ],
-        0.1
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          -0.044,
-          0.638
-         ],
-         [
-          0.177,
-          0.708
-         ],
-         [
-          -0.108,
-          0.393
-         ]
-        ],
-        0.06
-       ],
-       [
-        "cara",
-        "#1b2559",
-        [
-         [
-          0.566,
-          0.422
-         ],
-         [
-          0.448,
-          0.292
-         ],
-         [
-          0.437,
-          0.028
-         ],
-         [
-          0.521,
-          0.145
-         ],
-         [
-          0.573,
-          0.071
-         ],
-         [
-          0.563,
-          -0.108
-         ],
-         [
-          0.505,
-          -0.244
-         ],
-         [
-          0.432,
-          -0.265
-         ]
-        ],
-        0.08
-       ]
-      ],
-      "pos": [
-       -1.75,
-       0
-      ],
-      "m": 0.9,
-      "videt": 1,
-      "vrstva": 4,
-      "kolebani": 2
-     },
-     "s0": {
-      "typ": "sipka",
-      "od": [
-       0.6,
-       0.75
-      ],
-      "do": [
-       1.15,
-       0.4
-      ],
-      "tl": 0.11,
-      "barva": "#1b2559",
-      "videt": 1,
-      "vrstva": 3
-     },
-     "s1": {
-      "typ": "sipka",
-      "od": [
-       1.15,
-       -0.4
-      ],
-      "do": [
-       0.6,
-       -0.75
-      ],
-      "tl": 0.11,
-      "barva": "#1b2559",
-      "videt": 1,
-      "vrstva": 3
-     },
-     "s2": {
-      "typ": "sipka",
-      "od": [
-       -0.6,
-       -0.75
-      ],
-      "do": [
-       -1.15,
-       -0.4
-      ],
-      "tl": 0.11,
-      "barva": "#1b2559",
-      "videt": 1,
-      "vrstva": 3
-     },
-     "s3": {
-      "typ": "sipka",
-      "od": [
-       -1.15,
-       0.4
-      ],
-      "do": [
-       -0.6,
-       0.75
-      ],
-      "tl": 0.11,
-      "barva": "#1b2559",
-      "videt": 1,
-      "vrstva": 3
-     }
-    },
-    "popisky": []
-   }
-  },
-  {
-   "h": {
     "cs": "Průměr nic neprozradí",
     "en": "The average gives nothing away"
    },
    "p": [
     {
-     "cs": "Sečti čísla na všech šesti stěnách. U každé z našich tří kostek vyjde 30, v průměru tedy pět na hod. Podle průměru jsou úplně stejné. Kolo ale bereš, i když vyhraješ jen o jedničku. Záleží proto na tom, jak často je tvoje číslo větší, ne o kolik.",
-     "en": "Add up the numbers on all six sides. Each of our three dice gives 30, so five per roll on average. By the average they are all the same. But you win the round even if you win by one. So what matters is how often your number is bigger, not by how much."
+     "cs": "Není to tím, že některá kostka má prostě větší čísla? Zkus je sečíst. Na každé vyjde 30, v průměru pět na hod. Jsou na tom úplně stejně. Jenže průměr tu nerozhoduje. Kolo vyhraješ, i když máš jen o jedničku víc. Záleží na tom, jak často máš víc, ne o kolik.",
+     "en": "Could it be that one of the dice simply has bigger numbers? Try adding them up. Each gives 30, five per roll on average. They are exactly equal. But the average does not decide here. You win the round even if you have just one more. What matters is how often you have more, not by how much."
     }
    ],
    "obr": {
@@ -6327,8 +5508,8 @@
    },
    "p": [
     {
-     "cs": "Vezmi od každé barvy dvě kostky a hozená čísla sečti. Teď modré častěji poráží červené, zelené modré a červené zelené. Pořád se porážejí dokola, jen opačným směrem.",
-     "en": "Take two dice of each colour and add up what you roll. Now blue beats red more often, green beats blue and red beats green. They still beat one another in a circle, just the other way round."
+     "cs": "Teď si každý vezměte dvě kostky stejné barvy a hozená čísla sečtěte. Pořadí se obrátí. Modré častěji porážejí červené, zelené modré a červené zelené. Pořád se porážejí dokola, jen opačným směrem.",
+     "en": "Now each of you takes two dice of the same colour and adds up the numbers. The order flips. Blue beats red more often, green beats blue and red beats green. They still beat one another in a circle, just the other way round."
     }
    ],
    "obr": {
@@ -7151,6 +6332,825 @@
      }
     ]
    }
+  },
+  {
+   "h": {
+    "cs": "Kdo na to přišel",
+    "en": "Who found it"
+   },
+   "p": [
+    {
+     "cs": "V roce 1959 si polští matematici Hugo Steinhaus a Stanisław Trybuła všimli, že se takový kruh může objevit. O kostkách ale nepsali. Ty vymyslel až americký statistik Bradley Efron. Jeho sada má čtyři kostky a každá poráží další dokonce ve dvou hodech ze tří.",
+     "en": "In 1959 the Polish mathematicians Hugo Steinhaus and Stanisław Trybuła noticed that such a circle can appear. But they did not write about dice. Those came later from the American statistician Bradley Efron. His set has four dice, and each beats the next in as many as two rolls out of three."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.6,
+     4.3
+    ],
+    "prvky": {
+     "a": {
+      "typ": "kostkar440",
+      "dily": [
+       [
+        "tvar",
+        "#ff97a0",
+        [
+         [
+          -0.69,
+          0.34
+         ],
+         [
+          0.31,
+          0.34
+         ],
+         [
+          0.69,
+          0.76
+         ],
+         [
+          -0.31,
+          0.76
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#e0485a",
+        [
+         [
+          0.31,
+          -0.66
+         ],
+         [
+          0.69,
+          -0.24
+         ],
+         [
+          0.69,
+          0.76
+         ],
+         [
+          0.31,
+          0.34
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#ff6b78",
+        [
+         [
+          -0.69,
+          -0.66
+         ],
+         [
+          0.31,
+          -0.66
+         ],
+         [
+          0.31,
+          0.34
+         ],
+         [
+          -0.69,
+          0.34
+         ]
+        ]
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          -0.091,
+          -0.49
+         ],
+         [
+          -0.091,
+          0.17
+         ],
+         [
+          -0.388,
+          -0.259
+         ],
+         [
+          0.021,
+          -0.259
+         ]
+        ],
+        0.1
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          -0.039,
+          0.393
+         ],
+         [
+          0.246,
+          0.708
+         ],
+         [
+          -0.25,
+          0.503
+         ],
+         [
+          0.178,
+          0.503
+         ]
+        ],
+        0.06
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          0.5,
+          0.35
+         ],
+         [
+          0.437,
+          0.13
+         ],
+         [
+          0.437,
+          -0.17
+         ],
+         [
+          0.5,
+          -0.25
+         ],
+         [
+          0.563,
+          -0.03
+         ],
+         [
+          0.563,
+          0.27
+         ],
+         [
+          0.5,
+          0.35
+         ]
+        ],
+        0.08
+       ]
+      ],
+      "pos": [
+       0,
+       1.15
+      ],
+      "m": 0.9,
+      "videt": 1,
+      "vrstva": 4,
+      "kolebani": 2
+     },
+     "b": {
+      "typ": "kostkam333",
+      "dily": [
+       [
+        "tvar",
+        "#9ad4ff",
+        [
+         [
+          -0.69,
+          0.34
+         ],
+         [
+          0.31,
+          0.34
+         ],
+         [
+          0.69,
+          0.76
+         ],
+         [
+          -0.31,
+          0.76
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#3a98e0",
+        [
+         [
+          0.31,
+          -0.66
+         ],
+         [
+          0.69,
+          -0.24
+         ],
+         [
+          0.69,
+          0.76
+         ],
+         [
+          0.31,
+          0.34
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#5ab8ff",
+        [
+         [
+          -0.69,
+          -0.66
+         ],
+         [
+          0.31,
+          -0.66
+         ],
+         [
+          0.31,
+          0.34
+         ],
+         [
+          -0.69,
+          0.34
+         ]
+        ]
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          -0.355,
+          0.117
+         ],
+         [
+          -0.19,
+          0.17
+         ],
+         [
+          -0.025,
+          0.071
+         ],
+         [
+          -0.058,
+          -0.094
+         ],
+         [
+          -0.19,
+          -0.147
+         ],
+         [
+          -0.025,
+          -0.226
+         ],
+         [
+          -0.005,
+          -0.378
+         ],
+         [
+          -0.157,
+          -0.49
+         ],
+         [
+          -0.368,
+          -0.424
+         ]
+        ],
+        0.1
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          -0.053,
+          0.682
+         ],
+         [
+          0.143,
+          0.708
+         ],
+         [
+          0.272,
+          0.66
+         ],
+         [
+          0.166,
+          0.582
+         ],
+         [
+          0.006,
+          0.556
+         ],
+         [
+          0.144,
+          0.519
+         ],
+         [
+          0.099,
+          0.446
+         ],
+         [
+          -0.108,
+          0.393
+         ],
+         [
+          -0.3,
+          0.424
+         ]
+        ],
+        0.06
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          0.434,
+          0.23
+         ],
+         [
+          0.5,
+          0.35
+         ],
+         [
+          0.566,
+          0.332
+         ],
+         [
+          0.552,
+          0.168
+         ],
+         [
+          0.5,
+          0.062
+         ],
+         [
+          0.566,
+          0.062
+         ],
+         [
+          0.573,
+          -0.067
+         ],
+         [
+          0.513,
+          -0.236
+         ],
+         [
+          0.429,
+          -0.268
+         ]
+        ],
+        0.08
+       ]
+      ],
+      "pos": [
+       1.75,
+       0
+      ],
+      "m": 0.9,
+      "videt": 1,
+      "vrstva": 4,
+      "kolebani": 2
+     },
+     "c": {
+      "typ": "kostkaz262",
+      "dily": [
+       [
+        "tvar",
+        "#97e0a0",
+        [
+         [
+          -0.69,
+          0.34
+         ],
+         [
+          0.31,
+          0.34
+         ],
+         [
+          0.69,
+          0.76
+         ],
+         [
+          -0.31,
+          0.76
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#43ab52",
+        [
+         [
+          0.31,
+          -0.66
+         ],
+         [
+          0.69,
+          -0.24
+         ],
+         [
+          0.69,
+          0.76
+         ],
+         [
+          0.31,
+          0.34
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#5fcb6d",
+        [
+         [
+          -0.69,
+          -0.66
+         ],
+         [
+          0.31,
+          -0.66
+         ],
+         [
+          0.31,
+          0.34
+         ],
+         [
+          -0.69,
+          0.34
+         ]
+        ]
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          -0.355,
+          0.038
+         ],
+         [
+          -0.256,
+          0.17
+         ],
+         [
+          -0.091,
+          0.17
+         ],
+         [
+          -0.005,
+          0.025
+         ],
+         [
+          -0.058,
+          -0.147
+         ],
+         [
+          -0.368,
+          -0.49
+         ],
+         [
+          0.008,
+          -0.49
+         ]
+        ],
+        0.1
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          0.28,
+          0.708
+         ],
+         [
+          0.002,
+          0.629
+         ],
+         [
+          -0.215,
+          0.503
+         ],
+         [
+          -0.211,
+          0.408
+         ],
+         [
+          -0.054,
+          0.399
+         ],
+         [
+          0.124,
+          0.481
+         ],
+         [
+          0.083,
+          0.55
+         ],
+         [
+          -0.088,
+          0.544
+         ],
+         [
+          -0.217,
+          0.493
+         ]
+        ],
+        0.06
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          0.434,
+          0.158
+         ],
+         [
+          0.474,
+          0.321
+         ],
+         [
+          0.539,
+          0.393
+         ],
+         [
+          0.573,
+          0.299
+         ],
+         [
+          0.552,
+          0.12
+         ],
+         [
+          0.429,
+          -0.328
+         ],
+         [
+          0.579,
+          -0.163
+         ]
+        ],
+        0.08
+       ]
+      ],
+      "pos": [
+       0,
+       -1.15
+      ],
+      "m": 0.9,
+      "videt": 1,
+      "vrstva": 4,
+      "kolebani": 2
+     },
+     "d": {
+      "typ": "kostkay515",
+      "dily": [
+       [
+        "tvar",
+        "#ffe680",
+        [
+         [
+          -0.69,
+          0.34
+         ],
+         [
+          0.31,
+          0.34
+         ],
+         [
+          0.69,
+          0.76
+         ],
+         [
+          -0.31,
+          0.76
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#e0b400",
+        [
+         [
+          0.31,
+          -0.66
+         ],
+         [
+          0.69,
+          -0.24
+         ],
+         [
+          0.69,
+          0.76
+         ],
+         [
+          0.31,
+          0.34
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#ffd21f",
+        [
+         [
+          -0.69,
+          -0.66
+         ],
+         [
+          0.31,
+          -0.66
+         ],
+         [
+          0.31,
+          0.34
+         ],
+         [
+          -0.69,
+          0.34
+         ]
+        ]
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          -0.025,
+          0.17
+         ],
+         [
+          -0.322,
+          0.17
+         ],
+         [
+          -0.348,
+          -0.107
+         ],
+         [
+          -0.137,
+          -0.081
+         ],
+         [
+          -0.005,
+          -0.226
+         ],
+         [
+          -0.032,
+          -0.411
+         ],
+         [
+          -0.177,
+          -0.49
+         ],
+         [
+          -0.362,
+          -0.424
+         ]
+        ],
+        0.1
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          -0.044,
+          0.638
+         ],
+         [
+          0.177,
+          0.708
+         ],
+         [
+          -0.108,
+          0.393
+         ]
+        ],
+        0.06
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          0.566,
+          0.422
+         ],
+         [
+          0.448,
+          0.292
+         ],
+         [
+          0.437,
+          0.028
+         ],
+         [
+          0.521,
+          0.145
+         ],
+         [
+          0.573,
+          0.071
+         ],
+         [
+          0.563,
+          -0.108
+         ],
+         [
+          0.505,
+          -0.244
+         ],
+         [
+          0.432,
+          -0.265
+         ]
+        ],
+        0.08
+       ]
+      ],
+      "pos": [
+       -1.75,
+       0
+      ],
+      "m": 0.9,
+      "videt": 1,
+      "vrstva": 4,
+      "kolebani": 2
+     },
+     "s0": {
+      "typ": "sipka",
+      "od": [
+       0.6,
+       0.75
+      ],
+      "do": [
+       1.15,
+       0.4
+      ],
+      "tl": 0.11,
+      "barva": "#1b2559",
+      "videt": 1,
+      "vrstva": 3
+     },
+     "s1": {
+      "typ": "sipka",
+      "od": [
+       1.15,
+       -0.4
+      ],
+      "do": [
+       0.6,
+       -0.75
+      ],
+      "tl": 0.11,
+      "barva": "#1b2559",
+      "videt": 1,
+      "vrstva": 3
+     },
+     "s2": {
+      "typ": "sipka",
+      "od": [
+       -0.6,
+       -0.75
+      ],
+      "do": [
+       -1.15,
+       -0.4
+      ],
+      "tl": 0.11,
+      "barva": "#1b2559",
+      "videt": 1,
+      "vrstva": 3
+     },
+     "s3": {
+      "typ": "sipka",
+      "od": [
+       -1.15,
+       0.4
+      ],
+      "do": [
+       -0.6,
+       0.75
+      ],
+      "tl": 0.11,
+      "barva": "#1b2559",
+      "videt": 1,
+      "vrstva": 3
+     }
+    },
+    "popisky": []
+   }
   }
  ],
  "priklad": {
@@ -7160,8 +7160,12 @@
   },
   "p": [
    {
-    "cs": "V Kalifornii žijí ještěrky, u kterých mají samci tři barvy hrdla. Oranžoví jsou silní a berou modrým území. Modří si svou samici uhlídají před žlutými. Žlutí vypadají jako samice a proklouznou k oranžovým. Biolog Barry Sinervo je sledoval 22 let. Která barva převažuje, se měnilo každé čtyři až pět let.",
-    "en": "In California there are lizards whose males come in three throat colours. Orange ones are strong and take territory from the blue. Blue ones guard their mate against the yellow. Yellow ones look like females and sneak in among the orange. The biologist Barry Sinervo watched them for 22 years. The most common colour changed every four to five years."
+    "cs": "Stejnou hru hrají i ještěrky v Kalifornii. Samci mají hrdlo oranžové, modré, nebo žluté. Oranžoví jsou silní a berou modrým území. Modří si svou samici hlídají, takže se k ní žlutí nedostanou. Žlutí vypadají jako samice, a tak proklouznou k oranžovým.",
+    "en": "Lizards in California play the same game. Males have an orange, blue or yellow throat. Orange ones are strong and take territory from the blue. Blue ones guard their mate, so the yellow cannot reach her. Yellow ones look like females, so they sneak in among the orange."
+   },
+   {
+    "cs": "Ani tady není nejlepší barva. Biolog Barry Sinervo ještěrky sledoval 22 let a převládající barva se měnila každé čtyři až pět let.",
+    "en": "Here too there is no best colour. The biologist Barry Sinervo watched the lizards for 22 years, and the most common colour changed every four to five years."
    }
   ],
   "obr": {

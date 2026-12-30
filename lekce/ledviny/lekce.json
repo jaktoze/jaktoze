@@ -77,8 +77,8 @@
   "en": "The market where you cannot pay"
  },
  "uvod": {
-  "cs": "Koupit si ledvinu je zakázané skoro všude na světě. V roce 2003 proto tři ekonomové navrhli, jak lidem pomoct bez peněz.",
-  "en": "Buying a kidney is banned almost everywhere in the world. So in 2003 three economists proposed a way to help people without money."
+  "cs": "Koupit si ledvinu je zakázané skoro všude na světě, i když na ni spousta nemocných čeká. V roce 2003 proto tři ekonomové navrhli, jak lidem pomoct úplně bez peněz.",
+  "en": "Buying a kidney is banned almost everywhere in the world, although many sick people are waiting for one. So in 2003 three economists proposed a way to help without any money."
  },
  "zahada": {
   "otazka": {
@@ -4479,8 +4479,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Žena chce dát ledvinu manželovi. Má ale krevní skupinu A a on B, takže by ji jeho tělo odmítlo.",
-     "en": "A woman wants to give her husband a kidney. But her blood type is A and his is B, so his body would reject it."
+     "cs": "Zdravý člověk má dvě ledviny a může žít i s jednou. Tahle žena chce proto jednu darovat nemocnému manželovi. Má ale krevní skupinu A a on B. Jeho tělo by její ledvinu bralo jako vetřelce a odmítlo by ji.",
+     "en": "A healthy person has two kidneys and can live with one. So this woman wants to give one to her sick husband. But her blood type is A and his is B. His body would treat her kidney as an intruder and reject it."
     },
     "lenoch": {
      "cs": "Chce mu dát ledvinu, ale krevní skupiny se k sobě nehodí.",
@@ -4489,8 +4489,8 @@
    },
    {
     "popis": {
-     "cs": "Jiná dvojice má stejný problém, jen obráceně. Když si ledviny vymění, dostanou oba nemocní tu, která se hodí.",
-     "en": "Another pair has the same problem in reverse. If they swap, both patients get a kidney that matches."
+     "cs": "Jinde žije dvojice se stejným problémem, jen obráceně: dárce má skupinu B a nemocný A. Co kdyby si ledviny vyměnili? Žena dá svou cizímu nemocnému a její manžel dostane ledvinu od cizího dárce. Teď se obě hodí.",
+     "en": "Elsewhere there is a pair with the same problem in reverse: the donor is type B and the patient type A. What if they swapped? The woman gives hers to the other patient, and her husband gets a kidney from the other donor. Now both match."
     },
     "lenoch": {
      "cs": "Dvě dvojice si ledviny vymění. Teď se hodí oběma.",
@@ -4499,8 +4499,8 @@
    },
    {
     "popis": {
-     "cs": "Slib o ledvině nejde vymáhat u soudu. Aby nikdo nevycouval, operují se všichni čtyři najednou, každý ve svém sále.",
-     "en": "No court can enforce a promise of a kidney. So that nobody backs out, all four are operated on at once, each in a separate room."
+     "cs": "Co když ale jedni ledvinu dostanou a pak si to rozmyslí? Slib o ledvině nejde vymáhat u soudu. Lékaři proto operují všechny čtyři lidi najednou, každého ve svém sále. Nikdo tak nemá kdy vycouvat.",
+     "en": "But what if one pair gets its kidney and then changes its mind? No court can enforce a promise of a kidney. So doctors operate on all four people at once, each in a separate room. That way nobody has time to back out."
     },
     "lenoch": {
      "cs": "Všichni se operují najednou, aby nikdo nemohl vycouvat.",
@@ -4509,8 +4509,8 @@
    },
    {
     "popis": {
-     "cs": "Někdy dá ledvinu člověk, který za ni nic nechce. Dvojice ji přijme a svou pošle dál. Tak vznikne řetězec.",
-     "en": "Sometimes a person gives a kidney and wants nothing back. A pair accepts it and passes theirs on. That starts a chain."
+     "cs": "Někdy přijde člověk, který chce ledvinu darovat a nic za ni nechce. Dostane ji nemocný z první dvojice. Jeho partner pak svou ledvinu pošle další dvojici, a ta zase další. Jeden dar tak spustí celý řetězec.",
+     "en": "Sometimes a person comes who wants to give a kidney and asks for nothing. It goes to the patient in the first pair. His partner then passes a kidney on to the next pair, and they to another. One gift starts a whole chain."
     },
     "lenoch": {
      "cs": "Jeden cizí dárce spustí řetězec. Každá dvojice pošle ledvinu dál.",
@@ -4519,8 +4519,8 @@
    },
    {
     "popis": {
-     "cs": "Řetězec nemusí proběhnout najednou. Když se přetrhne, čekající dvojice svou ledvinu ještě má. Při výměně by o ni přišla.",
-     "en": "A chain need not happen all at once. If it breaks, the waiting pair still has its kidney. In a swap it would have lost it."
+     "cs": "U řetězce nemusí být operace najednou. Každá dvojice totiž ledvinu nejdřív dostane a teprve potom svou daruje. Když někdo vycouvá, další dvojice přijde o naději, ale svou ledvinu ještě má. Při výměně by ji už dala a nic nedostala.",
+     "en": "In a chain the operations need not happen at once. Each pair first receives a kidney and only then gives one away. If someone backs out, the next pair loses hope but still has its own kidney. In a swap it would have given one and got nothing."
     },
     "lenoch": {
      "cs": "Když se řetězec přetrhne, čekající dvojice o ledvinu nepřijde.",
@@ -4529,8 +4529,8 @@
    },
    {
     "popis": {
-     "cs": "Kdo s kým, hledá počítač. Projde celý seznam a vybere takové výměny, aby dohromady pomohly co nejvíc.",
-     "en": "A computer looks for who goes with whom. It checks the whole list and picks the swaps that together help the most."
+     "cs": "Zbývá zjistit, kdo se ke komu hodí. Na seznamu je spousta dvojic a možností, jak je spojit, je ještě mnohem víc. Proto to dělá počítač. Projde celý seznam a vybere takové výměny, aby dohromady pomohly co nejvíc.",
+     "en": "What remains is to find out who matches whom. There are many pairs on the list, and far more ways to combine them. So a computer does it. It goes through the whole list and picks the swaps that together help the most."
     },
     "lenoch": {
      "cs": "Počítač vybere výměny, které dohromady pomůžou nejvíc.",
@@ -4547,8 +4547,8 @@
    },
    "p": [
     {
-     "cs": "Výměnu ledvin navrhl už v roce 1986 lékař Felix Rapaport. Ekonomové Alvin Roth, Tayfun Sönmez a Utku Ünver k ní přidali pravidla, jak vybírat z dlouhého seznamu. Roth za podobné práce dostal v roce 2012 Nobelovu cenu.",
-     "en": "Swapping kidneys was suggested back in 1986 by the doctor Felix Rapaport. The economists Alvin Roth, Tayfun Sönmez and Utku Ünver added rules for choosing from a long list. In 2012 Roth received the Nobel prize for work of this kind."
+     "cs": "Výměnu mezi dvěma dvojicemi navrhl už v roce 1986 lékař Felix Rapaport. Chybělo ale to hlavní: jak vybírat z dlouhého seznamu. Pravidla pro to napsali ekonomové Alvin Roth, Tayfun Sönmez a Utku Ünver. Roth za podobné práce dostal v roce 2012 Nobelovu cenu.",
+     "en": "A swap between two pairs was suggested back in 1986 by the doctor Felix Rapaport. But the main thing was missing: how to choose from a long list. The economists Alvin Roth, Tayfun Sönmez and Utku Ünver wrote the rules for that. In 2012 Roth received the Nobel prize for work of this kind."
     }
    ],
    "graf": {
@@ -4592,8 +4592,8 @@
    },
    "p": [
     {
-     "cs": "V červenci 2007 dal muž z Michiganu ledvinu neznámé ženě v Arizoně. Její manžel o týden později letěl dát svou další cizí ženě. Tak to šlo osm měsíců a ledvinu dostalo deset lidí. Někteří dárci čekali i pět měsíců, a přesto nikdo nevycouval.",
-     "en": "In July 2007 a man from Michigan gave a kidney to a woman he did not know in Arizona. A week later her husband flew to give his to another stranger. It went on for eight months and ten people got a kidney. Some donors waited as long as five months, yet nobody backed out."
+     "cs": "V červenci 2007 dal muž z Michiganu ledvinu ženě z Arizony, kterou neznal. Její manžel teď mohl říct ne, protože žena už ledvinu měla. Přesto o týden později letěl dát svou další cizí ženě. Tak to šlo osm měsíců a ledvinu dostalo deset lidí. Někteří dárci čekali i pět měsíců, a nikdo nevycouval.",
+     "en": "In July 2007 a man from Michigan gave a kidney to a woman from Arizona he did not know. Her husband could now have said no, because she already had hers. Yet a week later he flew to give his to another stranger. It went on for eight months, and ten people got a kidney. Some donors waited as long as five months, and nobody backed out."
     }
    ],
    "obr": {
@@ -4775,8 +4775,8 @@
    },
    "p": [
     {
-     "cs": "Americký zákon zakazuje dát za orgán cokoli cenného. Patří k tomu i jiná ledvina? V roce 2007 do něj Kongres dopsal, že výměna placení není.",
-     "en": "US law forbids giving anything of value for an organ. Does another kidney count? In 2007 Congress added to the law that a swap is not a payment."
+     "cs": "Americký zákon zakazuje dát za orgán cokoli cenného, nejen peníze. Jenže co když za ledvinu dáš jinou ledvinu? Není to taky placení? V roce 2007 to vyřešil Kongres (americký parlament). Do zákona dopsal, že výměna placení není.",
+     "en": "US law forbids giving anything of value for an organ, not just money. But what if you give another kidney for a kidney? Is that not a payment too? In 2007 Congress settled it. It added to the law that a swap is not a payment."
     }
    ],
    "obr": {
@@ -5108,8 +5108,8 @@
   },
   "p": [
    {
-    "cs": "V prosinci 2019 přivezli izraelští lékaři do Prahy ledvinu. Obratem letěli domů s jinou, od českého dárce. Díky téhle výměně dostali ledvinu tři lidé v Česku a tři v Izraeli.",
-    "en": "In December 2019 Israeli doctors brought a kidney to Prague. They flew straight home with another one, from a Czech donor. Thanks to this exchange three people in Czechia and three in Israel got a kidney."
+    "cs": "Čím víc dvojic je na seznamu, tím spíš se najde shoda. Menším zemím proto pomáhá, když se spojí. V prosinci 2019 přivezli izraelští lékaři do Prahy ledvinu a obratem letěli domů s jinou, od českého dárce. Díky téhle výměně dostali ledvinu tři lidé v Česku a tři v Izraeli.",
+    "en": "The more pairs there are on the list, the likelier a match. So it helps smaller countries to join forces. In December 2019 Israeli doctors brought a kidney to Prague and flew straight home with another one, from a Czech donor. Thanks to this exchange three people in Czechia and three in Israel got a kidney."
    }
   ],
   "obr": {

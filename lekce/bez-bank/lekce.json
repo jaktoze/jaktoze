@@ -74,8 +74,8 @@
   "en": "How do you pay when banks close"
  },
  "uvod": {
-  "cs": "V květnu 1970 zavřely v Irsku hlavní banky a zůstaly zavřené přes půl roku. Lidé ale dál nakupovali a továrny vyráběly.",
-  "en": "In May 1970 the main banks in Ireland closed and stayed shut for over half a year. Yet people went on shopping and factories went on working."
+  "cs": "V květnu 1970 zavřely v Irsku hlavní banky a otevřely až za půl roku. K penězům na účtech se lidé nedostali. Přesto dál nakupovali a továrny dál vyráběly.",
+  "en": "In May 1970 the main banks in Ireland closed and did not open again for half a year. People could not get at the money in their accounts. Yet they went on shopping and factories went on working."
  },
  "zahada": {
   "otazka": {
@@ -2987,8 +2987,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Za běžných časů obchodník zanese šek do banky a ta mu vyplatí peníze ze zákazníkova účtu.",
-     "en": "Normally the shopkeeper takes the cheque to the bank, which pays him from the customer's account."
+     "cs": "V Irsku se tehdy hodně platilo šekem. Šek je lístek, na který napíšeš, kolik má banka někomu vyplatit z tvého účtu. Zákazník dal šek obchodníkovi. Ten ho zanesl do banky a dostal za něj peníze.",
+     "en": "In Ireland people often paid by cheque. A cheque is a slip of paper on which you write how much the bank should pay someone from your account. A customer gave a cheque to a shopkeeper. He took it to the bank and got money for it."
     },
     "lenoch": {
      "cs": "Šek je lístek, za který banka vyplatí peníze.",
@@ -2997,8 +2997,8 @@
    },
    {
     "popis": {
-     "cs": "V květnu 1970 banky zavřely. Obchodník drží šek, ale nemá ho kde vyměnit.",
-     "en": "In May 1970 the banks shut. The shopkeeper holds a cheque but has nowhere to cash it."
+     "cs": "Pak se banky a jejich zaměstnanci pohádali o platy a banky zavřely. Obchodník teď drží v ruce šek, ale nemá ho kde vyměnit za peníze. Zdálo by se, že od té chvíle už šek nikdo nevezme.",
+     "en": "Then the banks and their staff fell out over pay, and the banks closed. The shopkeeper is now holding a cheque but has nowhere to change it into money. You would think that from then on nobody would accept a cheque."
     },
     "lenoch": {
      "cs": "Banka zavřela a šek nikdo neproplatí.",
@@ -3007,8 +3007,8 @@
    },
    {
     "popis": {
-     "cs": "Kdo šek dostal, mohl jím zaplatit dál. Jeden lístek tak zaplatil několik nákupů.",
-     "en": "Whoever got a cheque could pay with it again. One slip of paper paid for several purchases."
+     "cs": "Stalo se něco jiného. Kdo šek dostal, zaplatil jím dál. Zákazník jím zaplatil v hospodě, hostinský pekaři a pekař dělníkovi. Jeden lístek tak obešel několik lidí a choval se skoro jako bankovka.",
+     "en": "Something else happened. Whoever got a cheque used it to pay the next person. A customer paid with it in a pub, the publican paid the baker, and the baker paid a worker. One slip went round several people and behaved almost like a banknote."
     },
     "lenoch": {
      "cs": "Šek šel z ruky do ruky a platilo se jím jako penězi.",
@@ -3017,8 +3017,8 @@
    },
    {
     "popis": {
-     "cs": "Když za šekem peníze nejsou, prodělá ten, kdo ho drží. Hostinský ale věděl, komu z hostů věřit.",
-     "en": "If there is no money behind a cheque, whoever holds it loses. But the publican knew which guests to trust."
+     "cs": "Bylo v tom ale riziko. Když člověk na účtu dost peněz nemá, banka šek po otevření nevyplatí. Prodělá ten, kdo ho zrovna drží. Šek proto brali hlavně lidé, kteří toho druhého znali. Třeba hostinský, který vidí své hosty každý týden.",
+     "en": "There was a catch. If a person does not have enough money in the account, the bank will not pay the cheque when it reopens. Whoever is holding it loses. So cheques were mostly accepted by people who knew the other person. A publican, for example, who sees his regulars every week."
     },
     "lenoch": {
      "cs": "Hostinský věděl, čí šek je dobrý, protože hosty znal.",
@@ -3027,8 +3027,8 @@
    },
    {
     "popis": {
-     "cs": "Šeky se hromadily. Podle odhadu jich bylo kolem deseti milionů. S hromadou rostlo i riziko.",
-     "en": "The cheques piled up. By one estimate there were about ten million. The risk grew with the pile."
+     "cs": "Šeků přibývalo a nikdo je neměnil za peníze. Podle odhadu jich bylo nakonec kolem deseti milionů. Každý z nich byl vlastně slib, který ještě nikdo nesplnil. Čím větší hromada, tím víc se mohlo pokazit.",
+     "en": "The cheques kept coming, and nobody turned them into money. By one estimate there were about ten million in the end. Each was really a promise that nobody had kept yet. The bigger the pile, the more could go wrong."
     },
     "lenoch": {
      "cs": "Neproplacené šeky se měsíce hromadily.",
@@ -3037,8 +3037,8 @@
    },
    {
     "popis": {
-     "cs": "V listopadu banky otevřely a začaly třídit. Kryté šeky vyplatily, nekryté vrátily. Hotovo měly až v únoru.",
-     "en": "In November the banks opened and began sorting. Good cheques were paid, bad ones returned. They finished only in February."
+     "cs": "V listopadu 1970 banky znovu otevřely a začaly celou hromadu procházet. Když měl člověk na účtu dost peněz, jeho šek vyplatily. Když neměl, šek vrátily. Bylo jich tolik, že to trvalo až do února.",
+     "en": "In November 1970 the banks reopened and began to go through the whole pile. If a person had enough money in the account, they paid the cheque. If not, they sent it back. There were so many that it took until February."
     },
     "lenoch": {
      "cs": "Banky otevřely. Kryté šeky proplatily, nekryté vrátily.",
@@ -3050,13 +3050,13 @@
  "text": [
   {
    "h": {
-    "cs": "Lístek místo peněz",
-    "en": "A slip instead of money"
+    "cs": "Čím lidé vlastně platili",
+    "en": "What people were really paying with"
    },
    "p": [
     {
-     "cs": "Šek říká bance: vyplať z mého účtu tolik a tolik. Když banky zavřely, stal se z něj slib od člověka: až to půjde, zaplatím.",
-     "en": "A cheque tells the bank: pay this much from my account. With the banks shut, it became a promise from a person: I will pay when I can."
+     "cs": "Za běžných časů je šek vzkaz bance: vyplať z mého účtu tolik a tolik. Když banky zavřely, změnil se v slib mezi lidmi: až to půjde, zaplatím. Papír zůstal stejný. Fungoval, dokud ostatní tomu slibu věřili.",
+     "en": "In normal times a cheque is a note to the bank: pay this much from my account. When the banks closed, it turned into a promise between people: I will pay as soon as I can. The paper was the same. It worked as long as others believed the promise."
     }
    ],
    "obr": {
@@ -3182,13 +3182,13 @@
   },
   {
    "h": {
-    "cs": "Hospoda místo banky",
-    "en": "A pub instead of a bank"
+    "cs": "Proč zrovna hospody",
+    "en": "Why pubs of all places"
    },
    "p": [
     {
-     "cs": "Irsko mělo asi tři miliony obyvatel a 11 000 hospod. Podle ekonoma Antoina Murphyho hostinští a prodavači své zákazníky znali, a tak uměli odhadnout, kdo zaplatí.",
-     "en": "Ireland had about three million people and 11,000 pubs. The economist Antoin Murphy says publicans and shopkeepers knew their customers, so they could judge who would pay."
+     "cs": "Irsko mělo asi tři miliony obyvatel a 11 000 hospod. Ekonom Antoin Murphy, který tu dobu zkoumal, si všiml, že hostinští a prodavači své zákazníky dobře znali. Věděli, jak na tom kdo je s penězi. Uměli proto odhadnout, čí šek je dobrý. Jindy tohle hlídá banka.",
+     "en": "Ireland had about three million people and 11,000 pubs. The economist Antoin Murphy, who studied that time, noticed that publicans and shopkeepers knew their customers well. They knew how each one stood with money. So they could guess whose cheque was good. At other times that is the bank’s job."
     }
    ],
    "obr": {
@@ -3428,8 +3428,8 @@
    },
    "p": [
     {
-     "cs": "Hladké to nebylo. Policie řešila 750 podvodů, asi desetkrát víc než obvykle, a obchodům chyběly mince. Žádná továrna ale podle svazu průmyslu kvůli bankám nezastavila výrobu.",
-     "en": "It was not smooth. Police dealt with 750 frauds, about ten times more than usual, and shops ran short of coins. But according to the industry federation no factory stopped work because of the banks."
+     "cs": "Úplně hladké to nebylo. Policie řešila 750 podvodů, asi desetkrát víc než obvykle. Obchodům chyběly mince na vracení. A kdo nebyl místní, měl smůlu, protože cizímu člověku se slib věří hůř. Podle svazu průmyslu ale kvůli zavřeným bankám nezastavila výrobu žádná továrna.",
+     "en": "It was not all smooth. The police dealt with 750 frauds, about ten times more than usual. Shops ran short of coins for change. And anyone who was not local was out of luck, because a stranger’s promise is harder to believe. But according to the industry association no factory stopped work because of the closed banks."
     }
    ],
    "obr": {
@@ -3579,8 +3579,8 @@
   },
   "p": [
    {
-    "cs": "Anglická centrální banka popisuje peníze jako zvláštní druh dluhu, kterému všichni věří. I číslo na tvém účtu je jen slib banky, že ti je vydá.",
-    "en": "The Bank of England describes money as a special kind of debt that everyone trusts. Even the number in your account is only the bank’s promise to hand it over."
+    "cs": "Peníze na tvém účtu fungují podobně. Číslo, které tam vidíš, je slib banky, že ti ty peníze vydá, až si o ně řekneš. Anglická centrální banka proto popisuje peníze jako zvláštní druh dluhu: takový, kterému všichni věří. V Irsku na půl roku místo slibu banky stačil slib souseda.",
+    "en": "The money in your account works in a similar way. The number you see there is the bank’s promise to hand you the money when you ask. That is why the Bank of England describes money as a special kind of debt: one that everyone trusts. In Ireland, for half a year, a neighbour’s promise did the job instead."
    }
   ]
  },

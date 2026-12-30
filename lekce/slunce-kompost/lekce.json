@@ -25,8 +25,8 @@
   "en": "What the Sun has in common with compost"
  },
  "uvod": {
-  "cs": "V samém středu Slunce je 15 milionů stupňů. Krychle metr krát metr odtamtud by přesto topila jen jako tři staré žárovky.",
-  "en": "At the very centre of the Sun it is 15 million degrees. Yet a cube of it one metre across would give off only as much heat as three old light bulbs."
+  "cs": "V samém středu Slunce je 15 milionů stupňů. Kdybys ale odtamtud vyřízl krychli o straně jeden metr, topila by jen jako tři staré žárovky. Jak to jde dohromady?",
+  "en": "At the very centre of the Sun it is 15 million degrees. Yet if you cut out a cube one metre on each side, it would give off only as much heat as three old light bulbs. How does that fit together?"
  },
  "zahada": {
   "otazka": {
@@ -1823,8 +1823,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Krychle ze středu Slunce, metr na každou stranu. Podle výpočtů dává jen 276 wattů, skoro jako tři staré žárovky.",
-     "en": "A cube from the centre of the Sun, one metre on each side. By calculation it gives only 276 watts, almost like three old light bulbs."
+     "cs": "Vezmi v duchu krychli ze středu Slunce, metr na každou stranu. Vědci spočítali, kolik tepla v ní vzniká: jen 276 wattů. Tolik dají skoro tři staré žárovky po sto wattech. Rychlovarná konvice u vás doma topí mnohem víc.",
+     "en": "In your mind, take a cube from the centre of the Sun, one metre on each side. Scientists have worked out how much heat is made in it: only 276 watts. That is almost three old hundred-watt light bulbs. The electric kettle in your kitchen heats far more."
     },
     "lenoch": {
      "cs": "Krychle ze středu Slunce topí jako tři žárovky.",
@@ -1833,8 +1833,8 @@
    },
    {
     "popis": {
-     "cs": "Stejně velká hromada kompostu, ve které pracují bakterie, topí podobně.",
-     "en": "A heap of compost the same size, with bacteria at work, gives about the same."
+     "cs": "Podobně topí i stejně velká hromada kompostu. Bakterie v ní rozkládají zbytky rostlin a přitom vzniká teplo. A člověk? Kdyby byl velký jako ta krychle, topil by asi pětkrát víc než kus Slunce.",
+     "en": "A heap of compost the same size gives off about as much. Bacteria in it break down plant scraps, and that makes heat. And a person? Somebody as big as that cube would give off about five times more heat than the piece of the Sun."
     },
     "lenoch": {
      "cs": "Na stejnou velikost topí člověk víc než Slunce.",
@@ -1843,8 +1843,8 @@
    },
    {
     "popis": {
-     "cs": "Teplo vzniká spojením jader vodíku. Ta se ale odpuzují a skoro všechny srážky skončí odrazem.",
-     "en": "The heat comes from hydrogen nuclei joining. But they repel each other, and almost every collision ends in a bounce."
+     "cs": "Proč vzniká ve Slunci tepla tak málo? Dělá se tam spojováním jader vodíku (středů jeho atomů). Jenže ta se navzájem odpuzují, jako když k sobě tlačíš dva magnety stejnou stranou. Skoro vždycky se jen odrazí. Spojí se málokdy.",
+     "en": "Why is so little heat made in the Sun? It comes from hydrogen nuclei (the centres of its atoms) joining together. But they push each other away, like two magnets you press together with the same ends. Almost always they just bounce off. They rarely join."
     },
     "lenoch": {
      "cs": "Jádra vodíku se skoro vždy odrazí. Proto topí Slunce slabě.",
@@ -1853,8 +1853,8 @@
    },
    {
     "popis": {
-     "cs": "Desetkrát širší koule topí tisíckrát víc, ale povrch, kterým teplo uniká, má jen stokrát větší. Proto se rozpálí.",
-     "en": "A ball ten times wider makes a thousand times more heat, but the surface it escapes through is only a hundred times larger. So it gets hot."
+     "cs": "Kde se tedy bere ten žár? Může za něj velikost. Teplo vzniká v celé kouli, ale ven může jen povrchem. Když kouli desetkrát zvětšíš, topí uvnitř tisíckrát víc, povrch má ale větší jen stokrát. Teplo nestíhá odcházet a hromadí se.",
+     "en": "So where does the fierce heat come from? From size. Heat is made in the whole ball but can only leave through the surface. Make the ball ten times bigger and it makes a thousand times more heat, but its surface is only a hundred times larger. Heat cannot leave fast enough, so it piles up."
     },
     "lenoch": {
      "cs": "Čím větší koule, tím hůř se teplo dostává ven.",
@@ -1863,8 +1863,8 @@
    },
    {
     "popis": {
-     "cs": "Světlo z jádra pořád do něčeho naráží. Podle odhadu mu cesta ven trvá asi 170 000 let.",
-     "en": "Light from the core keeps bumping into things. By one estimate it takes about 170,000 years to get out."
+     "cs": "Slunce je obrovské a teplo z něj odchází velmi pomalu. Ze středu ho ven nese hlavně světlo. Jenže to pořád do něčeho naráží a mění směr, takže bloudí sem a tam. Podle odhadu mu cesta na povrch trvá asi 170 000 let.",
+     "en": "The Sun is huge, and heat leaves it very slowly. It is mostly light that carries it out from the centre. But the light keeps bumping into things and changing direction, so it wanders back and forth. By one estimate it takes about 170,000 years to reach the surface."
     },
     "lenoch": {
      "cs": "Světlo se ven z jádra prodírá tisíce let.",
@@ -1873,8 +1873,8 @@
    },
    {
     "popis": {
-     "cs": "Slunce se samo hlídá. Kdyby střed topil víc, nafoukl by se, trochu zchladl a zase by zeslábl.",
-     "en": "The Sun keeps itself in check. If the centre made more heat, it would swell, cool a little and weaken again."
+     "cs": "Proč se tedy Slunce časem nepřehřeje? Hlídá se samo. Kdyby střed začal topit víc, trochu by se nafoukl. Tím by zchladl a jádra by se zase spojovala méně často. Topení by zesláblo a vše by se vrátilo do klidu.",
+     "en": "Then why does the Sun not overheat in time? It keeps itself in check. If the centre began to heat more, it would swell a little. That would cool it, and nuclei would join less often again. The heating would weaken and everything would settle back."
     },
     "lenoch": {
      "cs": "Když střed topí moc, roztáhne se a sám se zklidní.",
@@ -1886,13 +1886,13 @@
  "text": [
   {
    "h": {
-    "cs": "Ty topíš víc",
-    "en": "You give off more"
+    "cs": "Teplo a teplota nejsou totéž",
+    "en": "Heat and temperature are not the same"
    },
    "p": [
     {
-     "cs": "Dospělý člověk vydává v klidu asi 100 wattů. Teplo ale není totéž co teplota. Watty říkají, kolik tepla přibývá, teplota, kolik se ho uvnitř nahromadilo.",
-     "en": "A resting adult gives off about 100 watts. But heat is not the same as temperature. Watts say how much heat is being added, temperature how much has built up inside."
+     "cs": "Dospělý člověk v klidu topí asi 100 watty, a přitom má jen 37 stupňů. Watty říkají, kolik tepla právě přibývá. Teplota ukazuje, kolik se ho už nahromadilo. Je to jako s vanou: i slabý pramínek ji naplní až po okraj, když voda skoro neodtéká.",
+     "en": "An adult at rest gives off about 100 watts, yet is only at 37 degrees. Watts tell you how much heat is being added right now. Temperature shows how much has already piled up. It is like a bath: even a thin trickle fills it to the brim if hardly any water drains away."
     }
    ],
    "obr": {
@@ -2106,25 +2106,13 @@
   },
   {
    "h": {
-    "cs": "Proč nevybuchne",
-    "en": "Why it does not explode"
+    "cs": "Co kdyby byl kompost velký jako Slunce",
+    "en": "What if the compost were as big as the Sun"
    },
    "p": [
     {
-     "cs": "Je štěstí, že se jádra vodíku spojují tak vzácně. Vodík ubývá pomalu a Slunce svítí už čtyři a půl miliardy let. Vodíková bomba spálí svůj naráz.",
-     "en": "It is lucky that hydrogen nuclei join so rarely. The hydrogen runs down slowly, and the Sun has been shining for four and a half billion years. A hydrogen bomb burns its supply at once."
-    }
-   ]
-  },
-  {
-   "h": {
-    "cs": "Velikost dělá žár",
-    "en": "Size makes the heat"
-   },
-   "p": [
-    {
-     "cs": "Slunce má v průměru 1,4 milionu kilometrů a uprostřed 15 milionů stupňů. Kdyby byl stejně velký kompost, taky by se neudržel při šedesáti stupních.",
-     "en": "The Sun is 1.4 million kilometres across and 15 million degrees at its centre. A compost heap that big would not stay at sixty degrees either."
+     "cs": "Slunce měří napříč 1,4 milionu kilometrů. Kompost na zahradě má třeba šedesát stupňů, protože je malý a teplo z něj snadno uteče. Kdyby byl velký jako Slunce, teplo by z jeho středu utíkalo stejně těžko. Zahřál by se mnohem, mnohem víc.",
+     "en": "The Sun is 1.4 million kilometres across. Compost in a garden may be at sixty degrees, because it is small and heat escapes easily. If it were as big as the Sun, heat would have just as hard a time leaving its centre. It would get much, much hotter."
     }
    ],
    "obr": {
@@ -2232,13 +2220,25 @@
   },
   {
    "h": {
-    "cs": "Světlo na dlouhé cestě",
-    "en": "Light on a long journey"
+    "cs": "Proč nevybuchne",
+    "en": "Why it does not explode"
    },
    "p": [
     {
-     "cs": "Od povrchu k nám už světlo letí jen osm minut. Teplo, které tě dnes hřeje, tak vzniklo v době, kdy v Evropě žili neandertálci.",
-     "en": "From the surface, light takes only eight minutes to reach us. So the warmth you feel today was made when Neanderthals lived in Europe."
+     "cs": "Je štěstí, že se jádra vodíku spojují tak vzácně. Zásoba vodíku proto ubývá pomalu a Slunce svítí už čtyři a půl miliardy let. I vodíková bomba využívá spojování jader. Svou zásobu ale spotřebuje naráz.",
+     "en": "It is lucky that hydrogen nuclei join so rarely. The supply of hydrogen runs down slowly, and the Sun has been shining for four and a half billion years. A hydrogen bomb also uses the joining of nuclei. But it burns its supply all at once."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Teplo z doby neandertálců",
+    "en": "Heat from the time of the Neanderthals"
+   },
+   "p": [
+    {
+     "cs": "Z povrchu Slunce k nám světlo doletí za osm minut. Předtím se ale ty desítky tisíc let prodíralo ze středu ven. Teplo, které tě dnes hřeje do tváře, tedy vzniklo v době, kdy v Evropě žili neandertálci.",
+     "en": "From the Sun’s surface, light reaches us in eight minutes. But before that it spent all those tens of thousands of years working its way out. So the heat that warms your face today was made when Neanderthals lived in Europe."
     }
    ]
   }
@@ -2250,8 +2250,8 @@
   },
   "p": [
    {
-    "cs": "Elektrárna, která by napodobila střed Slunce, by z krychle měla jen tři žárovky. Pokusný reaktor ITER ve Francii má proto dosáhnout 150 milionů stupňů, desetkrát víc než Slunce.",
-    "en": "A power plant copying the centre of the Sun would get only three light bulbs per cube. So the ITER test reactor in France is meant to reach 150 million degrees, ten times hotter than the Sun."
+    "cs": "Lidé by rádi vyráběli elektřinu stejně jako Slunce. Kdyby ale jeho střed přesně napodobili, měli by z každé krychle jen ty tři žárovky. Elektrárna nemůže být velká jako Slunce. Musí tedy být žhavější, aby se jádra spojovala mnohem častěji. Pokusný reaktor ITER ve Francii má proto dosáhnout 150 milionů stupňů, desetkrát víc než Slunce.",
+    "en": "People would like to make electricity the way the Sun does. But if they copied its centre exactly, each cube would give them only those three light bulbs. A power station cannot be as big as the Sun. So it has to be hotter, to make nuclei join much more often. That is why the test reactor ITER in France is meant to reach 150 million degrees, ten times more than the Sun."
    }
   ],
   "obr": {

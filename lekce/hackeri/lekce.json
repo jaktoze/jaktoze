@@ -85,8 +85,8 @@
   "en": "The hackers of 1834"
  },
  "uvod": {
-  "cs": "Dva bratři z Bordeaux chtěli znát ceny z pařížské burzy dřív než ostatní. Napadli proto státní telegraf, který ještě neznal elektřinu.",
-  "en": "Two brothers in Bordeaux wanted to know Paris market prices before anyone else. So they broke into the state telegraph, which did not even use electricity yet."
+  "cs": "Francouzský stát měl v roce 1834 síť, která poslala zprávu přes celou zemi za pár hodin, a to bez elektřiny. Sloužila jen úřadům. Dva bratři z Bordeaux si přesto našli cestu dovnitř.",
+  "en": "In 1834 the French state had a network that sent a message across the whole country in a few hours, without electricity. It served only the government. Two brothers from Bordeaux still found a way in."
  },
  "zahada": {
   "otazka": {
@@ -2853,8 +2853,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Věže stály na dohled od sebe. Každá poloha ramen byla jeden znak a obsluha ho opsala z předchozí věže.",
-     "en": "Towers stood within sight of each other. Each position of the arms was one sign, and the crew copied it from the previous tower."
+     "cs": "Síť tvořily věže postavené na dohled od sebe. Na střeše měla každá pohyblivá dřevěná ramena a každá jejich poloha znamenala jeden znak. Člověk ve věži se podíval na sousední věž a nastavil ramena stejně. Tak zpráva skákala z věže na věž.",
+     "en": "The network was a line of towers, each within sight of the next. On the roof were movable wooden arms, and each position of the arms meant one sign. A man in the tower looked at the neighbouring tower and set his arms the same way. So the message jumped from tower to tower."
     },
     "lenoch": {
      "cs": "Věže si podávaly státní zprávy pohybem ramen.",
@@ -2863,8 +2863,8 @@
    },
    {
     "popis": {
-     "cs": "Když cena na pařížské burze stoupla, poslal pomocník poštou do Tours rukavice. Když klesla, punčochy nebo kravatu.",
-     "en": "When the price on the Paris exchange rose, a helper posted gloves to Tours. When it fell, stockings or a tie."
+     "cs": "Dvojčata Louis a François Blancové obchodovala v Bordeaux na burze (trhu s cennými papíry). Kdo se dozvěděl ceny z Paříže dřív než ostatní, mohl vydělat. Bratři proto měli v Paříži pomocníka. Když cena stoupla, poslal poštou do města Tours rukavice. Když klesla, poslal punčochy.",
+     "en": "The twins Louis and François Blanc traded on the Bordeaux exchange (a market for bonds and shares). Whoever learned the Paris prices before the others could make money. So the brothers had a helper in Paris. When the price rose, he posted gloves to the city of Tours. When it fell, he posted stockings."
     },
     "lenoch": {
      "cs": "Rukavice z Paříže znamenaly růst ceny, punčochy pokles.",
@@ -2873,8 +2873,8 @@
    },
    {
     "popis": {
-     "cs": "Telegrafista Guibout v Tours vložil do státní zprávy znak navíc (červeně) a hned za něj znak pro překlep.",
-     "en": "In Tours the operator Guibout put an extra sign (red) into a state message, followed at once by the sign for a typo."
+     "cs": "V Tours pracoval u telegrafu Guibout, kterého si bratři zaplatili. Podle balíčku poznal, co se stalo s cenou. Do nejbližší státní zprávy pak přidal jeden znak navíc. Hned za něj dal značku, která říkala: předchozí znak je překlep, neplatí.",
+     "en": "In Tours a man named Guibout worked at the telegraph, and the brothers paid him. The parcel told him what the price had done. He then added one extra sign to the next state message. Right after it he put a mark that said: the last sign was a mistake, ignore it."
     },
     "lenoch": {
      "cs": "Telegrafista v Tours přidal do zprávy znak navíc a označil ho za překlep.",
@@ -2883,8 +2883,8 @@
    },
    {
     "popis": {
-     "cs": "Obsluha dalších věží znakům nerozuměla. Poslala dál falešný znak i jeho opravu.",
-     "en": "The crews of the next towers did not understand the signs. They passed on both the false sign and its correction."
+     "cs": "Proč si toho cestou nikdo nevšiml? Lidé ve věžích znakům nerozuměli, jen je opisovali. Co zpráva znamená, věděli pouze ředitelé linek. Falešný znak i se svou opravou proto putoval z věže na věž až do Bordeaux.",
+     "en": "Why did nobody notice on the way? The men in the towers did not understand the signs, they only copied them. Only the directors of the lines knew what a message meant. So the false sign, together with its correction, travelled from tower to tower all the way to Bordeaux."
     },
     "lenoch": {
      "cs": "Další věže znakům nerozuměly, a tak poslaly dál i překlep.",
@@ -2893,8 +2893,8 @@
    },
    {
     "popis": {
-     "cs": "V Bordeaux úředník neplatný znak vynechal. Pomocník bratrů si ho ale přečetl přímo z ramen věže.",
-     "en": "In Bordeaux the clerk left out the cancelled sign. But the brothers' helper read it straight from the tower's arms."
+     "cs": "V Bordeaux úředník neplatný znak vyškrtl a předal správnou zprávu. Nic podezřelého na ní nebylo. Jenže falešný znak se předtím na chvíli objevil na ramenech věže, kam viděl každý z ulice. A tam už se díval pomocník bratrů.",
+     "en": "In Bordeaux a clerk crossed out the cancelled sign and passed on the correct message. Nothing about it looked suspicious. But for a moment the false sign had appeared on the arms of the tower, where anyone outside could see it. And there a helper of the brothers was watching."
     },
     "lenoch": {
      "cs": "Úředník překlep škrtl. Pomocník bratrů si ho ale stihl přečíst.",
@@ -2903,8 +2903,8 @@
    },
    {
     "popis": {
-     "cs": "Bratři znali cenu asi o den dřív než pošta a mohli obchodovat před ostatními.",
-     "en": "The brothers knew the price about a day before the post and could trade ahead of everyone."
+     "cs": "Bratři tak věděli, co se stalo v Paříži, asi o den dřív než ostatní obchodníci. Ti čekali na poštu. Když cena stoupla, stačilo rychle nakoupit, dokud to v Bordeaux nikdo jiný nevěděl. Fungovalo jim to dva roky.",
+     "en": "So the brothers knew what had happened in Paris about a day before the other traders, who were waiting for the post. If the price had gone up, they only had to buy quickly, while nobody else in Bordeaux knew. It worked for two years."
     },
     "lenoch": {
      "cs": "Bratři znali cenu asi o den dřív než ostatní obchodníci.",
@@ -2916,25 +2916,25 @@
  "text": [
   {
    "h": {
-    "cs": "Síť z dřevěných ramen",
-    "en": "A network of wooden arms"
+    "cs": "Tři hodiny místo týdne",
+    "en": "Three hours instead of a week"
    },
    "p": [
     {
-     "cs": "Telegraf z dřevěných ramen otevřel Claude Chappe v roce 1794. Zpráva z Paříže do Toulonu došla za tři hodiny, poštou jela týden. Významu znaků rozuměli jen ředitelé linek.",
-     "en": "Claude Chappe opened the telegraph with wooden arms in 1794. A message from Paris to Toulon took three hours, the post took a week. Only the directors of the lines understood the signs."
+     "cs": "Telegraf z dřevěných ramen otevřel Claude Chappe v roce 1794. Zpráva z Paříže do Toulonu na jihu Francie došla za tři hodiny. Poštou jela týden. Mělo to jen jednu slabinu: v noci a v mlze nebylo na další věž vidět, a tak síť stála.",
+     "en": "Claude Chappe opened the telegraph of wooden arms in 1794. A message from Paris to Toulon in the south of France took three hours. By post it took a week. There was one weakness: at night and in fog the next tower could not be seen, so the network stood still."
     }
    ]
   },
   {
    "h": {
-    "cs": "Proč začali až v Tours",
-    "en": "Why they started in Tours"
+    "cs": "Proč balíček jezdil do Tours",
+    "en": "Why the parcel went to Tours"
    },
    "p": [
     {
-     "cs": "Poslat falešný znak rovnou z Paříže nešlo. V Tours totiž ředitel zprávy četl a chyby z nich mazal. Za Tours už je cestou nikdo nečetl.",
-     "en": "Sending the false sign straight from Paris would not work. In Tours a director read the messages and deleted errors. Beyond Tours nobody read them on the way."
+     "cs": "Nebylo by jednodušší poslat falešný znak rovnou z Paříže? Nešlo to. V Tours seděl ředitel, který znakům rozuměl. Zprávy tam četl a překlepy z nich mazal. Falešný znak by tedy zmizel v půli cesty. Za Tours už zprávy až do Bordeaux nikdo nečetl.",
+     "en": "Would it not have been simpler to send the false sign straight from Paris? It was impossible. In Tours there was a director who understood the signs. He read the messages and removed the mistakes. The false sign would have vanished halfway. After Tours nobody read the messages until Bordeaux."
     }
    ],
    "obr": {
@@ -3184,8 +3184,8 @@
    },
    "p": [
     {
-     "cs": "Prasklo to po dvou letech. Umírající telegrafista Lucas se svěřil příteli a zvěsti došly k řediteli v Tours.",
-     "en": "It came out after two years. A dying operator named Lucas confided in a friend, and the rumours reached the director in Tours."
+     "cs": "Pak ale smrtelně onemocněl telegrafista Lucas, který o podvodu věděl. Před smrtí se svěřil příteli. Přítel si to nenechal pro sebe a zvěsti došly až k řediteli v Tours. Ten začal pátrat a bratři skončili před soudem.",
+     "en": "Then a telegraph operator named Lucas, who knew about the fraud, fell fatally ill. Before he died he confided in a friend. The friend did not keep it to himself, and the rumours reached the director in Tours. He began to investigate, and the brothers ended up in court."
     }
    ],
    "obr": {
@@ -3226,12 +3226,12 @@
   },
   "p": [
    {
-    "cs": "V březnu 1837 stálo před soudem pět lidí. Bratři se přiznali, ale zákon, který by to trestal, neexistoval. Zaplatili jen náklady soudu.",
-    "en": "In March 1837 five people stood trial. The brothers confessed, but no law punished what they had done. They paid only the court costs."
+    "cs": "V březnu 1837 stálo před soudem pět lidí. Bratři se ke všemu přiznali. Jenže soudce narazil na problém: žádný zákon neříkal, že je posílání soukromých zpráv státním telegrafem zločin. Bratři tak zaplatili jen náklady soudu.",
+    "en": "In March 1837 five people stood trial. The brothers admitted everything. But the judge had a problem: no law said that sending private messages over the state telegraph was a crime. So the brothers paid only the costs of the trial."
    },
    {
-    "cs": "Nový zákon vznikl už 2. května 1837. Za signály bez povolení hrozil měsíc až rok vězení.",
-    "en": "A new law came as early as 2 May 1837. Sending signals without permission could mean a month to a year in prison."
+    "cs": "Nový zákon vznikl hned 2. května 1837. Za posílání signálů bez povolení od té doby hrozil měsíc až rok vězení.",
+    "en": "A new law was passed as early as 2 May 1837. From then on, sending signals without permission could bring a month to a year in prison."
    }
   ],
   "obr": {

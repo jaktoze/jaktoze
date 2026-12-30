@@ -55,8 +55,8 @@
   "en": "The ice that crossed the tropics"
  },
  "uvod": {
-  "cs": "V květnu 1833 vyplula z Bostonu loď se 180 tunami ledu. Mířila přes tropy do Kalkaty a chlazení neměla.",
-  "en": "In May 1833 a ship left Boston with 180 tons of ice. It was bound for Calcutta through the tropics, with no refrigeration."
+  "cs": "V květnu 1833 vyplula z amerického Bostonu loď se 180 tunami ledu. Mířila přes horké tropy do Indie. Žádné chlazení na palubě neměla.",
+  "en": "In May 1833 a ship left Boston in America with 180 tons of ice. It was bound for India, across the hot tropics. There was no cooling on board."
  },
  "zahada": {
   "otazka": {
@@ -3414,8 +3414,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Cesta trvala asi čtyři měsíce a měřila kolem 25 000 kilometrů. Trasa kolem Afriky je přibližná.",
-     "en": "The voyage took about four months and covered some 25,000 kilometres. The route around Africa is approximate."
+     "cs": "Loď mířila do Kalkaty, velkého města v Indii. Je tam vedro a led si tam lidé rádi koupili. Cesta kolem Afriky měřila asi 25 000 kilometrů a trvala čtyři měsíce. Jak to mohl led přežít?",
+     "en": "The ship was heading for Calcutta, a big city in India. It is hot there, and people were glad to buy ice. The route around Africa was about 25,000 kilometres long and took four months. How could the ice survive that?"
     },
     "lenoch": {
      "cs": "Loď vezla led z Bostonu kolem Afriky až do Kalkaty.",
@@ -3424,8 +3424,8 @@
    },
    {
     "popis": {
-     "cs": "Led se v zimě řezal na rybnících. Kůň táhl řezák se dvěma ostřími a kry vycházely stejně velké.",
-     "en": "The ice was cut on ponds in winter. A horse pulled a cutter with two blades, so the blocks came out equal in size."
+     "cs": "Začalo to v zimě na zamrzlém rybníku. Kůň po něm táhl řezák se dvěma ostřími, která od sebe byla pořád stejně daleko. Díky tomu se z ledu daly vylámat stejně velké kvádry. A na tom záleželo víc, než se zdá.",
+     "en": "It began in winter on a frozen pond. A horse pulled a cutter with two blades that were always the same distance apart. Thanks to that, the ice could be broken into blocks of equal size. And that mattered more than it seems."
     },
     "lenoch": {
      "cs": "Kůň s řezákem nařezal led na stejné kvádry.",
@@ -3434,8 +3434,8 @@
    },
    {
     "popis": {
-     "cs": "Stejné kry šly srazit těsně k sobě. Teplo pak může jen na okraj hromady, dovnitř ne.",
-     "en": "Equal blocks could be pushed tightly together. Heat then reaches only the edge of the pile, not the inside."
+     "cs": "Led taje tam, kde se ho dotkne teplý vzduch. Mezi křivými kusy jsou mezery a teplo jimi projde až doprostřed. Stejné kvádry jde ale srazit těsně k sobě. Vznikne jeden velký blok a ten taje jen na okraji.",
+     "en": "Ice melts where warm air touches it. Between uneven pieces there are gaps, and heat gets through them right to the middle. But equal blocks can be pushed tightly together. They form one big block, and that melts only at the edge."
     },
     "lenoch": {
      "cs": "Když kry leží těsně u sebe, taje jen okraj hromady.",
@@ -3444,8 +3444,8 @@
    },
    {
     "popis": {
-     "cs": "Mezi prkny a ledem byly piliny. Je v nich spousta vzduchu, který stojí, a tak teplo postupuje pomalu.",
-     "en": "Between the boards and the ice was sawdust. It holds plenty of still air, so heat moves through it slowly."
+     "cs": "Okraj bylo potřeba ještě ochránit. Loď proto zevnitř obložili prkny a mezeru mezi prkny a ledem vyplnili pilinami. Mezi pilinami je spousta vzduchu, který se nemůže hýbat. Takový vzduch pouští teplo jen pomalu. Ze stejného důvodu hřeje péřová bunda.",
+     "en": "The edge still needed protection. So they lined the ship with boards inside and filled the gap between the boards and the ice with sawdust. Between the bits of sawdust there is a lot of air that cannot move. Such air lets heat through only slowly. A down jacket keeps you warm for the same reason."
     },
     "lenoch": {
      "cs": "Piliny teplo zdrží. Bez nich by led tál mnohem rychleji.",
@@ -3454,8 +3454,8 @@
    },
    {
     "popis": {
-     "cs": "Vyplulo 180 tun. Kapitán napsal, že do Kalkaty dovezl 100. Jedna kostka znamená 10 tun.",
-     "en": "180 tons set out. The captain wrote that he brought 100 to Calcutta. One cube stands for 10 tons."
+     "cs": "Kus ledu po cestě přesto roztál. Vyplulo ho 180 tun a kapitán napsal, že do Kalkaty dovezl asi sto. To je víc než polovina, a to po čtyřech měsících v teple. Každá kostka na obrázku znamená deset tun.",
+     "en": "Some of the ice still melted on the way. 180 tons set out, and the captain wrote that he delivered about a hundred to Calcutta. That is more than half, after four months in the heat. Each cube in the picture stands for ten tons."
     },
     "lenoch": {
      "cs": "Ze 180 tun ledu dorazilo asi 100.",
@@ -3464,8 +3464,8 @@
    },
    {
     "popis": {
-     "cs": "Britové v Kalkatě vybrali do tří dnů peníze na ledárnu, aby zásoba neroztála.",
-     "en": "Within three days the British in Calcutta raised money for an ice house, so the supply would not melt."
+     "cs": "V Kalkatě teď bylo potřeba led někam uložit, aby nezmizel hned. Britové, kteří tam žili, mezi sebou do tří dnů vybrali peníze na ledárnu (sklad na led). Mohli si tak chladit pití, i když loď dávno odplula.",
+     "en": "In Calcutta the ice now had to be stored somewhere so that it would not vanish at once. The British who lived there raised the money for an ice house (a store for ice) within three days. So they could chill their drinks long after the ship had left."
     },
     "lenoch": {
      "cs": "V Kalkatě pro led postavili zvláštní sklad.",
@@ -3477,17 +3477,17 @@
  "text": [
   {
    "h": {
-    "cs": "První náklad prodělal",
-    "en": "The first cargo lost money"
+    "cs": "Poprvé to nevyšlo",
+    "en": "The first time it failed"
    },
    "p": [
     {
-     "cs": "Tudor začal už v roce 1806, bylo mu 22. Poslal 130 tun ledu na ostrov Martinik, jenže tam ho neměli kam uložit.",
-     "en": "Tudor started back in 1806, aged 22. He sent 130 tons of ice to the island of Martinique, but people there had nowhere to store it."
+     "cs": "Vozit led do tepla napadlo Frederica Tudora z Bostonu. Začal už v roce 1806, bylo mu 22. Poslal 130 tun ledu na ostrov Martinik v Karibiku. Jenže tam nebyl žádný sklad, kam by ho uložil, a Tudor prodělal.",
+     "en": "The idea of shipping ice to hot places came from Frederic Tudor of Boston. He started back in 1806, when he was 22. He sent 130 tons of ice to the island of Martinique in the Caribbean. But there was no store to put it in, and Tudor lost money."
     },
     {
-     "cs": "Pak zkoušel, do čeho led balit: do rýže, plev, uhelného prachu i kůry. Nejlepší byly borové piliny.",
-     "en": "Then he tested what to pack ice in: rice, chaff, coal dust and bark. Pine sawdust worked best."
+     "cs": "Nevzdal to. Zkoušel, do čeho led zabalit: do rýže, plev, uhelného prachu i kůry. Nejlepší byly piliny z borovice. Do Indie se odvážil až po 27 letech.",
+     "en": "He did not give up. He tested what to pack ice in: rice, chaff, coal dust and bark. Pine sawdust was best. He dared to try India only after 27 years."
     }
    ],
    "obr": {
@@ -3668,13 +3668,13 @@
   },
   {
    "h": {
-    "cs": "Levnější než led od sousedů",
-    "en": "Cheaper than ice from next door"
+    "cs": "Led z druhého konce světa byl levnější",
+    "en": "Ice from the far side of the world was cheaper"
    },
    "p": [
     {
-     "cs": "Kalkata znala i místní led. Dělal se v zimních nocích v mělkých jámách a byla to spíš kaše. Kvádry z Ameriky vyšly levněji.",
-     "en": "Calcutta had local ice too. It was made in shallow pits on winter nights and was more like slush. Blocks from America cost less."
+     "cs": "Led se dělal i v Indii. V zimních nocích nechali lidé vodu zmrznout v mělkých jámách. Byla to ale spíš ledová kaše a stála 4 pence za libru (asi půl kila). Pevné kvádry z Ameriky stály jen jeden a půl penny.",
+     "en": "Ice was made in India too. On winter nights people let water freeze in shallow pits. But it was more of a slush, and it cost 4 pence a pound (about half a kilo). The solid blocks from America cost only a penny and a half."
     }
    ],
    "graf": {
@@ -3714,16 +3714,16 @@
   {
    "h": {
     "cs": "Konec přišel se stroji",
-    "en": "Machines ended it"
+    "en": "The end came with machines"
    },
    "p": [
     {
-     "cs": "V roce 1847 už do Kalkaty plulo skoro 3 000 tun. Od roku 1862 tam ale led vyráběly i stroje a v roce 1878 vznikla továrna.",
-     "en": "By 1847 almost 3,000 tons a year sailed to Calcutta. But from 1862 machines made ice there too, and in 1878 a factory was founded."
+     "cs": "V roce 1847 už do Kalkaty připlulo skoro 3 000 tun ledu. Pak ale lidé vymysleli stroje, které led vyrobí na místě. V Kalkatě začaly pracovat v roce 1862 a v roce 1878 tam vznikla celá továrna. Vozit led přes oceán ztratilo smysl.",
+     "en": "In 1847 almost 3,000 tons of ice arrived in Calcutta. But then people invented machines that make ice on the spot. They started work in Calcutta in 1862, and in 1878 a whole factory opened there. Shipping ice across the ocean no longer made sense."
     },
     {
-     "cs": "Ledárna v Madrásu (dnes Čennaj) z roku 1841 stojí dodnes. Je v ní muzeum.",
-     "en": "The ice house in Madras (now Chennai), built in 1841, still stands. It is a museum."
+     "cs": "Jedna ledárna na americký led stojí dodnes. Najdeš ji v indickém městě Čennaj (dřív Madrás) a je v ní muzeum.",
+     "en": "One ice house built for American ice still stands. You can find it in the Indian city of Chennai (once Madras), and there is a museum in it."
     }
    ],
    "obr": {
@@ -3847,8 +3847,8 @@
   },
   "p": [
    {
-    "cs": "Roztálo asi 80 tun ledu. Rozložíme-li teplo, které to stojí, do čtyř měsíců, vyjde zhruba 2 600 wattů. Tolik dá jedna silnější rychlovarná konvice puštěná bez přestávky. Na nákladní loď v tropech je to málo. Je to náš hrubý výpočet.",
-    "en": "About 80 tons of ice melted. Spread the heat that takes over four months and you get roughly 2,600 watts. That is one powerful electric kettle left on all the time. For a cargo ship in the tropics it is very little. This is our own rough estimate."
+    "cs": "Zkusili jsme spočítat, kolik tepla se k ledu dostalo. Za čtyři měsíce ho roztálo asi 80 tun. Na to stačí zhruba 2 600 wattů. Tolik dá jedna silnější rychlovarná konvice, kdyby byla zapnutá ve dne v noci. Na celou loď v tropech je to málo. Je to jen náš hrubý odhad, ale ukazuje, jak dobře piliny fungovaly.",
+    "en": "We tried to work out how much heat reached the ice. In four months about 80 tons of it melted. Roughly 2,600 watts is enough for that. One powerful electric kettle would give as much if it ran day and night. For a whole ship in the tropics that is little. It is only our rough estimate, but it shows how well the sawdust worked."
    }
   ],
   "obr": {

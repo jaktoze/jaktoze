@@ -69,8 +69,8 @@
   "en": "The river they said could not exist"
  },
  "uvod": {
-  "cs": "V květnu 1800 pluli Alexander von Humboldt a Aimé Bonpland deset dní po řece Casiquiare. Slavný zeměpisec Buache přitom tvrdil, že nic takového není.",
-  "en": "In May 1800 Alexander von Humboldt and Aimé Bonpland spent ten days on the river Casiquiare. The famous geographer Buache had insisted that no such thing was there."
+  "cs": "Slavný francouzský zeměpisec Buache tvrdil, že řeka jako Casiquiare nemůže existovat. V květnu 1800 po ní Alexander von Humboldt a Aimé Bonpland pluli deset dní.",
+  "en": "The famous French geographer Buache claimed that a river like the Casiquiare could not exist. In May 1800 Alexander von Humboldt and Aimé Bonpland spent ten days sailing on it."
  },
  "zahada": {
   "otazka": {
@@ -2526,8 +2526,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Na jihu Venezuely se z Orinoka odděluje Casiquiare. Přes Rio Negro doteče do Amazonky.",
-     "en": "In southern Venezuela the Casiquiare splits off from the Orinoco. Through the Rio Negro it reaches the Amazon."
+     "cs": "V Jižní Americe tečou dvě obří řeky, Orinoko a Amazonka. Na jihu Venezuely se z Orinoka odděluje další řeka, Casiquiare (čti kasikjáre). Přes řeku Rio Negro doteče až do Amazonky. Dvě obří řeky jsou tak spojené vodou.",
+     "en": "Two giant rivers flow through South America, the Orinoco and the Amazon. In the south of Venezuela another river, the Casiquiare (say ka-see-KYAH-reh), splits off from the Orinoco. Through the Rio Negro it reaches the Amazon. So the two giants are joined by water."
     },
     "lenoch": {
      "cs": "Orinoko se dělí: část vody teče až do Amazonky.",
@@ -2536,8 +2536,8 @@
    },
    {
     "popis": {
-     "cs": "Tak to obvykle není. Mezi řekami bývá rozvodí (vyvýšené místo) a déšť z každé strany teče do jiné řeky.",
-     "en": "That is unusual. Between rivers there is normally a divide (high ground), and rain on each side runs to a different river."
+     "cs": "Co je na tom divného? Voda teče z kopce. Mezi dvěma řekami proto bývá vyvýšené místo, kterému se říká rozvodí. Déšť, který spadne na jednu stranu, steče do jedné řeky. Déšť z druhé strany steče do druhé. Řeky se tak nespojí.",
+     "en": "What is strange about that? Water flows downhill. So between two rivers there is usually a raised place, called a divide. Rain that falls on one side runs into one river. Rain on the other side runs into the other. So the rivers do not join."
     },
     "lenoch": {
      "cs": "Řeky obvykle dělí kopec. Každá strana má svou vodu.",
@@ -2546,8 +2546,8 @@
    },
    {
     "popis": {
-     "cs": "Tady je rozvodí skoro rovné. Když se Orinoko rozvodnilo, voda ho nejspíš přetekla.",
-     "en": "Here the divide is almost flat. When the Orinoco flooded, water most likely spilled over it."
+     "cs": "Jenže tady je rozvodí skoro rovné. Když se Orinoko po deštích rozvodnilo, voda stoupla a nejspíš ho přetekla. Kousek Orinoka se tak vydal na druhou stranu, k řece Rio Negro.",
+     "en": "But here the divide is almost flat. When the Orinoco flooded after heavy rain, the water rose and most likely spilled over it. So a bit of the Orinoco set off to the other side, towards the Rio Negro."
     },
     "lenoch": {
      "cs": "Tady je mezi nimi rovina. Při povodni ji voda přetekla.",
@@ -2556,8 +2556,8 @@
    },
    {
     "popis": {
-     "cs": "Voda si vyhloubila koryto, které už nevysychá. K Rio Negro je víc než dvakrát větší spád, a tak hloubí dál.",
-     "en": "The water cut a channel that no longer dries out. The way to the Rio Negro is more than twice as steep, so it keeps digging."
+     "cs": "Tekoucí voda si cestu sama prohlubuje. Z občasné povodně proto vzniklo koryto, ve kterém voda teče pořád. Směrem k Rio Negro je to navíc víc než dvakrát prudší z kopce než po Orinoku. Voda tam teče rychleji a hloubí dál.",
+     "en": "Flowing water digs its own path deeper. So an occasional flood became a channel where water flows all the time. The way to the Rio Negro is also more than twice as steep as along the Orinoco. Water runs faster there and keeps digging."
     },
     "lenoch": {
      "cs": "Voda si vyhloubila koryto a teče jím pořád.",
@@ -2566,8 +2566,8 @@
    },
    {
     "popis": {
-     "cs": "Z osmi kapek horního Orinoka odtečou tudy zhruba dvě. Podíl se během roku mění.",
-     "en": "Of eight drops of the upper Orinoco, about two leave this way. The share changes during the year."
+     "cs": "Kolik vody Orinoko takhle ztratí? Zhruba čtvrtinu. Představ si osm kapek, které připlují po horním Orinoku. Dvě odbočí do Casiquiare a šest pokračuje k moři. Je to průměr, během roku se podíl mění.",
+     "en": "How much water does the Orinoco lose this way? Roughly a quarter. Imagine eight drops coming down the upper Orinoco. Two turn off into the Casiquiare and six go on to the sea. That is an average, and the share changes during the year."
     },
     "lenoch": {
      "cs": "Tudy odtéká asi čtvrtina vody horního Orinoka.",
@@ -2576,8 +2576,8 @@
    },
    {
     "popis": {
-     "cs": "Casiquiare cestou změní barvu. Přítoky do ní přinášejí tmavou kyselou vodu ze zbytků rostlin.",
-     "en": "The Casiquiare changes colour on the way. Side streams bring dark, acidic water from decaying plants."
+     "cs": "Cestou se řeka promění. Na začátku má světlou vodu z Orinoka. Pak do ní přitékají potoky z pralesa a ty mají vodu tmavou jako čaj. Vzniká to i podobně: barví je zbytky listí a rostlin. Na konci je tmavá celá Casiquiare.",
+     "en": "The river changes on the way. At the start it has pale water from the Orinoco. Then streams from the forest join it, and their water is as dark as tea. It happens in a similar way too: remains of leaves and plants colour it. By the end the whole Casiquiare is dark."
     },
     "lenoch": {
      "cs": "Cestou řeka ztmavne, přítoky nosí vodu z pralesa.",
@@ -2589,17 +2589,17 @@
  "text": [
   {
    "h": {
-    "cs": "Hory jen na papíře",
-    "en": "Mountains on paper only"
+    "cs": "Proč Buache nevěřil",
+    "en": "Why Buache did not believe it"
    },
    "p": [
     {
-     "cs": "Buache věřil, že velké řeky vždycky dělí hory. Nakreslil je proto i sem a spojení řek označil za „zeměpisnou zrůdnost“.",
-     "en": "Buache believed that mountains always separate great rivers. So he drew some here too, and called the link between the rivers a “geographical monstrosity”."
+     "cs": "Buache byl přesvědčený, že velké řeky vždycky oddělují hory. Na mapu je proto nakreslil i sem, jen podle své teorie. Spojení dvou řek označil za „zeměpisnou zrůdnost“.",
+     "en": "Buache was convinced that mountains always separate great rivers. So he drew some on the map here too, purely from his theory. He called a link between the two rivers a “geographical monstrosity”."
     },
     {
-     "cs": "Jezuita Manuel Román přitom o spojení podal zprávu už v roce 1744. Vědci to ale úplně uznali, až když tudy proplul Humboldt.",
-     "en": "Yet the Jesuit Manuel Román had reported the link back in 1744. Scientists fully accepted it only once Humboldt had travelled the river."
+     "cs": "Přitom jezuita Manuel Román podal zprávu o spojení už v roce 1744. Spor ukončil až Humboldt. Proplul tudy sám a tok řeky zakreslil do mapy.",
+     "en": "Yet the Jesuit Manuel Román had reported the link back in 1744. Only Humboldt settled the argument. He sailed through himself and put the river on a map."
     }
    ],
    "obr": {
@@ -2943,12 +2943,12 @@
   {
    "h": {
     "cs": "Z malé řeky velká",
-    "en": "A small river grows big"
+    "en": "A small river becomes a big one"
    },
    "p": [
     {
-     "cs": "Cesta měří 356 kilometrů a řeka na ní několikrát zesílí. V září 2000 to změřila výprava vědců.",
-     "en": "The journey is 356 kilometres long and the river grows several times over. A team of scientists measured it in September 2000."
+     "cs": "V září 2000 řeku změřila výprava vědců. Na cestě dlouhé 356 kilometrů zesílí víc než sedmkrát. Většinu vody na konci tedy nemá z Orinoka. Přinesly ji přítoky z pralesa.",
+     "en": "In September 2000 a team of scientists measured the river. Over its 356 kilometres it grows more than sevenfold. So most of the water at its end is not from the Orinoco. The streams from the forest brought it."
     }
    ],
    "graf": {
@@ -2992,8 +2992,8 @@
    },
    "p": [
     {
-     "cs": "Orinoko si za odbočkou zanáší dno bahnem a pískem, a tak teče pomaleji. Podle studie z roku 2018 proto Amazonka jednou získá celý jeho horní tok. Kdy to bude, nikdo neví.",
-     "en": "Past the fork, mud and sand build up on the Orinoco’s bed and slow it down. So, says a 2018 study, the Amazon will one day take over its whole upper part. Nobody knows when."
+     "cs": "Nezůstane to tak napořád. Orinoko si za odbočkou zanáší dno bahnem a pískem, a tak tam teče čím dál pomaleji. Casiquiare si naopak cestu prohlubuje. Podle studie z roku 2018 proto jednou odvede do Amazonky celý horní tok Orinoka. Kdy to bude, nikdo neví.",
+     "en": "It will not stay like this forever. Past the fork, the Orinoco is filling its bed with mud and sand, so it flows more and more slowly there. The Casiquiare, on the other hand, keeps digging deeper. According to a study from 2018, it will one day carry the whole upper Orinoco to the Amazon. Nobody knows when."
     }
    ],
    "obr": {
@@ -3189,8 +3189,8 @@
   },
   "p": [
    {
-    "cs": "Malý potok ve Wyomingu v USA se rozdělí přímo na rozvodí. Jedno rameno skončí v Atlantiku, druhé v Pacifiku. Na stromě tam visí dřevěná cedule se vzdálenostmi.",
-    "en": "A small creek in Wyoming, USA, splits right on the divide. One branch ends in the Atlantic, the other in the Pacific. A wooden sign on a tree gives the distances."
+    "cs": "Něco podobného umí i malý potok. V americkém Wyomingu se jeden rozdělí přímo na rozvodí. Voda z jednoho ramene skončí po dlouhé cestě v Atlantiku, voda z druhého v Pacifiku. Hodíš-li do něj dva listy vedle sebe, může každý doplout k jinému oceánu. Na stromě tam visí cedule, která ukazuje, jak daleko to na každou stranu je.",
+    "en": "A small stream can do something similar. In Wyoming in the USA, one splits right on the divide. Water from one arm ends up, after a long journey, in the Atlantic, and water from the other in the Pacific. Drop in two leaves side by side, and each may head for a different ocean. A sign on a tree there shows how far it is each way."
    }
   ],
   "obr": {
