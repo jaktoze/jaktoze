@@ -5,8 +5,8 @@ import json, os, pathlib, datetime, zoneinfo, re
 from html import escape as e
 K = pathlib.Path(os.environ.get('JAKTOZE') or pathlib.Path(__file__).resolve().parent.parent)
 WEB = 'https://jaktoze.cz'; DNES = datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Prague')).date().isoformat()
-T = {'cs': dict(cta='Projít lekci s pohyblivými obrázky', cta2='Nejdřív si tipneš, pak se to dozvíš krok za krokem.', krok='Krok za krokem', pohled='Jiný pohled', zdroje='Odkud to víme', vic='Další lekce', vse='Všechny lekce', cely='Knihovna', dnl='Dnešní lekce', vysl='Moje výsledky', oweb='O webu a právech', lic='Text a obrázky můžeš použít, upravit a šířit. Uveď zdroj jaktoze.cz.', jiny='English', ai='Text i obrázky vyrábí AI a fakta porovnává s těmito zdroji.', popis='Krátké kreslené lekce o tom, jak věci opravdu fungují. S ověřenými zdroji, zdarma a bez reklam.'),
-     'en': dict(cta='Open the lesson with moving pictures', cta2='Take a guess first, then find out step by step.', krok='Step by step', pohled='Another view', zdroje='How we know', vic='More lessons', vse='All lessons', cely='Library', dnl='Today’s lesson', vysl='My results', oweb='About and rights', lic='You can use, change and share the text and pictures. Please credit jaktoze.cz.', jiny='Česky', ai='An AI makes the text and pictures and checks the facts against these sources.', popis='Short drawn lessons about how things really work. With checked sources, free and without ads.')}
+T = {'cs': dict(cta='Projít lekci s pohyblivými obrázky', krok='Krok za krokem', pohled='Jiný pohled', zdroje='Odkud to víme', vic='Další lekce', vse='Všechny lekce', cely='Knihovna', dnl='Dnešní lekce', vysl='Moje výsledky', oweb='O webu a právech', lic='Text a obrázky můžeš použít, upravit a šířit. Uveď zdroj jaktoze.cz.', jiny='English', ai='Text i obrázky vyrábí AI a fakta porovnává s těmito zdroji.', popis='Krátké kreslené lekce o tom, jak věci opravdu fungují. S ověřenými zdroji, zdarma a bez reklam.'),
+     'en': dict(cta='Open the lesson with moving pictures', krok='Step by step', pohled='Another view', zdroje='How we know', vic='More lessons', vse='All lessons', cely='Library', dnl='Today’s lesson', vysl='My results', oweb='About and rights', lic='You can use, change and share the text and pictures. Please credit jaktoze.cz.', jiny='Česky', ai='An AI makes the text and pictures and checks the facts against these sources.', popis='Short drawn lessons about how things really work. With checked sources, free and without ads.')}
 MES = 'ledna února března dubna května června července srpna září října listopadu prosince'.split()
 MEN = 'January February March April May June July August September October November December'.split()
 def den(x, l): r, m, d = map(int, x.split('-')); return f'{d}. {MES[m-1]} {r}' if l == 'cs' else f'{d} {MEN[m-1]} {r}'
@@ -53,7 +53,7 @@ for w in VEN:
         # popisky v obrázcích jsou česky, proto mají obrázky jen české stránky
         kroky = ''.join(f'''<figure>{f'<img src="/lekce/{id}/krok-{n}.webp" alt="{e(k["popis"][l])}" width="900" height="620" loading="lazy">' if l == 'cs' and (D / f'krok-{n}.webp').exists() else ''}<figcaption>{e(k['popis'][l])}</figcaption></figure>''' for n, k in enumerate(L['nakres']['kroky'], 1))
         og = f'/lekce/{id}/og.jpg' if l == 'cs' and (D / 'og.jpg').exists() else f'/lekce/{id}/obal.jpg'
-        cta = f'''<p class="jdi"><a class="a" href="/#{id}">{t['cta']}</a><small>{t['cta2']}</small></p>'''
+        cta = f'''<p class="jdi"><a class="a" href="/#{id}">{t['cta']}</a></p>'''
         telo = f'''<main class="in clanek"><p class="mute">{e(L['obor'][l][0].upper() + L['obor'][l][1:])}, {den(w['datum'], l)}</p><h1>{e(L['titul'][l])}</h1><p class="uvod">{e(L['uvod'][l])}</p>{cta}
 <h2>{e(L['zahada']['otazka'][l])}</h2><p>{e(L['zahada']['odpoved'][l])}</p>
 <h2>{t['krok']}</h2><div class="kroky2">{kroky}</div>

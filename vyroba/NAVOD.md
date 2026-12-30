@@ -65,7 +65,7 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 
 ## Na co si dát pozor
 
-- Úvodní věta (`uvod`) a titulek **nesmí prozradit odpověď na tip**. Čtenář je vidí dřív.
+- `zahada` (otázka „Co myslíš?“) se na webu čtenáři neukazuje. Je jen v PDF, v prezentaci a na stránce pro vyhledávače. V lekci samotné se na ni neodkazuj.
 - Text neopakuje nákres. Přidá čísla, jak se na to přišlo, výjimky a co z toho plyne.
 - Špatné možnosti mají být omyly, kterým lidé věří. Správná nesmí být nápadně nejdelší.
 - **Žádné vysvětlovací texty na webu.** Pod nadpis ani tlačítko nepiš větu, bez které se to obejde.
