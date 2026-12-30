@@ -2598,7 +2598,8 @@
       "#a98bf0"
      ]
     ]
-   }
+   },
+   "kam": "t0"
   },
   {
    "h": {
@@ -2649,7 +2650,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -2665,7 +2667,8 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7181657",
     "https://cogsci.nl/blog/can-you-see-while-your-eyes-move"
-   ]
+   ],
+   "kam": "k2"
   },
   {
    "h": {
@@ -2681,7 +2684,8 @@
    "zdroj": [
     "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf",
     "https://openaccess.city.ac.uk/id/eprint/330/2/Action_arousal_and_subjective_time.pdf"
-   ]
+   ],
+   "kam": "k4"
   },
   {
    "h": {
@@ -2697,7 +2701,8 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC1266050"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "t1"
   },
   {
    "h": {
@@ -2820,7 +2825,8 @@
       "#4b5583"
      ]
     ]
-   }
+   },
+   "kam": "j"
   }
  ],
  "hcisla": [

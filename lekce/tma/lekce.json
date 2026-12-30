@@ -5229,7 +5229,8 @@
       1
      ]
     ]
-   }
+   },
+   "kam": "k1"
   },
   {
    "h": {
@@ -5246,7 +5247,8 @@
     "https://www.aldebaran.cz/produkty/tma/11_18.pdf",
     "https://courses.ems.psu.edu/astro801/content/l10_p2.html"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "t1"
   },
   {
    "h": {
@@ -5261,7 +5263,8 @@
    ],
    "zdroj": [
     "https://www.uwa.edu.au/news/Article/2023/June/Why-is-the-sky-dark-at-night-The-200-year-history-of-a-question-that-transformed-our-understanding-of-th"
-   ]
+   ],
+   "kam": "k4"
   },
   {
    "h": {
@@ -5302,7 +5305,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -5317,7 +5321,8 @@
    ],
    "zdroj": [
     "https://arxiv.org/pdf/2407.06273"
-   ]
+   ],
+   "kam": "p"
   },
   {
    "h": {
@@ -5370,7 +5375,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "t0"
   },
   {
    "h": {
@@ -5387,7 +5393,8 @@
     "https://ned.ipac.caltech.edu/level5/March06/Overduin/Overduin3.html"
    ],
    "nevi": 1,
-   "pridano": 1
+   "pridano": 1,
+   "kam": "j"
   }
  ],
  "hcisla": [

@@ -2879,7 +2879,8 @@
      "cs": "vzdálenost Měsíce",
      "en": "distance of the Moon"
     }
-   }
+   },
+   "kam": "k2"
   },
   {
    "h": {
@@ -2927,7 +2928,8 @@
      ]
     ],
     "h": 110
-   }
+   },
+   "kam": "t0"
   },
   {
    "h": {
@@ -2975,7 +2977,8 @@
       "#5ab8ff"
      ]
     ]
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -3537,7 +3540,8 @@
      ]
     ],
     "yt": []
-   }
+   },
+   "kam": "t1"
   },
   {
    "h": {
@@ -3581,7 +3585,8 @@
       "#5ab8ff"
      ]
     ]
-   }
+   },
+   "kam": "p"
   },
   {
    "h": {
@@ -4033,7 +4038,8 @@
      ]
     ],
     "yt": []
-   }
+   },
+   "kam": "t1"
   },
   {
    "h": {
@@ -4051,7 +4057,8 @@
     "https://www.tidesandcurrents.noaa.gov/restles3",
     "https://thecanadianencyclopedia.ca/en/article/bay-of-fundy-and-gulf-of-maine"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "kam": "j"
   }
  ],
  "hcisla": [

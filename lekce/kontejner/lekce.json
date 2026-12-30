@@ -8557,7 +8557,8 @@
       ]
      ]
     ]
-   }
+   },
+   "kam": "k3"
   },
   {
    "h": {
@@ -8603,7 +8604,8 @@
      ]
     ],
     "max": 100
-   }
+   },
+   "kam": "k1"
   },
   {
    "h": {
@@ -8638,7 +8640,8 @@
       "#5ab8ff"
      ]
     ]
-   }
+   },
+   "kam": "t1"
   },
   {
    "h": {
@@ -8677,7 +8680,8 @@
       "#5ab8ff"
      ]
     ]
-   }
+   },
+   "kam": "t2"
   },
   {
    "h": {
@@ -8693,7 +8697,8 @@
    "zdroj": [
     "https://business.purdue.edu/faculty/hummelsd/papers/hummels%20jep%20rewrite%20final%20with%20tables.pdf"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "j"
   },
   {
    "h": {
@@ -8723,7 +8728,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "j"
   }
  ],
  "hcisla": [

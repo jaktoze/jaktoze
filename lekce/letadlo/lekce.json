@@ -2471,7 +2471,8 @@
       1
      ]
     ]
-   }
+   },
+   "kam": "k3"
   },
   {
    "h": {
@@ -2488,7 +2489,8 @@
     "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift",
     "https://aviation-history.com/theory/lift.htm"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "k2"
   },
   {
    "h": {
@@ -2533,7 +2535,8 @@
      ]
     ],
     "max": 100
-   }
+   },
+   "kam": "t0"
   },
   {
    "h": {
@@ -2888,7 +2891,8 @@
      "cs": "úhel náběhu",
      "en": "angle of attack"
     }
-   }
+   },
+   "kam": "k4"
   },
   {
    "h": {
@@ -2905,7 +2909,8 @@
     "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
     "https://web.mit.edu/13.021/13021_2003/Lifting%20surfaces/lectureB.htm"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "k5"
   },
   {
    "h": {
@@ -2940,7 +2945,8 @@
       "#ff9d3c"
      ]
     ]
-   }
+   },
+   "kam": "k1"
   },
   {
    "h": {
@@ -2958,7 +2964,8 @@
     "https://avweb.com/features/theories-of-lift/"
    ],
    "nevi": 1,
-   "pridano": 1
+   "pridano": 1,
+   "kam": "t1"
   }
  ],
  "hcisla": [

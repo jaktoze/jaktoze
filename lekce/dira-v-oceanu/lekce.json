@@ -4096,7 +4096,8 @@
      ]
     ],
     "h": 140
-   }
+   },
+   "kam": "k2"
   },
   {
    "h": {
@@ -4399,7 +4400,8 @@
       "#4b5583"
      ]
     ]
-   }
+   },
+   "kam": "k4"
   },
   {
    "h": {
@@ -4824,7 +4826,8 @@
       1
      ]
     ]
-   }
+   },
+   "kam": "t3"
   },
   {
    "h": {
@@ -4851,7 +4854,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "t2"
   },
   {
    "h": {
@@ -4864,7 +4868,8 @@
      "en": "The geophysicist Petar Glišović and his team compared the geoid with a different model of the Earth, and the deepest low came out near Antarctica. Gravity is the same, only the reference surface changed."
     }
    ],
-   "zdroj": "https://eos.org/articles/scientists-remap-earths-gravity"
+   "zdroj": "https://eos.org/articles/scientists-remap-earths-gravity",
+   "kam": "j"
   },
   {
    "h": {
@@ -4905,7 +4910,8 @@
      ]
     ],
     "max": 100
-   }
+   },
+   "kam": "j"
   }
  ],
  "hcisla": [

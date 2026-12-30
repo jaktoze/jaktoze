@@ -4967,7 +4967,8 @@
       "#4b5583"
      ]
     ]
-   }
+   },
+   "kam": "k2"
   },
   {
    "h": {
@@ -5234,7 +5235,8 @@
      "cs": "šířka lodi",
      "en": "width of the ship"
     }
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -5250,7 +5252,8 @@
    "zdroj": [
     "https://www.vasamuseet.se/en/vasa-history/inquest"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "k3"
   },
   {
    "h": {
@@ -5301,7 +5304,8 @@
       "#ff6b78"
      ]
     ]
-   }
+   },
+   "kam": "t1"
   },
   {
    "h": {
@@ -5318,7 +5322,8 @@
     "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
     "https://en.wikipedia.org/wiki/Vasa_(ship)"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "kam": "t0"
   }
  ],
  "hcisla": [

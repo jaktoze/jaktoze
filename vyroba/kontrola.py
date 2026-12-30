@@ -27,6 +27,7 @@ if "hloubka" in L:
     if len(L.get("hcisla", [])) != 4: err("hcisla: mají být 4 čísla")
     if not 3 <= len(L.get("pojmy", [])) <= 5: err("pojmy: 3 až 5 pojmů")
     for i, o in enumerate(L["hloubka"]):
+        if not re.fullmatch(r"k[0-5]|t\d|p|j", o.get("kam", "")) or o["kam"][0] == "t" and int(o["kam"][1:]) >= len(L["text"]): err(f"hloubka {i+1}: chybí kam (k0 až k5, t0…, p, j), viz vyroba/pomucky/kam.py")
         n = sum(len(p["cs"].split()) for p in o["p"])
         if not 15 <= n <= 75: err(f"hloubka {i+1}: {n} slov, má být 15 až 75")
         if not o.get("zdroj") and "výpočet" not in " ".join(p["cs"] for p in o["p"]) and not re.search(r"krychle|výpoč", " ".join(p["cs"] for p in o["p"]).lower()): err(f"hloubka {i+1}: chybí zdroj")

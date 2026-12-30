@@ -3491,7 +3491,8 @@
    ],
    "zdroj": [
     "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf"
-   ]
+   ],
+   "kam": "t2"
   },
   {
    "h": {
@@ -3640,7 +3641,8 @@
       "end"
      ]
     ]
-   }
+   },
+   "kam": "k3"
   },
   {
    "h": {
@@ -3688,7 +3690,8 @@
       "#5ab8ff"
      ]
     ]
-   }
+   },
+   "kam": "t1"
   },
   {
    "h": {
@@ -3733,7 +3736,8 @@
       "#ff9d3c"
      ]
     ]
-   }
+   },
+   "kam": "t2"
   },
   {
    "h": {
@@ -3772,7 +3776,8 @@
       "#5ab8ff"
      ]
     ]
-   }
+   },
+   "kam": "k4"
   },
   {
    "h": {
@@ -3788,7 +3793,8 @@
    "zdroj": [
     "https://www.mdpi.com/2073-4441/11/10/2068/htm"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "kam": "j"
   }
  ],
  "hcisla": [

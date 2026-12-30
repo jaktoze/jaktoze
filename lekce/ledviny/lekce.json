@@ -5571,7 +5571,8 @@
      "cs": "náhodných dárců",
      "en": "random donors"
     }
-   }
+   },
+   "kam": "k0"
   },
   {
    "h": {
@@ -5608,7 +5609,8 @@
       "en": "Ivo wants what Eva has"
      }
     ]
-   }
+   },
+   "kam": "t0"
   },
   {
    "h": {
@@ -5674,7 +5676,8 @@
       "#ff6b78"
      ]
     ]
-   }
+   },
+   "kam": "k2"
   },
   {
    "h": {
@@ -5699,7 +5702,8 @@
      "cs": "xₖ je 1, když se výměna k uskuteční, jinak 0; wₖ je její váha; každý člověk smí být nejvýš v jedné vybrané výměně",
      "en": "xₖ is 1 if swap k goes ahead, otherwise 0; wₖ is its weight; each person may be in at most one chosen swap"
     }
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -5750,7 +5754,8 @@
       "#5fcb6d"
      ]
     ]
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -5766,7 +5771,8 @@
    "zdroj": [
     "https://www.mdc.e.u-tokyo.ac.jp/wp-content/uploads/2021/01/UTMD-005.pdf",
     "https://www.nber.org/reporter/2012number4/kidney-exchange"
-   ]
+   ],
+   "kam": "t2"
   },
   {
    "h": {
@@ -5782,7 +5788,8 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9266983"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "kam": "j"
   }
  ],
  "hcisla": [

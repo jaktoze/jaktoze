@@ -3642,7 +3642,8 @@
       "en": "the knot loosens"
      }
     ]
-   }
+   },
+   "kam": "k3"
   },
   {
    "h": {
@@ -3673,7 +3674,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "p"
   },
   {
    "h": {
@@ -3804,7 +3806,8 @@
       "middle"
      ]
     ]
-   }
+   },
+   "kam": "t0"
   },
   {
    "h": {
@@ -3821,7 +3824,8 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684",
     "https://www.pbs.org/newshour/science/science-behind-shoelace-knot-doomed-fail"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "kam": "j"
   }
  ],
  "hcisla": [

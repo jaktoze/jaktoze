@@ -4076,7 +4076,8 @@
      "cs": "m je roztátý led, L skupenské teplo tání, t čas",
      "en": "m is the melted ice, L the heat of fusion, t the time"
     }
-   }
+   },
+   "kam": "p"
   },
   {
    "h": {
@@ -4280,7 +4281,8 @@
       1
      ]
     ]
-   }
+   },
+   "kam": "k2"
   },
   {
    "h": {
@@ -4297,7 +4299,8 @@
     "https://www.americanheritage.com/cold-mine?page=show",
     "https://www.csmonitor.com/1986/0303/hhis.html"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "k3"
   },
   {
    "h": {
@@ -4340,7 +4343,8 @@
       "#5ab8ff"
      ]
     ]
-   }
+   },
+   "kam": "t2"
   },
   {
    "h": {
@@ -4377,7 +4381,8 @@
       "#5ab8ff"
      ]
     ]
-   }
+   },
+   "kam": "k4"
   }
  ],
  "hcisla": [

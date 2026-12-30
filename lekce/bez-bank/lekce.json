@@ -3635,7 +3635,8 @@
       "#ff9d3c"
      ]
     ]
-   }
+   },
+   "kam": "k4"
   },
   {
    "h": {
@@ -3680,7 +3681,8 @@
       "#5fcb6d"
      ]
     ]
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -3726,7 +3728,8 @@
       "#ff9d3c"
      ]
     ]
-   }
+   },
+   "kam": "t1"
   },
   {
    "h": {
@@ -3771,7 +3774,8 @@
       "#5fcb6d"
      ]
     ]
-   }
+   },
+   "kam": "t2"
   },
   {
    "h": {
@@ -3788,7 +3792,8 @@
     "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-in-the-modern-economy-an-introduction",
     "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "p"
   },
   {
    "h": {
@@ -3805,7 +3810,8 @@
     "https://reason.com/2015/07/14/when-the-irish-improvised-a-diy-banking/",
     "https://elibrary.duncker-humblot.com/article/10029/download"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "kam": "j"
   }
  ],
  "hcisla": [

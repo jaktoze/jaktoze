@@ -121,4 +121,4 @@ Počítá je GoatCounter, jen souhrnně a bez cookies. `/` je každá návštěv
 
 ## Náčrtky ve vědecké verzi
 
-Část „Podrobněji“ má u většiny odstavců ručně kreslený náčrtek, nejmíň u tří. Přidej ho i k nové lekci: dopiš data do `vyroba/pomucky/nacrty.py`, spusť `python3 vyroba/pomucky/nacrty.py` (až po skriptu lekce, ten náčrtky přepíše) a prohlédni `python3 vyroba/pomucky/hloubka_snimek.py 390 cs <id>` a `1300 cs <id>`. Obrázek je v `/tmp/hf4.png`.
+Část „Podrobněji“ má u většiny odstavců ručně kreslený náčrtek, nejmíň u tří. Přidej ho i k nové lekci: dopiš data do `vyroba/pomucky/nacrty.py`, spusť `python3 vyroba/pomucky/nacrty.py` (až po skriptu lekce, ten náčrtky přepíše) a prohlédni `python3 vyroba/pomucky/hloubka_snimek.py 390 cs <id>` a `1300 cs <id>`. Obrázek je v `/tmp/hf4.png`. Nakonec do `vyroba/pomucky/kam.py` dopiš, za které místo článku která část patří (když má čtenář Podrobněji zapnuté, čte je rovnou v článku), a skript spusť.

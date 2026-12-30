@@ -3934,7 +3934,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "t1"
   },
   {
    "h": {
@@ -3951,7 +3952,8 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/",
     "https://dnascience.plos.org/2012/10/25/male-dna-in-female-brains-revisited/"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "k1"
   },
   {
    "h": {
@@ -3982,7 +3984,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "t2"
   },
   {
    "h": {
@@ -4022,7 +4025,8 @@
      ]
     ],
     "max": 100
-   }
+   },
+   "kam": "p"
   },
   {
    "h": {
@@ -4055,7 +4059,8 @@
       "en": "child"
      }
     ]
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -4071,7 +4076,8 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "kam": "j"
   }
  ],
  "hcisla": [

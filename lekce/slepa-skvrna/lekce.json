@@ -3763,7 +3763,8 @@
       "middle"
      ]
     ]
-   }
+   },
+   "kam": "t0"
   },
   {
    "h": {
@@ -3909,7 +3910,8 @@
       "#4b5583"
      ]
     ]
-   }
+   },
+   "kam": "k3"
   },
   {
    "h": {
@@ -3926,7 +3928,8 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC1895942",
     "https://www.ncbi.nlm.nih.gov/books/NBK11533/"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "j"
   },
   {
    "h": {
@@ -3956,7 +3959,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -4069,7 +4073,8 @@
       1
      ]
     ]
-   }
+   },
+   "kam": "t1"
   },
   {
    "h": {
@@ -4086,7 +4091,8 @@
     "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-101271/",
     "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/edme-mariotte"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "k2"
   },
   {
    "h": {
@@ -4102,7 +4108,8 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "kam": "p"
   }
  ],
  "hcisla": [

@@ -3290,7 +3290,8 @@
      "cs": "úřad čte A B C, protože X je zrušené; kdo sleduje ramena, vidí i X",
      "en": "the office reads A B C, because X is cancelled; anyone watching the arms sees X as well"
     }
-   }
+   },
+   "kam": "k3"
   },
   {
    "h": {
@@ -3342,7 +3343,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "t1"
   },
   {
    "h": {
@@ -3357,7 +3359,8 @@
    ],
    "zdroj": [
     "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf"
-   ]
+   ],
+   "kam": "t0"
   },
   {
    "h": {
@@ -3402,7 +3405,8 @@
       "#ff9d3c"
      ]
     ]
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -3433,7 +3437,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "p"
   },
   {
    "h": {
@@ -3451,7 +3456,8 @@
     "https://artwaste.land/strata/the-error-was-the-message/"
    ],
    "nevi": 1,
-   "pridano": 1
+   "pridano": 1,
+   "kam": "j"
   }
  ],
  "hcisla": [

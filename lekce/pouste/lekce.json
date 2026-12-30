@@ -3109,7 +3109,8 @@
       "end"
      ]
     ]
-   }
+   },
+   "kam": "k2"
   },
   {
    "h": {
@@ -3237,7 +3238,8 @@
      "cs": "příklad: nahoru a zase dolů",
      "en": "example: up and down again"
     }
-   }
+   },
+   "kam": "k3"
   },
   {
    "h": {
@@ -3277,7 +3279,8 @@
       "#5ab8ff"
      ]
     ]
-   }
+   },
+   "kam": "t2"
   },
   {
    "h": {
@@ -3293,7 +3296,8 @@
    "zdroj": [
     "https://en.wikipedia.org/wiki/Rodwell%E2%80%93Hoskins_mechanism",
     "https://angeo.copernicus.org/articles/27/3631/2009/angeo-27-3631-2009.pdf"
-   ]
+   ],
+   "kam": "j"
   },
   {
    "h": {
@@ -3431,7 +3435,8 @@
       "middle"
      ]
     ]
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -3703,7 +3708,8 @@
      "cs": "zeměpisná šířka",
      "en": "latitude"
     }
-   }
+   },
+   "kam": "j"
   }
  ],
  "hcisla": [

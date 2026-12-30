@@ -3015,7 +3015,8 @@
       ]
      ]
     ]
-   }
+   },
+   "kam": "p"
   },
   {
    "h": {
@@ -3104,7 +3105,8 @@
      "cs": "správných odpovědí z deseti při hádání",
      "en": "right answers out of ten when guessing"
     }
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -3121,7 +3123,8 @@
     "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
     "https://www.skeptic.org.uk/?p=50127"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "kam": "k4"
   },
   {
    "h": {
@@ -3136,7 +3139,8 @@
    ],
    "zdroj": [
     "https://libraries.mit.edu/150books/2011/02/19/1904/"
-   ]
+   ],
+   "kam": "k1"
   },
   {
    "h": {
@@ -3184,7 +3188,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "t3"
   },
   {
    "h": {
@@ -3202,7 +3207,8 @@
     "https://tes.com/magazine/archive/historic-blunders-6"
    ],
    "nevi": 1,
-   "pridano": 1
+   "pridano": 1,
+   "kam": "j"
   }
  ],
  "hcisla": [
