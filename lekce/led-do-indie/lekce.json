@@ -4094,6 +4094,188 @@
      "cs": "poměr povrchu a objemu krychle s hranou a; čím větší kus, tím menší poměr",
      "en": "surface to volume ratio of a cube with side a; the bigger the piece, the smaller the ratio"
     }
+   },
+   "nacrt": {
+    "typ": "b",
+    "h": 206,
+    "d": [
+     [
+      "m",
+      [
+       [
+        30,
+        166
+       ],
+       [
+        82,
+        166
+       ],
+       [
+        82,
+        114
+       ],
+       [
+        30,
+        114
+       ]
+      ],
+      "#cfeaff"
+     ],
+     [
+      "m",
+      [
+       [
+        30,
+        114
+       ],
+       [
+        82,
+        114
+       ],
+       [
+        101.76,
+        94.24
+       ],
+       [
+        49.760000000000005,
+        94.24
+       ]
+      ],
+      "#e8f6ff"
+     ],
+     [
+      "m",
+      [
+       [
+        82,
+        166
+       ],
+       [
+        82,
+        114
+       ],
+       [
+        101.76,
+        94.24
+       ],
+       [
+        101.76,
+        146.24
+       ]
+      ],
+      "#9fd2f7"
+     ],
+     [
+      "m",
+      [
+       [
+        170,
+        166
+       ],
+       [
+        274,
+        166
+       ],
+       [
+        274,
+        62
+       ],
+       [
+        170,
+        62
+       ]
+      ],
+      "#cfeaff"
+     ],
+     [
+      "m",
+      [
+       [
+        170,
+        62
+       ],
+       [
+        274,
+        62
+       ],
+       [
+        313.52,
+        22.479999999999997
+       ],
+       [
+        209.52,
+        22.479999999999997
+       ]
+      ],
+      "#e8f6ff"
+     ],
+     [
+      "m",
+      [
+       [
+        274,
+        166
+       ],
+       [
+        274,
+        62
+       ],
+       [
+        313.52,
+        22.479999999999997
+       ],
+       [
+        313.52,
+        126.47999999999999
+       ]
+      ],
+      "#9fd2f7"
+     ],
+     [
+      "t",
+      62,
+      192,
+      {
+       "cs": "hrana 1",
+       "en": "edge 1"
+      },
+      "middle",
+      1
+     ],
+     [
+      "t",
+      236,
+      192,
+      {
+       "cs": "hrana 2",
+       "en": "edge 2"
+      },
+      "middle",
+      1
+     ],
+     [
+      "t",
+      222,
+      106,
+      {
+       "cs": "povrch 4×",
+       "en": "surface 4×"
+      },
+      "middle",
+      1
+     ],
+     [
+      "t",
+      222,
+      130,
+      {
+       "cs": "objem 8×",
+       "en": "volume 8×"
+      },
+      "middle",
+      1
+     ]
+    ]
    }
   },
   {
@@ -4128,7 +4310,33 @@
     "https://www.downtoearth.org.in/coverage/americas-frozen-aid-1766",
     "https://www.americanheritage.com/cold-mine?page=show"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Místní led",
+       "en": "Local ice"
+      },
+      "4 pence",
+      4,
+      "#ff9d3c"
+     ],
+     [
+      {
+       "cs": "Americký led",
+       "en": "American ice"
+      },
+      {
+       "cs": "1,5 pence",
+       "en": "1.5 pence"
+      },
+      1.5,
+      "#5ab8ff"
+     ]
+    ]
+   }
   },
   {
    "h": {
@@ -4145,7 +4353,27 @@
     "https://www.americanheritage.com/cold-mine?page=show",
     "https://scroll.in/article/720912/scroll_in"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      "1833",
+      "100 t",
+      100,
+      "#5ab8ff"
+     ],
+     [
+      "1847",
+      {
+       "cs": "skoro 3 000 t",
+       "en": "almost 3,000 t"
+      },
+      2950,
+      "#5ab8ff"
+     ]
+    ]
+   }
   }
  ],
  "hcisla": [

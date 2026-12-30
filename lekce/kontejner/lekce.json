@@ -8522,6 +8522,41 @@
      "cs": "aby každý týden jedna vyplula: 21 / 7 = 3 běžné lodě, 14 / 7 = 2 kontejnerové",
      "en": "so that one leaves every week: 21 / 7 = 3 ordinary ships, 14 / 7 = 2 container ships"
     }
+   },
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Běžná: 12,5 dne moře, 8,5 přístav",
+       "en": "Ordinary: 12.5 days sea, 8.5 port"
+      },
+      "21",
+      [
+       12.5,
+       8.5
+      ],
+      [
+       "#5ab8ff",
+       "#ff6b78"
+      ]
+     ],
+     [
+      {
+       "cs": "Kontejnerová: 12 moře, 2 přístav",
+       "en": "Container: 12 sea, 2 port"
+      },
+      "14",
+      [
+       12,
+       2
+      ],
+      [
+       "#5ab8ff",
+       "#ff6b78"
+      ]
+     ]
+    ]
    }
   },
   {
@@ -8538,7 +8573,37 @@
    "zdroj": [
     "https://nap.nationalacademies.org/read/18522/chapter/6"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Manipulace s nákladem",
+       "en": "Handling the cargo"
+      },
+      {
+       "cs": "69 %",
+       "en": "69%"
+      },
+      69,
+      "#ff6b78"
+     ],
+     [
+      {
+       "cs": "Všechno ostatní",
+       "en": "Everything else"
+      },
+      {
+       "cs": "31 %",
+       "en": "31%"
+      },
+      31,
+      "#5ab8ff"
+     ]
+    ],
+    "max": 100
+   }
   },
   {
    "h": {
@@ -8553,7 +8618,27 @@
    ],
    "zdroj": [
     "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"
-   ]
+   ],
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      "1965",
+      {
+       "cs": "1,7 t/h",
+       "en": "1.7 t/h"
+      },
+      1.7,
+      "#5ab8ff"
+     ],
+     [
+      "1970/71",
+      "30 t/h",
+      30,
+      "#5ab8ff"
+     ]
+    ]
+   }
   },
   {
    "h": {
@@ -8569,7 +8654,30 @@
    "zdroj": [
     "https://sea.museum/2018/04/18/setting-the-standard",
     "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"
-   ]
+   ],
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      "McLean",
+      {
+       "cs": "33 stop",
+       "en": "33 feet"
+      },
+      33,
+      "#ff9d3c"
+     ],
+     [
+      "Matson",
+      {
+       "cs": "24 stop",
+       "en": "24 feet"
+      },
+      24,
+      "#5ab8ff"
+     ]
+    ]
+   }
   },
   {
    "h": {
@@ -8601,7 +8709,21 @@
    "zdroj": [
     "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "nacrt": {
+    "typ": "t",
+    "d": [
+     [
+      157,
+      122,
+      "#5fcb6d",
+      {
+       "cs": "122 ze 157 zemí do roku 1983",
+       "en": "122 of 157 countries by 1983"
+      }
+     ]
+    ]
+   }
   }
  ],
  "hcisla": [

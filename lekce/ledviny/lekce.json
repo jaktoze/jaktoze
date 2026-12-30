@@ -5309,6 +5309,264 @@
      "cs": "šance na aspoň jednoho vhodného z n náhodných dárců; pro PRA 98 a n = 100 vyjde 87 %, pro n = 10 jen 18 %",
      "en": "the chance of at least one match among n random donors; for PRA 98 and n = 100 it gives 87%, for n = 10 only 18%"
     }
+   },
+   "nacrt": {
+    "typ": "k",
+    "x": [
+     0,
+     200
+    ],
+    "y": [
+     0,
+     1.05
+    ],
+    "c": [
+     {
+      "b": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        4.545,
+        0.0877
+       ],
+       [
+        9.091,
+        0.1678
+       ],
+       [
+        13.636,
+        0.2408
+       ],
+       [
+        18.182,
+        0.3074
+       ],
+       [
+        22.727,
+        0.3682
+       ],
+       [
+        27.273,
+        0.4236
+       ],
+       [
+        31.818,
+        0.4742
+       ],
+       [
+        36.364,
+        0.5203
+       ],
+       [
+        40.909,
+        0.5624
+       ],
+       [
+        45.455,
+        0.6008
+       ],
+       [
+        50.0,
+        0.6358
+       ],
+       [
+        54.545,
+        0.6678
+       ],
+       [
+        59.091,
+        0.6969
+       ],
+       [
+        63.636,
+        0.7235
+       ],
+       [
+        68.182,
+        0.7478
+       ],
+       [
+        72.727,
+        0.7699
+       ],
+       [
+        77.273,
+        0.7901
+       ],
+       [
+        81.818,
+        0.8085
+       ],
+       [
+        86.364,
+        0.8253
+       ],
+       [
+        90.909,
+        0.8406
+       ],
+       [
+        95.455,
+        0.8546
+       ],
+       [
+        100.0,
+        0.8674
+       ],
+       [
+        104.545,
+        0.879
+       ],
+       [
+        109.091,
+        0.8896
+       ],
+       [
+        113.636,
+        0.8993
+       ],
+       [
+        118.182,
+        0.9081
+       ],
+       [
+        122.727,
+        0.9162
+       ],
+       [
+        127.273,
+        0.9236
+       ],
+       [
+        131.818,
+        0.9303
+       ],
+       [
+        136.364,
+        0.9364
+       ],
+       [
+        140.909,
+        0.942
+       ],
+       [
+        145.455,
+        0.9471
+       ],
+       [
+        150.0,
+        0.9517
+       ],
+       [
+        154.545,
+        0.9559
+       ],
+       [
+        159.091,
+        0.9598
+       ],
+       [
+        163.636,
+        0.9633
+       ],
+       [
+        168.182,
+        0.9666
+       ],
+       [
+        172.727,
+        0.9695
+       ],
+       [
+        177.273,
+        0.9722
+       ],
+       [
+        181.818,
+        0.9746
+       ],
+       [
+        186.364,
+        0.9768
+       ],
+       [
+        190.909,
+        0.9789
+       ],
+       [
+        195.455,
+        0.9807
+       ],
+       [
+        200.0,
+        0.9824
+       ]
+      ],
+      "barva": "#a98bf0"
+     }
+    ],
+    "z": [
+     [
+      10,
+      0.183,
+      {
+       "cs": "10 dárců: 18 %",
+       "en": "10 donors: 18%"
+      },
+      "#ff6b78",
+      14,
+      8,
+      "start"
+     ],
+     [
+      100,
+      0.867,
+      {
+       "cs": "100 dárců: 87 %",
+       "en": "100 donors: 87%"
+      },
+      "#ff6b78",
+      10,
+      22,
+      "start"
+     ]
+    ],
+    "xt": [
+     [
+      0,
+      "0"
+     ],
+     [
+      100,
+      "100"
+     ],
+     [
+      200,
+      "200"
+     ]
+    ],
+    "yt": [
+     [
+      0.5,
+      {
+       "cs": "50 %",
+       "en": "50%"
+      }
+     ],
+     [
+      1,
+      {
+       "cs": "100 %",
+       "en": "100%"
+      }
+     ]
+    ],
+    "ox": {
+     "cs": "náhodných dárců",
+     "en": "random donors"
+    }
    }
   },
   {
@@ -5325,7 +5583,28 @@
    "zdroj": [
     "https://www.nber.org/reporter/2012number4/kidney-exchange",
     "https://www.mdc.e.u-tokyo.ac.jp/wp-content/uploads/2021/01/UTMD-005.pdf"
-   ]
+   ],
+   "nacrt": {
+    "typ": "r",
+    "d": [
+     {
+      "cs": "Eva chce, co má Petr",
+      "en": "Eva wants what Petr has"
+     },
+     {
+      "cs": "Petr chce, co má Jana",
+      "en": "Petr wants what Jana has"
+     },
+     {
+      "cs": "Jana chce, co má Ivo",
+      "en": "Jana wants what Ivo has"
+     },
+     {
+      "cs": "Ivo chce, co má Eva",
+      "en": "Ivo wants what Eva has"
+     }
+    ]
+   }
   },
   {
    "h": {
@@ -5350,6 +5629,47 @@
      "cs": "n je počet dvojic v kruhu; dvě dvojice potřebují 4 sály, tři 6 a deset už 20",
      "en": "n is the number of pairs in the loop; two pairs need 4 rooms, three need 6 and ten need 20"
     }
+   },
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "2 dvojice",
+       "en": "2 pairs"
+      },
+      {
+       "cs": "4 sály",
+       "en": "4 rooms"
+      },
+      4,
+      "#5ab8ff"
+     ],
+     [
+      {
+       "cs": "3 dvojice",
+       "en": "3 pairs"
+      },
+      {
+       "cs": "6 sálů",
+       "en": "6 rooms"
+      },
+      6,
+      "#5ab8ff"
+     ],
+     [
+      {
+       "cs": "10 dvojic",
+       "en": "10 pairs"
+      },
+      {
+       "cs": "20 sálů",
+       "en": "20 rooms"
+      },
+      20,
+      "#ff6b78"
+     ]
+    ]
    }
   },
   {
@@ -5400,6 +5720,32 @@
      "cs": "podíl shod, které skončily transplantací",
      "en": "the share of matches that ended in a transplant"
     }
+   },
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Nalezené shody",
+       "en": "Matches found"
+      },
+      {
+       "cs": "2 246",
+       "en": "2,246"
+      },
+      2246,
+      "#dfe5f2"
+     ],
+     [
+      {
+       "cs": "Transplantace",
+       "en": "Transplants"
+      },
+      "172",
+      172,
+      "#5fcb6d"
+     ]
+    ]
    }
   },
   {

@@ -100,3 +100,7 @@ Ve složce `vyroba/pomucky/` je `spol.py` (společné zkratky a uložení lekce)
 ## Statistiky
 
 Počítá je GoatCounter, jen souhrnně a bez cookies. `/` je každá návštěva, `clovek` se pošle, až když se někdo stránky dotkne a má ji aspoň pět vteřin před sebou. Všechno ostatní (`cast/ID/0–6`, `cas/ID/min`, `kviz/ID/plny|dobre|malo`, `video/ID`, `stazeno/…`, `jazyk/…`, `styl/…`) se počítá jen u lidí. Nic, podle čeho by šlo někoho poznat, se neposílá a posílat nesmí.
+
+## Náčrtky ve vědecké verzi
+
+Část „Vědecky a do hloubky“ má u většiny odstavců ručně kreslený náčrtek. Přidej ho i k nové lekci: dopiš data do `vyroba/pomucky/nacrty.py`, spusť `python3 vyroba/pomucky/nacrty.py` (až po skriptu lekce, ten náčrtky přepíše) a prohlédni `python3 vyroba/pomucky/hloubka_snimek.py 390 cs <id>` a `1300 cs <id>`. Obrázek je v `/tmp/hf4.png`.

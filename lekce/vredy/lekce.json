@@ -5966,6 +5966,27 @@
      "cs": "enzym ureáza rozloží močovinu na amoniak a oxid uhličitý; amoniak okolí odkyselí",
      "en": "the enzyme urease splits urea into ammonia and carbon dioxide; the ammonia makes the surroundings less acidic"
     }
+   },
+   "nacrt": {
+    "typ": "s",
+    "d": [
+     {
+      "cs": "močovina",
+      "en": "urea"
+     },
+     {
+      "cs": "amoniak",
+      "en": "ammonia"
+     },
+     {
+      "cs": "hlen zřídne",
+      "en": "mucus thins"
+     },
+     {
+      "cs": "bakterie pluje",
+      "en": "bacterium swims"
+     }
+    ]
    }
   },
   {
@@ -5982,7 +6003,30 @@
    "zdroj": [
     "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "t",
+    "d": [
+     [
+      100,
+      58,
+      "#ff6b78",
+      {
+       "cs": "Bakterii mělo 58 ze 100",
+       "en": "58 of 100 had the bacterium"
+      }
+     ],
+     [
+      13,
+      13,
+      "#ff6b78",
+      {
+       "cs": "S vředem na dvanáctníku všech 13",
+       "en": "With a duodenal ulcer, all 13"
+      }
+     ]
+    ]
+   }
   },
   {
    "h": {
@@ -5997,7 +6041,61 @@
    ],
    "zdroj": [
     "https://www.cochrane.org/evidence/CD003840_antibiotics-people-peptic-ulcers-caused-helicobacter-pylori-infection"
-   ]
+   ],
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Dvanáctník, po léčbě",
+       "en": "Duodenum, treated"
+      },
+      {
+       "cs": "12,9 %",
+       "en": "12.9%"
+      },
+      12.9,
+      "#5fcb6d"
+     ],
+     [
+      {
+       "cs": "Dvanáctník, bez léčby",
+       "en": "Duodenum, untreated"
+      },
+      {
+       "cs": "64,4 %",
+       "en": "64.4%"
+      },
+      64.4,
+      "#ff6b78"
+     ],
+     [
+      {
+       "cs": "Žaludek, po léčbě",
+       "en": "Stomach, treated"
+      },
+      {
+       "cs": "16,3 %",
+       "en": "16.3%"
+      },
+      16.3,
+      "#5fcb6d"
+     ],
+     [
+      {
+       "cs": "Žaludek, bez léčby",
+       "en": "Stomach, untreated"
+      },
+      {
+       "cs": "52,4 %",
+       "en": "52.4%"
+      },
+      52.4,
+      "#ff6b78"
+     ]
+    ],
+    "max": 100
+   }
   },
   {
    "h": {
@@ -6013,7 +6111,37 @@
    "zdroj": [
     "https://digital.library.adelaide.edu.au/dspace/bitstream/2440/38453/2/Warren1999_MD.pdf"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Vrátil se: bez bakterie",
+       "en": "Came back: bacterium gone"
+      },
+      {
+       "cs": "21 %",
+       "en": "21%"
+      },
+      21,
+      "#5fcb6d"
+     ],
+     [
+      {
+       "cs": "Vrátil se: s bakterií",
+       "en": "Came back: bacterium still there"
+      },
+      {
+       "cs": "84 %",
+       "en": "84%"
+      },
+      84,
+      "#ff6b78"
+     ]
+    ],
+    "max": 100
+   }
   },
   {
    "h": {
@@ -6044,7 +6172,36 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126869"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Nejméně stresovaní",
+       "en": "Least stressed"
+      },
+      {
+       "cs": "0,4 %",
+       "en": "0.4%"
+      },
+      0.4,
+      "#5ab8ff"
+     ],
+     [
+      {
+       "cs": "Nejvíc stresovaní",
+       "en": "Most stressed"
+      },
+      {
+       "cs": "1,2 %",
+       "en": "1.2%"
+      },
+      1.2,
+      "#ff9d3c"
+     ]
+    ]
+   }
   }
  ],
  "hcisla": [

@@ -3617,6 +3617,27 @@
      "cs": "konec těžký 3 gramy při 7 g táhne silou asi 0,2 newtonu, jako by na něm viselo 21 gramů",
      "en": "an end weighing 3 grams at 7 g pulls with about 0.2 newtons, as if 21 grams hung from it"
     }
+   },
+   "nacrt": {
+    "typ": "r",
+    "d": [
+     {
+      "cs": "dopad stlačí uzel",
+      "en": "a landing squeezes the knot"
+     },
+     {
+      "cs": "tření klesne",
+      "en": "friction drops"
+     },
+     {
+      "cs": "konce táhnou víc",
+      "en": "the ends pull harder"
+     },
+     {
+      "cs": "uzel se povolí",
+      "en": "the knot loosens"
+     }
+    ]
    }
   },
   {
@@ -3634,7 +3655,21 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684",
     "https://me.berkeley.edu/news/me-graduate-students-team-oreilly-lab-test-their-shoe-string-theory/"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "t",
+    "d": [
+     [
+      15,
+      8,
+      "#ff6b78",
+      {
+       "cs": "Pevný uzel povolil v 8 z 15",
+       "en": "The strong knot failed in 8 of 15"
+      }
+     ]
+    ]
+   }
   },
   {
    "h": {

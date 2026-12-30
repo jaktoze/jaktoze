@@ -3302,7 +3302,43 @@
    "zdroj": [
     "https://artwaste.land/strata/the-error-was-the-message/"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "o",
+    "d": [
+     [
+      {
+       "cs": "Paříž",
+       "en": "Paris"
+      },
+      {
+       "cs": "odtud zpráva vyjde",
+       "en": "the message sets out"
+      }
+     ],
+     [
+      "Tours",
+      {
+       "cs": "ředitel chyby maže, falešný znak jde až za něj",
+       "en": "the director deletes errors, the false sign goes in after him"
+      }
+     ],
+     [
+      "Poitiers, Angoulême",
+      {
+       "cs": "jen inspektoři bez slovníku",
+       "en": "only inspectors with no codebook"
+      }
+     ],
+     [
+      "Bordeaux",
+      {
+       "cs": "znak dojde celou cestu",
+       "en": "the sign arrives"
+      }
+     ]
+    ]
+   }
   },
   {
    "h": {
@@ -3333,7 +3369,36 @@
    "zdroj": [
     "https://artwaste.land/strata/the-error-was-the-message/",
     "https://www.retronews.fr/justice/echo-de-presse/2018/10/10/laffaire-des-telegraphes-ou-la-premiere-cyber-attaque-de-lhistoire"
-   ]
+   ],
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Hned",
+       "en": "At once"
+      },
+      {
+       "cs": "1 500 franků",
+       "en": "1,500 francs"
+      },
+      1500,
+      "#ff9d3c"
+     ],
+     [
+      {
+       "cs": "Každý měsíc",
+       "en": "Every month"
+      },
+      {
+       "cs": "150 franků",
+       "en": "150 francs"
+      },
+      150,
+      "#ff9d3c"
+     ]
+    ]
+   }
   },
   {
    "h": {
@@ -3350,7 +3415,21 @@
     "https://glthr.com/agentic-action-channel-steganography",
     "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "t",
+    "d": [
+     [
+      5,
+      2,
+      "#5fcb6d",
+      {
+       "cs": "2 z 5 obžalovaných osvobozeni",
+       "en": "2 of 5 accused acquitted"
+      }
+     ]
+    ]
+   }
   },
   {
    "h": {

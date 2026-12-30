@@ -3916,7 +3916,21 @@
    ],
    "zdroj": [
     "https://pubmed.ncbi.nlm.nih.gov/8570620/"
-   ]
+   ],
+   "nacrt": {
+    "typ": "t",
+    "d": [
+     [
+      8,
+      6,
+      "#ff9d3c",
+      {
+       "cs": "6 z 8 žen, studie 1996",
+       "en": "6 of 8 women, 1996 study"
+      }
+     ]
+    ]
+   }
   },
   {
    "h": {
@@ -3950,7 +3964,21 @@
     "https://www.cbsnews.com/news/sons-dna-found-in-moms-brain",
     "https://www.scientificamerican.com/article/scientists-discover-childrens-cells-living-in-mothers-brain/"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "t",
+    "d": [
+     [
+      59,
+      37,
+      "#ff9d3c",
+      {
+       "cs": "37 z 59 mozků, studie 2012",
+       "en": "37 of 59 brains, 2012 study"
+      }
+     ]
+    ]
+   }
   },
   {
    "h": {
@@ -3966,7 +3994,31 @@
    "zdroj": [
     "https://www.scientificamerican.com/article/fetal-cells-microchimerism/",
     "https://dnascience.plos.org/2012/10/25/male-dna-in-female-brains-revisited/"
-   ]
+   ],
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Z plodu nejvýš",
+       "en": "From the fetus, at most"
+      },
+      {
+       "cs": "6 %",
+       "en": "6%"
+      },
+      [
+       6,
+       94
+      ],
+      [
+       "#ff9d3c",
+       "#ffdbe4"
+      ]
+     ]
+    ],
+    "max": 100
+   }
   },
   {
    "h": {
@@ -3982,7 +4034,24 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "s",
+    "d": [
+     {
+      "cs": "babička",
+      "en": "grandmother"
+     },
+     {
+      "cs": "máma",
+      "en": "mother"
+     },
+     {
+      "cs": "dítě",
+      "en": "child"
+     }
+    ]
+   }
   },
   {
    "h": {

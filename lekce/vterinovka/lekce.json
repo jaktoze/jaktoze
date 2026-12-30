@@ -2559,6 +2559,41 @@
      "cs": "pro skok 22°: 72 + 50 = 122 ms, naměřeno 1 000 − 880 = 120 ms",
      "en": "for a 22° jump: 72 + 50 = 122 ms, measured 1,000 − 880 = 120 ms"
     }
+   },
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Skutečná sekunda",
+       "en": "A real second"
+      },
+      {
+       "cs": "1 000 ms",
+       "en": "1,000 ms"
+      },
+      1000,
+      "#dfe5f2"
+     ],
+     [
+      {
+       "cs": "Stačilo po skoku 22°",
+       "en": "Enough after a 22° jump"
+      },
+      "880 ms",
+      880,
+      "#5ab8ff"
+     ],
+     [
+      {
+       "cs": "Stačilo po skoku 55°",
+       "en": "Enough after a 55° jump"
+      },
+      "811 ms",
+      811,
+      "#a98bf0"
+     ]
+    ]
    }
   },
   {
@@ -2639,7 +2674,114 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7547063"
    ],
-   "nevi": 1
+   "nevi": 1,
+   "nacrt": {
+    "typ": "b",
+    "h": 150,
+    "d": [
+     [
+      "l",
+      [
+       [
+        10,
+        72
+       ],
+       [
+        350,
+        72
+       ]
+      ]
+     ],
+     [
+      "e",
+      120,
+      72,
+      8,
+      8,
+      "#5ab8ff"
+     ],
+     [
+      "e",
+      240,
+      72,
+      8,
+      8,
+      "#ff9d3c"
+     ],
+     [
+      "t",
+      120,
+      112,
+      {
+       "cs": "skok očí",
+       "en": "eye jump"
+      },
+      "middle",
+      1
+     ],
+     [
+      "t",
+      240,
+      112,
+      {
+       "cs": "tón",
+       "en": "tone"
+      },
+      "middle",
+      1
+     ],
+     [
+      "s",
+      112,
+      56,
+      74,
+      36,
+      "#5ab8ff",
+      3.5
+     ],
+     [
+      "s",
+      248,
+      56,
+      286,
+      36,
+      "#ff9d3c",
+      3.5
+     ],
+     [
+      "t",
+      74,
+      24,
+      {
+       "cs": "pocit: dřív",
+       "en": "felt earlier"
+      },
+      "middle"
+     ],
+     [
+      "t",
+      286,
+      24,
+      {
+       "cs": "pocit: později",
+       "en": "felt later"
+      },
+      "middle"
+     ],
+     [
+      "t",
+      180,
+      144,
+      {
+       "cs": "čas",
+       "en": "time"
+      },
+      "middle",
+      0,
+      "#4b5583"
+     ]
+    ]
+   }
   }
  ],
  "hcisla": [

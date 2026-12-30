@@ -2976,7 +2976,42 @@
    ],
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3589328"
-   ]
+   ],
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Hodnotitel neví, kdo dostal lék",
+       "en": "Rater does not know who got the drug"
+      },
+      {
+       "cs": "100 %",
+       "en": "100%"
+      },
+      100,
+      "#5ab8ff"
+     ],
+     [
+      {
+       "cs": "Hodnotitel to ví",
+       "en": "Rater knows"
+      },
+      {
+       "cs": "168 %",
+       "en": "168%"
+      },
+      [
+       100,
+       68
+      ],
+      [
+       "#5ab8ff",
+       "#ff6b78"
+      ]
+     ]
+    ]
+   }
   },
   {
    "h": {
@@ -2989,7 +3024,83 @@
      "en": "An observer says in ten rounds in a row whether the rays are on, without knowing if the device is running. Someone who just guesses gets five right on average. Ten right answers would come up by guessing once in 1,024 attempts. Such a simple calculation, and the error in Nancy would have shown at once."
     }
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "v",
+    "d": [
+     [
+      "0",
+      "",
+      1,
+      "#5ab8ff"
+     ],
+     [
+      "1",
+      "",
+      10,
+      "#5ab8ff"
+     ],
+     [
+      "2",
+      "",
+      45,
+      "#5ab8ff"
+     ],
+     [
+      "3",
+      "",
+      120,
+      "#5ab8ff"
+     ],
+     [
+      "4",
+      "",
+      210,
+      "#5ab8ff"
+     ],
+     [
+      "5",
+      "",
+      252,
+      "#5ab8ff"
+     ],
+     [
+      "6",
+      "",
+      210,
+      "#5ab8ff"
+     ],
+     [
+      "7",
+      "",
+      120,
+      "#5ab8ff"
+     ],
+     [
+      "8",
+      "",
+      45,
+      "#5ab8ff"
+     ],
+     [
+      "9",
+      "",
+      10,
+      "#5ab8ff"
+     ],
+     [
+      "10",
+      "",
+      1,
+      "#ff6b78"
+     ]
+    ],
+    "h": 130,
+    "ox": {
+     "cs": "správných odpovědí z deseti při hádání",
+     "en": "right answers out of ten when guessing"
+    }
+   }
   },
   {
    "h": {
@@ -3037,7 +3148,39 @@
    "zdroj": [
     "https://en.wikipedia.org/wiki/N-ray",
     "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays"
-   ]
+   ],
+   "nacrt": {
+    "typ": "o",
+    "d": [
+     [
+      {
+       "cs": "22. 9. 1904",
+       "en": "22 Sep 1904"
+      },
+      {
+       "cs": "Wood píše dopis",
+       "en": "Wood writes his letter"
+      }
+     ],
+     [
+      {
+       "cs": "o týden později",
+       "en": "a week later"
+      },
+      {
+       "cs": "vyjde v Nature",
+       "en": "it appears in Nature"
+      }
+     ],
+     [
+      "1926",
+      {
+       "cs": "Blondlot paprskům pořád věří",
+       "en": "Blondlot still believes in the rays"
+      }
+     ]
+    ]
+   }
   },
   {
    "h": {

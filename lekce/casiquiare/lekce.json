@@ -3503,7 +3503,140 @@
    "zdroj": [
     "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "b",
+    "h": 190,
+    "d": [
+     [
+      "m",
+      [
+       [
+        4,
+        186
+       ],
+       [
+        4,
+        60
+       ],
+       [
+        130,
+        60
+       ],
+       [
+        356,
+        84
+       ],
+       [
+        356,
+        186
+       ]
+      ],
+      "#a9dca4"
+     ],
+     [
+      "l",
+      [
+       [
+        4,
+        56
+       ],
+       [
+        130,
+        56
+       ]
+      ],
+      "#5ab8ff",
+      8
+     ],
+     [
+      "s",
+      130,
+      56,
+      346,
+      78,
+      "#5ab8ff",
+      8
+     ],
+     [
+      "t",
+      250,
+      48,
+      {
+       "cs": "Orinoko",
+       "en": "Orinoco"
+      },
+      "middle",
+      1
+     ],
+     [
+      "m",
+      [
+       [
+        150,
+        62
+       ],
+       [
+        250,
+        70
+       ],
+       [
+        340,
+        80
+       ],
+       [
+        340,
+        88
+       ],
+       [
+        150,
+        68
+       ]
+      ],
+      "#d3b27c"
+     ],
+     [
+      "t",
+      298,
+      114,
+      {
+       "cs": "bahno a písek",
+       "en": "mud and sand"
+      },
+      "middle"
+     ],
+     [
+      "s",
+      130,
+      60,
+      236,
+      172,
+      "#ff6b78",
+      5
+     ],
+     [
+      "t",
+      140,
+      130,
+      {
+       "cs": "strmější",
+       "en": "steeper"
+      },
+      "end",
+      1
+     ],
+     [
+      "t",
+      140,
+      151,
+      {
+       "cs": "k Rio Negro",
+       "en": "to the Rio Negro"
+      },
+      "end"
+     ]
+    ]
+   }
   },
   {
    "h": {
@@ -3528,6 +3661,29 @@
      "cs": "rovina, na které voda sotva teče",
      "en": "a plain on which water barely flows"
     }
+   },
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Šířka na začátku",
+       "en": "Width at the start"
+      },
+      "88 m",
+      88,
+      "#5ab8ff"
+     ],
+     [
+      {
+       "cs": "Šířka na konci",
+       "en": "Width at the end"
+      },
+      "320 m",
+      320,
+      "#5ab8ff"
+     ]
+    ]
    }
   },
   {
@@ -3544,7 +3700,36 @@
    "zdroj": [
     "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Amazonka získala už dřív",
+       "en": "The Amazon gained earlier"
+      },
+      {
+       "cs": "250 000 km²",
+       "en": "250,000 km²"
+      },
+      250,
+      "#5fcb6d"
+     ],
+     [
+      {
+       "cs": "Ještě získá od Orinoka",
+       "en": "Still to come from the Orinoco"
+      },
+      {
+       "cs": "40 000 km²",
+       "en": "40,000 km²"
+      },
+      40,
+      "#ff9d3c"
+     ]
+    ]
+   }
   },
   {
    "h": {
@@ -3560,7 +3745,30 @@
    "zdroj": [
     "https://www.mdpi.com/2073-4441/11/10/2068/htm"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Nejméně",
+       "en": "Lowest"
+      },
+      "127 m³/s",
+      127,
+      "#5ab8ff"
+     ],
+     [
+      {
+       "cs": "Nejvíc",
+       "en": "Highest"
+      },
+      "720 m³/s",
+      720,
+      "#5ab8ff"
+     ]
+    ]
+   }
   },
   {
    "h": {
