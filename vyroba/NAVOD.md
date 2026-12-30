@@ -94,3 +94,7 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 ## Hotové vzory
 
 Ve složce `vyroba/pomucky/` je `spol.py` (společné zkratky a uložení lekce) a skripty, kterými vznikly hotové lekce. Nejrychlejší je jeden zkopírovat, přepsat na nové téma a spustit. Pak projít kontroly podle postupu výše.
+
+## Statistiky
+
+Počítá je GoatCounter, jen souhrnně a bez cookies. `/` je každá návštěva, `clovek` se pošle, až když se někdo stránky dotkne a má ji aspoň pět vteřin před sebou. Všechno ostatní (`cast/ID/0–6`, `cas/ID/min`, `kviz/ID/plny|dobre|malo`, `video/ID`, `stazeno/…`, `jazyk/…`, `styl/…`) se počítá jen u lidí. Nic, podle čeho by šlo někoho poznat, se neposílá a posílat nesmí.
