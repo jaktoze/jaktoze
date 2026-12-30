@@ -91,7 +91,7 @@ o3={'kamera':[0,0,6.6,4.3],'prvky':{'pz':{'typ':'pozadi','barva':'#e6f5e2','vrst
  'popisky':[PO([-.78,1.5],'5 600 km','5,600 km'),PO([.78,.67],'2 200 km','2,200 km'),PO([-2.35,-1.9],'k Atlantiku','to the Atlantic'),PO([2.35,-1.9],'k Pacifiku','to the Pacific')]}
 L={'id':'casiquiare','datum':'2027-01-07','styl':'skicak','znak':{'typ':'jmeno','dily':[["krivka",MO,[[.9,.6],[.2,.35],[-.9,.6]],.26],["krivka",MO,[[.2,.35],[.05,-.2],[.15,-.85]],.2]]},'obor':t('Země a zeměpis','Earth and geography'),'stitky':ST('historie','příroda'),
 'barvy':{'pozadi':'#062b2f','pozadi2':'#0f5a4e','akcent':'#7fe0b0'},
-'titul':t('Řeka, která neměla existovat','The river that should not exist'),
+'titul':t('Řeka, která prý nemohla existovat','The river they said could not exist'),
 'uvod':t('V květnu 1800 pluli Alexander von Humboldt a Aimé Bonpland deset dní po řece Casiquiare. Slavný zeměpisec Buache přitom tvrdil, že nic takového není.','In May 1800 Alexander von Humboldt and Aimé Bonpland spent ten days on the river Casiquiare. The famous geographer Buache had insisted that no such thing was there.'),
 'zahada':{'otazka':t('Dvě velké řeky dělí vyvýšené místo. Jak se voda z Orinoka dostala k Amazonce?','High ground separates two great rivers. How did water from the Orinoco reach the Amazon?'),
 'moznosti':[{'t':t('Při povodních přetekla nízkou rovinu','It spilled over a low plain in floods')},

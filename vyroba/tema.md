@@ -12,7 +12,7 @@ Dobré téma:
 - je to běžná „zajímavost“ z internetu, kvízů a populárních videí,
 - čtenář populárně vědeckých knih by řekl „to znám“.
 
-Známý jev projde, jen když má málo známé jádro: skutečná příčina je jiná, než píšou učebnice, a je to pevně doložené. Pak musí být to neznámé jádro hned v titulku a v první větě.
+Známý jev projde, jen když má málo známé jádro: skutečná příčina je jiná, než píšou učebnice, a je to pevně doložené. Pak na něm lekce musí stát od začátku. Název a úvod ale řeknou jen, co je na tom divné, ne proč to tak je.
 
 Překvapení nesmí stát na přehánění. Když je věc otevřená, lekce řekne, co se ví a co ne.
 

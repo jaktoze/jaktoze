@@ -7,4 +7,6 @@ Tenhle projekt je web https://jaktoze.cz: každý den jedna krátká kreslená l
 - Mluv se správcem česky a jednoduše, není programátor.
 - Dělej jednu lekci po druhé. Hotovou nahraj, ověř na webu a pak začni další.
 - Nic si nevymýšlej. Co nejde doložit zdrojem, do lekce nepatří.
+- Název lekce musí být doslova pravdivý, chytlavý a nesmí prozradit, čím to je ani jak to dopadlo.
+- Než lekci nahraješ, projdi v návodu seznam „Co musí mít každá lekce“.
 - Nespouštěj nic přes placené API.

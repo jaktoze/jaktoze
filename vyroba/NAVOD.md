@@ -18,7 +18,23 @@ Každý den vyjde jedna krátká kreslená lekce, česky a anglicky. Čtou ji hl
 3. `vyroba/kreslir.md` jak kreslit
 4. `vyroba/overovatel.md` jak ověřit fakta
 5. `vyroba/ctenar.md` zkouška naslepo
-6. Vzor: `lekce/hackeri/lekce.json` a `lekce/vterinovka/lekce.json`. Drž se jejich úrovně textu i kreseb.
+6. Vzor: `lekce/ledviny/lekce.json` a skript, kterým vznikla, `vyroba/pomucky/ledviny.py`. Má všechny části podle nejnovějších pravidel. Drž se jeho úrovně textu i kreseb.
+
+## Co musí mít každá lekce
+
+Tohle si správce výslovně přál. Projdi to před nahráním bod po bodu.
+
+- [ ] **Název** platí doslova, neprozradí příčinu ani výsledek a je chytlavý. Pravidla a příklady jsou na konci `autor.md`. Totéž platí pro úvod.
+- [ ] **Aspoň dva štítky** nad názvem: obor dne a jeden nebo dva další.
+- [ ] **Hlavní text pochopí každý hned napoprvé**, od příčiny k následku, bez odborných slov.
+- [ ] **Jiný pohled** začíná otázkou (`pohledH`) a odpovídá na ni ve 40 až 75 slovech. Dává smysl i sám o sobě.
+- [ ] **Jak to říct kamarádovi**: tři věty obyčejnou mluvou (`kratce`).
+- [ ] **Vědecky a do hloubky**: 4 až 7 částí se zdroji, vzorce, 4 klíčová čísla, slovníček, aspoň 3 kreslené náčrtky a poslední část o tom, co se neví.
+- [ ] **Zkus si to**: bezpečný pokus ve třech nakreslených krocích.
+- [ ] Dvě videa a 3 až 5 článků, které opravdu existují.
+- [ ] Česky i anglicky, nic není dvakrát, nikde vata.
+- [ ] Prohlédnuto na mobilu i na počítači, nahráno a ověřeno na živém webu.
+
 
 ## Který den a jaké téma
 
@@ -42,11 +58,11 @@ Každý den v týdnu má svůj obor:
 ## Postup, vždy po jedné lekci
 
 1. Stáhni nejnovější stav projektu. Správce mění věci i přes web.
-2. **Zdroje.** Přednost mají studie, muzea, univerzity a původní dokumenty. Hledej i zdroj, který s hlavním výkladem nesouhlasí, ten patří do `pohled`. Populární verze příběhů bývají nepřesné, ověř je v původním zdroji.
+2. **Zdroje.** Přednost mají studie, muzea, univerzity a původní dokumenty. Hledej i zdroj, který s hlavním výkladem nesouhlasí nebo ho omezuje, ten patří do Jiného pohledu (`pohledH`, `pohled`). Populární verze příběhů bývají nepřesné, ověř je v původním zdroji.
 3. **Text** do `lekce/<id>/lekce.json`, se `"styl":"skicak"`. Hlavní text musí pochopit každý napoprvé. Na konci jsou tři věty pro kamaráda (`kratce`) a sbalená vědecká verze (`hloubka`). Otázky (`otazky`, přesně pět, první možnost správná) jsou jen do PDF a prezentace.
    Do řady dní se počítá dočtená lekce, kvíz na webu není.
 4. **Fakta znovu**, jako bys lekci nepsal. Co nejde doložit, oprav nebo vyhoď.
-5. **Kresby:** `nakres.kresba`, `badej.kresba` (3 kroky), `obr` nebo `graf` ke každému oddílu a `znak`.
+5. **Kresby:** `nakres.kresba`, `badej.kresba` (3 kroky), `obr` nebo `graf` ke každému oddílu, `znak` a náčrtky k vědecké verzi (kapitola Náčrtky níž).
 6. **Podívej se na ně.** Bez prohlédnutí snímků lekce není hotová:
    ```
    export JAKTOZE=$PWD; mkdir -p prace
@@ -56,10 +72,12 @@ Každý den v týdnu má svůj obor:
    python3 vyroba/snimky_kresby.py <id>      # prace/kresby.png, všechny kroky
    python3 vyroba/projdi.py <id> 390         # prace/projdi-390.png, celá lekce na mobilu
    python3 vyroba/projdi.py <id> 1440        # totéž na počítači
+   python3 vyroba/pomucky/hloubka_snimek.py 390 cs <id>   # rozbalená vědecká verze, /tmp/hf4.png
+   python3 vyroba/pomucky/stahni_test.py <id> cs          # stáhne se PDF i prezentace?
    ```
    Potřebuješ `pip install playwright pillow numpy` a `playwright install chromium`.
 7. **Do seznamu:** přidej záznam do `tyden.json` stejně, jako ho mají ostatní lekce (`id, datum, titul, obor, uvod, hledat, styl, barvy`).
-8. **Obrázky:** `python3 vyroba/obaly.py --jen <id>` a `python3 vyroba/obrazky.py <id>`.
+8. **Obrázky:** `python3 vyroba/obaly.py --jen <id>` a `python3 vyroba/obrazky.py <id>`. Na obrázku pro sdílení je název, takže po každé změně názvu je udělej znovu.
 9. **Nahraj** do větve `main`. Stránky pro vyhledávače, náhled odkazu a mapu webu dodělá GitHub sám. Budoucí lekci čtenáři neuvidí, dokud nepřijde její den.
 10. **Ověř živý web** a napiš správci, na který den lekce je, z čeho vychází a co zůstalo nejisté. Pak teprve začni další.
 
@@ -95,12 +113,12 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 
 ## Hotové vzory
 
-Ve složce `vyroba/pomucky/` je `spol.py` (společné zkratky a uložení lekce) a skripty, kterými vznikly hotové lekce. Nejrychlejší je jeden zkopírovat, přepsat na nové téma a spustit. Pak projít kontroly podle postupu výše.
+Ve složce `vyroba/pomucky/` je `spol.py` (společné zkratky a uložení lekce) a skripty, kterými vznikly hotové lekce. Nejnovější a úplný je `ledviny.py`, ostatní nemají všechny dnešní části. Zkopíruj ho, přepiš na nové téma a spusť. Pak projít kontroly podle postupu výše.
 
 ## Statistiky
 
-Počítá je GoatCounter, jen souhrnně a bez cookies. `/` je každá návštěva, `clovek` se pošle, až když se někdo stránky dotkne a má ji aspoň pět vteřin před sebou. Všechno ostatní (`cast/ID/0–6`, `cas/ID/min`, `kviz/ID/plny|dobre|malo`, `video/ID`, `stazeno/…`, `jazyk/…`, `styl/…`) se počítá jen u lidí. Nic, podle čeho by šlo někoho poznat, se neposílá a posílat nesmí.
+Počítá je GoatCounter, jen souhrnně a bez cookies. `/` je každá návštěva. `clovek` se pošle, jakmile se někdo stránky dotkne, posune ji nebo pohne myší, jinak po 15 vteřinách čtení. Všechno ostatní (`cast/ID/0–6`, `cas/ID/min`, `hloubka/ID`, `poslano/ID`, `video/ID`, `stazeno/…`, `jazyk/…`, `styl/…`) se počítá jen u lidí. Nic, podle čeho by šlo někoho poznat, se neposílá a posílat nesmí.
 
 ## Náčrtky ve vědecké verzi
 
-Část „Vědecky a do hloubky“ má u většiny odstavců ručně kreslený náčrtek. Přidej ho i k nové lekci: dopiš data do `vyroba/pomucky/nacrty.py`, spusť `python3 vyroba/pomucky/nacrty.py` (až po skriptu lekce, ten náčrtky přepíše) a prohlédni `python3 vyroba/pomucky/hloubka_snimek.py 390 cs <id>` a `1300 cs <id>`. Obrázek je v `/tmp/hf4.png`.
+Část „Vědecky a do hloubky“ má u většiny odstavců ručně kreslený náčrtek, nejmíň u tří. Přidej ho i k nové lekci: dopiš data do `vyroba/pomucky/nacrty.py`, spusť `python3 vyroba/pomucky/nacrty.py` (až po skriptu lekce, ten náčrtky přepíše) a prohlédni `python3 vyroba/pomucky/hloubka_snimek.py 390 cs <id>` a `1300 cs <id>`. Obrázek je v `/tmp/hf4.png`.

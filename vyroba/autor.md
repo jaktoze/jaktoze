@@ -1,4 +1,4 @@
-Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. Rychlá verze trvá 2 minuty, důkladná 10 minut.
+Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. Rychlá verze trvá asi 2 minuty, celá lekce asi 5 a kdo chce, rozbalí si vědeckou část.
 
 **Čtenář je hlavně dospělý a středoškolák**, často i takový, který se ve vědě vyzná. Tohle konkrétní téma ale nezná. Nevysvětluj mu, co ví ze školy, a co nejdřív se dostaň k tomu, co neví. Jazyk nech jednoduchý: krátké věty, odborné slovo hned vysvětlené v závorce, aby to na první přečtení pochopil i ten, kdo vědu nikdy nestudoval. Jednoduchý jazyk neznamená mělký obsah: jdi až ke skutečné příčině, k číslům a k tomu, jak se na to přišlo. Cíl je, aby to čtenář druhý den dokázal vlastními slovy vysvětlit kamarádovi nebo rodičům.
 
@@ -30,10 +30,12 @@ Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. 
 
 ## Části lekce
 
+Na webu jdou za sebou takhle: štítky, název, úvod, nákres po krocích, text, příklad, Jiný pohled, Jak to říct kamarádovi, Vědecky a do hloubky (sbalené), Zkus si to, Videa, Články, Odkud to víme, Na co se ptát dál, Blízká témata, Stáhnout do výuky.
+
 - **zahada:** otázka „Co myslíš?“ pro učitele. Je jen v PDF, v prezentaci a na stránce pro vyhledávače, v lekci na webu se neukazuje, takže na ni text neodkazuje. `otazka` má nejvýš 18 slov. Šest možností po nejvýš 8 slovech, první je správná, ostatní jsou omyly, kterým lidé opravdu věří, a mají `proc`. Správná nesmí být nápadně nejdelší. `odpoved` je jedna až tři věty, které řeknou proč.
 - **kratce:** tři věty, jak by to člověk řekl nahlas kamarádovi, každá nejvýš 18 slov. Na webu jsou na konci lekce v bublině „Jak to říct kamarádovi“ a čtou se jako jeden souvislý odstavec. Obyčejná mluva, žádná odborná slova, co se stalo nebo proč to tak je. Musí dávat smysl i někomu, kdo lekci nečetl.
-- **hloubka:** vědecká verze pro toho, kdo chce víc (na webu sbalená pod „Vědecky a do hloubky“). 4 až 7 částí, každá má krátký nadpis `h`, jeden odstavec `p` (15 až 75 slov) a `zdroj` (seznam odkazů, u vlastního výpočtu může chybět). Jdi opravdu do hloubky: jak se to měřilo a na kolika případech, proč to tak vychází, co autoři vyloučili, kde model neplatí. Kde se to hodí, přidej `vzorec` (`f` zápis obyčejnými znaky, `t` co která značka znamená a kolik po dosazení vyjde). Poslední část, kde se vědci přou nebo se něco neví, označ `"nevi":1`. Neopakuj hlavní text a nic si nevymýšlej. Vzorec i dosazení si přepočítej.
-- **nacrt:** ke 3 až 5 částem `hloubka` patří malý náčrtek. Data se píšou do `vyroba/pomucky/nacrty.py` (seznam `N`, vzorů je tam přes 70) a zapíšou se spuštěním toho skriptu. Druhy: `P` pruhy na porovnání, `Vs` sloupce nahoru a dolů, `Te` tečky „8 z 15“, `K` křivka, `Os` časová osa, `Re` řetěz, `Kr` kruh příčin, `B` volná kresba. Jen čísla, která jsou v textu nebo vyjdou ze vzorce. Text náčrtku nesmí přetéct, délky ověří `python3 vyroba/pomucky/hloubka_snimek.py 390 en <id>`.
+- **hloubka:** vědecká verze pro toho, kdo chce víc (na webu sbalená pod „Vědecky a do hloubky“). 4 až 7 částí, každá má krátký nadpis `h`, jeden odstavec `p` (15 až 75 slov) a `zdroj` (seznam odkazů, u vlastního výpočtu může chybět). Jdi opravdu do hloubky: jak se to měřilo a na kolika případech, proč to tak vychází, co autoři vyloučili, kde model neplatí. Kde se to hodí, přidej `vzorec` (`f` zápis obyčejnými znaky, `t` co která značka znamená a kolik po dosazení vyjde). Poslední část, kde se vědci přou nebo se něco neví, označ `"nevi":1` (na webu žlutý papírek). Neopakuj hlavní text a nic si nevymýšlej. Vzorec i dosazení si přepočítej.
+- **nacrt:** aspoň ke 3 částem `hloubka` patří malý náčrtek. Data se píšou do `vyroba/pomucky/nacrty.py` (seznam `N`, vzorů je tam přes 70) a zapíšou se spuštěním toho skriptu. Druhy: `P` pruhy na porovnání, `Vs` sloupce nahoru a dolů, `Te` tečky „8 z 15“, `K` křivka, `Os` časová osa, `Re` řetěz, `Kr` kruh příčin, `B` volná kresba. Jen čísla, která jsou v textu nebo vyjdou ze vzorce. Když skripty spouštět nemůžeš, náčrtky vynech a napiš to správci. Text náčrtku nesmí přetéct, délky ověří `python3 vyroba/pomucky/hloubka_snimek.py 390 en <id>`.
 - **hcisla:** přesně 4 klíčová čísla k vědecké verzi, `c` číslo s jednotkou, `t` krátký popis.
 - **pojmy:** 3 až 5 odborných pojmů s vysvětlením na jednu větu.
 - **nakres:** 5 nebo 6 kroků, které provází kresba. Každý má `popis` (nejvýš 20 slov, co se právě změnilo a proč) a `lenoch`.
@@ -42,8 +44,7 @@ Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. 
 - **priklad:** jeden skutečný konkrétní případ, 20 až 85 slov, od začátku do konce. Jiný než v nákresu.
 - **pohledH a pohled:** „Jiný pohled“. `pohledH` je otázka, která čtenáře po lekci opravdu napadne („Může za to král?“, „Víme už jistě, proč to tak je?“). `pohled` na ni odpoví v 40 až 75 slovech: první věta je odpověď (ano, ne, zatím ne), pak kdo to říká a na základě čeho, nakonec co z toho plyne. Musí dávat smysl sám o sobě, nikdy jen jedna vytržená námitka. Co na výkladu někdo zpochybňuje, v čem se odborníci neshodnou, co se zatím neví nebo proč se jinde dočteš něco jiného. Vždy řekni, **čím se to dokládá a jak pevné to je**: měření, jedna studie, odhad, názor. I zpochybnění musí mít ve `fakta` zdroj. Nevymýšlej spor, kde žádný není, a nedávej vyvrácené tvrzení naroveň doloženému. Když je věc pevně prokázaná, napiš, jak se to ví a co by ji mohlo vyvrátit.
 - **Hlavní text pochopí každý napoprvé.** Piš od příčiny k následku, jedna myšlenka na větu. U každého kroku si představ člověka, který o tom nikdy neslyšel: ptal by se „proč?“ nebo „co to je?“ Pak to přepiš. Místo „směr tíže“ napiš, co kam táhne; místo „hladký model Země“ napiš, jak by to vypadalo, kdyby… Přesnost nech do `hloubka`.
-- `otazky` se na webu neukazují, jsou jen v PDF a prezentaci pro učitele.
-- **otazky:** kvíz na konci, přesně pět otázek, od snazší k těžší. Kdo hlavní myšlenku pochopil, dá aspoň čtyři. První dvě ověří, že čtenář rozumí jádru lekce. Další tři chtějí myšlenku použít na novou situaci. Neptej se na letopočty, jména ani čísla. Každá otázka míří na něco jiného a musí jít zodpovědět z lekce. Tři možnosti, první je správná. Správná nesmí být nejdelší a špatné mají být omyly, které lidé opravdu dělají. `proc` ve 2 krátkých větách vysvětlí i omyl za špatnými.
+- **otazky:** jen do PDF a prezentace pro učitele, na webu kvíz není. Přesně pět otázek, od snazší k těžší. Kdo hlavní myšlenku pochopil, dá aspoň čtyři. První dvě ověří, že čtenář rozumí jádru lekce. Další tři chtějí myšlenku použít na novou situaci. Neptej se na letopočty, jména ani čísla. Každá otázka míří na něco jiného a musí jít zodpovědět z lekce. Tři možnosti, první je správná. Správná nesmí být nejdelší a špatné mají být omyly, které lidé opravdu dělají. `proc` ve 2 krátkých větách vysvětlí i omyl za špatnými.
 - **badej:** „Bádej dál“, aby čtenář mohl hned pokračovat.
   - `zkus`: pokus nebo pozorování doma, do 5 minut a z běžných věcí, celý popsaný ve 2 až 4 větách. Musí ho bezpečně zvládnout jedenáctiletý sám: žádný oheň, elektřina ze zásuvky, chemikálie, léky, jídlo na zkoušku, výšky ani hluboká voda. Napiš, co má vidět, a jen když to opravdu vyjde.
   - `postup`: tentýž pokus jako přesně 3 kroky, každý nejvýš 18 slov. Každý krok dostane vlastní obrázek, který ukáže, co má čtenář udělat, takže v kroku je jedna činnost s konkrétní věcí.
@@ -75,4 +76,24 @@ Odpověz jen jedním JSON, bez textu okolo. Uvozovky uvnitř textu piš české 
 }
 ```
 
-`titul` má nejvýš 6 slov, je **chytlavý a přitom pravdivý**. Postav ho na nejpodivnějším ověřeném faktu lekce, na člověku nebo na rozporu, klidně oslov čtenáře („Topíš víc než kousek Slunce“, „Doktor, který schválně vypil bakterie“, „Tři sta článků o ničem“, „Když se bankou stala hospoda“). Musí platit doslova, nebo mít v sobě „možná“. Nedávej suchý popis („Půl roku bez bank“), divná slova ani lákadla typu „neuvěříš“. `uvod` hned vysvětlí, co název znamená, a neopakuje ho. `uvod` je jedna věta bez odpovědi. Když téma někdo vymyslel, objevil nebo způsobil, řekne rovnou **kdo, kdy a proč** (jméno, rok, důvod). Jinak řekne, kde se s tím člověk potká.
+## Název a úvod
+
+**`titul`** má nejvýš 6 slov česky a 8 anglicky. Musí splnit všechno najednou:
+
+1. **Je to pravda.** Vezmi ho doslova, bez zbytku lekce. Kdyby ho četl nedůvěřivý odborník, nesmí mít co namítnout. Když něco platí jen někdy nebo se to jen zdá, dej to do názvu („možná“, „prý“, „jakoby“). Nepřeháněj počty, velikosti ani jistotu.
+2. **Neprozradí, čím to je.** Smí říct, co podivného se děje. Nesmí říct příčinu, viníka, řešení ani jak to dopadlo.
+3. **Je chytlavý.** Postav ho na nejpodivnějším faktu, na člověku nebo na rozporu, klidně oslov čtenáře. Běžná slova, žádný suchý popis a žádná lákadla typu „neuvěříš“.
+
+| špatně | proč | dobře |
+|---|---|---|
+| Za Saharu může rovník | prozradí příčinu | Sahara není poušť náhodou |
+| Tři sta článků o ničem | prozradí, jak to dopadlo | Paprsky, které potvrdila stovka vědců |
+| Když se bankou stala hospoda | prozradí řešení | Banky zavřely, obchody jely dál |
+| Topíš víc než kousek Slunce | neplatí pro větší kus | Topíš víc než stejný kus Slunce |
+| Řeka, která neměla existovat | přehání | Řeka, která prý nemohla existovat |
+| Půl roku bez bank | suché | Banky zavřely, obchody jely dál |
+| Důlek v moři hluboký sto metrů | divné slovo | Proč je oceán u Indie níž |
+
+**`uvod`** jsou jedna až tři krátké věty. Hned řeknou, o co jde a co název znamená, ale název neopakují a **odpověď taky neprozradí**. Když téma někdo vymyslel, objevil nebo způsobil, řekne kdo a kdy. Jinak řekne, kde se s tím člověk potká.
+
+Než název odevzdáš, zeptej se: Platí to doslova? Pozná z toho čtenář odpověď? Klepl by na to? Když je druhá odpověď ano nebo jedna z ostatních ne, vymysli jiný.

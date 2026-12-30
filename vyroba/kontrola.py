@@ -22,6 +22,8 @@ for k in "id barvy datum obor titul uvod stitky zahada kratce nakres text prikla
 ST = ["historie"] + re.findall(r"'([^']+)':'#", re.search(r"'slavné omyly a objevy':'#\w+',(.*?)\}", open(pathlib.Path(D).resolve().parents[1] / "index.html", encoding="utf-8").read())[1])
 if "hloubka" in L:
     if not 4 <= len(L["hloubka"]) <= 7: err("hloubka: 4 až 7 částí")
+    if sum("nacrt" in o for o in L["hloubka"]) < 3: err("hloubka: chybí náčrtky, mají být aspoň 3 (vyroba/pomucky/nacrty.py)")
+    if not any(o.get("nevi") for o in L["hloubka"]): err("hloubka: žádná část není označená nevi (co se neví)")
     if len(L.get("hcisla", [])) != 4: err("hcisla: mají být 4 čísla")
     if not 3 <= len(L.get("pojmy", [])) <= 5: err("pojmy: 3 až 5 pojmů")
     for i, o in enumerate(L["hloubka"]):
@@ -50,7 +52,8 @@ for j, mx in (("cs", 20), ("en", 25)):
     if slov(z["otazka"][j]) > mx: err(f"záhada {j}: otázka má {slov(z['otazka'][j])} slov, nejvýš {mx}")
     for m in z["moznosti"]:
         if slov(m["t"][j]) > (8 if j == "cs" else 10): err(f"záhada {j}: dlouhá možnost „{m['t'][j]}“")
-    if slov(L["titul"][j]) > 8: err(f"titul {j}: moc dlouhý")
+    if slov(L["titul"][j]) > (6 if j == "cs" else 8): err(f"titul {j}: moc dlouhý, nejvýš 6 slov česky a 8 anglicky")
+    if slov(L["uvod"][j]) > (45 if j == "cs" else 55): err(f"uvod {j}: moc dlouhý")
 if len(L["kratce"]) != 3: err("kratce: mají být 3 věty")
 if not 2 <= len(L["text"]) <= 4: err("text: 2 až 4 oddíly")
 for i, x in enumerate(L["kratce"]):

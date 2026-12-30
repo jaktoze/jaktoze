@@ -25,8 +25,8 @@
   "akcent": "#ffd21f"
  },
  "titul": {
-  "cs": "Sekunda, kterou si mozek natáhne",
-  "en": "The second your brain stretches"
+  "cs": "Proč se vteřinovka jakoby zasekne",
+  "en": "Why the second hand seems to freeze"
  },
  "uvod": {
   "cs": "Podíváš se na hodiny a první sekunda trvá podezřele dlouho. Vědci v roce 2001 změřili, o kolik je delší, a zjistili proč.",
@@ -2614,7 +2614,42 @@
    "zdroj": [
     "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf"
    ],
-   "pridano": 1
+   "pridano": 1,
+   "nacrt": {
+    "typ": "o",
+    "d": [
+     [
+      {
+       "cs": "Oči skočí, číslice stojí",
+       "en": "Eyes jump, digit stays"
+      },
+      {
+       "cs": "klam vznikne",
+       "en": "the illusion appears"
+      }
+     ],
+     [
+      {
+       "cs": "Číslice během skoku uhne",
+       "en": "Digit shifts during the jump"
+      },
+      {
+       "cs": "klam zmizí, když si toho všimneš",
+       "en": "gone if you notice"
+      }
+     ],
+     [
+      {
+       "cs": "Oči stojí, číslice přijede",
+       "en": "Eyes still, digit moves in"
+      },
+      {
+       "cs": "klam nevznikne",
+       "en": "no illusion"
+      }
+     ]
+    ]
+   }
   },
   {
    "h": {

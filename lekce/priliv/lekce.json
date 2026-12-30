@@ -4034,6 +4034,24 @@
     ],
     "yt": []
    }
+  },
+  {
+   "h": {
+    "cs": "V čem se zdroje rozcházejí",
+    "en": "Where the sources differ"
+   },
+   "p": [
+    {
+     "cs": "Článek Masarykovy univerzity vysvětluje druhou vyvýšeninu odstředivou silou. Americký úřad NOAA píše, že je tato síla při oběhu všude stejná, a rozdíl tedy neudělá. Obojí jde sečíst správně, jen záleží, odkud se na pohyb díváš. Liší se i údaj o zálivu Fundy: kývá buď po 13,3 hodiny, nebo jen přibližně po 13.",
+     "en": "An article from Masaryk University explains the second bulge by centrifugal force. The US agency NOAA writes that during the orbit this force is the same everywhere, so it makes no difference. Both can be added up correctly, it only depends on where you watch the motion from. Figures for the Bay of Fundy differ too: it swings every 13.3 hours, or only roughly every 13."
+    }
+   ],
+   "zdroj": [
+    "https://www.em.muni.cz/vite/4347-jak-funguji-slapove-jevy/amp",
+    "https://www.tidesandcurrents.noaa.gov/restles3",
+    "https://thecanadianencyclopedia.ca/en/article/bay-of-fundy-and-gulf-of-maine"
+   ],
+   "nevi": 1
   }
  ],
  "hcisla": [
