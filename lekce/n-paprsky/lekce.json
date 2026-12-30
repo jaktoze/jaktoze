@@ -2970,13 +2970,43 @@
    },
    "p": [
     {
-     "cs": "Souhrn 16 studií s 2 854 pacienty porovnal hodnotitele, kteří věděli, kdo dostal léčbu, s těmi, kteří to nevěděli. Ti první nadhodnotili účinek v průměru o 68 procent. Proto se pokusy dělají zaslepené.",
+     "cs": "Souhrn 16 studií s 2 854 pacienty porovnal hodnotitele, kteří věděli, kdo dostal léčbu, s těmi, kteří to nevěděli. Ti první nadhodnotili účinek v průměru o 68 procent. Proto se pokusy dělají zaslepené.",
      "en": "A review of 16 trials with 2,854 patients compared assessors who knew who had been treated with those who did not. The former overstated the effect by 68 percent on average. That is why trials are blinded."
     }
    ],
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3589328"
    ]
+  },
+  {
+   "h": {
+    "cs": "Jak odlišit vidění od hádání",
+    "en": "Telling seeing from guessing"
+   },
+   "p": [
+    {
+     "cs": "Pozorovatel deset kol po sobě hlásí, jestli paprsky běží, a neví, jestli je přístroj zapnutý. Kdo jen hádá, trefí se průměrně v pěti. Deset správných odpovědí by hádáním vyšlo jednou z 1 024 pokusů. Takhle prostý výpočet by omyl v Nancy odhalil hned.",
+     "en": "An observer says in ten rounds in a row whether the rays are on, without knowing if the device is running. Someone who just guesses gets five right on average. Ten right answers would come up by guessing once in 1,024 attempts. Such a simple calculation, and the error in Nancy would have shown at once."
+    }
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "Co přesně Wood udělal",
+    "en": "What exactly Wood did"
+   },
+   "p": [
+    {
+     "cs": "V zatemněné laboratoři strávil přes tři hodiny. Nejdřív vyndal hliníkový hranol, který měl paprsky rozdělit do několika svazků, a polohy proužků se podle pozorovatelů nezměnily. Pak vyměnil kovový pilník za kus dřeva stejného tvaru. Jas prý kolísal dál.",
+     "en": "He spent over three hours in the darkened laboratory. First he removed the aluminium prism that was meant to split the rays into several beams, and according to the observers the lines stayed put. Then he swapped a metal file for a piece of wood of the same shape. The brightness supposedly kept changing."
+    }
+   ],
+   "zdroj": [
+    "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+    "https://www.skeptic.org.uk/?p=50127"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -3008,6 +3038,98 @@
     "https://en.wikipedia.org/wiki/N-ray",
     "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays"
    ]
+  },
+  {
+   "h": {
+    "cs": "Kdo za to mohl",
+    "en": "Who was to blame"
+   },
+   "p": [
+    {
+     "cs": "Podvod se neprokázal. Podle jednoho výkladu Blondlota mátl asistent, který mu všechno potvrzoval. Vypráví se i to, že asistent hlásil zmizení paprsků, když si jen myslel, že Wood hranol bere. Jak moc se na omylu podepsala národní hrdost, měřit nejde.",
+     "en": "No fraud was proven. One account says Blondlot was misled by an assistant who confirmed everything. It is also told that the assistant reported the rays gone when he merely thought Wood was taking the prism. How much national pride added to the error cannot be measured."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/N-ray",
+    "https://tes.com/magazine/archive/historic-blunders-6"
+   ],
+   "nevi": 1,
+   "pridano": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "≈ 120",
+    "en": "≈ 120"
+   },
+   "t": {
+    "cs": "vědců paprsky hlásilo",
+    "en": "scientists reported the rays"
+   }
+  },
+  {
+   "c": {
+    "cs": "≈ 300",
+    "en": "≈ 300"
+   },
+   "t": {
+    "cs": "článků o nich vyšlo",
+    "en": "papers about them were published"
+   }
+  },
+  {
+   "c": {
+    "cs": "68 %",
+    "en": "68%"
+   },
+   "t": {
+    "cs": "průměrné nadhodnocení bez zaslepení",
+    "en": "average overstatement without blinding"
+   }
+  },
+  {
+   "c": {
+    "cs": "26 let",
+    "en": "26 years"
+   },
+   "t": {
+    "cs": "žil Blondlot po odhalení",
+    "en": "Blondlot lived after the exposure"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Zaslepení",
+    "en": "Blinding"
+   },
+   "p": {
+    "cs": "účastníci pokusu nevědí, kdo nebo co patří do které skupiny",
+    "en": "people in an experiment do not know who or what belongs to which group"
+   }
+  },
+  {
+   "t": {
+    "cs": "Konfirmační zkreslení",
+    "en": "Confirmation bias"
+   },
+   "p": {
+    "cs": "sklon vidět a hledat to, co potvrzuje očekávání",
+    "en": "the tendency to see and seek what confirms an expectation"
+   }
+  },
+  {
+   "t": {
+    "cs": "Nevyvratitelné tvrzení",
+    "en": "Unfalsifiable claim"
+   },
+   "p": {
+    "cs": "výrok, který nejde žádným pokusem vyvrátit, a proto není vědecký",
+    "en": "a statement no experiment can refute, and so not a scientific one"
+   }
   }
  ],
  "otazky": [

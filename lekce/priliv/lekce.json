@@ -2601,7 +2601,17 @@
    ],
    "zdroj": [
     "https://www.tidesandcurrents.noaa.gov/restles3"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "a ≈ 2GMR / d³",
+     "en": "a ≈ 2GMR / d³"
+    },
+    "t": {
+     "cs": "G je gravitační konstanta, M hmotnost Měsíce, R poloměr Země, d vzdálenost Měsíce",
+     "en": "G is the gravitational constant, M the Moon’s mass, R the Earth’s radius, d the distance to the Moon"
+    }
+   }
   },
   {
    "h": {
@@ -2631,7 +2641,33 @@
    ],
    "zdroj": [
     "https://geo.libretexts.org/Bookshelves/Oceanography/Coastal_Dynamics_(Bosboom_and_Stive)/03%3A_Ocean_waves/3.08%3A_Propagation_of_the_tide/3.8.01%3A_Dynamic_theory_of_tides"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "c = √(g · h)",
+     "en": "c = √(g · h)"
+    },
+    "t": {
+     "cs": "rychlost dlouhé vlny v moři hlubokém h; pro h = 4 000 m vyjde 198 m/s",
+     "en": "speed of a long wave in a sea of depth h; for h = 4,000 m it gives 198 m/s"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Příliv může být i obrácený",
+    "en": "The tide can even be upside down"
+   },
+   "p": [
+    {
+     "cs": "Když je vlna pomalejší než Měsíc, nestačí mu a její odezva se opozdí o půl kmitu. Výpočet pro Zemi celou pokrytou oceánem hlubokým asi 3,8 kilometru dává u rovníku odliv přímo pod Měsícem. Obrázek dvou kopců mířících k Měsíci je tedy jen první přiblížení.",
+     "en": "When the wave is slower than the Moon it cannot keep up, and its response lags by half a cycle. A calculation for an Earth covered by an ocean about 3.8 kilometres deep gives low tide at the equator directly under the Moon. The picture of two humps pointing at the Moon is only a first approximation."
+    }
+   ],
+   "zdroj": [
+    "https://farside.ph.utexas.edu/teaching/336L/Fluid/node173.html"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -2647,6 +2683,97 @@
    "zdroj": [
     "https://journals.lib.unb.ca/index.php/ag/article/download/729/1081"
    ]
+  },
+  {
+   "h": {
+    "cs": "Denní nerovnost",
+    "en": "Diurnal inequality"
+   },
+   "p": [
+    {
+     "cs": "Měsíc většinou nestojí nad rovníkem, a tak nejsou dva po sobě jdoucí přílivy stejně vysoké. Některé pánve navíc zesilují denní složku a jiné půldenní. Proto má Mexický záliv na mnoha místech jen jeden příliv za den.",
+     "en": "The Moon is usually not above the equator, so two tides in a row are not equally high. Some basins also amplify the daily component and others the half-daily one. That is why much of the Gulf of Mexico has only one tide a day."
+    }
+   ],
+   "zdroj": [
+    "https://tidesandcurrents.noaa.gov/restles4.html",
+    "https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html"
+   ],
+   "pridano": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "1,1 × 10⁻⁶ m/s²",
+    "en": "1.1 × 10⁻⁶ m/s²"
+   },
+   "t": {
+    "cs": "slapové zrychlení od Měsíce",
+    "en": "tidal acceleration from the Moon"
+   }
+  },
+  {
+   "c": {
+    "cs": "54 cm",
+    "en": "54 cm"
+   },
+   "t": {
+    "cs": "rovnovážný příliv od Měsíce",
+    "en": "equilibrium tide from the Moon"
+   }
+  },
+  {
+   "c": {
+    "cs": "2,2 : 1",
+    "en": "2.2 : 1"
+   },
+   "t": {
+    "cs": "poměr vlivu Měsíce a Slunce",
+    "en": "Moon to Sun effect ratio"
+   }
+  },
+  {
+   "c": {
+    "cs": "12 h 25 min",
+    "en": "12 h 25 min"
+   },
+   "t": {
+    "cs": "doba mezi přílivy",
+    "en": "time between high tides"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Slapová síla",
+    "en": "Tidal force"
+   },
+   "p": {
+    "cs": "rozdíl mezi přitažlivostí v daném místě a ve středu Země",
+    "en": "the difference between the pull at a given place and at the Earth’s centre"
+   }
+  },
+  {
+   "t": {
+    "cs": "Amfidromický bod",
+    "en": "Amphidromic point"
+   },
+   "p": {
+    "cs": "místo v oceánu, kolem kterého příliv krouží a kde se hladina skoro nemění",
+    "en": "a place in the ocean that the tide circles and where the level hardly changes"
+   }
+  },
+  {
+   "t": {
+    "cs": "Skočný příliv",
+    "en": "Spring tide"
+   },
+   "p": {
+    "cs": "nejvyšší příliv v novu a v úplňku, kdy se vlivy Měsíce a Slunce sčítají",
+    "en": "the highest tide, at new and full moon, when the effects of Moon and Sun add up"
+   }
   }
  ],
  "badej": {

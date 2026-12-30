@@ -4531,7 +4531,49 @@
    "zdroj": [
     "https://en.wikipedia.org/wiki/Metacenter",
     "https://engines.egr.uh.edu/episode/1854"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "M = m · g · GM · sin φ",
+     "en": "M = m · g · GM · sin φ"
+    },
+    "t": {
+     "cs": "moment M, který loď narovnává: m je její hmotnost, GM metacentrická výška, φ náklon (platí pro malé náklony)",
+     "en": "the moment M that rights the ship: m is its mass, GM the metacentric height, φ the angle of lean (valid for small angles)"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Proč pomáhá metr šířky",
+    "en": "Why a metre of width helps"
+   },
+   "p": [
+    {
+     "cs": "Vzdálenost metacentra od středu vytlačené vody se rovná momentu setrvačnosti plochy v čáře ponoru dělenému objemem vytlačené vody. Ten moment roste s třetí mocninou šířky. Z 12 metrů na 13 stoupne asi o čtvrtinu. I malé rozšíření tak stabilitu výrazně zvýší.",
+     "en": "The distance from the centre of displaced water to the metacentre equals the second moment of the waterline area divided by the displaced volume. That moment grows with the cube of the width. From 12 metres to 13 it rises by about a quarter. So even a small widening raises stability markedly."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/Metacenter"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "Zkouška s běžícími muži",
+    "en": "The test with running men"
+   },
+   "p": [
+    {
+     "cs": "Třicet mužů po 70 kilogramech váží asi 2,1 tuny, tedy zhruba 0,2 procenta lodi. Že ji rozhoupali tak, že zkoušku museli po třetím přeběhnutí zastavit, svědčí o velmi malé stabilitě. Podobně se dnes stabilita měří, jen s přesně posunutou zátěží.",
+     "en": "Thirty men of 70 kilograms weigh about 2.1 tonnes, roughly 0.2 percent of the ship. That they rocked it so hard the test was stopped after the third run shows how little stability it had. Stability is measured in a similar way today, only with a precisely shifted weight."
+    }
+   ],
+   "zdroj": [
+    "https://www.vasamuseet.se/en/vasa-history/inquest"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -4540,7 +4582,7 @@
    },
    "p": [
     {
-     "cs": "Výtlak při vyplutí byl 1 200 až 1 250 tun. Loď nesla 48 čtyřiadvacetiliberních děl po asi 1,2 tuny. Všechna děla dohromady měla něco přes 60 tun, tedy kolem pěti procent.",
+     "cs": "Výtlak při vyplutí byl 1 200 až 1 250 tun. Loď nesla 48 čtyřiadvacetiliberních děl po asi 1,2 tuny. Všechna děla dohromady měla něco přes 60 tun, tedy kolem pěti procent.",
      "en": "The displacement at departure was 1,200 to 1,250 tonnes. The ship carried 48 twenty-four-pounders of about 1.2 tonnes each. All the guns together weighed a little over 60 tonnes, around five percent."
     }
    ],
@@ -4563,7 +4605,82 @@
    "zdroj": [
     "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
     "https://en.wikipedia.org/wiki/Vasa_(ship)"
-   ]
+   ],
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "1 200–1 250 t",
+    "en": "1,200–1,250 t"
+   },
+   "t": {
+    "cs": "výtlak při vyplutí",
+    "en": "displacement at departure"
+   }
+  },
+  {
+   "c": {
+    "cs": "120 t",
+    "en": "120 t"
+   },
+   "t": {
+    "cs": "kamenná zátěž",
+    "en": "stone ballast"
+   }
+  },
+  {
+   "c": {
+    "cs": "64",
+    "en": "64"
+   },
+   "t": {
+    "cs": "bronzových děl",
+    "en": "bronze guns"
+   }
+  },
+  {
+   "c": {
+    "cs": "32 m",
+    "en": "32 m"
+   },
+   "t": {
+    "cs": "hloubka, kde loď ležela",
+    "en": "depth at which the ship lay"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Těžiště",
+    "en": "Centre of gravity"
+   },
+   "p": {
+    "cs": "bod, ve kterém jako by působila celá váha lodi",
+    "en": "the point at which the whole weight of the ship seems to act"
+   }
+  },
+  {
+   "t": {
+    "cs": "Výtlak",
+    "en": "Displacement"
+   },
+   "p": {
+    "cs": "hmotnost vody, kterou loď vytlačí; rovná se hmotnosti lodi",
+    "en": "the mass of water a ship pushes aside; it equals the mass of the ship"
+   }
+  },
+  {
+   "t": {
+    "cs": "Zátěž (balast)",
+    "en": "Ballast"
+   },
+   "p": {
+    "cs": "těžký náklad na dně, který snižuje těžiště",
+    "en": "heavy material in the bottom that lowers the centre of gravity"
+   }
   }
  ],
  "badej": {

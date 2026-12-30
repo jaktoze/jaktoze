@@ -5956,7 +5956,33 @@
    ],
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "CO(NH₂)₂ + H₂O → 2 NH₃ + CO₂",
+     "en": "CO(NH₂)₂ + H₂O → 2 NH₃ + CO₂"
+    },
+    "t": {
+     "cs": "enzym ureáza rozloží močovinu na amoniak a oxid uhličitý; amoniak okolí odkyselí",
+     "en": "the enzyme urease splits urea into ammonia and carbon dioxide; the ammonia makes the surroundings less acidic"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Proč nestačila první studie",
+    "en": "Why the first study was not enough"
+   },
+   "p": [
+    {
+     "cs": "V roce 1982 mělo bakterii 58 ze 100 vyšetřených a všech 13 lidí s vředem na dvanáctníku. Náhodou by taková shoda vyšla asi ve 4 případech z 10 000. Vylučuje to náhodu, ne opačný směr: vřed mohl bakterii teprve připravit místo. Ve Fremantlu ji navíc mělo 43 procent zdravých dárců krve.",
+     "en": "In 1982, 58 of 100 people examined had the bacterium, including all 13 with a duodenal ulcer. By chance such a match would come up about 4 times in 10,000. That rules out chance, not the reverse direction: an ulcer might have made room for the bacterium. And in Fremantle 43 percent of healthy blood donors had it."
+    }
+   ],
+   "zdroj": [
+    "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -5965,13 +5991,29 @@
    },
    "p": [
     {
-     "cs": "U vředu na dvanáctníku shrnul přehled Cochrane 27 pokusů s 2 509 lidmi. Po léčbě se vřed vrátil u 12,9 procenta, bez ní u 64,4. U vředu v žaludku to bylo 16,3 a 52,4 procenta. Kvalitu důkazů hodnotí autoři jako nízkou.",
+     "cs": "U vředu na dvanáctníku shrnul přehled Cochrane 27 pokusů s 2 509 lidmi. Po léčbě se vřed vrátil u 12,9 procenta, bez ní u 64,4. U vředu v žaludku to bylo 16,3 a 52,4 procenta. Kvalitu důkazů hodnotí autoři jako nízkou.",
      "en": "For duodenal ulcers the Cochrane review pooled 27 trials with 2,509 people. After treatment the ulcer returned in 12.9 percent, without it in 64.4. For stomach ulcers it was 16.3 and 52.4 percent. The authors rate the quality of the evidence as low."
     }
    ],
    "zdroj": [
     "https://www.cochrane.org/evidence/CD003840_antibiotics-people-peptic-ulcers-caused-helicobacter-pylori-infection"
    ]
+  },
+  {
+   "h": {
+    "cs": "Rozhodující pokus z Perthu",
+    "en": "The deciding trial in Perth"
+   },
+   "p": [
+    {
+     "cs": "Pacienty rozdělil los a ani oni, ani lékaři nevěděli, kdo co dostává. Vřed se zahojil 92 procentům lidí, kteří se bakterie zbavili, a 61 procentům těch, kterým zůstala. Do roka se vrátil 21 a 84 procentům. Vyšlo to v roce 1988.",
+     "en": "Patients were split by lot, and neither they nor the doctors knew who got what. The ulcer healed in 92 percent of people who lost the bacterium and 61 percent of those who kept it. Within a year it returned in 21 and 84 percent. This was published in 1988."
+    }
+   ],
+   "zdroj": [
+    "https://digital.library.adelaide.edu.au/dspace/bitstream/2440/38453/2/Warren1999_MD.pdf"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -5995,13 +6037,88 @@
    },
    "p": [
     {
-     "cs": "V dánské studii se 17 525 lidmi dostalo vřed 1,2 procenta nejvíc stresovaných a 0,4 procenta nejméně stresovaných. Po započtení dalších vlivů vyšlo riziko 2,24krát vyšší. Když se počítaly jen vředy s potvrzenou diagnózou, výsledek průkazný nebyl.",
+     "cs": "V dánské studii se 17 525 lidmi dostalo vřed 1,2 procenta nejvíc stresovaných a 0,4 procenta nejméně stresovaných. Po započtení dalších vlivů vyšlo riziko 2,24krát vyšší. Když se počítaly jen vředy s potvrzenou diagnózou, výsledek průkazný nebyl.",
      "en": "In a Danish study of 17,525 people, 1.2 percent of the most stressed and 0.4 percent of the least stressed got an ulcer. After allowing for other factors the risk came out 2.24 times higher. Counting only ulcers with a confirmed diagnosis, the result was not conclusive."
     }
    ],
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126869"
-   ]
+   ],
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "12,9 % / 64,4 %",
+    "en": "12.9% / 64.4%"
+   },
+   "t": {
+    "cs": "návrat vředu po léčbě a bez ní",
+    "en": "ulcers returning with and without treatment"
+   }
+  },
+  {
+   "c": {
+    "cs": "27",
+    "en": "27"
+   },
+   "t": {
+    "cs": "pokusů v přehledu, 2 509 lidí",
+    "en": "trials in the review, 2,509 people"
+   }
+  },
+  {
+   "c": {
+    "cs": "10–15 %",
+    "en": "10–15%"
+   },
+   "t": {
+    "cs": "nakažených dostane za život vřed",
+    "en": "of the infected ever get an ulcer"
+   }
+  },
+  {
+   "c": {
+    "cs": "27 µm/s",
+    "en": "27 µm/s"
+   },
+   "t": {
+    "cs": "rychlost bakterie v hlenu",
+    "en": "speed of the bacterium in mucus"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Dvanáctník",
+    "en": "Duodenum"
+   },
+   "p": {
+    "cs": "začátek tenkého střeva hned za žaludkem",
+    "en": "the start of the small intestine, right after the stomach"
+   }
+  },
+  {
+   "t": {
+    "cs": "Dvojitě zaslepený pokus",
+    "en": "Double-blind trial"
+   },
+   "p": {
+    "cs": "ani pacient, ani lékař neví, kdo dostává skutečnou léčbu",
+    "en": "neither patient nor doctor knows who gets the real treatment"
+   }
+  },
+  {
+   "t": {
+    "cs": "Kochovy postuláty",
+    "en": "Koch’s postulates"
+   },
+   "p": {
+    "cs": "pravidla, podle kterých se dokazuje, že nemoc působí určitý mikrob",
+    "en": "rules for proving that a given microbe causes a disease"
+   }
   }
  ],
  "badej": {

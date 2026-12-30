@@ -3633,7 +3633,17 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568268",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11306597"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "s = 2d · tan(α / 2)",
+     "en": "s = 2d · tan(α / 2)"
+    },
+    "t": {
+     "cs": "velikost s, kterou úhel α zakryje ve vzdálenosti d; pro 5° a 60 cm vyjde 5,2 cm",
+     "en": "the size s that an angle α covers at distance d; for 5° and 60 cm it gives 5.2 cm"
+    }
+   }
   },
   {
    "h": {
@@ -3653,6 +3663,23 @@
   },
   {
    "h": {
+    "cs": "Živé světlovody",
+    "en": "Living light guides"
+   },
+   "p": [
+    {
+     "cs": "Světlo musí projít celou sítnicí, než dopadne na tyčinky a čípky. Pomáhají mu Müllerovy buňky, které ho vedou podobně jako optické vlákno, s malými ztrátami. Měřilo se to hlavně na očích morčat. V místě nejostřejšího vidění jsou ostatní vrstvy odsunuté stranou.",
+     "en": "Light has to pass through the whole retina before it reaches the rods and cones. Müller cells help by guiding it much like an optical fibre, with little loss. This was measured mainly in guinea pig eyes. At the spot of sharpest vision the other layers are pushed aside."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1895942",
+    "https://www.ncbi.nlm.nih.gov/books/NBK11533/"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
     "cs": "Jak mozek doplňuje",
     "en": "How the brain fills in"
    },
@@ -3669,6 +3696,39 @@
   },
   {
    "h": {
+    "cs": "Odkud se bere výplň",
+    "en": "Where the filling comes from"
+   },
+   "p": [
+    {
+     "cs": "Barva blíž k bodu, na který se díváš, zaplní asi tři čtvrtiny skvrny. Barvy shora a zdola se setkají zhruba uprostřed. Autoři nerovnost spojují s tím, že kůra mozku zobrazuje střed zorného pole zvětšeně.",
+     "en": "The colour nearer to the point you look at fills about three quarters of the spot. Colours from above and below meet roughly in the middle. The authors link this imbalance to the way the brain’s cortex magnifies the centre of the visual field."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103407/"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "První omyl objevitele",
+    "en": "The discoverer’s own mistake"
+   },
+   "p": [
+    {
+     "cs": "Mariotte v roce 1668 ze svého pokusu usoudil, že světlo nevnímá sítnice, ale cévnatka pod ní. Jean Pecquet mu odepsal, že orgánem vidění je sítnice. Pravdu měl Pecquet.",
+     "en": "From his 1668 experiment Mariotte concluded that light is sensed not by the retina but by the choroid beneath it. Jean Pecquet replied that the organ of sight is the retina. Pecquet was right."
+    }
+   ],
+   "zdroj": [
+    "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-101271/",
+    "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/edme-mariotte"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
     "cs": "Pokus z roku 2017",
     "en": "The 2017 experiment"
    },
@@ -3680,7 +3740,82 @@
    ],
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845"
-   ]
+   ],
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "5° × 7°",
+    "en": "5° × 7°"
+   },
+   "t": {
+    "cs": "přibližná velikost ve zorném poli",
+    "en": "approximate size in the visual field"
+   }
+  },
+  {
+   "c": {
+    "cs": "15–16°",
+    "en": "15–16°"
+   },
+   "t": {
+    "cs": "vzdálenost od místa, kam se díváš",
+    "en": "distance from where you look"
+   }
+  },
+  {
+   "c": {
+    "cs": "1,02 mil.",
+    "en": "1.02 m"
+   },
+   "t": {
+    "cs": "vláken zrakového nervu",
+    "en": "fibres in the optic nerve"
+   }
+  },
+  {
+   "c": {
+    "cs": "0,5 mm",
+    "en": "0.5 mm"
+   },
+   "t": {
+    "cs": "tloušťka sítnice",
+    "en": "thickness of the retina"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Terč zrakového nervu",
+    "en": "Optic disc"
+   },
+   "p": {
+    "cs": "odborný název místa, kudy nerv opouští oko",
+    "en": "the scientific name for the place where the nerve leaves the eye"
+   }
+  },
+  {
+   "t": {
+    "cs": "Gangliové buňky",
+    "en": "Ganglion cells"
+   },
+   "p": {
+    "cs": "buňky, jejichž dlouhá vlákna tvoří zrakový nerv",
+    "en": "cells whose long fibres make up the optic nerve"
+   }
+  },
+  {
+   "t": {
+    "cs": "Percepční doplňování",
+    "en": "Perceptual filling-in"
+   },
+   "p": {
+    "cs": "děj, při kterém mozek dopočítá obraz tam, kde chybí signál",
+    "en": "the process by which the brain completes an image where there is no signal"
+   }
   }
  ],
  "badej": {

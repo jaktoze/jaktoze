@@ -4058,7 +4058,50 @@
      "en": "The shape of a calm sea is called the geoid. On this surface the gravity potential, including the centrifugal part, is the same everywhere and gravity is perpendicular to it. It is compared with a smooth ellipsoid. Differences run from plus 85 to minus 106 metres. Currents, wind, temperature and salinity add a metre or two at most."
     }
    ],
-   "zdroj": "https://courses.ems.psu.edu/geog862/node/1820"
+   "zdroj": "https://courses.ems.psu.edu/geog862/node/1820",
+   "vzorec": {
+    "f": {
+     "cs": "N = T / γ",
+     "en": "N = T / γ"
+    },
+    "t": {
+     "cs": "výška geoidu N: T je odchylka gravitačního potenciálu od hladkého modelu, γ běžné tíhové zrychlení (Brunsův vzorec)",
+     "en": "geoid height N: T is the difference of the gravity potential from the smooth model, γ normal gravity (Bruns’ formula)"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Jak přesně se to měří",
+    "en": "How it is measured"
+   },
+   "p": [
+    {
+     "cs": "Družicový výškoměr pošle radarový puls a změří čas do návratu. O 106 metrů nižší hladina prodlouží cestu tam a zpět asi o 0,7 mikrosekundy. Mapa geoidu od NASA vznikla z víc než miliardy měření, která za 15 let nasbíralo 19 družic.",
+     "en": "A satellite altimeter sends a radar pulse and times its return. A surface 106 metres lower makes the round trip about 0.7 microseconds longer. NASA’s map of the geoid was built from over a billion measurements gathered by 19 satellites in 15 years."
+    }
+   ],
+   "zdroj": [
+    "https://science.nasa.gov/svs/the-geoid/",
+    "https://topex.ucsd.edu/marine_grav/explore_grav.html"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "Hladina prozradí hory na dně",
+    "en": "The surface betrays mountains below"
+   },
+   "p": [
+    {
+     "cs": "Nad podmořskou horou vysokou několik kilometrů je hladina o pár metrů výš. Z drobných hrbolů proto jde odhadnout tvar dna. Lodě se sonarem ho v době vzniku těchto map proměřily jen z několika procent.",
+     "en": "Over an undersea mountain several kilometres high the surface is a few metres higher. So the shape of the sea floor can be estimated from small bumps. When these maps were made, ships with sonar had surveyed only a few percent of it."
+    }
+   ],
+   "zdroj": [
+    "https://www.star.nesdis.noaa.gov/socd/lsa/AltBathy"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -4075,6 +4118,19 @@
   },
   {
    "h": {
+    "cs": "Záleží na měřítku",
+    "en": "It depends on the yardstick"
+   },
+   "p": [
+    {
+     "cs": "Geofyzik Petar Glišović a jeho tým srovnali geoid s jiným modelem Země a nejhlubší prohlubeň jim vyšla u Antarktidy. Gravitace je přitom pořád stejná, změnila se jen plocha, od které se měří.",
+     "en": "The geophysicist Petar Glišović and his team compared the geoid with a different model of the Earth, and the deepest low came out near Antarctica. Gravity is the same, only the reference surface changed."
+    }
+   ],
+   "zdroj": "https://eos.org/articles/scientists-remap-earths-gravity"
+  },
+  {
+   "h": {
     "cs": "Co na studii nesedí",
     "en": "What does not fit"
    },
@@ -4087,20 +4143,82 @@
    "zdroj": [
     "https://www.accuweather.com/en/weather-news/there-is-a-gravity-hole-in-the-indian-ocean-and-scientists-now-think-they-know-why/1564099",
     "https://gfzpublic.gfz-potsdam.de/pubman/item/item_5015790_2/component/file_5015844/5015790.pdf"
-   ]
+   ],
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "−106 m",
+    "en": "−106 m"
+   },
+   "t": {
+    "cs": "nejnižší místo geoidu",
+    "en": "lowest point of the geoid"
+   }
   },
   {
-   "h": {
-    "cs": "Záleží na měřítku",
-    "en": "It depends on the yardstick"
+   "c": {
+    "cs": "+85 m",
+    "en": "+85 m"
    },
-   "p": [
-    {
-     "cs": "Geofyzik Petar Glišović a jeho tým srovnali geoid s jiným modelem Země a nejhlubší prohlubeň jim vyšla u Antarktidy. Gravitace je přitom pořád stejná, změnila se jen plocha, od které se měří.",
-     "en": "The geophysicist Petar Glišović and his team compared the geoid with a different model of the Earth, and the deepest low came out near Antarctica. Gravity is the same, only the reference surface changed."
-    }
-   ],
-   "zdroj": "https://eos.org/articles/scientists-remap-earths-gravity"
+   "t": {
+    "cs": "nejvyšší místo geoidu",
+    "en": "highest point of the geoid"
+   }
+  },
+  {
+   "c": {
+    "cs": "0,005 %",
+    "en": "0.005%"
+   },
+   "t": {
+    "cs": "o kolik je tam slabší tíže",
+    "en": "how much weaker gravity is there"
+   }
+  },
+  {
+   "c": {
+    "cs": "3 mil. km²",
+    "en": "3 m km²"
+   },
+   "t": {
+    "cs": "plocha prohlubně",
+    "en": "area of the low"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Geoid",
+    "en": "Geoid"
+   },
+   "p": {
+    "cs": "tvar, který by mělo klidné moře pod vlivem tíže a otáčení Země",
+    "en": "the shape a calm sea would take under gravity and the Earth’s rotation"
+   }
+  },
+  {
+   "t": {
+    "cs": "Elipsoid",
+    "en": "Ellipsoid"
+   },
+   "p": {
+    "cs": "hladká, u pólů zploštělá koule, se kterou se geoid porovnává",
+    "en": "a smooth ball flattened at the poles, used as the reference for the geoid"
+   }
+  },
+  {
+   "t": {
+    "cs": "Zemský plášť",
+    "en": "Mantle"
+   },
+   "p": {
+    "cs": "vrstva horkých hornin mezi kůrou a jádrem, která se velmi pomalu převaluje",
+    "en": "the layer of hot rock between crust and core, which churns very slowly"
+   }
   }
  ]
 }

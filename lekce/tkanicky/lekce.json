@@ -3607,7 +3607,34 @@
    ],
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "F = m · a",
+     "en": "F = m · a"
+    },
+    "t": {
+     "cs": "konec těžký 3 gramy při 7 g táhne silou asi 0,2 newtonu, jako by na něm viselo 21 gramů",
+     "en": "an end weighing 3 grams at 7 g pulls with about 0.2 newtons, as if 21 grams hung from it"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Jak se příčiny oddělily",
+    "en": "How the causes were separated"
+   },
+   "p": [
+    {
+     "cs": "Samotné kývání nohou uzel nerozvázalo a samotné dupání také ne. Na kyvadle s nárazem a se závažím 3 gramy na každém konci povolil slabý uzel vždycky, pevný v 8 případech z 15. Náraz i tah konců tedy musí působit zároveň.",
+     "en": "Swinging the leg alone did not untie the knot, nor did stamping alone. On a pendulum with an impact and a 3-gram weight on each end, the weak knot failed every time and the strong one in 8 cases out of 15. So the impact and the pull of the ends must act together."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684",
+    "https://me.berkeley.edu/news/me-graduate-students-team-oreilly-lab-test-their-shoe-string-theory/"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -3638,7 +3665,82 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684",
     "https://www.pbs.org/newshour/science/science-behind-shoelace-knot-doomed-fail"
-   ]
+   ],
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "6–8 g",
+    "en": "6–8 g"
+   },
+   "t": {
+    "cs": "náraz na uzel při dopadu",
+    "en": "jolt on the knot at landing"
+   }
+  },
+  {
+   "c": {
+    "cs": "900 / s",
+    "en": "900 / s"
+   },
+   "t": {
+    "cs": "snímků kamery",
+    "en": "camera frames"
+   }
+  },
+  {
+   "c": {
+    "cs": "1–2 kroky",
+    "en": "1–2 strides"
+   },
+   "t": {
+    "cs": "trvá samotné rozvázání",
+    "en": "the untying itself takes"
+   }
+  },
+  {
+   "c": {
+    "cs": "8 z 15",
+    "en": "8 of 15"
+   },
+   "t": {
+    "cs": "pokusů, kdy povolil i pevný uzel",
+    "en": "trials in which even the strong knot failed"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Přetížení (g)",
+    "en": "G-force"
+   },
+   "p": {
+    "cs": "kolikrát větší tíhu věc cítí než v klidu na zemi",
+    "en": "how many times more weight a thing feels than at rest on the ground"
+   }
+  },
+  {
+   "t": {
+    "cs": "Kladná zpětná vazba",
+    "en": "Positive feedback"
+   },
+   "p": {
+    "cs": "děj, jehož výsledek ho dál zesiluje, takže se rozjede lavinovitě",
+    "en": "a process whose result strengthens it further, so it runs away"
+   }
+  },
+  {
+   "t": {
+    "cs": "Tření",
+    "en": "Friction"
+   },
+   "p": {
+    "cs": "odpor mezi povrchy; roste s tím, jak silně se k sobě tisknou",
+    "en": "the resistance between surfaces; it grows with how hard they press together"
+   }
   }
  ],
  "otazky": [

@@ -21,11 +21,13 @@ for k in "id barvy datum obor titul uvod stitky zahada kratce nakres text prikla
     if k not in L: err(f"chybí část {k}")
 ST = ["historie"] + re.findall(r"'([^']+)':'#", re.search(r"'slavné omyly a objevy':'#\w+',(.*?)\}", open(pathlib.Path(D).resolve().parents[1] / "index.html", encoding="utf-8").read())[1])
 if "hloubka" in L:
-    if not 2 <= len(L["hloubka"]) <= 4: err("hloubka: 2 až 4 části")
+    if not 4 <= len(L["hloubka"]) <= 7: err("hloubka: 4 až 7 částí")
+    if len(L.get("hcisla", [])) != 4: err("hcisla: mají být 4 čísla")
+    if not 3 <= len(L.get("pojmy", [])) <= 5: err("pojmy: 3 až 5 pojmů")
     for i, o in enumerate(L["hloubka"]):
         n = sum(len(p["cs"].split()) for p in o["p"])
         if not 15 <= n <= 75: err(f"hloubka {i+1}: {n} slov, má být 15 až 75")
-        if not o.get("zdroj") and "výpočet" not in " ".join(p["cs"] for p in o["p"]) and not re.search(r"krychle|výpočt", " ".join(p["cs"] for p in o["p"]).lower()): err(f"hloubka {i+1}: chybí zdroj")
+        if not o.get("zdroj") and "výpočet" not in " ".join(p["cs"] for p in o["p"]) and not re.search(r"krychle|výpoč", " ".join(p["cs"] for p in o["p"]).lower()): err(f"hloubka {i+1}: chybí zdroj")
 if "stitky" in L:
     s = [x.get("cs") for x in L["stitky"]]
     if not 1 <= len(s) <= 2 or len(set(s)) != len(s): err("stitky: jeden nebo dva různé")

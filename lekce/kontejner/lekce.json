@@ -8506,13 +8506,39 @@
    },
    "p": [
     {
-     "cs": "Americká studie počítala trasu 3 000 mil a 10 000 tun týdně. Běžná loď by byla 12,5 dne na moři a 8,5 v přístavu, kontejnerová 12 a 2. Přeprava tuny vyšla asi o 45 procent levněji.",
+     "cs": "Americká studie počítala trasu 3 000 mil a 10 000 tun týdně. Běžná loď by byla 12,5 dne na moři a 8,5 v přístavu, kontejnerová 12 a 2. Přeprava tuny vyšla asi o 45 procent levněji.",
      "en": "An American study modelled a 3,000-mile route with 10,000 tons a week. An ordinary ship would spend 12.5 days at sea and 8.5 in port, a container ship 12 and 2. Moving a ton came out about 45 percent cheaper."
     }
    ],
    "zdroj": [
     "https://nap.nationalacademies.org/read/18522/chapter/6"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "počet lodí = doba oběhu / 7 dní",
+     "en": "number of ships = round trip / 7 days"
+    },
+    "t": {
+     "cs": "aby každý týden jedna vyplula: 21 / 7 = 3 běžné lodě, 14 / 7 = 2 kontejnerové",
+     "en": "so that one leaves every week: 21 / 7 = 3 ordinary ships, 14 / 7 = 2 container ships"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Co lodě zdražovalo",
+    "en": "What made shipping dear"
+   },
+   "p": [
+    {
+     "cs": "V téže studii tvořila manipulace s nákladem 69 procent nákladů běžné lodi. Kontejnerová loď byla asi o milion dolarů dražší a potřebovala 2 100 beden za 4,2 milionu. I tak se vyplatila, protože většinu času plula. Studie počítala s loděmi plnými na 85 procent jedním směrem a na 50 zpátky.",
+     "en": "In the same study cargo handling made up 69 percent of an ordinary ship’s costs. The container ship was about a million dollars dearer and needed 2,100 boxes for 4.2 million. It still paid off, because it spent most of its time sailing. The study assumed ships 85 percent full one way and 50 percent on the way back."
+    }
+   ],
+   "zdroj": [
+    "https://nap.nationalacademies.org/read/18522/chapter/6"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -8547,6 +8573,22 @@
   },
   {
    "h": {
+    "cs": "Proč doprava hned nezlevnila",
+    "en": "Why shipping did not get cheaper at once"
+   },
+   "p": [
+    {
+     "cs": "V 70. letech ceny lodní dopravy rostly spolu s cenou paliva a s přístavními poplatky. David Hummels proto odděluje, co způsobily kontejnery, a soudí, že náklady snižovaly, jen je přebilo zdražení. Úspora času se navíc v ceně za tunu vůbec neukáže.",
+     "en": "In the 1970s shipping prices rose along with fuel prices and port charges. David Hummels therefore separates out what containers did and concludes that they cut costs, but were outweighed by the rises. Time saved does not show up in the price per ton at all."
+    }
+   ],
+   "zdroj": [
+    "https://business.purdue.edu/faculty/hummelsd/papers/hummels%20jep%20rewrite%20final%20with%20tables.pdf"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
     "cs": "Vzrostl díky nim obchod?",
     "en": "Did they make trade grow?"
    },
@@ -8558,7 +8600,82 @@
    ],
    "zdroj": [
     "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"
-   ]
+   ],
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "1,7 → 30 t/h",
+    "en": "1.7 → 30 t/h"
+   },
+   "t": {
+    "cs": "práce v přístavu, 1965 a 1970/71",
+    "en": "port output, 1965 and 1970/71"
+   }
+  },
+  {
+   "c": {
+    "cs": "−45 %",
+    "en": "−45%"
+   },
+   "t": {
+    "cs": "vypočtená cena přepravy tuny",
+    "en": "calculated cost of moving a ton"
+   }
+  },
+  {
+   "c": {
+    "cs": "48,7 %",
+    "en": "48.7%"
+   },
+   "t": {
+    "cs": "podíl přístavů na ceně cesty",
+    "en": "share of ports in the journey’s cost"
+   }
+  },
+  {
+   "c": {
+    "cs": "122 ze 157",
+    "en": "122 of 157"
+   },
+   "t": {
+    "cs": "zemí s kontejnery do roku 1983",
+    "en": "countries with containers by 1983"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Kusový náklad",
+    "en": "Break-bulk cargo"
+   },
+   "p": {
+    "cs": "zboží nakládané po jednotlivých kusech, pytlích a sudech",
+    "en": "goods loaded piece by piece, in sacks and barrels"
+   }
+  },
+  {
+   "t": {
+    "cs": "Intermodální doprava",
+    "en": "Intermodal transport"
+   },
+   "p": {
+    "cs": "přeprava stejné bedny více druhy dopravy bez překládání zboží",
+    "en": "moving the same box by several kinds of transport without repacking"
+   }
+  },
+  {
+   "t": {
+    "cs": "Rohový prvek",
+    "en": "Corner casting"
+   },
+   "p": {
+    "cs": "normovaný kovový roh, za který se kontejner zvedá a zamyká",
+    "en": "a standard metal corner by which a container is lifted and locked"
+   }
   }
  ],
  "badej": {

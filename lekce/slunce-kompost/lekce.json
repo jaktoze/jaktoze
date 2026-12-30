@@ -2448,7 +2448,34 @@
    ],
    "zdroj": [
     "https://en.wikipedia.org/wiki/Solar_core"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "4 ¹H → ⁴He + 2 e⁺ + 2 ν + 26,7 MeV",
+     "en": "4 ¹H → ⁴He + 2 e⁺ + 2 ν + 26.7 MeV"
+    },
+    "t": {
+     "cs": "čtyři jádra vodíku se postupně spojí na helium; 2 e⁺ jsou pozitrony, 2 ν neutrina",
+     "en": "four hydrogen nuclei join step by step into helium; 2 e⁺ are positrons, 2 ν neutrinos"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Proč rozhoduje velikost",
+    "en": "Why size decides"
+   },
+   "p": [
+    {
+     "cs": "Teplo vzniká v objemu, který roste s třetí mocninou poloměru, a uniká povrchem, který roste s druhou. Na každý metr čtvereční povrchu tak připadne výkon úměrný poloměru. Slunce s poloměrem 700 000 kilometrů proto musí svítit žhavým povrchem, i když jeho hmota topí slabě.",
+     "en": "Heat is made in the volume, which grows with the cube of the radius, and escapes through the surface, which grows with the square. So the power through each square metre grows in proportion to the radius. With a radius of 700,000 kilometres the Sun must have a glowing surface, even though its matter heats only weakly."
+    }
+   ],
+   "zdroj": [
+    "https://scienceblogs.com/builtonfacts/2009/01/26/star-light-star-bright",
+    "https://en.wikipedia.org/wiki/Solar_core"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -2457,7 +2484,7 @@
    },
    "p": [
     {
-     "cs": "Člověk se 100 watty a objemem 0,07 metru krychlového vychází na 1 430 wattů na metr krychlový, tedy pětkrát víc než střed Slunce. Na kilogram je to asi 1,4 wattu proti 0,0018, rozdíl je zhruba osmisetnásobný.",
+     "cs": "Člověk se 100 watty a objemem 0,07 metru krychlového vychází na 1 430 wattů na metr krychlový, tedy pětkrát víc než střed Slunce. Na kilogram je to asi 1,4 wattu proti 0,0018, rozdíl je zhruba osmisetnásobný.",
      "en": "A person giving 100 watts from 0.07 cubic metres comes to 1,430 watts per cubic metre, five times the centre of the Sun. Per kilogram it is about 1.4 watts against 0.0018, roughly an eight-hundredfold difference."
     }
    ],
@@ -2465,6 +2492,22 @@
     "https://c21.phas.ubc.ca/article/heat-balance-in-the-human-body-2",
     "https://en.wikipedia.org/wiki/Solar_core"
    ]
+  },
+  {
+   "h": {
+    "cs": "Náhodná cesta světla",
+    "en": "The random walk of light"
+   },
+   "p": [
+    {
+     "cs": "Světlo v jádru urazí jen kousek, než ho hmota pohltí nebo rozptýlí, a pokračuje náhodným směrem. Při náhodné chůzi roste vzdálenost jen s odmocninou počtu kroků. Proto odhad vychází na 170 000 let, i když přímo by cesta trvala pár sekund.",
+     "en": "In the core light travels only a tiny way before matter absorbs or scatters it, and it goes on in a random direction. In a random walk the distance grows only with the square root of the number of steps. That is why the estimate is 170,000 years, though the direct trip would take a couple of seconds."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/Solar_core"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -2495,6 +2538,98 @@
    "zdroj": [
     "https://iter.org/node/18506"
    ]
+  },
+  {
+   "h": {
+    "cs": "Čísla z modelu, ne z měření",
+    "en": "Figures from a model, not a measurement"
+   },
+   "p": [
+    {
+     "cs": "Do středu Slunce teploměr nedostaneme. Hodnoty 276,5 wattu a 15 milionů stupňů počítají modely stavby Slunce. Srovnání s kompostem je jen řádové: výkon hromady silně závisí na složení a na teplotě, moc horká si své bakterie zabije.",
+     "en": "We cannot get a thermometer into the centre of the Sun. The values of 276.5 watts and 15 million degrees are computed by models of its structure. The compost comparison is only rough: a heap’s output depends strongly on what is in it and on its temperature, and one that is too hot kills its own bacteria."
+    }
+   ],
+   "zdroj": [
+    "https://what-if.xkcd.com/148",
+    "https://en.wikipedia.org/wiki/Solar_core"
+   ],
+   "nevi": 1,
+   "pridano": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "276,5 W/m³",
+    "en": "276.5 W/m³"
+   },
+   "t": {
+    "cs": "výkon ve středu Slunce",
+    "en": "power at the centre of the Sun"
+   }
+  },
+  {
+   "c": {
+    "cs": "150 g/cm³",
+    "en": "150 g/cm³"
+   },
+   "t": {
+    "cs": "hustota ve středu",
+    "en": "density at the centre"
+   }
+  },
+  {
+   "c": {
+    "cs": "3,86 × 10²⁶ W",
+    "en": "3.86 × 10²⁶ W"
+   },
+   "t": {
+    "cs": "celkový výkon Slunce",
+    "en": "total output of the Sun"
+   }
+  },
+  {
+   "c": {
+    "cs": "170 000 let",
+    "en": "170,000 years"
+   },
+   "t": {
+    "cs": "odhad cesty světla z jádra",
+    "en": "estimated journey of light from the core"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Jaderná fúze",
+    "en": "Nuclear fusion"
+   },
+   "p": {
+    "cs": "spojení lehkých jader v těžší, při kterém se uvolní energie",
+    "en": "the joining of light nuclei into a heavier one, which releases energy"
+   }
+  },
+  {
+   "t": {
+    "cs": "Hydrostatická rovnováha",
+    "en": "Hydrostatic equilibrium"
+   },
+   "p": {
+    "cs": "stav, kdy tlak zevnitř přesně drží tíhu vrstev nad ním",
+    "en": "a state in which pressure from inside exactly holds up the layers above"
+   }
+  },
+  {
+   "t": {
+    "cs": "Deuterium a tritium",
+    "en": "Deuterium and tritium"
+   },
+   "p": {
+    "cs": "těžší druhy vodíku s jedním a dvěma neutrony navíc",
+    "en": "heavier kinds of hydrogen with one and two extra neutrons"
+   }
   }
  ],
  "otazky": [

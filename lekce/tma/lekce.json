@@ -4832,7 +4832,34 @@
    "zdroj": [
     "https://courses.ems.psu.edu/astro801/content/l10_p2.html",
     "https://www.aldebaran.cz/produkty/tma/11_18.pdf"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "dF = n · 4πr² dr · L / (4πr²) = n · L dr",
+     "en": "dF = n · 4πr² dr · L / (4πr²) = n · L dr"
+    },
+    "t": {
+     "cs": "n je hustota hvězd, L zářivý výkon jedné; vzdálenost r se vykrátí",
+     "en": "n is the density of stars, L the output of one; the distance r cancels out"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Jak daleko by musel pohled dohlédnout",
+    "en": "How far a line of sight would have to go"
+   },
+   "p": [
+    {
+     "cs": "Je to stejné jako v lese: průměrná vzdálenost, než pohled narazí na překážku, je převrácená hodnota počtu překážek na objem krát jejich plochy. Hvězdy jsou malé a řídké. Podle hrubého odhadu by pohled musel dosáhnout přes bilionkrát dál, než kam vidíme.",
+     "en": "It is the same as in a forest: the average distance before a line of sight hits something is one over the number of obstacles per volume times their area. Stars are small and sparse. By a rough estimate the view would have to reach over a trillion times further than we can see."
+    }
+   ],
+   "zdroj": [
+    "https://www.aldebaran.cz/produkty/tma/11_18.pdf",
+    "https://courses.ems.psu.edu/astro801/content/l10_p2.html"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -4856,7 +4883,7 @@
    },
    "p": [
     {
-     "cs": "Světlo galaxií zeslabí rozpínání jen dvakrát až třikrát. Podstatné je u reliktního záření. To vzniklo asi 380 000 let po počátku při teplotě kolem 3 000 kelvinů a dnes má 2,7 kelvinu.",
+     "cs": "Světlo galaxií zeslabí rozpínání jen dvakrát až třikrát. Podstatné je u reliktního záření. To vzniklo asi 380 000 let po počátku při teplotě kolem 3 000 kelvinů a dnes má 2,7 kelvinu.",
      "en": "Expansion dims the light of galaxies only two to three times. It matters for the cosmic microwave background. That arose about 380,000 years after the beginning at around 3,000 kelvins and today is at 2.7 kelvins."
     }
    ],
@@ -4879,6 +4906,114 @@
    "zdroj": [
     "https://arxiv.org/pdf/2407.06273"
    ]
+  },
+  {
+   "h": {
+    "cs": "Kdo na to přišel před Olbersem",
+    "en": "Who thought of it before Olbers"
+   },
+   "p": [
+    {
+     "cs": "Johannes Kepler o tmavé obloze psal už v roce 1610 a bral ji jako důkaz, že vesmír není nekonečný. Vrstvy hvězd použil začátkem 18. století Edmond Halley. Že prach nepomůže, protože by se sám rozzářil, namítl John Herschel.",
+     "en": "Johannes Kepler wrote about the dark sky as early as 1610 and took it as a sign that the universe is not infinite. Edmond Halley used shells of stars in the early 18th century. John Herschel objected that dust would not help, because it would start to glow itself."
+    }
+   ],
+   "zdroj": [
+    "https://aether.lbl.gov/www/classes/p10/Olbers.html",
+    "https://www.uwa.edu.au/news/Article/2023/June/Why-is-the-sky-dark-at-night-The-200-year-history-of-a-question-that-transformed-our-understanding-of-th"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "Je vesmír nekonečný?",
+    "en": "Is the universe infinite?"
+   },
+   "p": [
+    {
+     "cs": "Neví se. Vysvětlení tmavé oblohy ale funguje v obou případech, protože rozhoduje jen to, jak dlouho hvězdy svítí a jak daleko od nás za tu dobu světlo doletělo.",
+     "en": "Nobody knows. But the explanation of the dark sky works either way, because all that counts is how long stars have been shining and how far their light has travelled in that time."
+    }
+   ],
+   "zdroj": [
+    "https://ned.ipac.caltech.edu/level5/March06/Overduin/Overduin3.html"
+   ],
+   "nevi": 1,
+   "pridano": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "13,8 mld. let",
+    "en": "13.8 bn years"
+   },
+   "t": {
+    "cs": "stáří vesmíru",
+    "en": "age of the universe"
+   }
+  },
+  {
+   "c": {
+    "cs": "46 mld. sv. let",
+    "en": "46 bn light years"
+   },
+   "t": {
+    "cs": "dnešní vzdálenost hranice, odkud světlo dorazilo",
+    "en": "present distance of the edge light has reached us from"
+   }
+  },
+  {
+   "c": {
+    "cs": "10²² až 10²⁴",
+    "en": "10²² to 10²⁴"
+   },
+   "t": {
+    "cs": "hvězd ve viditelném vesmíru",
+    "en": "stars in the visible universe"
+   }
+  },
+  {
+   "c": {
+    "cs": "2,7 K",
+    "en": "2.7 K"
+   },
+   "t": {
+    "cs": "teplota reliktního záření",
+    "en": "temperature of the background radiation"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Olbersův paradox",
+    "en": "Olbers’ paradox"
+   },
+   "p": {
+    "cs": "rozpor mezi tmavou nocí a představou nekonečného věčného vesmíru",
+    "en": "the clash between a dark night and the idea of an infinite, eternal universe"
+   }
+  },
+  {
+   "t": {
+    "cs": "Reliktní záření",
+    "en": "Cosmic microwave background"
+   },
+   "p": {
+    "cs": "nejstarší světlo ve vesmíru, dnes v podobě mikrovln",
+    "en": "the oldest light in the universe, today in the form of microwaves"
+   }
+  },
+  {
+   "t": {
+    "cs": "Rudý posuv",
+    "en": "Redshift"
+   },
+   "p": {
+    "cs": "prodloužení vlnové délky světla rozpínáním prostoru",
+    "en": "the stretching of light’s wavelength by the expansion of space"
+   }
   }
  ],
  "badej": {

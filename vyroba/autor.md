@@ -32,7 +32,9 @@ Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. 
 
 - **zahada:** otázka „Co myslíš?“ pro učitele. Je jen v PDF, v prezentaci a na stránce pro vyhledávače, v lekci na webu se neukazuje, takže na ni text neodkazuje. `otazka` má nejvýš 18 slov. Šest možností po nejvýš 8 slovech, první je správná, ostatní jsou omyly, kterým lidé opravdu věří, a mají `proc`. Správná nesmí být nápadně nejdelší. `odpoved` je jedna až tři věty, které řeknou proč.
 - **kratce:** tři věty, jak by to člověk řekl nahlas kamarádovi, každá nejvýš 18 slov. Na webu jsou na konci lekce v bublině „Jak to říct kamarádovi“ a čtou se jako jeden souvislý odstavec. Obyčejná mluva, žádná odborná slova, co se stalo nebo proč to tak je. Musí dávat smysl i někomu, kdo lekci nečetl.
-- **hloubka:** 2 až 4 části pro toho, kdo to chce vědecky (na webu sbalené pod „Vědecky a do hloubky“). Každá má krátký nadpis `h`, jeden odstavec `p` (15 až 75 slov) a `zdroj` (odkaz nebo seznam odkazů). Tady patří odborné názvy, vzorce, přesná čísla, podmínky pokusu, spory mezi vědci a meze studií. Neopakuj hlavní text a nic si nevymýšlej.
+- **hloubka:** vědecká verze pro toho, kdo chce víc (na webu sbalená pod „Vědecky a do hloubky“). 4 až 7 částí, každá má krátký nadpis `h`, jeden odstavec `p` (15 až 75 slov) a `zdroj` (seznam odkazů, u vlastního výpočtu může chybět). Jdi opravdu do hloubky: jak se to měřilo a na kolika případech, proč to tak vychází, co autoři vyloučili, kde model neplatí. Kde se to hodí, přidej `vzorec` (`f` zápis obyčejnými znaky, `t` co která značka znamená a kolik po dosazení vyjde). Poslední část, kde se vědci přou nebo se něco neví, označ `"nevi":1`. Neopakuj hlavní text a nic si nevymýšlej. Vzorec i dosazení si přepočítej.
+- **hcisla:** přesně 4 klíčová čísla k vědecké verzi, `c` číslo s jednotkou, `t` krátký popis.
+- **pojmy:** 3 až 5 odborných pojmů s vysvětlením na jednu větu.
 - **nakres:** 5 nebo 6 kroků, které provází kresba. Každý má `popis` (nejvýš 20 slov, co se právě změnilo a proč) a `lenoch`.
 - **lenoch:** verze pro lidi, kteří nechtějí číst. Jedna věta na krok, nejvýš 14 slov, běžná slova, žádné pojmy. Kdo uvidí jen kresbu a těchto 5 nebo 6 vět, musí pochopit hlavní myšlenku a nesmí si odnést nic nepravdivého.
 - **text:** **stručně:** 60 až 170 slov česky, 75 až 230 anglicky, 2 až 4 oddíly po jednom nebo dvou krátkých odstavcích. `h` je krátký věcný nadpis. Radši méně myšlenek a pořádně. **Nic v lekci není dvakrát.** Co ukázal nákres, to text, příklad ani jiný pohled nezopakuje. Stejný pokus, číslo ani příběh se nesmí objevit na dvou místech a doma dělaný pokus je jen v části Zkus si to. Přidej jen to, co v nákresu není: čísla, jak se na to přišlo, výjimky a co z toho plyne.
@@ -60,7 +62,7 @@ Odpověz jen jedním JSON, bez textu okolo. Uvozovky uvnitř textu piš české 
  "id":"", "barvy":{"pozadi":"#…","pozadi2":"#…","akcent":"#…"}, "datum":"", "obor":{}, "stitky":[{},{}], "titul":{}, "uvod":{},
  "zahada":{"otazka":{}, "moznosti":[{"t":{}},{"t":{},"proc":{}}], "odpoved":{}},
  "kratce":[{},{},{}],
- "hloubka":[{"h":{},"p":[{}],"zdroj":["https://…"]}],
+ "hloubka":[{"h":{},"p":[{}],"zdroj":["https://…"],"vzorec":{"f":{},"t":{}},"nevi":1}], "hcisla":[{"c":{},"t":{}}], "pojmy":[{"t":{},"p":{}}],
  "nakres":{"kroky":[{"popis":{},"lenoch":{}}]},
  "text":[{"h":{},"p":[{},{}]}],
  "priklad":{"h":{},"p":[{},{}]},

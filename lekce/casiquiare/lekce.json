@@ -3481,13 +3481,29 @@
    },
    "p": [
     {
-     "cs": "Místu, kde se řeka dělí do dvou povodí, se říká bifurkace. Když jedna řeka druhé postupně převezme tok, je to načepování neboli říční pirátství. Podle Stokesové, Goldberga a Perrona tak Orinoko přijde asi o 40 000 kilometrů čtverečních horního povodí.",
+     "cs": "Místu, kde se řeka dělí do dvou povodí, se říká bifurkace. Když jedna řeka druhé postupně převezme tok, je to načepování neboli říční pirátství. Podle Stokesové, Goldberga a Perrona tak Orinoko přijde asi o 40 000 kilometrů čtverečních horního povodí.",
      "en": "A place where a river splits into two basins is called a bifurcation. When one river gradually takes over the course of another, it is river capture or stream piracy. According to Stokes, Goldberg and Perron, the Orinoco will lose about 40,000 square kilometres of its upper basin this way."
     }
    ],
    "zdroj": [
     "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf"
    ]
+  },
+  {
+   "h": {
+    "cs": "Proč strmější řeka vyhrává",
+    "en": "Why the steeper river wins"
+   },
+   "p": [
+    {
+     "cs": "Schopnost řeky odnášet materiál roste s průtokem a se sklonem. Rameno s větším spádem proto koryto prohlubuje, zatímco mírnější Orinoko pod rozdvojením písek a bahno ukládá. Dno se tam zvedá a do strmějšího ramene teče čím dál větší podíl vody.",
+     "en": "A river’s power to carry material grows with its flow and its slope. So the branch with the bigger drop deepens its bed, while the gentler Orinoco below the fork lays down sand and mud. Its bed rises, and a growing share of water goes into the steeper branch."
+    }
+   ],
+   "zdroj": [
+    "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -3502,7 +3518,49 @@
    ],
    "zdroj": [
     "https://www.mdpi.com/2073-4441/11/10/2068/htm"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "sklon = 21 m / 356 400 m = 0,0059 %",
+     "en": "slope = 21 m / 356,400 m = 0.0059%"
+    },
+    "t": {
+     "cs": "rovina, na které voda sotva teče",
+     "en": "a plain on which water barely flows"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Vzácně viditelný děj",
+    "en": "A process rarely seen"
+   },
+   "p": [
+    {
+     "cs": "Povodí se takhle přetahují běžně, většinou to ale známe jen ze stop v krajině. Amazonka podle studie získala dřívějšími změnami toku asi 250 000 kilometrů čtverečních. Casiquiare ukazuje děj uprostřed. V Kanadě naopak ústup ledovce přesměroval řeku Slims během pár dní.",
+     "en": "Rivers take over each other’s basins like this quite commonly, but mostly we know it only from traces in the landscape. According to the study the Amazon gained about 250,000 square kilometres through earlier shifts. The Casiquiare shows the process midway. In Canada, by contrast, a retreating glacier rerouted the Slims River within days."
+    }
+   ],
+   "zdroj": [
+    "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "Kdy voda stoupá a klesá",
+    "en": "When the water rises and falls"
+   },
+   "p": [
+    {
+     "cs": "U rozdvojení naměřili různé výpravy od 127 do 720 metrů krychlových za sekundu, podle období. Voda cestu urazí při stoupající hladině asi za tři dny. V době sucha je řeka u Venados skoro bez vody a plavbu brzdí osm skalnatých prahů.",
+     "en": "At the fork different expeditions measured from 127 to 720 cubic metres per second, depending on the season. When the level is rising the water makes the trip in about three days. In the dry season the river near Venados is almost empty, and eight rocky sills hinder navigation."
+    }
+   ],
+   "zdroj": [
+    "https://www.mdpi.com/2073-4441/11/10/2068/htm"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -3517,7 +3575,82 @@
    ],
    "zdroj": [
     "https://www.mdpi.com/2073-4441/11/10/2068/htm"
-   ]
+   ],
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "356,4 km",
+    "en": "356.4 km"
+   },
+   "t": {
+    "cs": "délka",
+    "en": "length"
+   }
+  },
+  {
+   "c": {
+    "cs": "6 cm/km",
+    "en": "6 cm/km"
+   },
+   "t": {
+    "cs": "průměrný spád",
+    "en": "average slope"
+   }
+  },
+  {
+   "c": {
+    "cs": "7,6×",
+    "en": "7.6×"
+   },
+   "t": {
+    "cs": "o kolik řeka cestou zesílí",
+    "en": "how much the river grows"
+   }
+  },
+  {
+   "c": {
+    "cs": "pH 5,87 → 4,2",
+    "en": "pH 5.87 → 4.2"
+   },
+   "t": {
+    "cs": "jak voda zkyselá",
+    "en": "how acidic the water gets"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Povodí",
+    "en": "River basin"
+   },
+   "p": {
+    "cs": "území, ze kterého všechna voda stéká do jedné řeky",
+    "en": "the area from which all water runs into one river"
+   }
+  },
+  {
+   "t": {
+    "cs": "Bifurkace",
+    "en": "Bifurcation"
+   },
+   "p": {
+    "cs": "rozdvojení řeky do dvou různých povodí",
+    "en": "the splitting of a river into two different basins"
+   }
+  },
+  {
+   "t": {
+    "cs": "Černá voda",
+    "en": "Blackwater"
+   },
+   "p": {
+    "cs": "kyselá voda chudá na živiny, zbarvená látkami z tlejících rostlin",
+    "en": "acidic, nutrient-poor water coloured by substances from decaying plants"
+   }
   }
  ],
  "otazky": [

@@ -2549,7 +2549,33 @@
    ],
    "zdroj": [
     "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "natažení ≈ délka skoku + 50 ms",
+     "en": "stretch ≈ jump duration + 50 ms"
+    },
+    "t": {
+     "cs": "pro skok 22°: 72 + 50 = 122 ms, naměřeno 1 000 − 880 = 120 ms",
+     "en": "for a 22° jump: 72 + 50 = 122 ms, measured 1,000 − 880 = 120 ms"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Kdy klam zmizí",
+    "en": "When the illusion vanishes"
+   },
+   "p": [
+    {
+     "cs": "V pokusu s 22 lidmi se počítadlo během skoku očí někdy posunulo. Když si toho lidé všimli, klam zmizel. Nevznikl ani tehdy, když oči stály a počítadlo přijelo k nim. Mozek tedy obraz natáhne jen při vlastním pohybu a jen u věci, kterou považuje za nehybnou.",
+     "en": "In an experiment with 22 people the counter sometimes shifted during the eye jump. When people noticed, the illusion disappeared. Nor did it arise when the eyes stayed still and the counter moved to them. So the brain stretches the image only for its own movement and only for a thing it takes to be still."
+    }
+   ],
+   "zdroj": [
+    "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -2585,6 +2611,22 @@
   },
   {
    "h": {
+    "cs": "Nejen oči",
+    "en": "Not only the eyes"
+   },
+   "p": [
+    {
+     "cs": "Podobné natažení času vědci popsali i u sluchu a u doteku ruky. To mluví pro obecnější pravidlo: když se smysl přesune na nový cíl, mozek si čas přesunu přičte k tomu, co našel na konci.",
+     "en": "A similar stretching of time has been described in hearing and in touch. That points to a more general rule: when a sense moves to a new target, the brain adds the time of the move to whatever it found at the end."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1266050"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
     "cs": "Námitka z roku 2020",
     "en": "An objection from 2020"
    },
@@ -2596,7 +2638,82 @@
    ],
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7547063"
-   ]
+   ],
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "880 ms",
+    "en": "880 ms"
+   },
+   "t": {
+    "cs": "pocitová sekunda po skoku 22°",
+    "en": "felt second after a 22° jump"
+   }
+  },
+  {
+   "c": {
+    "cs": "811 ms",
+    "en": "811 ms"
+   },
+   "t": {
+    "cs": "po skoku 55°",
+    "en": "after a 55° jump"
+   }
+  },
+  {
+   "c": {
+    "cs": "≈ 50 ms",
+    "en": "≈ 50 ms"
+   },
+   "t": {
+    "cs": "o kolik se začátek posune před skok",
+    "en": "how far the start shifts before the jump"
+   }
+  },
+  {
+   "c": {
+    "cs": "3× za s",
+    "en": "3 a second"
+   },
+   "t": {
+    "cs": "jak často oči běžně skáčou",
+    "en": "how often eyes normally jump"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Sakáda",
+    "en": "Saccade"
+   },
+   "p": {
+    "cs": "rychlý skok očí z jednoho místa na druhé",
+    "en": "a fast jump of the eyes from one place to another"
+   }
+  },
+  {
+   "t": {
+    "cs": "Sakadické potlačení",
+    "en": "Saccadic suppression"
+   },
+   "p": {
+    "cs": "oslabení vidění během skoku",
+    "en": "the weakening of vision during the jump"
+   }
+  },
+  {
+   "t": {
+    "cs": "Vizuální úhel",
+    "en": "Visual angle"
+   },
+   "p": {
+    "cs": "velikost nebo vzdálenost měřená ve stupních, jak ji vidí oko",
+    "en": "size or distance measured in degrees as the eye sees it"
+   }
   }
  ],
  "otazky": [

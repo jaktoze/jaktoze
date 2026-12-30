@@ -3609,6 +3609,39 @@
   },
   {
    "h": {
+    "cs": "Proč se hromada šeků tak nafoukla",
+    "en": "Why the pile of cheques grew so big"
+   },
+   "p": [
+    {
+     "cs": "Banky si běžně navzájem dlužené částky denně vyrovnávají (clearing) a převádí se jen rozdíl. Když clearing půl roku stál, zůstala každá platba viset zvlášť. Součet proto vyšel skoro na trojnásobek ročního výkonu ekonomiky, i když lidé neutráceli víc.",
+     "en": "Banks normally settle what they owe one another every day (clearing) and move only the difference. With clearing stopped for half a year, every payment was left hanging separately. So the total came to almost three times the yearly output of the economy, although people did not spend more."
+    }
+   ],
+   "zdroj": [
+    "https://elibrary.duncker-humblot.com/article/10029/download"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "Úvěr od sousedů",
+    "en": "Credit from the neighbours"
+   },
+   "p": [
+    {
+     "cs": "Neproplacený šek je půjčka: kdo ho přijme, dává výstavci úvěr. Hospod bylo 11 000 a obchodů 12 000. Hostinští a prodavači tak převzali práci bankéře, tedy odhadnout, kdo splatí. Šlo to jen tam, kde se lidé znali.",
+     "en": "An uncleared cheque is a loan: whoever accepts it gives credit to the person who wrote it. There were 11,000 pubs and 12,000 shops. Landlords and shopkeepers took over a banker’s job of judging who would repay. It worked only where people knew each other."
+    }
+   ],
+   "zdroj": [
+    "https://reason.com/2015/07/14/when-the-irish-improvised-a-diy-banking/",
+    "https://www.irishtimes.com/opinion/2025/01/13/rachel-odwyer-of-course-i-remember-the-irish-bank-strikes-my-mother-says-your-dad-took-to-carrying-a-gun"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
     "cs": "Co fungovalo dál",
     "en": "What kept working"
    },
@@ -3625,6 +3658,23 @@
   },
   {
    "h": {
+    "cs": "Peníze jako dluh",
+    "en": "Money as debt"
+   },
+   "p": [
+    {
+     "cs": "Většinu dnešních peněz netvoří bankovky, ale vklady na účtech, tedy závazky komerčních bank. Bank of England je popisuje jako zvláštní druh dluhu, kterému všichni věří. Irské šeky ukázaly, že tuhle roli může na čas převzít i závazek obyčejných lidí.",
+     "en": "Most money today is not banknotes but deposits in accounts, which are liabilities of commercial banks. The Bank of England describes it as a special kind of debt that everyone trusts. The Irish cheques showed that for a while the promises of ordinary people can play this role too."
+    }
+   ],
+   "zdroj": [
+    "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-in-the-modern-economy-an-introduction",
+    "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
     "cs": "Dva výklady",
     "en": "Two readings"
    },
@@ -3637,7 +3687,82 @@
    "zdroj": [
     "https://reason.com/2015/07/14/when-the-irish-improvised-a-diy-banking/",
     "https://elibrary.duncker-humblot.com/article/10029/download"
-   ]
+   ],
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "5 mld. £",
+    "en": "£5 bn"
+   },
+   "t": {
+    "cs": "neproplacených šeků podle centrální banky",
+    "en": "of uncleared cheques, says the central bank"
+   }
+  },
+  {
+   "c": {
+    "cs": "640",
+    "en": "640"
+   },
+   "t": {
+    "cs": "zavřených poboček",
+    "en": "closed branches"
+   }
+  },
+  {
+   "c": {
+    "cs": "750",
+    "en": "750"
+   },
+   "t": {
+    "cs": "případů podvodů, asi 10× víc než obvykle",
+    "en": "fraud cases, about 10× the usual"
+   }
+  },
+  {
+   "c": {
+    "cs": "17. 11. 1970",
+    "en": "17 Nov 1970"
+   },
+   "t": {
+    "cs": "den, kdy banky otevřely",
+    "en": "the day the banks reopened"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Clearing",
+    "en": "Clearing"
+   },
+   "p": {
+    "cs": "vzájemné vyrovnání plateb mezi bankami, převádí se jen rozdíl",
+    "en": "settling payments between banks, so that only the difference is moved"
+   }
+  },
+  {
+   "t": {
+    "cs": "Hotovost",
+    "en": "Cash"
+   },
+   "p": {
+    "cs": "bankovky a mince, které vydává centrální banka",
+    "en": "notes and coins issued by the central bank"
+   }
+  },
+  {
+   "t": {
+    "cs": "Likvidita",
+    "en": "Liquidity"
+   },
+   "p": {
+    "cs": "jak snadno a rychle se dá věc vyměnit za peníze",
+    "en": "how easily and quickly a thing can be turned into money"
+   }
   }
  ],
  "otazky": [

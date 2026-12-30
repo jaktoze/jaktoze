@@ -3024,22 +3024,34 @@
    "zdroj": [
     "https://meted.ucar.edu/ams/wim_2014/6b.html",
     "https://courses.ems.psu.edu/earth103/node/558"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "Γ = g / cₚ ≈ 9,8 °C/km",
+     "en": "Γ = g / cₚ ≈ 9.8 °C/km"
+    },
+    "t": {
+     "cs": "g je tíhové zrychlení, cₚ měrné teplo vzduchu",
+     "en": "g is the acceleration of gravity, cₚ the specific heat of air"
+    }
+   }
   },
   {
    "h": {
-    "cs": "Kde buňka končí",
-    "en": "Where the cell ends"
+    "cs": "Kolik z toho zbude ve skutečnosti",
+    "en": "How much of that is left in reality"
    },
    "p": [
     {
-     "cs": "Vzduch si cestou k pólu nese moment hybnosti, a proto ve výšce zrychluje na východ. Skutečný proud je slabší kvůli tření a vírům. Proč buňka končí právě v subtropech, vysvětlují tři různé teorie.",
-     "en": "On its way to the pole the air carries its angular momentum, so high up it speeds up eastwards. The real stream is weaker because of friction and eddies. Three different theories explain why the cell ends in the subtropics."
+     "cs": "Vypočtených 134 metrů za sekundu skutečný proud nedosahuje. Jeden z nejsilnějších je v zimě u Japonska a jeho průměrná rychlost může překročit 70. Zbytek momentu hybnosti odnesou velké víry, které ho posílají dál k pólům.",
+     "en": "The real stream does not reach the calculated 134 metres per second. One of the strongest is near Japan in winter, where the average can exceed 70. Large eddies carry off the rest of the angular momentum towards the poles."
     }
    ],
    "zdroj": [
-    "https://gfd.whoi.edu/wp-content/uploads/sites/18/2018/03/Lecture_10a_Vallis_218264.pdf"
-   ]
+    "https://courses.ems.psu.edu/meteo3/node/2160",
+    "https://clarkevanswx.github.io/files/2023/02/TropMet-HadleyCell.pdf"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -3056,6 +3068,123 @@
     "https://en.wikipedia.org/wiki/Rodwell%E2%80%93Hoskins_mechanism",
     "https://angeo.copernicus.org/articles/27/3631/2009/angeo-27-3631-2009.pdf"
    ]
+  },
+  {
+   "h": {
+    "cs": "Proč jsou suché západní pobřeží",
+    "en": "Why western coasts are dry"
+   },
+   "p": [
+    {
+     "cs": "Na stejné zeměpisné šířce bývá západ pevniny suchý a východ vlhký. Na západě vzduch klesá a studené moře ho chladí zdola. Vznikne inverze: teplý vzduch leží na studeném a nepustí oblačnost výš. U Antofagasty bývá její horní hranice kolem 800 metrů.",
+     "en": "At the same latitude the west of a continent tends to be dry and the east wet. In the west the air sinks and a cold sea chills it from below. An inversion forms: warm air lies on cold and stops clouds from growing. Near Antofagasta it sits at about 800 metres."
+    }
+   ],
+   "zdroj": [
+    "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
+    "https://angeo.copernicus.org/articles/27/3631/2009/angeo-27-3631-2009.pdf"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "Kde buňka končí",
+    "en": "Where the cell ends"
+   },
+   "p": [
+    {
+     "cs": "Vzduch si cestou k pólu nese moment hybnosti, a proto ve výšce zrychluje na východ. Skutečný proud je slabší kvůli tření a vírům. Proč buňka končí právě v subtropech, vysvětlují tři různé teorie.",
+     "en": "On its way to the pole the air carries its angular momentum, so high up it speeds up eastwards. The real stream is weaker because of friction and eddies. Three different theories explain why the cell ends in the subtropics."
+    }
+   ],
+   "zdroj": [
+    "https://gfd.whoi.edu/wp-content/uploads/sites/18/2018/03/Lecture_10a_Vallis_218264.pdf"
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "u = Ω · a · sin²φ / cos φ",
+     "en": "u = Ω · a · sin²φ / cos φ"
+    },
+    "t": {
+     "cs": "rychlost u, jakou by vzduch od rovníku získal na šířce φ, kdyby neztrácel moment hybnosti; na 30° vyjde 134 m/s",
+     "en": "the speed u that air from the equator would gain at latitude φ if it lost no angular momentum; at 30° it gives 134 m/s"
+    }
+   },
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "12–15 km",
+    "en": "12–15 km"
+   },
+   "t": {
+    "cs": "výška, kam vzduch stoupá",
+    "en": "height the air rises to"
+   }
+  },
+  {
+   "c": {
+    "cs": "9,8 °C/km",
+    "en": "9.8 °C/km"
+   },
+   "t": {
+    "cs": "ohřev suchého vzduchu při klesání",
+    "en": "warming of dry air as it sinks"
+   }
+  },
+  {
+   "c": {
+    "cs": "7 % na °C",
+    "en": "7% per °C"
+   },
+   "t": {
+    "cs": "o kolik víc páry vzduch pojme",
+    "en": "more vapour air can hold"
+   }
+  },
+  {
+   "c": {
+    "cs": "5 000 let",
+    "en": "5,000 years"
+   },
+   "t": {
+    "cs": "stáří dnešní Sahary",
+    "en": "age of today’s Sahara"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Adiabatický děj",
+    "en": "Adiabatic process"
+   },
+   "p": {
+    "cs": "změna teploty vzduchu jen stlačením nebo rozepnutím, bez výměny tepla s okolím",
+    "en": "a change of air temperature by squeezing or expanding alone, with no heat exchanged"
+   }
+  },
+  {
+   "t": {
+    "cs": "Moment hybnosti",
+    "en": "Angular momentum"
+   },
+   "p": {
+    "cs": "veličina, která se při otáčení zachovává; krasobruslař se proto s připaženýma rukama točí rychleji",
+    "en": "a quantity conserved in rotation; a skater spins faster with arms pulled in because of it"
+   }
+  },
+  {
+   "t": {
+    "cs": "Subtropická výše",
+    "en": "Subtropical high"
+   },
+   "p": {
+    "cs": "pás vyššího tlaku vzduchu kolem 30. stupně, kde vzduch klesá",
+    "en": "a belt of higher air pressure around 30 degrees where air sinks"
+   }
   }
  ],
  "badej": {

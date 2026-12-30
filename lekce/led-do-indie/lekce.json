@@ -4051,18 +4051,28 @@
  "hloubka": [
   {
    "h": {
-    "cs": "Jak vychází 2 600 wattů",
+    "cs": "Jak vychází 2 600 wattů",
     "en": "Where 2,600 watts comes from"
    },
    "p": [
     {
-     "cs": "Kilogram ledu potřebuje k roztání 334 kilojoulů. Pro 80 000 kilogramů je to asi 27 miliard joulů. Rozloženo do 120 dní, tedy do 10,4 milionu sekund, vyjde zhruba 2 600 wattů. Ohřátí vzniklé vody výpočet nezahrnuje.",
+     "cs": "Kilogram ledu potřebuje k roztání 334 kilojoulů. Pro 80 000 kilogramů je to asi 27 miliard joulů. Rozloženo do 120 dní, tedy do 10,4 milionu sekund, vyjde zhruba 2 600 wattů. Ohřátí vzniklé vody výpočet nezahrnuje.",
      "en": "A kilogram of ice needs 334 kilojoules to melt. For 80,000 kilograms that is about 27 billion joules. Spread over 120 days, or 10.4 million seconds, it gives roughly 2,600 watts. Warming the resulting water is not included."
     }
    ],
    "zdroj": [
     "https://en.wikipedia.org/wiki/Enthalpy_of_fusion"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "P = m · L / t",
+     "en": "P = m · L / t"
+    },
+    "t": {
+     "cs": "m je roztátý led, L skupenské teplo tání, t čas",
+     "en": "m is the melted ice, L the heat of fusion, t the time"
+    }
+   }
   },
   {
    "h": {
@@ -4074,7 +4084,51 @@
      "cs": "Teplo vstupuje povrchem. Krychle s dvakrát delší hranou má osmkrát větší objem, ale jen čtyřikrát větší povrch. Na stejné množství ledu tak připadne poloviční přítok tepla. Proto se vyplatilo vozit velký náklad pohromadě.",
      "en": "Heat enters through the surface. A cube with sides twice as long has eight times the volume but only four times the surface. The same amount of ice then receives half the heat. That is why it paid to ship a large load packed together."
     }
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "S / V = 6 / a",
+     "en": "S / V = 6 / a"
+    },
+    "t": {
+     "cs": "poměr povrchu a objemu krychle s hranou a; čím větší kus, tím menší poměr",
+     "en": "surface to volume ratio of a cube with side a; the bigger the piece, the smaller the ratio"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Proč izolují piliny",
+    "en": "Why sawdust insulates"
+   },
+   "p": [
+    {
+     "cs": "Teplo se vzduchem šíří hlavně prouděním. Piliny ho rozdělí na malé kapsy, kde se vzduch skoro nehýbe, a zbude jen pomalé vedení. Trup byl navíc obložený prkny a mezi nimi a ledem byla sláma a seno. Tudor předtím zkoušel i rýži, plevy, uhelný prach a kůru.",
+     "en": "Heat spreads through air mainly by flow. Sawdust splits it into small pockets where the air hardly moves, leaving only slow conduction. The hull was also lined with boards, with straw and hay between them and the ice. Tudor had earlier tried rice, chaff, coal dust and bark."
+    }
+   ],
+   "zdroj": [
+    "https://www.americanheritage.com/cold-mine?page=show",
+    "https://www.csmonitor.com/1986/0303/hhis.html"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "Konec obchodu v číslech",
+    "en": "The end of the trade in numbers"
+   },
+   "p": [
+    {
+     "cs": "V Kalkatě stál místní led 4 pence za libru, americký 1,5 pence. Dovoz vyrostl ze 100 tun v roce 1833 skoro na 3 000 v roce 1847. V roce 1862 tam začaly led vyrábět stroje a roku 1878 vznikla společnost Bengal Ice Company.",
+     "en": "In Calcutta local ice cost 4 pence a pound, American 1.5 pence. Imports grew from 100 tons in 1833 to almost 3,000 in 1847. In 1862 machines began to make ice there, and in 1878 the Bengal Ice Company was founded."
+    }
+   ],
+   "zdroj": [
+    "https://www.downtoearth.org.in/coverage/americas-frozen-aid-1766",
+    "https://www.americanheritage.com/cold-mine?page=show"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -4083,14 +4137,89 @@
    },
    "p": [
     {
-     "cs": "Kapitán Littlefield uvedl 100 tun, Tudorův deník dvě třetiny nákladu. Loď Tuscany připlula podle různých zdrojů 6. nebo 10. září 1833. Skoro 3 000 tun ročně vozily lodě do Kalkaty v roce 1847.",
+     "cs": "Kapitán Littlefield uvedl 100 tun, Tudorův deník dvě třetiny nákladu. Loď Tuscany připlula podle různých zdrojů 6. nebo 10. září 1833. Skoro 3 000 tun ročně vozily lodě do Kalkaty v roce 1847.",
      "en": "Captain Littlefield gave 100 tons, Tudor’s diary two thirds of the cargo. The ship Tuscany arrived on 6 or 10 September 1833, depending on the source. In 1847 ships carried almost 3,000 tons to Calcutta."
     }
    ],
    "zdroj": [
     "https://www.americanheritage.com/cold-mine?page=show",
     "https://scroll.in/article/720912/scroll_in"
-   ]
+   ],
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "180 → 100 t",
+    "en": "180 → 100 t"
+   },
+   "t": {
+    "cs": "led na cestě tam",
+    "en": "ice on the way out"
+   }
+  },
+  {
+   "c": {
+    "cs": "2 600 W",
+    "en": "2,600 W"
+   },
+   "t": {
+    "cs": "průměrný přítok tepla",
+    "en": "average heat flowing in"
+   }
+  },
+  {
+   "c": {
+    "cs": "334 kJ/kg",
+    "en": "334 kJ/kg"
+   },
+   "t": {
+    "cs": "teplo na roztátí ledu",
+    "en": "heat needed to melt ice"
+   }
+  },
+  {
+   "c": {
+    "cs": "25 000 km",
+    "en": "25,000 km"
+   },
+   "t": {
+    "cs": "délka plavby",
+    "en": "length of the voyage"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Skupenské teplo tání",
+    "en": "Heat of fusion"
+   },
+   "p": {
+    "cs": "energie potřebná k roztátí ledu, aniž by se změnila teplota",
+    "en": "the energy needed to melt ice without changing its temperature"
+   }
+  },
+  {
+   "t": {
+    "cs": "Tepelná izolace",
+    "en": "Thermal insulation"
+   },
+   "p": {
+    "cs": "materiál, který zpomaluje průchod tepla, sám ale nechladí",
+    "en": "a material that slows the passage of heat but does not cool by itself"
+   }
+  },
+  {
+   "t": {
+    "cs": "Konvekce",
+    "en": "Convection"
+   },
+   "p": {
+    "cs": "přenos tepla prouděním vzduchu nebo vody",
+    "en": "heat carried by moving air or water"
+   }
   }
  ],
  "otazky": [

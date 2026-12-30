@@ -3920,18 +3920,37 @@
   },
   {
    "h": {
-    "cs": "Pomáhají, nebo škodí?",
-    "en": "Do they help or harm?"
+    "cs": "Proč se hledá chromozom Y",
+    "en": "Why the Y chromosome"
    },
    "p": [
     {
-     "cs": "U některých autoimunitních nemocí byly buňky častější, jinde studie vyšly opačně. Příčinná role prokázaná není. Jedna hypotéza říká, že zájmy matky a dítěte se zčásti shodují a zčásti střetávají, a buňky proto můžou dělat obojí.",
-     "en": "The cells were more common in some autoimmune diseases, while other studies found the opposite. No causal role has been proven. One hypothesis says the interests of mother and child partly agree and partly clash, so the cells may do both."
+     "cs": "Několik cizích buněk mezi miliony vlastních je těžké najít. Úsek chromozomu Y ženy nemají, a tak stačí hledat ten. Má to ale háky: metoda nevidí buňky dcer, buňky mohou pocházet i z jiného zdroje a u tak malého množství hrozí znečištění vzorku.",
+     "en": "A few foreign cells among millions of one’s own are hard to find. Women have no stretch of the Y chromosome, so it is enough to look for that. But it has catches: the method misses the cells of daughters, the cells may come from another source, and with such tiny amounts the sample may be contaminated."
     }
    ],
    "zdroj": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
-   ]
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/",
+    "https://dnascience.plos.org/2012/10/25/male-dna-in-female-brains-revisited/"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "Mozek a Alzheimerova nemoc",
+    "en": "The brain and Alzheimer’s disease"
+   },
+   "p": [
+    {
+     "cs": "Ve studii z roku 2012 měla mužskou DNA v mozku většina žen, nejstarší bylo 94 let. U žen s Alzheimerovou nemocí byla vzácnější. Studie je ale malá a ukazuje jen souvislost. Neříká, jestli buňky chrání, ani jestli nemoc jejich počet nesníží.",
+     "en": "In the 2012 study most of the women had male DNA in the brain, the oldest being 94. It was rarer in women with Alzheimer’s disease. But the study is small and shows only a link. It does not say whether the cells protect, or whether the disease reduces their number."
+    }
+   ],
+   "zdroj": [
+    "https://www.cbsnews.com/news/sons-dna-found-in-moms-brain",
+    "https://www.scientificamerican.com/article/scientists-discover-childrens-cells-living-in-mothers-brain/"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -3948,6 +3967,112 @@
     "https://www.scientificamerican.com/article/fetal-cells-microchimerism/",
     "https://dnascience.plos.org/2012/10/25/male-dna-in-female-brains-revisited/"
    ]
+  },
+  {
+   "h": {
+    "cs": "Obráceným směrem",
+    "en": "In the other direction"
+   },
+   "p": [
+    {
+     "cs": "Buňky mámy přecházejí i do plodu a mohou v dítěti vydržet desítky let. Říká se tomu mateřský mikrochimerismus. Teoreticky by se takhle do dítěte mohly dostat i buňky staršího sourozence nebo babičky, které už v mámě byly. Potvrzené to zatím není.",
+     "en": "The mother’s cells also pass to the fetus and can last in the child for decades. This is called maternal microchimerism. In theory, cells of an older sibling or a grandmother already present in the mother might reach the child this way too. That has not been confirmed."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "Pomáhají, nebo škodí?",
+    "en": "Do they help or harm?"
+   },
+   "p": [
+    {
+     "cs": "U některých autoimunitních nemocí byly buňky častější, jinde studie vyšly opačně. Příčinná role prokázaná není. Jedna hypotéza říká, že zájmy matky a dítěte se zčásti shodují a zčásti střetávají, a buňky proto můžou dělat obojí.",
+     "en": "The cells were more common in some autoimmune diseases, while other studies found the opposite. No causal role has been proven. One hypothesis says the interests of mother and child partly agree and partly clash, so the cells may do both."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
+   ],
+   "nevi": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "6 z 8",
+    "en": "6 of 8"
+   },
+   "t": {
+    "cs": "žen s mužskou DNA, studie 1996",
+    "en": "women with male DNA, 1996 study"
+   }
+  },
+  {
+   "c": {
+    "cs": "27 let",
+    "en": "27 years"
+   },
+   "t": {
+    "cs": "nejdelší doba od porodu",
+    "en": "longest time since birth"
+   }
+  },
+  {
+   "c": {
+    "cs": "37 z 59",
+    "en": "37 of 59"
+   },
+   "t": {
+    "cs": "mozků s mužskou DNA, studie 2012",
+    "en": "brains with male DNA, 2012 study"
+   }
+  },
+  {
+   "c": {
+    "cs": "40–70 %",
+    "en": "40–70%"
+   },
+   "t": {
+    "cs": "žen s buňkami plodu v krvi ke konci těhotenství",
+    "en": "women with fetal cells in the blood late in pregnancy"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Chimerismus",
+    "en": "Chimerism"
+   },
+   "p": {
+    "cs": "stav, kdy jsou v jednom těle buňky dvou různých jedinců",
+    "en": "having cells of two different individuals in one body"
+   }
+  },
+  {
+   "t": {
+    "cs": "Progenitorová buňka",
+    "en": "Progenitor cell"
+   },
+   "p": {
+    "cs": "buňka, která se umí dělit a vyvinout v několik typů",
+    "en": "a cell that can divide and develop into several types"
+   }
+  },
+  {
+   "t": {
+    "cs": "Autoimunitní nemoc",
+    "en": "Autoimmune disease"
+   },
+   "p": {
+    "cs": "nemoc, při které obrana těla napadá vlastní tkáně",
+    "en": "a disease in which the body’s defences attack its own tissues"
+   }
   }
  ],
  "otazky": [

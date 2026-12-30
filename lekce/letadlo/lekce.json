@@ -2256,7 +2256,34 @@
    ],
    "zdroj": [
     "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "dp / dr = ρ · v² / r",
+     "en": "dp / dr = ρ · v² / r"
+    },
+    "t": {
+     "cs": "jak musí tlak p růst směrem ven ze zatáčky o poloměru r; ρ je hustota vzduchu, v jeho rychlost",
+     "en": "how pressure p must grow outwards from a bend of radius r; ρ is the density of air, v its speed"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Totéž přes hybnost",
+    "en": "The same through momentum"
+   },
+   "p": [
+    {
+     "cs": "Vztlak se rovná hybnosti, kterou křídlo předá vzduchu za sekundu. Cessna s 1 043 kilogramy při 204 kilometrech za hodinu odkloní dolů asi 2,2 tuny vzduchu za sekundu, v průměru rychlostí 17 kilometrů za hodinu. Odhad zanedbává vzduch, který před křídlem stoupá. Skutečné množství může být až dvojnásobné.",
+     "en": "Lift equals the momentum the wing gives the air each second. A Cessna of 1,043 kilograms at 204 kilometres per hour turns down about 2.2 tonnes of air a second, at 17 kilometres per hour on average. The estimate ignores the air rising ahead of the wing. The true amount may be up to twice as much."
+    }
+   ],
+   "zdroj": [
+    "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift",
+    "https://aviation-history.com/theory/lift.htm"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -2286,7 +2313,34 @@
    ],
    "zdroj": [
     "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-inclination-on-lift-interactive/"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "F = ½ · ρ · v² · S · c",
+     "en": "F = ½ · ρ · v² · S · c"
+    },
+    "t": {
+     "cs": "vztlak F: S je plocha křídla, c součinitel vztlaku, který roste s úhlem náběhu",
+     "en": "lift F: S is the wing area, c the lift coefficient, which grows with the angle of attack"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Důkaz bez vypouklého křídla",
+    "en": "Proof without a curved wing"
+   },
+   "p": [
+    {
+     "cs": "Vztlak vytvoří i plochá deska nebo křídlo, které je nahoře i dole stejné. Stačí ho natočit. Křídla bratří Wrightů byla tenké prohnuté plochy se stejně dlouhou horní i spodní stranou, a letadlo létalo.",
+     "en": "Even a flat plate or a wing that is the same above and below makes lift. It only has to be tilted. The Wright brothers’ wings were thin curved sheets with upper and lower sides equally long, and the plane flew."
+    }
+   ],
+   "zdroj": [
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
+    "https://web.mit.edu/13.021/13021_2003/Lifting%20surfaces/lectureB.htm"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -2299,6 +2353,98 @@
      "en": "We computed the potential flow around a Joukowsky airfoil with the Kutta condition. The zero-lift angle came out at minus 4.16 degrees. That is why the same force needs 5 degrees normally and about 13 upside down. It is our own calculation, without friction."
     }
    ]
+  },
+  {
+   "h": {
+    "cs": "Čím vysvětlování začít",
+    "en": "Where to start explaining"
+   },
+   "p": [
+    {
+     "cs": "Tlak a odklon vzduchu popisují stejný děj a nesčítají se. NASA pokládá za správné obojí. Odborníci se přou jen o to, co je srozumitelnější: Anderson a Eberhardt začínají u Newtona, Doug McLean zdůrazňuje, že tlak a rychlost vznikají společně.",
+     "en": "Pressure and deflected air describe the same thing and do not add up. NASA considers both correct. Experts argue only over which is clearer: Anderson and Eberhardt start with Newton, while Doug McLean stresses that pressure and speed arise together."
+    }
+   ],
+   "zdroj": [
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoulli-and-newton",
+    "https://avweb.com/features/theories-of-lift/"
+   ],
+   "nevi": 1,
+   "pridano": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "632 Pa",
+    "en": "632 Pa"
+   },
+   "t": {
+    "cs": "rozdíl tlaku, který nese Cessnu 172",
+    "en": "pressure difference carrying a Cessna 172"
+   }
+  },
+  {
+   "c": {
+    "cs": "2,2 t/s",
+    "en": "2.2 t/s"
+   },
+   "t": {
+    "cs": "vzduch odkloněný dolů",
+    "en": "air turned downwards"
+   }
+  },
+  {
+   "c": {
+    "cs": "17 km/h",
+    "en": "17 km/h"
+   },
+   "t": {
+    "cs": "průměrná rychlost vzduchu dolů",
+    "en": "average downward speed of the air"
+   }
+  },
+  {
+   "c": {
+    "cs": "≈ 15°",
+    "en": "≈ 15°"
+   },
+   "t": {
+    "cs": "úhel, kdy se proud odtrhne",
+    "en": "angle at which the flow separates"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Vztlak",
+    "en": "Lift"
+   },
+   "p": {
+    "cs": "část síly vzduchu, která míří kolmo na směr letu",
+    "en": "the part of the air’s force that acts at right angles to the flight"
+   }
+  },
+  {
+   "t": {
+    "cs": "Úhel náběhu",
+    "en": "Angle of attack"
+   },
+   "p": {
+    "cs": "úhel mezi křídlem a směrem, odkud proudí vzduch",
+    "en": "the angle between the wing and the oncoming air"
+   }
+  },
+  {
+   "t": {
+    "cs": "Kuttova podmínka",
+    "en": "Kutta condition"
+   },
+   "p": {
+    "cs": "proud opouští zadní hranu hladce; tím se z výpočtu vybere jediné správné řešení",
+    "en": "the flow leaves the back edge smoothly; this picks the one right solution in the calculation"
+   }
   }
  ],
  "badej": {

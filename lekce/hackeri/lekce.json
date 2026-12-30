@@ -3276,7 +3276,33 @@
    "zdroj": [
     "https://artwaste.land/strata/the-error-was-the-message/",
     "https://www.schneier.com/blog/archives/2018/05/1834_the_first_.html"
-   ]
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "A · B · X · erreur · C",
+     "en": "A · B · X · erreur · C"
+    },
+    "t": {
+     "cs": "úřad čte A B C, protože X je zrušené; kdo sleduje ramena, vidí i X",
+     "en": "the office reads A B C, because X is cancelled; anyone watching the arms sees X as well"
+    }
+   }
+  },
+  {
+   "h": {
+    "cs": "Slabé místo byla pravidla",
+    "en": "The weak spot was the rules"
+   },
+   "p": [
+    {
+     "cs": "Mezilehlé stanice musely předat všechno, co viděly, i chyby. V Tours seděl ředitel, který zprávy četl a chyby mazal. V Poitiers a Angoulême byli jen inspektoři bez slovníku. Falešný znak se proto vkládal až za Tours a došel celou cestu do Bordeaux.",
+     "en": "Stations along the way had to pass on everything they saw, mistakes included. In Tours there was a director who read the messages and removed errors. Poitiers and Angoulême had only inspectors without the codebook. So the false sign was added after Tours and travelled all the way to Bordeaux."
+    }
+   ],
+   "zdroj": [
+    "https://artwaste.land/strata/the-error-was-the-message/"
+   ],
+   "pridano": 1
   },
   {
    "h": {
@@ -3285,7 +3311,7 @@
    },
    "p": [
     {
-     "cs": "Slovník z roku 1799 měl 8 464 položek a četli ho jen ředitelé linek. V noci a v mlze telegraf nefungoval. V roce 1845 měřila síť asi 5 000 kilometrů a spojovala kolem třiceti měst.",
+     "cs": "Slovník z roku 1799 měl 8 464 položek a četli ho jen ředitelé linek. V noci a v mlze telegraf nefungoval. V roce 1845 měřila síť asi 5 000 kilometrů a spojovala kolem třiceti měst.",
      "en": "The codebook of 1799 had 8,464 entries and only the line directors could read it. The telegraph did not work at night or in fog. In 1845 the network was about 5,000 kilometres long and linked around thirty towns."
     }
    ],
@@ -3300,7 +3326,7 @@
    },
    "p": [
     {
-     "cs": "Bratři obchodovali se státním dluhopisem. Rukavice šly poštou, když cena stoupla aspoň o 25 centimů. Dva telegrafisté v Tours měli dostat 1 500 franků hned a 150 každý měsíc.",
+     "cs": "Bratři obchodovali se státním dluhopisem. Rukavice šly poštou, když cena stoupla aspoň o 25 centimů. Dva telegrafisté v Tours měli dostat 1 500 franků hned a 150 každý měsíc.",
      "en": "The brothers traded in a government bond. Gloves went by post when the price rose by at least 25 centimes. Two telegraph operators in Tours were to get 1,500 francs at once and 150 every month."
     }
    ],
@@ -3308,6 +3334,115 @@
     "https://artwaste.land/strata/the-error-was-the-message/",
     "https://www.retronews.fr/justice/echo-de-presse/2018/10/10/laffaire-des-telegraphes-ou-la-premiere-cyber-attaque-de-lhistoire"
    ]
+  },
+  {
+   "h": {
+    "cs": "Jak dopadl soud",
+    "en": "How the trial ended"
+   },
+   "p": [
+    {
+     "cs": "Z pěti obžalovaných byli Renaud a Guiboutova žena osvobozeni. Porota uznala, že Guibout bral dary, ale ne za svou úřední práci, a tak nešlo o podplacení úředníka. Zákon z 2. května 1837 pak zavedl i pokutu 1 000 až 10 000 franků.",
+     "en": "Of the five accused, Renaud and Guibout’s wife were acquitted. The jury found that Guibout took gifts, but not for his official duties, so it was not bribery of an official. The law of 2 May 1837 then also brought in a fine of 1,000 to 10,000 francs."
+    }
+   ],
+   "zdroj": [
+    "https://glthr.com/agentic-action-channel-steganography",
+    "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf"
+   ],
+   "pridano": 1
+  },
+  {
+   "h": {
+    "cs": "Byl to první kyberútok?",
+    "en": "Was it the first cyberattack?"
+   },
+   "p": [
+    {
+     "cs": "Tak to v roce 2017 nazval novinář Tom Standage. Jde o přirovnání: nikdo se nevlámal do stroje, selhal podplacený člověk a pravidlo, že se posílají i chyby. Kolik falešných znaků telegrafem opravdu prošlo, z pramenů nejde zjistit.",
+     "en": "The journalist Tom Standage called it that in 2017. It is a comparison: nobody broke into a machine. What failed was a bribed man and the rule that errors are passed on too. How many false signs really went through cannot be found in the sources."
+    }
+   ],
+   "zdroj": [
+    "https://www.schneier.com/blog/archives/2018/05/1834_the_first_.html",
+    "https://artwaste.land/strata/the-error-was-the-message/"
+   ],
+   "nevi": 1,
+   "pridano": 1
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "8 464",
+    "en": "8,464"
+   },
+   "t": {
+    "cs": "položek ve slovníku z roku 1799",
+    "en": "entries in the 1799 codebook"
+   }
+  },
+  {
+   "c": {
+    "cs": "5 000 km",
+    "en": "5,000 km"
+   },
+   "t": {
+    "cs": "délka sítě v roce 1845",
+    "en": "length of the network in 1845"
+   }
+  },
+  {
+   "c": {
+    "cs": "121",
+    "en": "121"
+   },
+   "t": {
+    "cs": "doložených balíčků do Tours",
+    "en": "documented parcels to Tours"
+   }
+  },
+  {
+   "c": {
+    "cs": "1 500 + 150",
+    "en": "1,500 + 150"
+   },
+   "t": {
+    "cs": "franků hned a pak každý měsíc",
+    "en": "francs at once and then monthly"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Steganografie",
+    "en": "Steganography"
+   },
+   "p": {
+    "cs": "ukrytí samotné existence zprávy, na rozdíl od šifrování",
+    "en": "hiding the very existence of a message, unlike encryption"
+   }
+  },
+  {
+   "t": {
+    "cs": "Skrytý kanál",
+    "en": "Covert channel"
+   },
+   "p": {
+    "cs": "cesta pro informace, se kterou tvůrci systému nepočítali",
+    "en": "a path for information that the makers of a system did not intend"
+   }
+  },
+  {
+   "t": {
+    "cs": "Státní dluhopis",
+    "en": "Government bond"
+   },
+   "p": {
+    "cs": "cenný papír, kterým si stát půjčuje; jeho cena se denně mění",
+    "en": "a security by which a state borrows; its price changes daily"
+   }
   }
  ],
  "otazky": [
