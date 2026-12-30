@@ -25,8 +25,8 @@
   "en": "The box that changed trade"
  },
  "uvod": {
-  "cs": "Kontejnerovou dopravu rozjel v roce 1956 Američan Malcom McLean, majitel kamionů, které vázly v zácpách, a tak chtěl náklad posílat po moři.",
-  "en": "Container shipping was started in 1956 by the American Malcom McLean, whose trucks kept getting stuck in traffic, so he wanted to send their loads by sea."
+  "cs": "Malcom McLean měl v Americe firmu s kamiony a ty pořád vázly v zácpách. V roce 1956 proto poslal náklad po moři ve velkých bednách. Dnes jim říkáme kontejnery.",
+  "en": "Malcom McLean had a trucking company in America, and his trucks kept getting stuck in traffic. So in 1956 he sent cargo by sea in big boxes. Today we call them containers."
  },
  "zahada": {
   "otazka": {
@@ -132,8 +132,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Dřív se každý kus ukládal do lodi zvlášť. Velikosti v celém nákresu nejsou v měřítku.",
-     "en": "Once, every item was stowed in the ship separately. Nothing in these drawings is to scale."
+     "cs": "Jak se loď nakládala předtím? Kus po kusu. Dělníci do ní přenášeli pytle, sudy a krabice a skládali je vedle sebe. Trvalo to celé dny a loď mezitím stála v přístavu. Velikosti na obrázcích nejsou přesné.",
+     "en": "How was a ship loaded before that? Piece by piece. Workers carried in sacks, barrels and crates and stacked them side by side. It took days, and all that time the ship sat in port. Sizes in the pictures are not exact."
     },
     "lenoch": {
      "cs": "Dřív se loď nakládala kus po kusu.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Sto mincí je cena cesty jednoho kamionu léků z Ameriky do Francie kolem roku 1960. Skoro polovinu spolkly přístavy.",
-     "en": "A hundred coins stand for the cost of sending one truckload of medicine from America to France around 1960. Ports swallowed almost half."
+     "cs": "Všechno to překládání stálo spoustu peněz. Představ si sto mincí. Tolik stojí převézt kamion léků z Ameriky do Francie kolem roku 1960. Cesta po moři spolkne 24 mincí, cesty po pevnině 27. Zbylých 49 si vezmou přístavy.",
+     "en": "All that shifting cost a lot of money. Imagine a hundred coins. That is the price of moving a truckload of medicine from America to France around 1960. The sea voyage swallows 24 coins, the journeys on land 27. The ports take the other 49."
     },
     "lenoch": {
      "cs": "Skoro polovinu ceny dopravy spolkly přístavy, víc než cesta po moři.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Zboží se naloží jednou. Jeřáb pak zvedá celou bednu a uvnitř se nic nepřekládá.",
-     "en": "The goods are loaded once. The crane then lifts the whole box and nothing inside is moved."
+     "cs": "McLeanův nápad byl jednoduchý. Zboží se do bedny naloží jen jednou, na začátku cesty. V přístavu pak jeřáb zvedne celou bednu a postaví ji na loď. Dovnitř už nikdo nesahá, dokud nedojede na místo.",
+     "en": "McLean’s idea was simple. The goods are loaded into the box only once, at the start of the journey. In port a crane then lifts the whole box and puts it on the ship. Nobody reaches inside until it gets where it is going."
     },
     "lenoch": {
      "cs": "Jeřáb zvedne celou bednu najednou, i se zbožím.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Oranžová je čekání v přístavu. S bednami mělo klesnout z 8,5 dne na 2, a tak místo tří lodí stačí dvě.",
-     "en": "Orange is waiting in port. With boxes it was to drop from 8.5 days to 2, so two ships can do the work of three."
+     "cs": "Kolik času se tím ušetří? Oranžová barva ukazuje stání v přístavu. Podle výpočtu z roku 1959 mělo klesnout z 8,5 dne na dva. Loď je pak dřív zpátky a stihne víc cest. Kde dřív bylo potřeba tří lodí, stačí dvě.",
+     "en": "How much time does that save? Orange shows the time spent in port. A calculation from 1959 said it would drop from 8.5 days to two. The ship is back sooner and makes more trips. Where three ships were needed before, two are enough."
     },
     "lenoch": {
      "cs": "Loď méně stojí v přístavu, a tak stihne víc cest.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Stejnou bednu převezme kamion i vlak. Musí jim sedět rozměry i rohy, za které ji jeřáb chytá.",
-     "en": "The same box moves on to a truck or a train. Its size and the corners the crane grabs must fit them all."
+     "cs": "Bedna má ještě jednu výhodu: tutéž bednu převezme i kamion a vlak. Jeřáb ji jen přendá. Musí ale všem sedět. Potřebuje stejné rozměry a stejné rohy, za které se chytá. Kdyby měl každý jinou, nešlo by to.",
+     "en": "The box has one more advantage: a truck and a train can take the very same box. A crane just moves it over. But it has to fit them all. It needs the same size and the same corners to grab it by. If everyone had a different one, it would not work."
     },
     "lenoch": {
      "cs": "Stejná bedna musí sedět na loď, kamion i vlak.",
@@ -182,8 +182,8 @@
    },
    {
     "popis": {
-     "cs": "Každá bedna je jedna země. Mezi lety 1966 a 1983 přešlo na kontejnery 122 zemí ze 157.",
-     "en": "Each box is one country. Between 1966 and 1983, 122 of 157 countries switched to containers."
+     "cs": "Svět si na bedny zvykal roky. Každá bedna na obrázku je jedna země a oranžové už kontejnery používají. Od první plavby McLeanovy lodi v roce 1956 trvalo 27 let, než je mělo 122 zemí ze 157.",
+     "en": "The world took years to get used to the boxes. Each box in the picture is one country, and the orange ones already use containers. From the first voyage of McLean’s ship in 1956 it took 27 years until 122 countries out of 157 had them."
     },
     "lenoch": {
      "cs": "Od plavby Ideal X uplynulo 27 let, než bedny přijala většina zemí.",
@@ -5703,13 +5703,13 @@
  "text": [
   {
    "h": {
-    "cs": "Kdo, kdy a proč",
-    "en": "Who, when and why"
+    "cs": "Jak na to McLean přišel",
+    "en": "How McLean got the idea"
    },
    "p": [
     {
-     "cs": "McLean měl kamionovou firmu a jeho auta zdržovaly zácpy. Napadlo ho poslat náklad kus cesty po moři. Kola by ale na lodi zabrala moc místa, a tak od nich bednu oddělil.",
-     "en": "McLean owned a trucking company and his trucks kept getting stuck in traffic. He thought of sending the cargo part of the way by sea. But wheels would waste space on a ship, so he separated the box from them."
+     "cs": "McLean sám začínal jako řidič. Dálnice ještě nestály a jeho auta se zdržovala v zácpách. Napadlo ho poslat celé přívěsy kus cesty lodí. Jenže jejich kola by na lodi zabrala moc místa. Nechal je tedy na břehu a na loď poslal jen samotnou bednu.",
+     "en": "McLean himself started out as a driver. The motorways had not been built yet, and his trucks were held up in traffic. He thought of sending whole trailers part of the way by ship. But their wheels would take up too much room on board. So he left them on shore and sent only the box itself."
     }
    ],
    "obr": {
@@ -5763,17 +5763,17 @@
   },
   {
    "h": {
-    "cs": "Co bedna změnila",
-    "en": "What the box changed"
+    "cs": "Skoro osmnáctkrát rychlejší práce",
+    "en": "Work almost eighteen times faster"
    },
    "p": [
     {
-     "cs": "V britských a evropských přístavech se v roce 1965 přeložilo 1,7 tuny za hodinu práce. O pět až šest let později to bylo 30 tun.",
-     "en": "In British and European ports in 1965, 1.7 tonnes were moved per hour of work. Five to six years later it was 30 tonnes."
+     "cs": "V britských a evropských přístavech přeložil člověk v roce 1965 za hodinu 1,7 tuny. O pět až šest let později to bylo 30 tun. Dělaly to za něj jeřáby a velké bedny.",
+     "en": "In British and European ports, one person moved 1.7 tons an hour in 1965. Five or six years later it was 30 tons. Cranes and big boxes did the work."
     },
     {
-     "cs": "Zavřená bedna se navíc hůř vykrádá.",
-     "en": "A closed box is also harder to steal from."
+     "cs": "Pomohlo to i proti zlodějům. Z pytlů a krabic se cestou snadno něco ztratí. Zavřený kontejner se vykrádá hůř.",
+     "en": "It helped against thieves too. Things easily go missing from sacks and crates on the way. A closed container is harder to rob."
     }
    ],
    "obr": {
@@ -7160,17 +7160,17 @@
   },
   {
    "h": {
-    "cs": "Stejná bedna pro všechny",
-    "en": "The same box for everyone"
+    "cs": "Než se všichni dohodli",
+    "en": "Before everyone agreed"
    },
    "p": [
     {
-     "cs": "Zpočátku měl každý jinou bednu: McLean asi desetimetrovou, jiná firma sedmimetrovou. Společné délky se dohodly až v roce 1964.",
-     "en": "At first everyone had a different box: McLean's was about ten metres long, another company's seven. Common lengths were agreed only in 1964."
+     "cs": "Zpočátku měl každý jinou bednu. McLean asi desetimetrovou, jiná firma sedmimetrovou. Na společných délkách se svět dohodl až v roce 1964.",
+     "en": "At first everyone had a different box. McLean’s was about ten metres long, another company’s seven. The world agreed on common lengths only in 1964."
     },
     {
-     "cs": "Přístavy pak potřebovaly mnohem méně lidí, a tak se dělníci na některých místech bránili.",
-     "en": "Ports then needed far fewer people, so in some places the workers fought back."
+     "cs": "Ne každý měl z beden radost. Přístavy pak potřebovaly mnohem méně lidí, a tak se dělníci na některých místech bránili.",
+     "en": "Not everyone was happy about the boxes. Ports then needed far fewer people, so in some places the workers fought back."
     }
    ],
    "obr": {
@@ -7412,12 +7412,8 @@
   },
   "p": [
    {
-    "cs": "V lednu 1978 připlula do Seattlu kontejnerová loď z Tokia. Za 31 hodin a 15 minut tam přesunuli 1 565 beden, asi 50 za hodinu.",
-    "en": "In January 1978 a container ship from Tokyo reached Seattle. In 31 hours and 15 minutes they moved 1,565 boxes, about 50 an hour."
-   },
-   {
-    "cs": "Obyčejná loď by v jednom přístavu stála přes čtyři dny.",
-    "en": "An ordinary ship would have spent over four days in one port."
+    "cs": "Jak rychlé to s bednami je, ukázal obyčejný den v americkém Seattlu. V lednu 1978 tam připlula kontejnerová loď z Tokia. Jeřáby přesunuly 1 565 beden, asi 50 za hodinu, a za 31 hodin a čtvrt byla loď hotová. Obyčejná loď, nakládaná kus po kusu, by v jednom přístavu stála přes čtyři dny.",
+    "en": "An ordinary day in Seattle in the USA showed how fast it is with boxes. In January 1978 a container ship arrived there from Tokyo. Cranes moved 1,565 boxes, about 50 an hour, and after 31 hours and a quarter the ship was done. An ordinary ship, loaded piece by piece, would have spent over four days in one port."
    }
   ],
   "obr": {

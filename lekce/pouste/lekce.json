@@ -25,8 +25,8 @@
   "en": "Why the Sahara is where it is"
  },
  "uvod": {
-  "cs": "Sahara, Kalahari i pouště Austrálie leží zhruba stejně daleko od rovníku, jedna na severu, ostatní na jihu.",
-  "en": "The Sahara, the Kalahari and Australia's deserts lie at roughly the same distance from the equator, one to the north and the others to the south."
+  "cs": "Sahara leží zhruba stejně daleko od rovníku (čáry kolem středu Země) jako poušť Kalahari na jihu Afriky i pouště v Austrálii. Není to náhoda.",
+  "en": "The Sahara lies about as far from the equator (the line around the middle of the Earth) as the Kalahari in southern Africa and the deserts of Australia. That is no accident."
  },
  "zahada": {
   "otazka": {
@@ -132,8 +132,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Oranžově jsou velké pouště. Většina leží v pásu kolem 30. stupně, třetinu cesty od rovníku k pólu.",
-     "en": "The big deserts are orange. Most lie in a belt around 30 degrees, a third of the way from the equator to the pole."
+     "cs": "Oranžová místa jsou velké pouště. Většina z nich leží ve dvou pásech, jeden je na sever od rovníku a druhý na jih. Oba jsou asi ve třetině cesty k pólu. Zeměpisci tomu místu říkají 30. stupeň. Proč jsou zrovna tam?",
+     "en": "The orange patches are the big deserts. Most of them lie in two belts, one north of the equator and one south of it. Both are about a third of the way to the pole. Geographers call that place 30 degrees. Why are they right there?"
     },
     "lenoch": {
      "cs": "Velké pouště leží hlavně ve dvou pásech, na sever a na jih od rovníku.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "U rovníku se vzduch ohřeje a stoupá. Ve výšce vychladne a voda z něj vyprší.",
-     "en": "At the equator the air heats up and rises. High up it cools and its water falls as rain."
+     "cs": "Začneme na rovníku. Slunce tam hřeje nejvíc, a tak se vzduch ohřeje a stoupá. Ve výšce je ale zima. Vzduch vychladne, vodu už v sobě neudrží a začne z něj pršet. Proto rostou kolem rovníku pralesy.",
+     "en": "Let us start at the equator. The Sun heats most there, so the air warms up and rises. But high up it is cold. The air cools, can no longer hold its water, and it rains. That is why there are rainforests around the equator."
     },
     "lenoch": {
      "cs": "U rovníku teplý vzduch stoupá, ochladí se a prší z něj.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Suchý vzduch pak ve výšce odteče pryč a kolem 30. stupně klesne zpátky k zemi.",
-     "en": "The dry air then flows away high up and sinks back to the ground around 30 degrees."
+     "cs": "Vzduch se tím vody skoro zbavil. Zespodu ho tlačí další, a tak nahoře odteče stranou, na sever a na jih. Zhruba u 30. stupně klesne zpátky k zemi. A přesně tam leží pouště.",
+     "en": "Now the air has lost almost all its water. More air pushes up from below, so at the top it flows off to the side, north and south. At about 30 degrees it sinks back to the ground. And that is exactly where the deserts are."
     },
     "lenoch": {
      "cs": "Nahoře odteče pryč, už skoro bez vody, a nad pouští klesne.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Klesající vzduch se stlačuje, a tím ohřívá. Teplý vzduch vodu drží v sobě, a tak z něj neprší.",
-     "en": "Sinking air is squeezed, which warms it. Warm air holds on to its water, so no rain falls."
+     "cs": "Proč z něj neprší cestou dolů? Čím níž je, tím víc ho mačká vzduch nad ním a kolem něj. Stlačený vzduch se zahřeje, znáš to z pumpičky na kolo. A teplý vzduch udrží víc vody, takže se žádné mraky neudělají.",
+     "en": "Why does it not rain on the way down? The lower the air gets, the more it is squeezed by the air above and around it. Squeezed air heats up, as you know from a bicycle pump. And warm air can hold more water, so no clouds form."
     },
     "lenoch": {
      "cs": "Cestou dolů se vzduch stlačí a ohřeje. Mraky v něm zmizí.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Proč klesá právě tady? Země se otáčí a stáčí vzduch na východ. Bez toho by došel až k pólu (čárkovaně).",
-     "en": "Why does it sink right here? The Earth turns and bends the air eastwards. Otherwise it would reach the pole (dashed line)."
+     "cs": "Proč ale vzduch neletí až k pólu? Může za to otáčení Země. Vzduch, který se od rovníku vydá k pólu, se cestou stáčí na východ. Místo rovně letí šikmo a klesne už kolem 30. stupně. Kdyby se Země netočila, došel by až k pólu (čárkovaně).",
+     "en": "But why does the air not fly all the way to the pole? Because the Earth turns. Air that sets off from the equator towards the pole bends to the east on the way. Instead of going straight it goes at a slant and sinks at about 30 degrees. If the Earth did not turn, it would reach the pole (dashed line)."
     },
     "lenoch": {
      "cs": "Země se otáčí a stočí vzduch na východ. Klesne proto už kolem 30. stupně.",
@@ -182,8 +182,8 @@
    },
    {
     "popis": {
-     "cs": "Gobi leží daleko od moře a za horami. U Atacamy vzduch chladí studené moře a mraky nevystoupají výš.",
-     "en": "The Gobi lies far from the sea, behind mountains. At the Atacama, a cold sea chills the air and clouds cannot climb."
+     "cs": "Některé pouště mají jiný důvod. Gobi v Asii leží daleko od moře a za vysokými horami, takže k ní vlhký vzduch skoro nedojde. U Atacamy v Jižní Americe chladí vzduch studené moře. Mraky pak zůstanou nízko a neprší z nich.",
+     "en": "Some deserts have a different cause. The Gobi in Asia is far from the sea and behind high mountains, so moist air hardly gets there. By the Atacama in South America, a cold sea chills the air. The clouds then stay low, and no rain falls from them."
     },
     "lenoch": {
      "cs": "Některé pouště mají jiný důvod: Gobi hory a dálku, Atacama studené moře.",
@@ -2311,37 +2311,37 @@
  "text": [
   {
    "h": {
-    "cs": "Dva suché pásy",
-    "en": "Two dry belts"
+    "cs": "Samotné horko poušť neudělá",
+    "en": "Heat alone does not make a desert"
    },
    "p": [
     {
-     "cs": "Samotné horko sucho nedělá: na rovníku svítí slunce nejpříměji, a rostou tam pralesy. Nestačí ani vzdálenost od moře, poušť Namib začíná hned na pobřeží.",
-     "en": "Heat alone does not make a place dry: the sun is most direct at the equator, and rainforests grow there. Distance from the sea is not enough either, the Namib starts right on the coast."
+     "cs": "Čekal bys, že poušť bude tam, kde je největší horko. Jenže na rovníku svítí slunce nejpříměji, a rostou tam pralesy. Nerozhoduje ani dálka od moře. Poušť Namib v Africe začíná hned na pobřeží.",
+     "en": "You would expect a desert where it is hottest. Yet at the equator the Sun shines most directly, and rainforests grow there. Distance from the sea does not decide it either. The Namib Desert in Africa starts right on the coast."
     }
    ]
   },
   {
    "h": {
-    "cs": "Kolem 30. stupně vzduch klesá",
-    "en": "Around 30 degrees air sinks"
+    "cs": "O kolik se vzduch ohřeje",
+    "en": "How much the air warms up"
    },
    "p": [
     {
-     "cs": "Vzduch se cestou dolů ohřeje asi o 10 °C na každý kilometr. Nová voda do něj přitom nepřibude, a tak je čím dál sušší.",
-     "en": "On the way down air warms by about 10 °C for every kilometre. No new water is added, so it gets drier and drier."
+     "cs": "Na každém kilometru cesty dolů se vzduch ohřeje asi o 10 °C. Ve výšce tří kilometrů může mít třeba 5 °C, u země už skoro 35. Voda do něj cestou nepřibyla. K zemi tak dorazí horký a suchý.",
+     "en": "On every kilometre of the way down the air warms by about 10 °C. At a height of three kilometres it may be at 5 °C, near the ground almost at 35. No water was added on the way. So it reaches the ground hot and dry."
     }
    ]
   },
   {
    "h": {
-    "cs": "Proč vzduch nedojde až k pólu",
-    "en": "Why the air does not reach the pole"
+    "cs": "Proč se vzduch stočí",
+    "en": "Why the air bends"
    },
    "p": [
     {
-     "cs": "Zem na rovníku uhání na východ rychleji než místa dál na sever a na jih. Vzduch si tu rychlost nese s sebou. Zem pod sebou proto předbíhá a stáčí se.",
-     "en": "The ground at the equator races east faster than places further north or south. The air carries that speed along. So it overtakes the ground beneath it and curves."
+     "cs": "Země se otočí jednou za den celá. Místo na rovníku přitom urazí největší kolo, a tak uhání na východ nejrychleji. Vzduch si tuhle rychlost nese s sebou i tam, kde se zem pod ním otáčí pomaleji. Předbíhá ji, a proto míří na východ.",
+     "en": "The whole Earth turns once a day. A place on the equator travels the biggest circle, so it races east the fastest. Air carries that speed with it even to places where the ground below turns more slowly. It gets ahead of the ground, and so it heads east."
     }
    ]
   },
@@ -2352,8 +2352,8 @@
    },
    "p": [
     {
-     "cs": "Za poušť se počítá i Antarktida, také nad ní vzduch klesá. A Sahara je suchá jen asi 5 000 let. Předtím byla zelenější.",
-     "en": "Antarctica counts as a desert too, and air sinks above it as well. And the Sahara has been this dry for only about 5,000 years. Before that it was greener."
+     "cs": "Za poušť se počítá i ledová Antarktida. Také nad ní vzduch klesá, a tak tam skoro nic nenapadne. Pouště navíc nejsou věčné. Sahara je takhle suchá jen asi 5 000 let. Předtím na ni chodily letní deště a byla zelenější.",
+     "en": "Icy Antarctica counts as a desert too. The air sinks above it as well, so hardly anything falls there. And deserts are not forever. The Sahara has been this dry for only about 5,000 years. Before that it got summer rains and was greener."
     }
    ]
   }
@@ -2365,12 +2365,12 @@
   },
   "p": [
    {
-    "cs": "Město Antofagasta v Chile leží přímo u oceánu. Přesto na nejsušších místech pouště Atacama kolem něj naprší asi 10 milimetrů za deset let.",
-    "en": "The city of Antofagasta in Chile sits right by the ocean. Yet the driest places in the Atacama desert around it get about 10 millimetres of rain in ten years."
+    "cs": "Město Antofagasta v Chile stojí přímo u oceánu. Před sebou má vody, kolik chce, ale z nebe skoro nic. Na nejsušších místech pouště Atacama kolem něj naprší asi 10 milimetrů za deset let.",
+    "en": "The city of Antofagasta in Chile stands right by the ocean. It has all the water it wants in front of it, but almost none from the sky. In the driest parts of the Atacama Desert around it, about 10 millimetres of rain fall in ten years."
    },
    {
-    "cs": "Studené moře drží vlhký vzduch dole, asi do 800 metrů. Teplý vzduch nad ním funguje jako poklička.",
-    "en": "The cold sea keeps the moist air low, up to about 800 metres. The warm air above it works like a lid."
+    "cs": "Vzduch nad studeným mořem je chladný a drží se dole, asi do 800 metrů. Nad ním leží teplejší vzduch a ten funguje jako poklička. Vlhkost pod ní zůstane zavřená a mraky nevyrostou dost vysoko, aby z nich pršelo.",
+    "en": "The air above the cold sea is cool and stays low, up to about 800 metres. Warmer air lies on top of it and works like a lid. The moisture stays shut in below, and clouds do not grow tall enough to give rain."
    }
   ],
   "obr": {

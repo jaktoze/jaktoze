@@ -25,8 +25,8 @@
   "en": "Why planes don’t fall down"
  },
  "uvod": {
-  "cs": "Dopravní letadlo váží desítky tun a vzduch ho unese, jen jedno rozšířené vysvětlení, proč to tak je, neobstojí.",
-  "en": "An airliner weighs tens of tonnes and the air holds it up, but one widespread explanation of why does not stand up."
+  "cs": "Dopravní letadlo váží desítky tun, a přesto ho unese obyčejný vzduch. Jedno vysvětlení se učí hodně často. Při pokusu ale neobstálo.",
+  "en": "An airliner weighs tens of tons, and yet plain air carries it. One explanation is taught very often. But it failed when it was tested."
  },
  "zahada": {
   "otazka": {
@@ -132,8 +132,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Křídlo rozříznuté napříč letí doleva. Sleduj dva kousky vzduchu, které se o přední hranu rozdělí.",
-     "en": "A wing cut across, flying to the left. Follow two bits of air that split at the front edge."
+     "cs": "Podívej se na křídlo z boku, jako by bylo rozříznuté. Letí doleva. Vzduch před ním se rozdělí, část jde horem a část spodem. Označili jsme dva kousky vzduchu, které se rozdělily ve stejnou chvíli. Sleduj, který bude vzadu dřív.",
+     "en": "Look at a wing from the side, as if it were sliced. It is flying to the left. The air in front of it splits, part going over and part going under. We marked two bits of air that parted at the same moment. Watch which one gets to the back first."
     },
     "lenoch": {
      "cs": "Vzduch se před křídlem rozdělí. Část jde horem, část spodem.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Často se říká, že se vzadu zase potkají. Nepotkají: horní je za křídlem dřív.",
-     "en": "People often say they meet again at the back. They do not: the upper one gets there first."
+     "cs": "Často se říká, že se oba kousky vzadu musí zase potkat. Horní má prý delší cestu, a proto si pospíší. Jenže se nepotkají. Horní vzduch letí tak rychle, že už je za křídlem, když je ten spodní teprve pod ním.",
+     "en": "People often say that the two bits must meet again at the back. The upper one supposedly has a longer way to go, so it hurries. But they do not meet. The upper air is so fast that it is already past the wing while the lower one is still under it."
     },
     "lenoch": {
      "cs": "Horní vzduch letí rychleji a je vzadu dřív. Se spodním se už nesejde.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Vzduch sleduje povrch křídla a odchází šikmo dolů. Křídlo tlačí jeho dolů, on tlačí křídlo nahoru. Sklon je zveličený.",
-     "en": "Air follows the wing's surface and leaves slanting down. The wing pushes it down, and it pushes the wing up. The slope is exaggerated."
+     "cs": "Co tedy letadlo drží? Vzduch sleduje tvar křídla a odchází z něj šikmo dolů. Křídlo ho tedy tlačí dolů, a vzduch tlačí křídlo nahoru. Znáš to z bazénu: odstrčíš se od stěny a jedeš opačným směrem. Sklon je na obrázku zveličený.",
+     "en": "So what holds the plane up? The air follows the shape of the wing and leaves it slanting downwards. The wing pushes the air down, and the air pushes the wing up. You know it from the pool: push off the wall and you go the other way. The slant in the picture is exaggerated."
     },
     "lenoch": {
      "cs": "Křídlo ohne vzduch dolů. Vzduch přitom tlačí křídlo nahoru.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Můžeš se na to dívat i přes tlak. Shora vzduch tlačí na křídlo méně než zdola, a tak ho zvedá.",
-     "en": "You can look at it through pressure too. Air pushes on the wing less from above than from below, so it lifts it."
+     "cs": "Totéž jde popsat i jinak. Vzduch tlačí na křídlo ze všech stran. Shora ale tlačí o trochu méně než zdola. Spodní tlak tedy vyhraje a křídlo zvedá. Je to pořád stejná síla, jen jinak popsaná.",
+     "en": "The same thing can be described differently. Air presses on the wing from all sides. But from above it presses a little less than from below. So the pressure from below wins and lifts the wing. It is still the same force, just described another way."
     },
     "lenoch": {
      "cs": "Shora tlačí vzduch na křídlo méně než zdola. Rozdíl ho zvedá.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Víc natočené křídlo zvedá víc. Asi od 15 stupňů se od něj ale vzduch odtrhne a síla klesne.",
-     "en": "A wing tilted more lifts more. But from about 15 degrees the air breaks away and the upward push drops."
+     "cs": "Sílu jde měnit. Když pilot křídlo víc natočí přední hranou nahoru, ohne víc vzduchu dolů a křídlo zvedá silněji. Má to ale mez. Asi od 15 stupňů vzduch tvar křídla nestačí sledovat a odtrhne se od něj. Síla pak klesne.",
+     "en": "The force can be changed. If the pilot tilts the front edge of the wing up more, the wing bends more air down and lifts harder. But there is a limit. From about 15 degrees the air can no longer follow the shape of the wing and breaks away. Then the force drops."
     },
     "lenoch": {
      "cs": "Víc natočené křídlo ohne vzduch víc a zvedá silněji.",
@@ -182,8 +182,8 @@
    },
    {
     "popis": {
-     "cs": "Letadlo umí letět i vzhůru nohama. Stačí zvednout přední hranu křídla, aby vzduch zase odcházel dolů.",
-     "en": "A plane can fly upside down too. It only has to raise the front edge of the wing so that the air leaves downwards again."
+     "cs": "Letadlo proto může letět i vzhůru nohama. Nerozhoduje, která strana křídla je nahoře. Stačí ho natočit tak, aby vzduch zase odcházel dolů. Kdyby záleželo na delší cestě horem, převrácené letadlo by spadlo.",
+     "en": "That is why a plane can even fly upside down. It does not matter which side of the wing is on top. You just tilt it so that the air leaves downwards again. If it all depended on the longer way over the top, an upside-down plane would fall."
     },
     "lenoch": {
      "cs": "I převrácené křídlo zvedá letadlo, když je natočené tak, aby ohýbalo vzduch dolů.",
@@ -1407,37 +1407,37 @@
  "text": [
   {
    "h": {
-    "cs": "Vysvětlení, které nesedí",
-    "en": "An explanation that does not fit"
+    "cs": "Jak se to ověřilo",
+    "en": "How it was tested"
    },
    "p": [
     {
-     "cs": "Často se učí, že horní vzduch má delší cestu, a musí proto spěchat. Vědci pustili před křídlo obláčky kouře ve stejný okamžik. Horní byl vzadu dřív, žádné dohánění se nekonalo.",
-     "en": "It is often taught that the upper air has a longer path and must hurry. Scientists released puffs of smoke in front of a wing at the same moment. The upper one reached the back first, so there was no catching up."
+     "cs": "Vědci pustili před křídlo obláčky kouře, všechny ve stejný okamžik, a natočili, co se stane. Kouř nad křídlem byl vzadu dřív než kouř pod ním. Jeden na druhý nečekal. Vysvětlení o delší cestě tedy nesedí.",
+     "en": "Scientists released puffs of smoke in front of a wing, all at the same moment, and filmed what happened. The smoke above the wing got to the back before the smoke below. Neither waited for the other. So the explanation about the longer way does not hold."
     }
    ]
   },
   {
    "h": {
-    "cs": "Totéž podle tlaku",
-    "en": "The same thing by pressure"
+    "cs": "Vzduch dolů, nebo tlak?",
+    "en": "Air pushed down, or pressure?"
    },
    "p": [
     {
-     "cs": "Někdo vysvětluje létání tlakem, jiný vzduchem odkloněným dolů. Nejsou to dvě síly, ale jedna popsaná dvěma způsoby.",
-     "en": "Some explain flight by pressure, others by air turned downwards. These are not two forces, but one described in two ways."
+     "cs": "Někdo vysvětluje létání tlakem, jiný vzduchem odkloněným dolů. Kdo má pravdu? Oba. Nejsou to dvě síly, které by se sčítaly. Je to jedna síla popsaná dvěma způsoby. Kdykoli křídlo ohne vzduch dolů, vznikne přitom i rozdíl tlaku.",
+     "en": "Some people explain flight by pressure, others by air pushed downwards. Who is right? Both. These are not two forces that add up. It is one force described in two ways. Whenever a wing bends air down, a difference in pressure appears as well."
     }
    ]
   },
   {
    "h": {
-    "cs": "Vzhůru nohama",
-    "en": "Upside down"
+    "cs": "Vzhůru nohama to jde hůř",
+    "en": "Upside down is harder"
    },
    "p": [
     {
-     "cs": "Křídlu z nákresu normálně stačí natočení o 5 stupňů. Na zádech potřebuje asi 13. Letadla pro takové létání mívají křídlo nahoře i dole stejné.",
-     "en": "The wing in the drawing normally needs a tilt of 5 degrees. Upside down it needs about 13. Planes built for such flying often have wings that are the same on top and bottom."
+     "cs": "Běžné křídlo je prohnuté, aby dobře neslo správnou stranou nahoru. Tomu z obrázku stačí natočení o 5 stupňů. Na zádech jich potřebuje asi 13, aby uneslo totéž. Letadla, která takhle létají často, proto mívají křídlo nahoře i dole stejné.",
+     "en": "An ordinary wing is curved so that it carries well the right way up. The one in the picture needs a tilt of only 5 degrees. On its back it needs about 13 to carry the same weight. So planes that often fly this way tend to have wings that are the same above and below."
     }
    ]
   }
@@ -1449,12 +1449,12 @@
   },
   "p": [
    {
-    "cs": "Malé letadlo Cessna 172 smí při startu vážit 1 043 kilogramů. Unese ho rozdíl tlaku jen asi 0,6 procenta běžného tlaku vzduchu.",
-    "en": "The small Cessna 172 may weigh 1,043 kilograms at take-off. A pressure difference of only about 0.6 per cent of normal air pressure carries it."
+    "cs": "Malé letadlo Cessna 172 smí při startu vážit 1 043 kilogramů. Zdá se to hodně, ale stačí na to rozdíl tlaku asi 0,6 procenta běžného tlaku vzduchu. Křídlo je velké a malý rozdíl se na celé ploše sečte.",
+    "en": "A small Cessna 172 may weigh 1,043 kilograms at take-off. That seems a lot, but a pressure difference of about 0.6 per cent of normal air pressure is enough. The wing is large, and the small difference adds up over its whole area."
    },
    {
-    "cs": "Křídlo přitom každou sekundu ohne dolů asi 2,2 tuny vzduchu, tedy dvakrát víc, než letadlo váží. Je to hrubý odhad.",
-    "en": "Every second the wing turns about 2.2 tonnes of air downwards, twice the weight of the plane. That is a rough estimate."
+    "cs": "Každou sekundu přitom křídlo ohne dolů asi 2,2 tuny vzduchu. To je dvakrát víc, než celé letadlo váží. Je to jen hrubý odhad.",
+    "en": "Every second the wing bends about 2.2 tons of air downwards. That is twice as much as the whole plane weighs. It is only a rough estimate."
    }
   ],
   "obr": {

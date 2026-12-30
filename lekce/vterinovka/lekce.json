@@ -29,8 +29,8 @@
   "en": "Why the second hand seems to freeze"
  },
  "uvod": {
-  "cs": "Podíváš se na hodiny a první sekunda trvá podezřele dlouho. Vědci v roce 2001 změřili, o kolik je delší, a zjistili proč.",
-  "en": "You glance at a clock and the first second takes suspiciously long. In 2001 scientists measured how much longer it feels and found out why."
+  "cs": "Podíváš se na hodiny a první sekunda trvá podezřele dlouho, jako by se ručička zasekla. V roce 2001 vědci změřili, o kolik je delší, a zjistili proč.",
+  "en": "You look at a clock and the first second lasts suspiciously long, as if the hand had got stuck. In 2001 scientists measured how much longer it is and found out why."
  },
  "zahada": {
   "otazka": {
@@ -2098,8 +2098,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Čteš si. Hodiny jsou stranou, takže je vidíš jen neostře.",
-     "en": "You are reading. The clock is off to the side, so you see it only vaguely."
+     "cs": "Čteš si knihu. Hodiny jsou někde stranou a vidíš je jen rozmazaně. Oko totiž vidí ostře jen tam, kam se zrovna dívá. Když chceš vědět, kolik je, musíš oči přesunout.",
+     "en": "You are reading a book. The clock is off to the side, and you see it only as a blur. An eye sees sharply only where it is looking at that moment. If you want to know the time, you have to move your eyes."
     },
     "lenoch": {
      "cs": "Díváš se do knihy, ne na hodiny.",
@@ -2108,8 +2108,8 @@
    },
    {
     "popis": {
-     "cs": "Oko přeskočí z knihy na hodiny. Trvá mu to zhruba 7 až 14 setin sekundy.",
-     "en": "The eye jumps from the book to the clock. It takes roughly 7 to 14 hundredths of a second."
+     "cs": "Oko se nepřesouvá pomalu a plynule. Skočí z knihy na hodiny jedním rychlým pohybem. Trvá to zhruba 7 až 14 setin sekundy, podle toho, jak daleko to má. Tuhle kratičkou chvíli si zapamatuj.",
+     "en": "The eye does not move slowly and smoothly. It jumps from the book to the clock in one quick movement. That takes roughly 7 to 14 hundredths of a second, depending on how far it has to go. Remember that tiny moment."
     },
     "lenoch": {
      "cs": "Oči skočí na hodiny. Trvá to asi desetinu sekundy.",
@@ -2118,8 +2118,8 @@
    },
    {
     "popis": {
-     "cs": "Kniha, skok, hodiny. Při skoku se obraz v oku rozmaže, ale ty šmouhu nevidíš.",
-     "en": "Book, jump, clock. During the jump the image in your eye smears, but you never see the smear."
+     "cs": "Co během skoku vidíš? Obraz se v oku rozmaže, jako když rychle pohneš foťákem. Ty ale žádnou šmouhu nevnímáš, protože ji mozek potlačí. Mezi knihou a hodinami tak zůstane krátká mezera.",
+     "en": "What do you see during the jump? The picture in the eye blurs, as when you move a camera quickly. But you do not notice any smear, because the brain suppresses it. So a short gap is left between the book and the clock."
     },
     "lenoch": {
      "cs": "Během skoku se obraz rozmaže. Vznikne mezera.",
@@ -2128,8 +2128,8 @@
    },
    {
     "popis": {
-     "cs": "Mozek mezeru nenechá prázdnou. Dosadí do ní obraz hodin, který přišel až po skoku.",
-     "en": "The brain does not leave the gap empty. It puts in the image of the clock, which came only after the jump."
+     "cs": "Mozek mezeru nenechá prázdnou. Vyplní ji tím, co uviděl hned po skoku, tedy hodinami. Udělá to zpětně. Máš pak pocit, že ses na hodiny díval už ve chvíli, kdy k nim oči teprve letěly.",
+     "en": "The brain does not leave the gap empty. It fills it with what it saw right after the jump: the clock. It does so backwards in time. You then feel you were already looking at the clock while your eyes were still on their way."
     },
     "lenoch": {
      "cs": "Mozek mezeru zpětně zaplní obrazem hodin.",
@@ -2138,8 +2138,8 @@
    },
    {
     "popis": {
-     "cs": "Nahoře je skutečná sekunda, dole ta, kterou cítíš. Začíná ještě před skokem očí.",
-     "en": "The top bar is the real second, the lower one is what you feel. It starts before the eyes jump."
+     "cs": "Nahoře je skutečná sekunda, dole ta, kterou cítíš. Ta tvoje začíná dřív, ještě před skokem očí. K první sekundě se ti tak přičte i cesta očí. Proto se zdá, že se vteřinovka na chvíli zastavila.",
+     "en": "At the top is the real second, below it the one you feel. Yours starts earlier, before the eyes even jump. So the journey of your eyes is added to the first second. That is why the second hand seems to stop for a moment."
     },
     "lenoch": {
      "cs": "První sekunda proto začne dřív a připadá ti delší.",
@@ -2148,8 +2148,8 @@
    },
    {
     "popis": {
-     "cs": "Když hodiny během skoku uhnou a všimneš si toho, klam zmizí. Ověřil to pokus s počítadlem.",
-     "en": "If the clock moves during the jump and you notice, the illusion vanishes. An experiment with a counter confirmed it."
+     "cs": "Jak to vědci ověřili? Místo hodin použili počítadlo a během skoku ho posunuli. Když si toho člověk všiml, klam zmizel. Mozek tedy natahuje pohled jen tehdy, když věří, že věc celou dobu stála na místě.",
+     "en": "How did the scientists check this? Instead of a clock they used a counter and moved it during the jump. If the person noticed, the illusion vanished. So the brain stretches the look only when it believes the thing stood still all the time."
     },
     "lenoch": {
      "cs": "Když hodiny během skoku uhnou a všimneš si toho, klam zmizí.",
@@ -2166,8 +2166,8 @@
    },
    "p": [
     {
-     "cs": "Třicet lidí přeskočilo pohledem na počítadlo. Číslici stačilo svítit 0,88 sekundy a připadala jim jako celá sekunda. Čím větší skok, tím silnější klam: po velkém skoku stačilo 0,81.",
-     "en": "Thirty people jumped their gaze to a counter. The digit only had to show for 0.88 seconds to feel like a whole second. The bigger the jump, the stronger the illusion: after a large jump 0.81 was enough."
+     "cs": "Třicet lidí přeskočilo pohledem na počítadlo. Vědci měnili, jak dlouho první číslice svítí, a zjišťovali, kdy lidem připadá jako celá sekunda. Bez skoku očí to odhadli skoro přesně. Po menším skoku jim stačilo 0,88 sekundy a po velkém jen 0,81. Čím delší cesta očí, tím silnější klam.",
+     "en": "Thirty people jumped their eyes to a counter. The scientists changed how long the first digit stayed lit and looked for when it felt like a full second. Without an eye jump people judged it almost exactly. After a smaller jump 0.88 seconds was enough for them, and after a big one just 0.81. The longer the journey of the eyes, the stronger the illusion."
     }
    ],
    "graf": {
@@ -2223,12 +2223,12 @@
    },
    "p": [
     {
-     "cs": "Oči takhle skáčou běžně asi třikrát za sekundu, i teď při čtení. Klamu si všimneš, jen když máš před sebou něco, co přesně odměřuje čas.",
-     "en": "Your eyes jump like this about three times a second, even now as you read. You notice the illusion only when something in front of you marks time precisely."
+     "cs": "Oči takhle skáčou asi třikrát za sekundu, i teď při čtení. Mozek tedy vyplňuje mezery celý den. Nevšimneš si toho, protože nemáš s čím čas porovnat. Vteřinovka ho ale odměřuje přesně, a tak klam prozradí.",
+     "en": "Your eyes jump like this about three times a second, even now as you read. So the brain fills gaps all day long. You do not notice, because you have nothing to compare the time with. But a second hand measures it exactly, and gives the illusion away."
     },
     {
-     "cs": "Podobné klamy vědci popsali i u sluchu a u doteku ruky.",
-     "en": "Scientists have described similar illusions in hearing and in touch."
+     "cs": "Podobné klamy vědci popsali i jinde než u očí. Stává se to také u sluchu a u doteku ruky. Mozek si tedy začátek dění občas upraví, a ty o tom nevíš.",
+     "en": "Scientists have described similar illusions elsewhere too, in hearing and in touch. So the brain sometimes edits the beginning of things, and you never know."
     }
    ],
    "obr": {
@@ -2364,12 +2364,12 @@
   },
   "p": [
    {
-    "cs": "Vědci to zkusili i obráceně. Oči zůstaly v klidu a počítadlo rychle přijelo k nim. Klam nevznikl.",
-    "en": "Scientists tried it the other way round too. The eyes stayed still and the counter moved quickly to them. No illusion appeared."
+    "cs": "Vědci zkusili i opak. Oči zůstaly v klidu a počítadlo rychle přijelo k nim. Pro oko to vypadá podobně: něco se mihne a pak stojí před ním číslice. Klam ale nevznikl a první číslice nikomu delší nepřipadala.",
+    "en": "The scientists tried the opposite too. The eyes stayed still and the counter quickly moved to them. To the eye it looks similar: something flashes past, and then a digit stands in front of it. But there was no illusion, and the first digit did not seem longer to anyone."
    },
    {
-    "cs": "Mozek tedy natahuje první pohled jen po vlastním skoku, a když věří, že věc celou dobu stála na místě.",
-    "en": "So the brain stretches the first look only after its own jump, and only if it believes the thing stood still the whole time."
+    "cs": "Rychlý pohyb sám tedy nestačí. Mozek první pohled natáhne, jen když skočily oči.",
+    "en": "So quick movement alone is not enough. The brain stretches the first look only when the eyes themselves have jumped."
    }
   ],
   "obr": {

@@ -25,8 +25,8 @@
   "en": "Why the night sky is dark"
  },
  "uvod": {
-  "cs": "V roce 1823 se německý astronom Heinrich Olbers ptal, proč je v noci tma, když je vesmír plný hvězd.",
-  "en": "In 1823 the German astronomer Heinrich Olbers asked why the night is dark when the universe is full of stars."
+  "cs": "V noci je tma, protože nesvítí Slunce. Jenže vesmír je plný hvězd a ty svítí taky. V roce 1823 se proto německý astronom Heinrich Olbers ptal, proč nezáří celá obloha.",
+  "en": "It is dark at night because the Sun is not shining. But the universe is full of stars, and they shine too. So in 1823 the German astronomer Heinrich Olbers asked why the whole sky does not glow."
  },
  "zahada": {
   "otazka": {
@@ -132,8 +132,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Hvězda dvakrát dál svítí čtyřikrát slaběji. Dvakrát dál je jich ale ve stejném výřezu čtyřikrát víc.",
-     "en": "A star twice as far away looks four times fainter. But twice as far away there are four times as many in the same patch."
+     "cs": "Začneme jednou hvězdou. Když ji posuneš dvakrát dál, uvidíš ji čtyřikrát slabší. Jenže čím dál se díváš, tím víc hvězd se ti do výhledu vejde. Dvakrát dál jsou na stejném kousku oblohy hvězdy čtyři.",
+     "en": "Let us start with one star. If you move it twice as far away, it looks four times fainter. But the further you look, the more stars fit into your view. Twice as far away, the same patch of sky holds four."
     },
     "lenoch": {
      "cs": "Dvakrát dál jsou hvězdy čtyřikrát slabší, ale je jich čtyřikrát víc.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Vyjde to nastejno. Každá další vrstva hvězd přidá stejně světla.",
-     "en": "It comes out even. Every further layer of stars adds the same amount of light."
+     "cs": "Čtyři hvězdy, každá čtyřikrát slabší, dají dohromady stejně světla jako ta jedna. Ještě dál jich je devět a každá svítí devětkrát slaběji. Vyjde to zase nastejno. Každá další vrstva hvězd tedy přidá stejně světla.",
+     "en": "Four stars, each four times fainter, give as much light together as the single one. Further still there are nine, each nine times fainter. It comes out the same again. So every further layer of stars adds the same amount of light."
     },
     "lenoch": {
      "cs": "Každá další vrstva hvězd proto přidá stejně světla.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Kdyby byl vesmír nekonečný a trval odjakživa, hvězdy by zakryly celou oblohu a noc by zářila.",
-     "en": "If the universe were endless and had always existed, stars would cover the whole sky and the night would glow."
+     "cs": "Kdyby vrstvy nikdy nekončily a hvězdy svítily odjakživa, světlo by se pořád přičítalo. Nakonec by v každém místě oblohy byla nějaká hvězda. Celé nebe by zářilo i v noci. To se ale neděje, takže něco nesedí.",
+     "en": "If the layers never ended and the stars had always been shining, the light would keep adding up. In the end there would be a star at every point of the sky. The whole sky would glow even at night. That does not happen, so something is wrong."
     },
     "lenoch": {
      "cs": "Kdyby vrstvy nikdy nekončily a svítily odjakživa, zářila by celá obloha.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Nepomohl by ani prach. Světlo by ho zahřívalo, až by se sám rozzářil.",
-     "en": "Even dust would not help. The light would heat it until it glowed too."
+     "cs": "Nezakrývá hvězdy prach? To by nepomohlo. Prach by jejich světlo pohlcoval, a tím by se zahříval. Po dlouhé době by se rozpálil tolik, že by svítil sám. Obloha by zářila tak jako tak.",
+     "en": "Could dust be hiding the stars? That would not help. Dust would soak up their light and warm up from it. After a long time it would get so hot that it would glow itself. The sky would shine either way."
     },
     "lenoch": {
      "cs": "Ani prach by oblohu neztmavil. Světlo by ho rozpálilo a svítil by taky.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Vesmír ale má začátek. Vidíme jen světlo, které už k nám stihlo doletět. To ostatní je ještě na cestě.",
-     "en": "But the universe had a beginning. We see only the light that has had time to reach us. The rest is still on its way."
+     "cs": "Odpověď je v čase. Vesmír má začátek, a hvězdy tedy nesvítí odjakživa. Světlo navíc potřebuje na cestu čas. Vidíme jen hvězdy, od kterých k nám už stihlo doletět. Od těch vzdálenějších je ještě na cestě, a tak mezi hvězdami zůstává tma.",
+     "en": "The answer lies in time. The universe has a beginning, so the stars have not been shining forever. And light needs time to travel. We see only the stars whose light has already managed to reach us. From those further away it is still on its way, so darkness remains between the stars."
     },
     "lenoch": {
      "cs": "Hvězdy nesvítí odjakživa. Světlo z větší dálky k nám ještě nedoletělo.",
@@ -182,8 +182,8 @@
    },
    {
     "popis": {
-     "cs": "Z největší dálky přichází záře mladého vesmíru. Vesmír se rozpíná a její vlny natáhl, takže ji oko nevidí.",
-     "en": "From the greatest distance comes the glow of the young universe. As space expanded it stretched the waves, so the eye cannot see them."
+     "cs": "Úplná tma to ale není. Z největší dálky k nám letí záře z doby, kdy ještě žádné hvězdy nebyly a celý mladý vesmír žhnul. Od té doby se vesmír roztáhl a vlny té záře se natáhly s ním. Takové světlo už oko nevidí.",
+     "en": "Still, it is not completely dark. From the greatest distance comes a glow from a time before there were any stars, when the whole young universe was glowing hot. Since then the universe has stretched, and the waves of that glow have stretched with it. The eye can no longer see such light."
     },
     "lenoch": {
      "cs": "Ještě něco: letí k nám i záře z doby před hvězdami. Oko ji nevidí.",
@@ -3828,13 +3828,13 @@
  "text": [
   {
    "h": {
-    "cs": "Obloha jako les",
-    "en": "The sky as a forest"
+    "cs": "Jako uprostřed lesa",
+    "en": "As in the middle of a forest"
    },
    "p": [
     {
-     "cs": "Je to jako v lese: kam se podíváš, tam uvidíš kmen. Stejně by v nekonečném vesmíru byla v každém směru hvězda. Psal o tom v roce 1823 německý astronom Heinrich Olbers.",
-     "en": "It is like a forest: wherever you look, you see a trunk. In an endless universe there would be a star in every direction too. The German astronomer Heinrich Olbers wrote about it in 1823."
+     "cs": "Představ si, že stojíš uprostřed obrovského lesa. Kam se podíváš, tam uvidíš kmen. Tak by vypadala obloha ve vesmíru, který by neměl konec ani začátek: v každém směru hvězda. Olbers nebyl první, koho to trápilo. Ptal se na to už v roce 1610 Johannes Kepler.",
+     "en": "Imagine standing in the middle of a huge forest. Wherever you look, you see a trunk. That is how the sky would look in a universe with no end and no beginning: a star in every direction. Olbers was not the first to worry about it. Johannes Kepler asked the same back in 1610."
     }
    ],
    "obr": {
@@ -4115,25 +4115,25 @@
   },
   {
    "h": {
-    "cs": "Světlo nemělo dost času",
-    "en": "Light has not had enough time"
+    "cs": "My ale vidíme jen malý lesík",
+    "en": "But we see only a small wood"
    },
    "p": [
     {
-     "cs": "Hvězdy jsou od sebe strašně daleko a světlo z těch vzdálenějších ještě nedorazilo. Je to, jako bys stál v malém lesíku: mezi kmeny vidíš ven. V roce 1848 to napadlo i spisovatele Edgara Allana Poea.",
-     "en": "Stars are terribly far apart and light from the more distant ones has not arrived yet. It is as if you stood in a small wood: you can see out between the trunks. In 1848 this occurred to the writer Edgar Allan Poe too."
+     "cs": "V malém lesíku je to jiné, mezi kmeny vidíš ven. Stejně tak my vidíme jen ty hvězdy, jejichž světlo stihlo dorazit za 13,8 miliardy let, co vesmír existuje. Je jich na zaplnění oblohy málo. V roce 1848 to napadlo i spisovatele Edgara Allana Poea, a ten žádný astronom nebyl.",
+     "en": "In a small wood it is different, you can see out between the trunks. In the same way we see only the stars whose light has managed to arrive in the 13.8 billion years since the universe began. There are too few of them to fill the sky. In 1848 this also occurred to the writer Edgar Allan Poe, who was no astronomer."
     }
    ]
   },
   {
    "h": {
     "cs": "Záře, kterou nevidíš",
-    "en": "A glow you cannot see"
+    "en": "The glow you cannot see"
    },
    "p": [
     {
-     "cs": "Ta stará záře vznikla asi 380 000 let po začátku vesmíru. Dnes jsou z ní mikrovlny (záření jako v mikrovlnné troubě) a přicházejí ze všech směrů.",
-     "en": "That old glow dates from about 380,000 years after the beginning of the universe. Today it is microwaves (the kind used in a microwave oven), coming from every direction."
+     "cs": "Ta stará záře vznikla asi 380 000 let po začátku vesmíru. Dnes jsou z ní mikrovlny (neviditelné vlny jako v mikrovlnné troubě). Přicházejí ze všech směrů, ve dne i v noci. Vědci je poprvé zachytili v roce 1964.",
+     "en": "That old glow appeared about 380,000 years after the universe began. Today it has turned into microwaves (invisible waves like those in a microwave oven). They come from every direction, day and night. Scientists first picked them up in 1964."
     }
    ]
   }
@@ -4145,12 +4145,12 @@
   },
   "p": [
    {
-    "cs": "V roce 2023 změřila tmu sonda New Horizons za Plutem, kde neruší sluneční světlo od prachu mezi planetami.",
-    "en": "In 2023 the New Horizons probe measured the darkness beyond Pluto, away from sunlight scattered by dust between the planets."
+    "cs": "Jak tmavá je obloha doopravdy? Od Země se to měří špatně, protože prach mezi planetami rozptyluje sluneční světlo. V roce 2023 to proto změřila sonda New Horizons, která letí daleko za Plutem.",
+    "en": "How dark is the sky really? It is hard to measure from near the Earth, because dust between the planets scatters sunlight. So in 2023 it was measured by the probe New Horizons, which is flying far beyond Pluto."
    },
    {
-    "cs": "Mezi hvězdami zbylo jen velmi slabé světlo vzdálených galaxií (obrovských skupin hvězd). Obloha plná hvězd by byla víc než milion miliardkrát jasnější.",
-    "en": "Between the stars only the very faint light of distant galaxies (huge groups of stars) was left. A sky full of stars would be more than a million billion times brighter."
+    "cs": "Mezi hvězdami našla jen velmi slabé světlo vzdálených galaxií (obrovských skupin hvězd). Kdyby byla obloha hvězd úplně plná, byla by víc než milion miliardkrát jasnější.",
+    "en": "Between the stars it found only the very faint light of distant galaxies (huge groups of stars). If the sky were completely full of stars, it would be more than a million billion times brighter."
    }
   ],
   "obr": {

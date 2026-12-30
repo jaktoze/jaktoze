@@ -25,8 +25,8 @@
   "en": "The doctor who experimented on himself"
  },
  "uvod": {
-  "cs": "V roce 1979 uviděl australský lékař Robin Warren v kousku žaludku něco, co tam být nemělo. Začalo pátrání, co způsobuje vředy, tedy otevřené rány v žaludku a střevě. Jeden z lékařů to nakonec zkusil sám na sobě.",
-  "en": "In 1979 the Australian doctor Robin Warren saw something in a piece of stomach that should not have been there. So began the search for what causes ulcers, open sores in the stomach and gut. In the end one of the doctors tried it on himself."
+  "cs": "Vřed je otevřená rána v žaludku nebo ve střevě. Lékaři si dlouho mysleli, že vědí, odkud se bere. V roce 1979 ale Australan Robin Warren uviděl pod mikroskopem něco, co tam být nemělo.",
+  "en": "An ulcer is an open sore in the stomach or gut. Doctors long thought they knew where it came from. But in 1979 the Australian Robin Warren saw something under his microscope that should not have been there."
  },
  "zahada": {
   "otazka": {
@@ -132,8 +132,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Stěnu žaludku kryje hlen a nad ním je kyselina. Většině bakterií to tu nevyhovuje. Velikosti nejsou v měřítku.",
-     "en": "Mucus covers the stomach wall, with acid above it. Most bacteria do badly here. Not to scale."
+     "cs": "V žaludku je kyselina, která pomáhá trávit jídlo. Aby nepoleptala i samotný žaludek, chrání jeho stěnu vrstva hlenu. Většina bakterií tu nevydrží, protože je kyselina zničí. Velikosti na obrázcích nejsou přesné.",
+     "en": "The stomach holds acid that helps digest food. To keep the acid from burning the stomach itself, a layer of mucus protects its wall. Most bacteria cannot last here, because the acid destroys them. Sizes in the pictures are not exact."
     },
     "lenoch": {
      "cs": "V žaludku je kyselina. Většina bakterií v ní nevydrží.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Tahle bakterie vyrábí amoniak (látku, která ruší kyselinu). Okolo ní přestane být kyselo.",
-     "en": "This bacterium makes ammonia (a substance that cancels acid). The area around it stops being acidic."
+     "cs": "Jedna bakterie ale našla způsob, jak přežít. Vyrábí amoniak (látku, která ruší kyselinu). Okolo ní tak vznikne malý ostrůvek, kde kyselo není. Nosí si ho s sebou jako ochranný obal.",
+     "en": "But one bacterium has found a way to survive. It makes ammonia (a substance that cancels out acid). So a small island forms around it where it is not acidic. It carries the island along like a protective wrapper."
     },
     "lenoch": {
      "cs": "Tahle bakterie si kyselinu kolem sebe zneškodní.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "V kyselém hlenu by uvázla. Bez kyseliny hlen zřídne a bakterie propluje ke stěně.",
-     "en": "In acidic mucus it would get stuck. Without acid the mucus thins and the bacterium swims to the wall."
+     "cs": "Ostrůvek jí pomůže i s další cestou. V kyselém žaludku je hlen hustý a bakterie by v něm uvázla jako v želé. Kde ale kyselina chybí, tam hlen zřídne. Bakterie jím propluje až ke stěně žaludku.",
+     "en": "The island helps with the next part of the journey too. In an acidic stomach the mucus is thick, and the bacterium would get stuck as if in jelly. But where there is no acid, the mucus thins out. The bacterium swims through it right to the stomach wall."
     },
     "lenoch": {
      "cs": "Hlen před ní zřídne a ona propluje až ke stěně.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Stěna odpoví zánětem a pronikají do ní bílé krvinky.",
-     "en": "The wall responds with inflammation and white blood cells move in."
+     "cs": "Tělo si vetřelce všimne a začne se bránit. Do stěny žaludku se nahrnou bílé krvinky, tedy obránci těla. Vznikne zánět: stěna je podrážděná a slabší než dřív. Zatím to ale ještě není vřed.",
+     "en": "The body notices the intruder and starts to defend itself. White blood cells, the body’s defenders, rush into the stomach wall. The wall becomes inflamed: irritated and weaker than before. But this is not an ulcer yet."
     },
     "lenoch": {
      "cs": "Stěna se zanítí. Lékař bakterii vypil: dostal zánět, vřed ne.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Asi 10 až 15 % nakažených dostane za život vřed: kyselina poškodí zanícenou stěnu a vznikne otevřená rána.",
-     "en": "About 10 to 15% of infected people get an ulcer in their lifetime: acid damages the inflamed wall and an open sore forms."
+     "cs": "Většina nakažených lidí vřed nikdy nedostane. Asi u 10 až 15 ze sta ale jednou povolí ochrana. Kyselina se dostane na zanícenou stěnu a vyleptá do ní jamku. Tahle otevřená rána je vřed.",
+     "en": "Most infected people never get an ulcer. But in about 10 to 15 out of a hundred, the protection gives way one day. Acid reaches the inflamed wall and eats a pit into it. That open sore is an ulcer."
     },
     "lenoch": {
      "cs": "U některých lidí pak kyselina udělá ve stěně jámu, vřed.",
@@ -182,8 +182,8 @@
    },
    {
     "popis": {
-     "cs": "Sto lidí, kterým se zahojil vřed. Bez léčby proti bakterii se vrátil 64 z nich, po ní 13. Čísla jsou přibližná.",
-     "en": "A hundred people whose ulcer had healed. Without treatment against the bacterium it came back in 64, after it in 13. The numbers are approximate."
+     "cs": "Když za vřed může bakterie, měla by pomoct léčba proti ní. Tady je sto lidí, kterým se vřed zahojil. Červeným se později vrátil. Bez téhle léčby jich bylo 64, po ní jen 13. Čísla jsou přibližná.",
+     "en": "If a bacterium causes the ulcer, treatment against it should help. Here are a hundred people whose ulcer had healed. For the red ones it later came back. Without this treatment there were 64 of them, after it only 13. The numbers are approximate."
     },
     "lenoch": {
      "cs": "Červeným se vřed vrátil. Po léčbě proti bakterii jich bylo mnohem méně.",
@@ -4296,24 +4296,24 @@
   {
    "h": {
     "cs": "Dřív za to mohl stres",
-    "en": "Stress used to get the blame"
+    "en": "They used to blame stress"
    },
    "p": [
     {
-     "cs": "Lékaři si dlouho mysleli, že za vředy může stres a moc kyseliny. Léky proti kyselině je hojily, jenže vředy se vracely.",
-     "en": "Doctors long blamed stress and too much acid. Drugs against acid healed ulcers, but the ulcers kept coming back."
+     "cs": "Jak se na to všechno přišlo? Dlouho se učilo, že vředy vznikají ze stresu a z příliš velkého množství kyseliny. Pacienti proto dostávali léky, které kyselinu tlumí. Vřed se zahojil. Jenže když je přestali brát, často se vrátil.",
+     "en": "How was all this found out? For a long time people were taught that ulcers came from stress and too much acid. So patients got drugs that reduce acid. The ulcer healed. But when they stopped taking them, it often came back."
     }
    ]
   },
   {
    "h": {
     "cs": "Bakterie, která tam neměla být",
-    "en": "The bacterium that should not have been there"
+    "en": "A bacterium that should not have been there"
    },
    "p": [
     {
-     "cs": "V roce 1979 uviděl australský lékař Robin Warren pod mikroskopem v kousku žaludku zahnuté bakterie. Kolegové mu říkali, že tam žádné nejsou.",
-     "en": "In 1979 the Australian doctor Robin Warren saw curved bacteria under the microscope in a piece of stomach. Colleagues told him there were none there."
+     "cs": "V roce 1979 se Robin Warren díval pod mikroskopem na kousek žaludku a uviděl zahnuté bakterie. Kolegové mu říkali, že tam žádné nejsou. Lékaři totiž věřili, že v žaludku žádné bakterie nežijí. Warren si stál za svým a později se k němu přidal mladý lékař Barry Marshall.",
+     "en": "In 1979 Robin Warren was looking at a piece of stomach under a microscope and saw curved bacteria. Colleagues told him there were none. Doctors believed that no bacteria live in the stomach. Warren stood his ground, and later a young doctor, Barry Marshall, joined him."
     }
    ],
    "obr": {
@@ -5117,8 +5117,8 @@
    },
    "p": [
     {
-     "cs": "V roce 1982 ji s Barrym Marshallem našel u všech 13 lidí s vředem na začátku střeva. Jenže mohla přijít až do nemocného žaludku. A mělo ji i 45 lidí bez tohohle vředu.",
-     "en": "In 1982 he and Barry Marshall found it in all 13 people with an ulcer at the start of the gut. But it might have moved into a stomach that was already ill. And 45 people without this ulcer had it too."
+     "cs": "V roce 1982 našli bakterii u všech 13 lidí, kteří měli vřed na začátku střeva. Vypadá to jako důkaz, ale není. Bakterie mohla přijít až do nemocného žaludku. A mělo ji i 45 lidí, kteří takový vřed neměli.",
+     "en": "In 1982 they found the bacterium in all 13 people who had an ulcer at the start of the gut. It looks like proof, but it is not. The bacterium might have moved in only after the stomach was ill. And 45 people without such an ulcer had it too."
     }
    ]
   },
@@ -5129,12 +5129,8 @@
    },
    "p": [
     {
-     "cs": "Důkaz přinesl los. Jedna skupina pacientů dostala léčbu proti bakterii, druhá ne. Los zajistí, že si jsou skupiny podobné.",
-     "en": "A draw brought the proof. One group of patients got treatment against the bacterium, the other did not. Drawing lots keeps the groups alike."
-    },
-    {
-     "cs": "V roce 2005 dostali Warren a Marshall Nobelovu cenu.",
-     "en": "In 2005 Warren and Marshall received the Nobel Prize."
+     "cs": "Skutečný důkaz přinesl los. Rozhodl, kdo z pacientů dostane léčbu proti bakterii a kdo ne. Díky losu si byly obě skupiny podobné a lišily se jen tou léčbou. Vředy se pak vracely hlavně těm, kdo ji nedostali. V roce 2005 dostali Warren a Marshall Nobelovu cenu.",
+     "en": "The real proof came from a draw. It decided which patients would get treatment against the bacterium and which would not. Thanks to the draw the two groups were alike and differed only in the treatment. The ulcers then came back mostly in those who had not had it. In 2005 Warren and Marshall received the Nobel prize."
     }
    ]
   }
@@ -5146,12 +5142,12 @@
   },
   "p": [
    {
-    "cs": "V roce 1984 Marshall bakterii sám vypil. Zvracel a desátý den mu našli silný zánět. Čtrnáctý den se už hojil.",
-    "en": "In 1984 Marshall drank the bacterium himself. He vomited, and on day ten they found severe inflammation. By day fourteen it was already healing."
+    "cs": "V roce 1984 důkaz ještě chyběl. Marshall proto udělal pokus sám na sobě: bakterii vypil. Za pár dní zvracel. Desátý den mu lékaři našli v žaludku silný zánět. Čtrnáctý den se už zánět hojil.",
+    "en": "In 1984 the proof was still missing. So Marshall experimented on himself: he drank the bacterium. Within days he was vomiting. On the tenth day doctors found strong inflammation in his stomach. By the fourteenth day it was already healing."
    },
    {
-    "cs": "Vřed nedostal, takže ukázal jen to, že bakterie dělá zánět. Nikdy nic takového nezkoušej. Byl lékař, a přesto hodně riskoval.",
-    "en": "He got no ulcer, so he only showed that the bacterium causes inflammation. Never try anything like this. He was a doctor, and he still took a big risk."
+    "cs": "Vřed nedostal. Ukázal tedy jen to, že bakterie umí vyvolat zánět. Nikdy nic takového nezkoušej. Marshall byl lékař, a přesto hodně riskoval.",
+    "en": "He did not get an ulcer. So he showed only that the bacterium can cause inflammation. Never try anything like this. Marshall was a doctor, and he still took a big risk."
    }
   ],
   "obr": {

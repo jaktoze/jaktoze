@@ -20,8 +20,8 @@
   "en": "One Moon but two high tides"
  },
  "uvod": {
-  "cs": "Moře na mnoha pobřežích stoupne a klesne dvakrát za den, i když Měsíc nad ním za tu dobu přejde jen jednou.",
-  "en": "On many coasts the sea rises and falls twice a day, although the Moon passes over only once in that time."
+  "cs": "Na mnoha pobřežích moře za den dvakrát stoupne a dvakrát klesne. Říká se tomu příliv a odliv a může za ně hlavně Měsíc. Ten ale nad mořem za tu dobu přejde jen jednou.",
+  "en": "On many coasts the sea rises twice and falls twice a day. These are the tides, and they are mostly the Moon’s doing. But in that time the Moon passes over the sea only once."
  },
  "zahada": {
   "otazka": {
@@ -127,8 +127,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Měsíc přitahuje moře. Tu stranu Země, která je k němu blíž, táhne o trochu víc než tu vzdálenější.",
-     "en": "The Moon pulls on the sea. It pulls the side of the Earth nearer to it a little harder than the far side."
+     "cs": "Měsíc přitahuje celou Zemi i s mořem. Čím blíž k němu něco je, tím silněji to táhne. Voda na straně k Měsíci je mu nejblíž, a tak ji táhne nejvíc. Střed Země táhne o něco méně a vodu na odvrácené straně ze všeho nejméně.",
+     "en": "The Moon pulls on the whole Earth, sea included. The closer something is, the harder the pull. The water on the side facing the Moon is closest, so it is pulled hardest. The centre of the Earth is pulled a little less, and the water on the far side least of all."
     },
     "lenoch": {
      "cs": "Měsíc táhne nejvíc za bližší vodu a nejmíň za vzdálenou.",
@@ -137,8 +137,8 @@
    },
    {
     "popis": {
-     "cs": "Bližší voda se proto předbíhá před Zemi a vzdálená za ní zaostává. Moře chce na obě strany.",
-     "en": "So the near water runs ahead of the Earth and the far water lags behind. The sea wants to go both ways."
+     "cs": "Představ si, že by se Země pohnula k Měsíci. Bližší voda by ji kousek předběhla, protože ji Měsíc táhne víc. Vzdálená voda by naopak zůstala pozadu. Moře by tak od Země odstávalo na obou stranách, ne jen na té bližší.",
+     "en": "Imagine the Earth moving towards the Moon. The nearer water would get a little ahead, because the Moon pulls it harder. The far water would lag behind. So the sea would stick out from the Earth on both sides, not just the near one."
     },
     "lenoch": {
      "cs": "Bližší voda tak Zemi předbíhá a vzdálená za ní zaostává.",
@@ -147,8 +147,8 @@
    },
    {
     "popis": {
-     "cs": "Šipky ukazují, kam to vodu táhne: k Měsíci a na opačné straně od něj pryč.",
-     "en": "The arrows show where the water is drawn: towards the Moon, and on the opposite side away from it."
+     "cs": "Šipky ukazují, co z toho pro moře zbude. Na straně k Měsíci to vodu táhne k němu. Na opačné straně ji to táhne přesně naopak, od Měsíce pryč. Nahoře a dole ji to mírně tlačí k Zemi.",
+     "en": "The arrows show what this leaves for the sea. On the side facing the Moon, the water is drawn towards it. On the opposite side it is drawn the other way, away from the Moon. At the top and bottom it is pressed gently towards the Earth."
     },
     "lenoch": {
      "cs": "Zbytek tahu míří po stranách ven, nahoře a dole k Zemi.",
@@ -157,8 +157,8 @@
    },
    {
     "popis": {
-     "cs": "Měsíc vodu nezvedne, na to je slabý. Jen ji posouvá po povrchu, až se na dvou místech nahromadí.",
-     "en": "The Moon cannot lift the water, it is too weak for that. It only slides it along the surface until it piles up in two places."
+     "cs": "Zvednout vodu Měsíc nedokáže. Země ji drží asi devětmilionkrát silněji. Umí ji ale posouvat po povrchu do strany, a na to stačí i malá síla. Voda se tak nahromadí na dvou místech: pod Měsícem a přesně naproti.",
+     "en": "The Moon cannot lift the water. The Earth holds it about nine million times harder. But it can slide the water sideways along the surface, and even a small force is enough for that. So water piles up in two places: under the Moon and exactly opposite."
     },
     "lenoch": {
      "cs": "Vodu to nezvedne, ale posune ji po povrchu.",
@@ -167,8 +167,8 @@
    },
    {
     "popis": {
-     "cs": "Země se pod oběma kopci vody otáčí. Červený bod jimi za den projede dvakrát, a tak má dva přílivy.",
-     "en": "The Earth turns beneath both humps of water. The red dot passes through them twice a day, so it gets two tides."
+     "cs": "Země se pod těmi dvěma kopci vody otáčí. Sleduj červený bod, třeba to je pláž. Za jeden den projede prvním kopcem i druhým. V každém tam moře stoupne, mezi nimi klesne. Proto jsou za den dva přílivy.",
+     "en": "The Earth turns underneath those two hills of water. Follow the red dot, let us say it is a beach. In one day it passes through the first hill and the second. In each one the sea rises there, and between them it falls. That is why there are two high tides a day."
     },
     "lenoch": {
      "cs": "Zjednodušeně: voda se nahrne na dvě místa a Země se pod nimi otáčí.",
@@ -177,8 +177,8 @@
    },
    {
     "popis": {
-     "cs": "Ve skutečnosti stojí vodě v cestě pevniny. Příliv proto v oceánu krouží dokola, jednou za 12 hodin 25 minut.",
-     "en": "In reality land is in the way. So the tide circles around the ocean, once every 12 hours 25 minutes."
+     "cs": "Tohle byl zjednodušený obrázek. Ve skutečnosti stojí moři v cestě pevniny a voda se o ně zastaví a stočí. Příliv proto v oceánu krouží dokola jako vlna v míse. Jedno kolo mu trvá 12 hodin a 25 minut.",
+     "en": "That was a simplified picture. In reality the continents stand in the way, and the water stops at them and turns. So in the ocean the tide goes round and round, like a wave in a bowl. One lap takes 12 hours and 25 minutes."
     },
     "lenoch": {
      "cs": "Ve skutečném moři příliv často krouží dokola jako vlna.",
@@ -1704,25 +1704,25 @@
  "text": [
   {
    "h": {
-    "cs": "Voda se nenatáhne, ale přiteče",
-    "en": "The water does not stretch, it flows"
+    "cs": "Jak může tak slabý tah zvednout moře",
+    "en": "How such a weak pull can raise the sea"
    },
    "p": [
     {
-     "cs": "Měsíc zvládne hladinu jen nepatrně naklonit, nejvýš o 8 centimetrů na 1 000 kilometrů. Moře je ale obrovské, a tak se to sečte. Na Zemi celé pokryté vodou by byl příliv asi půl metru.",
-     "en": "The Moon can tilt the surface only very slightly, by 8 centimetres in 1,000 kilometres at most. But the sea is huge, so it adds up. On an Earth covered with water the tide would be about half a metre."
+     "cs": "Měsíc hladinu jen nepatrně nakloní, nejvýš o 8 centimetrů na 1 000 kilometrů. To bys nikdy nepoznal. Moře je ale obrovské a malé kousky se na dlouhé cestě sečtou. Na Zemi celé pokryté vodou by byl příliv vysoký asi půl metru.",
+     "en": "The Moon tilts the surface only a tiny bit, at most 8 centimetres over 1,000 kilometres. You would never notice. But the sea is huge, and over a long distance the small bits add up. On an Earth covered entirely in water the tide would be about half a metre high."
     }
    ]
   },
   {
    "h": {
-    "cs": "Skutečné moře je složitější",
-    "en": "The real sea is messier"
+    "cs": "Proč to má každé moře jinak",
+    "en": "Why every sea does it differently"
    },
    "p": [
     {
-     "cs": "Aby kopec vody stačil Měsíci, musel by oběhnout Zemi za den. Na to je příliš pomalý. Každé moře se proto houpe po svém. V Mexickém zálivu je na mnoha místech příliv jen jednou denně.",
-     "en": "To keep up with the Moon, a hump of water would have to circle the Earth in a day. It is too slow for that. So every sea sways in its own way. In many places in the Gulf of Mexico high tide comes only once a day."
+     "cs": "Aby kopec vody držel krok s Měsícem, musel by za den oběhnout celou Zemi. Tak rychle se vlna v moři pohybovat neumí. Každé moře se proto houpe po svém. Někde je příliv velký, jinde malý. V Mexickém zálivu přichází na mnoha místech jen jednou denně.",
+     "en": "To keep up with the Moon, a hill of water would have to run around the whole Earth in a day. A wave in the sea cannot travel that fast. So every sea sways in its own way. In some places the tide is big, in others small. In the Gulf of Mexico it comes only once a day in many places."
     }
    ]
   },
@@ -1733,8 +1733,8 @@
    },
    "p": [
     {
-     "cs": "Moře táhne i Slunce, ale protože je daleko, jeho příliv je víc než dvakrát menší. V novu a v úplňku táhnou Slunce a Měsíc spolu a moře stoupá nejvíc.",
-     "en": "The Sun pulls on the sea too, but being far away its tide is less than half as big. At new and full moon the Sun and Moon pull together and the sea rises most."
+     "cs": "Moře táhne i Slunce. Je obrovské, ale tak daleko, že jeho příliv je víc než dvakrát menší. Když jsou Slunce, Měsíc a Země v jedné řadě, tahy se sečtou a moře stoupá nejvíc. Poznáš to na obloze: Měsíc je zrovna v úplňku, nebo není vidět vůbec (nov).",
+     "en": "The Sun pulls on the sea too. It is enormous, but so far away that its tide is less than half as big. When the Sun, Moon and Earth are in line, the pulls add up and the sea rises most. You can tell from the sky: the Moon is either full, or cannot be seen at all (new moon)."
     }
    ],
    "obr": {
@@ -1954,12 +1954,12 @@
   },
   "p": [
    {
-    "cs": "Na kraji oceánu má příliv v kanadském zálivu Fundy asi 90 centimetrů. Na jeho konci až 13,6 metru.",
-    "en": "At the ocean's edge, the tide in Canada's Bay of Fundy is about 90 centimetres. At its far end it reaches 13.6 metres."
+    "cs": "Na východě Kanady je dlouhý záliv Fundy. Na kraji oceánu před ním stoupne moře asi o 90 centimetrů. Na konci zálivu až o 13,6 metru, tedy asi do výšky čtvrtého patra.",
+    "en": "In eastern Canada there is a long bay called Fundy. At the edge of the ocean outside it, the sea rises by about 90 centimetres. At the far end of the bay it rises by up to 13.6 metres, about as high as a fourth-floor window."
    },
    {
-    "cs": "Záliv se zužuje a voda se v něm sama kýve asi za 13 hodin. Příliv do ní strká skoro ve stejném rytmu, jako když rozhoupáváš houpačku.",
-    "en": "The bay narrows, and its water sways by itself in about 13 hours. The tide pushes in almost the same rhythm, like someone pushing a swing."
+    "cs": "Záliv se totiž zužuje, a tak se voda tlačí do menšího místa. Navíc se v něm sama kýve sem a tam, jednou asi za 13 hodin. Příliv do ní strká skoro ve stejném rytmu. Je to, jako když ve správnou chvíli strkáš do houpačky.",
+    "en": "The bay gets narrower, so the water is squeezed into less space. It also rocks back and forth by itself, once in about 13 hours. The tide pushes it at almost the same rhythm. It is like pushing a swing at just the right moment."
    }
   ],
   "obr": {
