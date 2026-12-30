@@ -62,7 +62,8 @@ for j in ("cs", "en"):
     n = sum(slov(p[j]) for p in L["priklad"]["p"]); print(f"příklad {j}: {n} slov")
     if not 20 <= n <= 85: err(f"příklad {j}: {n} slov, má být 20 až 85")
     n = sum(slov(p[j]) for p in L["pohled"])
-    if not 15 <= n <= 75: err(f"jiný pohled {j}: {n} slov, má být 15 až 75")
+    if not (40 if j == "cs" else 45) <= n <= (75 if j == "cs" else 95): err(f"jiný pohled {j}: {n} slov, má být 40 až 75 česky, 45 až 95 anglicky")
+    if slov(L.get("pohledH", {}).get(j, "")) not in range(3, 11): err(f"jiný pohled {j}: chybí otázka pohledH (3 až 10 slov)")
     for i, o in enumerate(L["otazky"]):
         d = [len(a[j]) for a in o["a"]]
         if d[0] > 1.4 * max(d[1:]): err(f"otázka {i+1} {j}: správná odpověď je nápadně nejdelší")

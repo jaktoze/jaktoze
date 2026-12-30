@@ -8492,10 +8492,14 @@
    "citace": "Federal regulations barred trucking companies from owning ships"
   }
  ],
+ "pohledH": {
+  "cs": "Zlevnila doprava hned?",
+  "en": "Did shipping get cheaper at once?"
+ },
  "pohled": [
   {
-   "cs": "Čekal bys, že doprava hned zlevnila. V 70. letech ale do Evropy zdražila, protože prudce zdražilo palivo i přístavy. Ekonom David Hummels soudí, že kontejnery přesto šetřily.",
-   "en": "You would expect shipping to get cheaper at once. But in the 1970s shipping to Europe got more expensive, because fuel and ports did. The economist David Hummels believes containers still saved money."
+   "cs": "Čekal bys, že ano. V 70. letech ale lodní doprava do Evropy zdražila, třeba u kakaa a čaje asi o dvě třetiny. Prudce totiž zdražilo palivo i přístavy a to úsporu z kontejnerů převážilo. Ekonom David Hummels soudí, že bez kontejnerů by to vyšlo ještě dráž. Změřit to přesně je těžké, protože se tehdy měnilo všechno najednou.",
+   "en": "You would think so. But in the 1970s shipping to Europe got more expensive, by about two thirds for goods such as cocoa and tea. Fuel and port costs had shot up, and that outweighed what containers saved. The economist David Hummels believes it would have cost even more without them. Measuring it exactly is hard, because everything was changing at the same time."
   }
  ],
  "hloubka": [

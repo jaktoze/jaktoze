@@ -3896,10 +3896,14 @@
    "popisky": []
   }
  },
+ "pohledH": {
+  "cs": "Je cizí buňka vždycky od dítěte?",
+  "en": "Is a foreign cell always from a child?"
+ },
  "pohled": [
   {
-   "cs": "Chromozom Y nemusí být od syna. Žena ho mohla získat od dvojčete, od staršího bratra přes mámu, nebo z těhotenství, o kterém nevěděla. U pár buněk může výsledek zkazit i nečistota v laboratoři.",
-   "en": "A Y chromosome need not come from a son. A woman could have got it from a twin, from an older brother through her mother, or from a pregnancy she never knew about. With so few cells, contamination in the lab can also spoil the result."
+   "cs": "Nemusí být. Vědci hledali chromozom Y, který ženy nemají, a nejspíš ho měly po synovi. Žena ho ale mohla získat i od dvojčete, od staršího bratra přes svou mámu nebo z těhotenství, o kterém nevěděla. U pár buněk navíc může výsledek zkazit nečistota v laboratoři. Proto je v názvu „možná“.",
+   "en": "Not necessarily. Scientists looked for the Y chromosome, which women do not have, and most likely it came from a son. But a woman could also have got it from a twin, from an older brother through her mother, or from a pregnancy she never knew about. With so few cells, contamination in the lab can spoil the result too. That is why the title says “may”."
   }
  ],
  "hloubka": [

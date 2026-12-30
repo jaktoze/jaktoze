@@ -2956,10 +2956,14 @@
    ]
   }
  },
+ "pohledH": {
+  "cs": "Byl Blondlot podvodník?",
+  "en": "Was Blondlot a fraud?"
+ },
  "pohled": [
   {
-   "cs": "Často se vypráví, že Blondlot kvůli ostudě zešílel a umřel. Je to přinejmenším přehnané, žil ještě 26 let. Nebyl ani podvodník. Stejně se může splést každý, kdo si něco moc přeje.",
-   "en": "It is often said that Blondlot went mad from shame and died. That is an exaggeration at best, he lived another 26 years. Nor was he a fraud. Anyone who wants something badly enough can make the same mistake."
+   "cs": "Nic takového se neprokázalo. Často se vypráví, že kvůli ostudě zešílel a brzy umřel. Je to přehnané, žil ještě 26 let a v roce 1926 paprskům pořád věřil. Podle jednoho výkladu ho mátl jeho asistent, který mu všechno potvrzoval. Nejspíš tedy nelhal, jen si něco moc přál vidět. To se může stát každému.",
+   "en": "Nothing of the kind was ever proved. It is often said that he went mad from shame and soon died. That is exaggerated: he lived another 26 years and in 1926 he still believed in the rays. One account says he was misled by his assistant, who confirmed everything. So he was probably not lying, he just badly wanted to see something. That can happen to anyone."
   }
  ],
  "hloubka": [

@@ -3467,10 +3467,14 @@
    ]
   }
  },
+ "pohledH": {
+  "cs": "Proč se voda vydala právě tudy?",
+  "en": "Why did the water go this way?"
+ },
  "pohled": [
   {
-   "cs": "Čísla se liší podle toho, kdo a kdy měřil. Jiná práce uvádí 12 procent vody v suchu a 20 procent za povodní. Někteří geologové navíc nevidí hlavní příčinu v povodních, ale v pohybech zemské kůry.",
-   "en": "The numbers depend on who measured and when. Another work gives 12 percent of the water in dry times and 20 percent in floods. And some geologists see the main cause not in floods but in movements of the Earth’s crust."
+   "cs": "Na tom se geologové neshodnou. Jedni říkají, že si Orinoko zanáší koryto pískem a za povodní přetéká do strany. Druzí vidí hlavní příčinu v pohybech zemské kůry. Liší se i čísla. Podle jednoho měření řeka odvede v průměru čtvrtinu vody, jiná práce uvádí 12 procent v suchu a 20 za povodní. Záleží, kdo a kdy měřil.",
+   "en": "Geologists disagree. Some say the Orinoco fills its bed with sand and spills over sideways in floods. Others see the main cause in movements of the Earth’s crust. The numbers differ too. One set of measurements says the river takes a quarter of the water on average. Another gives 12 percent in dry times and 20 in floods. It depends on who measured and when."
   }
  ],
  "hloubka": [

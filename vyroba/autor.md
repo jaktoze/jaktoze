@@ -40,7 +40,7 @@ Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. 
 - **lenoch:** verze pro lidi, kteří nechtějí číst. Jedna věta na krok, nejvýš 14 slov, běžná slova, žádné pojmy. Kdo uvidí jen kresbu a těchto 5 nebo 6 vět, musí pochopit hlavní myšlenku a nesmí si odnést nic nepravdivého.
 - **text:** **stručně:** 60 až 170 slov česky, 75 až 230 anglicky, 2 až 4 oddíly po jednom nebo dvou krátkých odstavcích. `h` je krátký věcný nadpis. Radši méně myšlenek a pořádně. **Nic v lekci není dvakrát.** Co ukázal nákres, to text, příklad ani jiný pohled nezopakuje. Stejný pokus, číslo ani příběh se nesmí objevit na dvou místech a doma dělaný pokus je jen v části Zkus si to. Přidej jen to, co v nákresu není: čísla, jak se na to přišlo, výjimky a co z toho plyne.
 - **priklad:** jeden skutečný konkrétní případ, 20 až 85 slov, od začátku do konce. Jiný než v nákresu.
-- **pohled:** „Jiný pohled“, 15 až 75 slov v jednom odstavci. Co na výkladu někdo zpochybňuje, v čem se odborníci neshodnou, co se zatím neví nebo proč se jinde dočteš něco jiného. Vždy řekni, **čím se to dokládá a jak pevné to je**: měření, jedna studie, odhad, názor. I zpochybnění musí mít ve `fakta` zdroj. Nevymýšlej spor, kde žádný není, a nedávej vyvrácené tvrzení naroveň doloženému. Když je věc pevně prokázaná, napiš, jak se to ví a co by ji mohlo vyvrátit.
+- **pohledH a pohled:** „Jiný pohled“. `pohledH` je otázka, která čtenáře po lekci opravdu napadne („Může za to král?“, „Víme už jistě, proč to tak je?“). `pohled` na ni odpoví v 40 až 75 slovech: první věta je odpověď (ano, ne, zatím ne), pak kdo to říká a na základě čeho, nakonec co z toho plyne. Musí dávat smysl sám o sobě, nikdy jen jedna vytržená námitka. Co na výkladu někdo zpochybňuje, v čem se odborníci neshodnou, co se zatím neví nebo proč se jinde dočteš něco jiného. Vždy řekni, **čím se to dokládá a jak pevné to je**: měření, jedna studie, odhad, názor. I zpochybnění musí mít ve `fakta` zdroj. Nevymýšlej spor, kde žádný není, a nedávej vyvrácené tvrzení naroveň doloženému. Když je věc pevně prokázaná, napiš, jak se to ví a co by ji mohlo vyvrátit.
 - **Hlavní text pochopí každý napoprvé.** Piš od příčiny k následku, jedna myšlenka na větu. U každého kroku si představ člověka, který o tom nikdy neslyšel: ptal by se „proč?“ nebo „co to je?“ Pak to přepiš. Místo „směr tíže“ napiš, co kam táhne; místo „hladký model Země“ napiš, jak by to vypadalo, kdyby… Přesnost nech do `hloubka`.
 - `otazky` se na webu neukazují, jsou jen v PDF a prezentaci pro učitele.
 - **otazky:** kvíz na konci, přesně pět otázek, od snazší k těžší. Kdo hlavní myšlenku pochopil, dá aspoň čtyři. První dvě ověří, že čtenář rozumí jádru lekce. Další tři chtějí myšlenku použít na novou situaci. Neptej se na letopočty, jména ani čísla. Každá otázka míří na něco jiného a musí jít zodpovědět z lekce. Tři možnosti, první je správná. Správná nesmí být nejdelší a špatné mají být omyly, které lidé opravdu dělají. `proc` ve 2 krátkých větách vysvětlí i omyl za špatnými.
@@ -67,7 +67,7 @@ Odpověz jen jedním JSON, bez textu okolo. Uvozovky uvnitř textu piš české 
  "nakres":{"kroky":[{"popis":{},"lenoch":{}}]},
  "text":[{"h":{},"p":[{},{}]}],
  "priklad":{"h":{},"p":[{},{}]},
- "pohled":[{},{}],
+ "pohledH":{}, "pohled":[{}],
  "otazky":[{"q":{},"a":[{},{},{}],"proc":{}}],
  "badej":{"zkus":{},"postup":[{},{},{}],"ptej":[{"q":{},"hledej":{}}],"temata":[{"t":{},"proc":{},"hledej":{}}]},
  "dal":{"videa":[{"nazev":"","url":"","jazyk":"","kanal":"","delka":"","proc":{}}],"cteni":[{"nazev":"","url":"","jazyk":"","proc":{}}]},

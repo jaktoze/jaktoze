@@ -2913,10 +2913,14 @@
    ]
   }
  },
+ "pohledH": {
+  "cs": "Víme už jistě, proč to tak je?",
+  "en": "Do we know for sure why?"
+ },
  "pohled": [
   {
-   "cs": "Jisté to ještě není. Geofyzikovi Alessandru Fortemu v počítačovém modelu chybí jiný proud horké horniny, pod ostrovem Réunion.",
-   "en": "It is not certain yet. The geophysicist Alessandro Forte says the computer model lacks another stream of hot rock, under the island of Réunion."
+   "cs": "Ještě ne. Že je hladina níž, je změřené. Že za to může horká hornina v hloubi Země, ale vyšlo jen z výpočtu na počítači, dovnitř se nikdo nepodívá. Geofyzikovi Alessandru Fortemu v tom výpočtu něco chybí. Ve stejném oceánu, pod ostrovem Réunion, totiž stoupá další proud horké horniny. I tak pokládá výpočet za lepší než ty předchozí.",
+   "en": "Not yet. That the sea is lower there has been measured. But that hot rock deep in the Earth is to blame comes only from a computer calculation, since nobody can look inside. And the geophysicist Alessandro Forte says something is missing from it: another stream of hot rock under the island of Réunion in the same ocean. Even so, he considers it better than the earlier ones."
   }
  ],
  "otazky": [

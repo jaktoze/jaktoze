@@ -2529,10 +2529,14 @@
    ]
   }
  },
+ "pohledH": {
+  "cs": "Natáhne se opravdu jen začátek?",
+  "en": "Is it really just the start that stretches?"
+ },
  "pohled": [
   {
-   "cs": "O vysvětlení se vedou spory. Podle pokusu Davida Melchera z roku 2020 se možná natáhne celý čas po skoku, nejen jeho začátek. Měřil ale jen 14 lidí.",
-   "en": "The explanation is disputed. A 2020 experiment by David Melcher suggests that all the time after the jump may stretch, not just its start. But he tested only 14 people."
+   "cs": "Tahle lekce říká, že mozek posune začátek pohledu dozadu, až před skok očí. David Melcher s kolegy to v roce 2020 zkusil jinak a po skoku pustil lidem tón. Skok se jim zdál o něco dřív a tón zase později, než opravdu zazněl. Možná se tedy natáhne celá ta chvíle. Měřil ale jen 14 lidí, takže to musí potvrdit další pokusy.",
+   "en": "This lesson says the brain moves the start of your look back, to before the eyes jumped. In 2020 David Melcher and colleagues tried it differently and played people a tone after the jump. The jump seemed a little earlier to them, and the tone later than it really was. So perhaps the whole moment stretches. But he tested only 14 people, so more experiments must confirm it."
   }
  ],
  "hloubka": [

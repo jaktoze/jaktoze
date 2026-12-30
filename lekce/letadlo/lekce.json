@@ -2236,10 +2236,14 @@
   }
  ],
  "styl": "skicak",
+ "pohledH": {
+  "cs": "Je školní vysvětlení celé špatně?",
+  "en": "Is the textbook explanation all wrong?"
+ },
  "pohled": [
   {
-   "cs": "Ani rozšířené vysvětlení není celé špatně. Vzduch nad křídlem opravdu letí rychleji a tlak je tam nižší. Špatný je jen důvod, proč má zrychlit.",
-   "en": "Even the common explanation is not all wrong. Air above the wing really is faster and its pressure lower. Only the reason given for its speed is wrong."
+   "cs": "Není. Často se učí, že vzduch nad křídlem má delší cestu, a proto musí letět rychleji. Rychleji opravdu letí a tlak je tam nižší. Špatný je jen ten důvod: vzduch shora a zdola se za křídlem nemusí potkat ve stejnou chvíli. Ten horní je dokonce mnohem rychlejší, než by na delší cestu potřeboval.",
+   "en": "No. People are often taught that air above the wing has a longer path, so it has to go faster. It really does go faster, and the pressure there is lower. Only the reason is wrong: the air from above and below does not have to meet behind the wing at the same moment. The upper air is in fact much faster than the longer path would need."
   }
  ],
  "hloubka": [

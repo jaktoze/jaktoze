@@ -3587,10 +3587,14 @@
    ]
   }
  },
+ "pohledH": {
+  "cs": "Umějí vědci říct, kdy tkanička povolí?",
+  "en": "Can scientists say when a lace will give way?"
+ },
  "pohled": [
   {
-   "cs": "Rychlou kamerou natočili jen jednu běžkyni a nezkoušeli různé tkaničky ani dvojitý uzel. Přesně říct, kdy uzel povolí, zatím neumějí.",
-   "en": "They filmed only one runner with the fast camera and did not test different laces or the double knot. They still cannot say exactly when a knot will give way."
+   "cs": "Zatím ne. Pokus vysvětlil, proč se uzel rozvazuje. Nepředpoví ale, jestli to bude za deset kroků, nebo za hodinu. Rychlou kamerou navíc natočili jen jednu běžkyni. Nezkoušeli, jestli záleží na materiálu tkaniček, a neměřili ani dvojitý uzel. Sami svou práci berou jen jako první krok.",
+   "en": "Not yet. The experiment explained why a knot comes undone. But it cannot predict whether that will be in ten steps or in an hour. And they filmed only one runner with the fast camera. They did not test whether the material of the laces matters, nor did they measure the double knot. They see their work as just a first step."
   }
  ],
  "hloubka": [

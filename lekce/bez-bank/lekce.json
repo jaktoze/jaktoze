@@ -3584,10 +3584,14 @@
    }
   ]
  },
+ "pohledH": {
+  "cs": "Znamená to, že banky nepotřebujeme?",
+  "en": "Does it mean we do not need banks?"
+ },
  "pohled": [
   {
-   "cs": "Příběh se vypráví jako důkaz, že banky nepotřebujeme. Ekonom Malte Krueger nesouhlasí: obchod držela víra, že banky zase otevřou. A když v roce 1976 hrozila další stávka, mnohé obchody šeky odmítaly.",
-   "en": "The story is told as proof that we do not need banks. The economist Malte Krueger disagrees: trade rested on the belief that the banks would reopen. And when another strike threatened in 1976, many shops refused cheques."
+   "cs": "Někdo ten příběh tak vypráví. Ekonom Malte Krueger nesouhlasí. Lidé podle něj šeky brali, protože věřili, že banky zase otevřou a zaplatí je. Bez té víry by to dlouho nevydrželo. Ukázal to rok 1976: hrozila další stávka a mnohé obchody šeky rovnou odmítaly.",
+   "en": "Some people tell the story that way. The economist Malte Krueger disagrees. He says people took cheques because they believed the banks would reopen and pay them. Without that belief it would not have lasted long. The year 1976 showed it: another strike threatened, and many shops refused cheques straight away."
   }
  ],
  "hloubka": [

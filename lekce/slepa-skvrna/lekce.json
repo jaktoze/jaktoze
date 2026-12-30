@@ -3612,10 +3612,14 @@
   }
  ],
  "styl": "skicak",
+ "pohledH": {
+  "cs": "Je naše oko postavené špatně?",
+  "en": "Is our eye badly built?"
+ },
  "pohled": [
   {
-   "cs": "Někdo říká, že je naše oko postavené špatně. Pokusy hlavně na očích morčat ale ukázaly, že některé buňky vedou světlo mezi dráty skoro beze ztrát.",
-   "en": "Some say our eye is badly built. But experiments, mostly on guinea pig eyes, showed that some cells guide light between the wires with almost no loss."
+   "cs": "Vypadá to tak. Dráty z buněk vedou před nimi, a světlo jimi proto musí projít. Chobotnice to má obráceně a slepou skvrnu nemá. Pokusy hlavně na očích morčat ale ukázaly, že některé buňky vedou světlo mezi dráty skoro beze ztrát. Dráty v cestě tedy vadí mnohem míň, než se zdá. Slepá skvrna tím ovšem nezmizí.",
+   "en": "It looks that way. The wires from the cells run in front of them, so light has to pass through. An octopus has it the other way round and has no blind spot. But experiments, mostly on guinea pig eyes, showed that some cells guide light between the wires with almost no loss. So the wires matter far less than it seems. The blind spot, though, is still there."
   }
  ],
  "hloubka": [

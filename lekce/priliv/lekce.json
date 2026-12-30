@@ -2581,10 +2581,14 @@
   "pozadi2": "#0f5a78",
   "akcent": "#ffd166"
  },
+ "pohledH": {
+  "cs": "Nedělá druhý příliv odstředivá síla?",
+  "en": "Isn’t the second tide made by centrifugal force?"
+ },
  "pohled": [
   {
-   "cs": "Často se píše, že druhý příliv dělá odstředivá síla (ta, co tě v zatáčce tlačí ven). Při oběhu Země s Měsícem je ale všude stejná, takže rozdíl neudělá.",
-   "en": "It is often said that centrifugal force (the one that pushes you outwards in a bend) makes the second tide. But as the Earth and Moon circle each other it is the same everywhere, so it makes no difference between the sides."
+   "cs": "Často se to tak píše. Odstředivá síla tě v zatáčce tlačí ven, a stejně prý odhodí vodu na straně odvrácené od Měsíce. Jenže když Země s Měsícem obíhají kolem společného bodu, působí ta síla na celou Zemi stejně. Sama tedy žádný rozdíl neudělá. Rozhoduje jen to, že Měsíc táhne bližší stranu Země silněji než tu vzdálenější.",
+   "en": "You will often read that. Centrifugal force (the push outwards you feel in a bend) is said to throw the water out on the side facing away from the Moon. But as the Earth and Moon circle a common point, that force is the same all over the Earth. So by itself it makes no difference. What matters is that the Moon pulls the near side of the Earth harder than the far side."
   }
  ],
  "hloubka": [

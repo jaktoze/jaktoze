@@ -241,6 +241,7 @@ details{box-shadow:0 1px 0 var(--li),0 -1px 0 var(--li)}summary{min-height:60px;
 .cla .sti{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.sti small{padding:3px 11px;border-radius:9px;font-size:14px;line-height:1.45;font-weight:600;color:#1b2559}.sti .vyj{background:#1b2559;color:#fff}
 .sti small::first-letter{text-transform:uppercase}
 /* tři věty pro kamaráda v bublině */
+#nap .te1 .otp{margin:0 0 8px;font-weight:700;color:#1b2559}
 .kam h2{margin-bottom:14px}.bub{background:#f4f6fc;border-radius:22px;padding:20px 20px 8px}.bub>p{margin:0;font-size:18px;line-height:1.62;color:#1b2559}.pat2{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px;margin-top:8px}.posl{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0;border:0;background:none;color:#1b2559;font:600 16px/1.2 Onest,sans-serif;cursor:pointer}.posl .i{margin-left:-2px;width:21px;height:21px;flex:none;color:#2f7fd0;stroke-width:2.2}.kam .denS{display:flex;align-items:center;gap:7px;min-height:48px;margin:0;font-size:16px;line-height:1.2;color:var(--mute)}.kam .denS[hidden]{display:none}.kam .denS .plam{width:18px;height:22px}
 @media(hover:hover){.posl:hover{text-decoration:underline;text-underline-offset:4px}}@media(min-width:1000px){.bub{padding:30px 34px 16px}.bub>p{font-size:21px;max-width:1000px}.posl,.kam .denS{font-size:17px}}
 .kam{margin-top:10px}

@@ -4811,10 +4811,14 @@
   }
  ],
  "styl": "skicak",
+ "pohledH": {
+  "cs": "Nemůže za tmu rozpínání vesmíru?",
+  "en": "Isn’t the dark caused by the expanding universe?"
+ },
  "pohled": [
   {
-   "cs": "Často se píše, že za tmu může rozpínání vesmíru. Světlo hvězd ale podle výpočtů zeslabuje jen na polovinu až třetinu. Oblohu by hvězdy nezaplnily ani bez něj.",
-   "en": "It is often said that the expansion of the universe makes the night dark. By calculation it only dims starlight to a half or a third. Stars would not fill the sky even without it."
+   "cs": "Často se to tak píše. Vesmír se rozpíná a světlo dalekých galaxií tím opravdu slábne. Podle výpočtů ale jen na polovinu až třetinu, a to by na tmavou oblohu nestačilo. Hlavní důvod je čas: hvězdy svítí příliš krátce na to, aby jejich světlo oblohu zaplnilo. Rozpínání k tomu jen trochu přidá.",
+   "en": "You will often read that. The universe is expanding, and that really does dim the light of distant galaxies. But by calculation only to a half or a third, which is not enough for a dark sky. The main reason is time: stars have not been shining long enough for their light to fill the sky. Expansion only adds a little to that."
   }
  ],
  "hloubka": [

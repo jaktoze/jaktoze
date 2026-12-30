@@ -2428,10 +2428,14 @@
    ]
   }
  },
+ "pohledH": {
+  "cs": "Je tedy Slunce slaboch?",
+  "en": "So is the Sun a weakling?"
+ },
  "pohled": [
   {
-   "cs": "Srovnání s kompostem ber s rezervou, každá hromada topí jinak. A číslo 276 wattů pochází z modelů, ne z teploměru. Na kilogram navíc Slunce topí ještě slaběji, protože je jeho střed 150krát hustší než voda.",
-   "en": "Take the compost comparison loosely, every heap is different. And the 276 watts come from models, not a thermometer. Per kilogram the Sun is weaker still, because its centre is 150 times denser than water."
+   "cs": "Není. Slabý je jen jeho kousek, celé Slunce je tak obrovské, že ohřeje i Zemi. A taky záleží, co porovnáváš. Tady jde o stejně velké kusy. Kdybys vzal stejně těžké, vyšlo by Slunce ještě mnohem slabší, protože je jeho střed 150krát hustší než voda. Těch 276 wattů navíc nikdo nezměřil, vyšly z výpočtu.",
+   "en": "No. Only a piece of it is weak. The whole Sun is so huge that it warms even the Earth. It also matters what you compare. Here the pieces are the same size. If you took the same weight, the Sun would come out weaker still, because its centre is 150 times denser than water. And nobody measured those 276 watts, they come from a calculation."
   }
  ],
  "hloubka": [

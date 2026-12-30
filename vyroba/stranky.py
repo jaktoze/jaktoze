@@ -58,7 +58,7 @@ for w in VEN:
 <h2>{e(L['zahada']['otazka'][l])}</h2><p>{e(L['zahada']['odpoved'][l])}</p>
 <h2>{t['krok']}</h2><div class="kroky2">{kroky}</div>
 {''.join(f"<h2>{e(o['h'][l])}</h2>{P(o['p'])}" for o in L['text'] + [L['priklad']])}
-<h2>{t['pohled']}</h2>{P(L.get('pohled', []))}{cta}
+<h2>{t['pohled']}</h2>{'<h3>' + e(L['pohledH'][l]) + '</h3>' if L.get('pohledH') else ''}{P(L.get('pohled', []))}{cta}
 <h2>{t['zdroje']}</h2><p class="mute">{t['ai']}</p><ul class="zdr2">{''.join(f'<li><a href="{e(z)}" rel="noopener">{e(re.sub(r"^https://(www.)?", "", z).rstrip("/")[:90])}</a></li>' for z in Z)}</ul>
 {f'<h2>{t["vic"]}</h2><div class="karty">{"".join(karta(x, l) for x in [x for x in VEN if x["id"] != id][:4])}</div>' if len(VEN) > 1 else ''}<p class="mute lic">{t['lic']}{f' <a href="/#o">{"Napiš nám" if l == "cs" else "Write to us"}</a>' if MAIL else ''}</p></main>'''
         ld = {'@context': 'https://schema.org', '@type': ['Article', 'LearningResource'], 'headline': L['titul'][l], 'description': L['uvod'][l], 'image': [WEB + og] + [f'{WEB}/lekce/{id}/krok-{n}.webp' for n in range(1, len(L['nakres']['kroky']) + 1) if l == 'cs' and (D / f'krok-{n}.webp').exists()], 'datePublished': w['datum'], 'inLanguage': l, 'isAccessibleForFree': True, 'license': 'https://jaktoze.cz/#o', 'about': L['obor'][l], 'mainEntityOfPage': WEB + adresa(id, l), 'author': {'@type': 'Organization', 'name': 'Jaktože…?', 'url': WEB}, 'publisher': {'@type': 'Organization', 'name': 'Jaktože…?', 'url': WEB, 'logo': {'@type': 'ImageObject', 'url': WEB + '/ikona-512.png'}}}

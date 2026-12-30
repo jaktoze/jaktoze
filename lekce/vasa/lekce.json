@@ -4510,10 +4510,14 @@
    "citace": "when Vasa finally rose from the deep after 333 years in darkness"
   }
  ],
+ "pohledH": {
+  "cs": "Může za to král?",
+  "en": "Was it the king’s fault?"
+ },
  "pohled": [
   {
-   "cs": "Často se píše, že loď pokazil král změnami během stavby. Archeolog Fred Hocker pro to ve dřevě doklad nenašel. Chyba byla podle něj už v prvním plánu.",
-   "en": "It is often said that the king ruined the ship with changes during construction. The archaeologist Fred Hocker found no evidence of that in the timber. He believes the mistake was in the plan from the start."
+   "cs": "Často se vypráví, že král loď pokazil, když ji během stavby nechal předělat. Archeolog Fred Hocker proto změřil každý kus dřeva a žádnou stopu po takové změně nenašel. Podle něj byla chyba už v prvním plánu, paluby vyšly moc těžké. Úplně bez viny ale král není: plán schválil a na stavbu spěchal.",
+   "en": "People often say the king ruined the ship by having it changed during construction. So the archaeologist Fred Hocker measured every piece of the wood and found no trace of such a change. He believes the mistake was there in the first plan, with decks that were too heavy. But the king is not blameless: he approved the plan and rushed the work."
   }
  ],
  "hloubka": [

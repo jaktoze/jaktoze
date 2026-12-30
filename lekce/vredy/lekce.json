@@ -5936,10 +5936,14 @@
    "citace": "2.54 (CI 95% 1.00;6.45) in the multivariate model"
   }
  ],
+ "pohledH": {
+  "cs": "Stojí za každým vředem bakterie?",
+  "en": "Is the bacterium behind every ulcer?"
+ },
  "pohled": [
   {
-   "cs": "Bakterie nestojí za každým vředem. U vředu v žaludku ji má podle příručky MSD 30 až 50 % lidí. Další častou příčinou jsou některé léky proti bolesti a roli může hrát i stres.",
-   "en": "The bacterium is not behind every ulcer. According to the MSD Manual, 30 to 50% of people with a stomach ulcer have it. Some painkillers are another common cause, and stress may play a part too."
+   "cs": "Nestojí. U vředu v žaludku ji má podle příručky MSD jen 30 až 50 lidí ze sta. Další častou příčinou jsou některé léky proti bolesti a zánětu. A ani stres není úplně ze hry: v dánské studii měli nejvíc stresovaní lidé vředů víc než ti nejklidnější. Příčinu proto musí vždycky najít lékař.",
+   "en": "No. According to the MSD Manual, only 30 to 50 in a hundred people with a stomach ulcer have it. Some medicines for pain and inflammation are another common cause. And stress is not quite off the list: in a Danish study the most stressed people had more ulcers than the calmest ones. So it always takes a doctor to find the cause."
   }
  ],
  "hloubka": [

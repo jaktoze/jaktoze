@@ -2987,10 +2987,14 @@
   }
  ],
  "styl": "skicak",
+ "pohledH": {
+  "cs": "Platí to i v létě?",
+  "en": "Is it true in summer too?"
+ },
  "pohled": [
   {
-   "cs": "Dva pásy jsou zjednodušení. Severní pouště zůstávají suché i v létě, kdy tenhle koloběh slábne, a vědci se o důvodu přou.",
-   "en": "Two belts are a simplification. The northern deserts stay dry even in summer, when this circulation weakens, and scientists disagree about why."
+   "cs": "Ne úplně. Koloběh vzduchu od rovníku je v létě nejslabší, a přesto je tehdy na Sahaře pořád sucho. Vědci se přou proč. Jedni říkají, že letní deště v Asii rozvlní vzduch až sem a ten pak nad východní Saharou klesá. Kritici namítají, že některé pouště leží od těch dešťů moc daleko. Rovník je tedy hlavní viník, ale ne jediný.",
+   "en": "Not quite. The air loop from the equator is weakest in summer, yet the Sahara stays dry even then. Scientists argue about why. Some say the summer rains in Asia send waves through the air, which then sinks over the eastern Sahara. Critics reply that some deserts are too far from those rains. So the equator is the main culprit, but not the only one."
   }
  ],
  "hloubka": [

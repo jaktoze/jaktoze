@@ -3255,10 +3255,14 @@
    "popisky": []
   }
  },
+ "pohledH": {
+  "cs": "Poslali opravdu 121 falešných zpráv?",
+  "en": "Did they really send 121 false messages?"
+ },
  "pohled": [
   {
-   "cs": "Často se píše o 121 falešných zprávách. Doložených je ale jen 121 balíčků z Paříže. Kolik znaků pak prošlo telegrafem, nevíme.",
-   "en": "People often write about 121 false messages. But only 121 parcels from Paris are documented. How many signs went through the telegraph, we do not know."
+   "cs": "Tohle číslo se opisuje pořád dokola, ale znamená něco jiného. Je to 121 balíčků, které za dva roky přišly z Paříže do Tours. Balíček telegrafistovi řekl, že má poslat falešný znak. Jestli ho pokaždé opravdu poslal, z dochovaných pramenů nejde zjistit. Falešných znaků tedy mohlo být i míň.",
+   "en": "This number gets copied again and again, but it means something else. It is 121 parcels that came from Paris to Tours over two years. A parcel told the telegraph operator to send a false sign. Whether he really sent one every time cannot be learned from the surviving records. So there may have been fewer false signs."
   }
  ],
  "hloubka": [

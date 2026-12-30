@@ -4042,10 +4042,14 @@
    ]
   }
  },
+ "pohledH": {
+  "cs": "Dokázal to Tudor sám?",
+  "en": "Did Tudor do it alone?"
+ },
  "pohled": [
   {
-   "cs": "Čísla se liší. Tudor si do deníku zapsal, že dorazily dvě třetiny, tedy asi 120 tun. Kulhá i příběh o osamělém géniovi. Podle historika Andrewa Robichauda začala firma vydělávat až s vynálezcem Nathanielem Wyethem. A stála i na práci zotročených lidí.",
-   "en": "The numbers differ. Tudor noted in his diary that two thirds arrived, about 120 tons. The tale of a lone genius is shaky too. The historian Andrew Robichaud says the firm made money only once the inventor Nathaniel Wyeth joined. And it also relied on the work of enslaved people."
+   "cs": "Často se vypráví jako osamělý génius. Podle historika Andrewa Robichauda ale firma vydělávala až s Nathanielem Wyethem, který vynalezl řezák na led tažený koněm. A stála taky na práci špatně placených a zotročených lidí. Jisté není ani to, kolik ledu do Indie dorazilo: kapitán napsal 100 tun, podle Tudorova deníku to bylo asi 120.",
+   "en": "He is often described as a lone genius. But the historian Andrew Robichaud says the firm made money only with Nathaniel Wyeth, who invented a horse-drawn ice cutter. It also relied on the work of badly paid and enslaved people. Nor is it certain how much ice reached India: the captain wrote 100 tons, while Tudor’s diary suggests about 120."
   }
  ],
  "hloubka": [

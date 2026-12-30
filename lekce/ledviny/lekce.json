@@ -5279,10 +5279,14 @@
    ]
   }
  },
+ "pohledH": {
+  "cs": "Co když se platit smí?",
+  "en": "What if paying is allowed?"
+ },
  "pohled": [
   {
-   "cs": "Írán jako jediná země placení dovoluje. Zavedl ho v roce 1988 a podle tamních lékařů do roku 1999 zmizela čekací listina. Jiní lékaři to popírají, prý záleží, koho do ní počítáš. Ledvinu tam prodávají hlavně chudí lidé.",
-   "en": "Iran is the only country that allows payment. It began in 1988, and doctors there say the waiting list was gone by 1999. Other doctors dispute this and say it depends on whom you count. Most of those who sell a kidney there are poor."
+   "cs": "Zkusil to jen Írán, placení je tam povolené od roku 1988. Tamní lékaři napsali, že do roku 1999 zmizela čekací listina. Jiní lékaři to popírají, prý záleží na tom, koho do ní počítáš. Ledvinu tam navíc prodávají hlavně chudí lidé. Jestli by placení pomohlo i jinde, z toho poznat nejde.",
+   "en": "Only Iran has tried it, and payment has been legal there since 1988. Doctors there wrote that the waiting list was gone by 1999. Other doctors dispute this and say it depends on whom you count. And most of those who sell a kidney there are poor. Whether payment would help elsewhere cannot be told from this."
   }
  ],
  "hloubka": [
