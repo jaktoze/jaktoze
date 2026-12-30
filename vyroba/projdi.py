@@ -5,7 +5,7 @@ id=sys.argv[1];w=int(sys.argv[2]);h=844 if w<700 else 900
 with P() as p:
     g=p.chromium.launch(args=ARG).new_context(viewport={'width':w,'height':h},has_touch=w<700).new_page();er=[];g.on('pageerror',lambda e:er.append(str(e)));T=[]
     sn=lambda:(g.wait_for_timeout(650),T.append(Image.open(io.BytesIO(g.screenshot())).convert('RGB')))
-    X=json.load(open(K/'tyden.json'));[w.update(datum=datetime.date.today().isoformat() if w['id']==id else '2020-01-01') for w in X];[w.pop('vypnuto',None) for w in X];g.route('**/tyden.json*',lambda r:r.fulfill(status=200,content_type='application/json',body=json.dumps(X)));g.goto(U+'#'+id);g.wait_for_selector('#uvod');g.wait_for_timeout(500);sn();g.click('.akce .a');g.wait_for_selector('#nap');sn()
+    X=json.load(open(K/'tyden.json'));[w.update(datum=datetime.date.today().isoformat() if w['id']==id else '2020-01-01') for w in X];[w.pop('vypnuto',None) for w in X];g.route('**/tyden.json*',lambda r:r.fulfill(status=200,content_type='application/json',body=json.dumps(X)));g.goto(U+'#'+id);g.wait_for_selector('#nap canvas');g.wait_for_timeout(500);sn()
     y=0
     while y+h<g.evaluate('document.documentElement.scrollHeight'):y+=h-90;g.evaluate(f'scrollTo(0,{y})');sn()
     print(len(T),er)

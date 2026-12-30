@@ -65,6 +65,7 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 
 ## Na co si dát pozor
 
+- Web nemá úvodní obrazovku: po otevření je hned dnešní lekce. První, co čtenář vidí, je název, `uvod` a první krok nákresu. První krok proto musí být srozumitelný sám.
 - `zahada` (otázka „Co myslíš?“) se na webu čtenáři neukazuje. Je jen v PDF, v prezentaci a na stránce pro vyhledávače. V lekci samotné se na ni neodkazuj.
 - Text neopakuje nákres. Přidá čísla, jak se na to přišlo, výjimky a co z toho plyne.
 - Špatné možnosti mají být omyly, kterým lidé věří. Správná nesmí být nápadně nejdelší.
