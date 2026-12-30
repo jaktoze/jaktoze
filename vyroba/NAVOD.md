@@ -34,6 +34,7 @@ Každý den v týdnu má svůj obor:
 | sobota | vesmír a matematika |
 | neděle | slavné omyly a objevy |
 
+- Každá lekce má nad názvem **aspoň dva štítky**: obor dne a jeden nebo dva další (`stitky`). Seznam je v `autor.md`, barvy v `index.html` (`OBB`).
 - Témata na další dny jsou v `plan.json` (`datum`, `tema`, `jadro`). Vezmi nejbližší den, na který v `tyden.json` ještě není zapnutá lekce. Když je plán prázdný, vyber téma podle `tema.md` a oboru toho dne.
 - `jadro` je jen nápad. **Nejdřív ho ověř.** Když neplatí, uprav lekci podle pravdy, nebo téma vyměň.
 - Lekcím, které už v `tyden.json` jsou, neměň `datum` ani `vypnuto`. Řídí je správce na webu.

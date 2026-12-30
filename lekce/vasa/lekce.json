@@ -10,6 +10,16 @@
   "cs": "historie",
   "en": "history"
  },
+ "stitky": [
+  {
+   "cs": "technika",
+   "en": "technology"
+  },
+  {
+   "cs": "fyzika",
+   "en": "physics"
+  }
+ ],
  "titul": {
   "cs": "Loď, která plula dvacet minut",
   "en": "The ship that sailed for twenty minutes"

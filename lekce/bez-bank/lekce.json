@@ -58,6 +58,12 @@
   "cs": "peníze a společnost",
   "en": "money and society"
  },
+ "stitky": [
+  {
+   "cs": "historie",
+   "en": "history"
+  }
+ ],
  "barvy": {
   "pozadi": "#06231a",
   "pozadi2": "#17694a",

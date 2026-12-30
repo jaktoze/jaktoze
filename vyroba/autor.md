@@ -45,6 +45,7 @@ Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. 
   - `temata`: 3 blízká témata, která obzor rozšíří. Aspoň jedno z jiného oboru. `t` je název do 4 slov, `proc` otázka, která láká dál, `hledej` dotaz. Témata i otázky musí být vhodné pro děti.
 - **dal:** 2 videa (aspoň jedno na YouTube, web pak ukáže jeho skutečný náhled a přehraje ho na místě) a 3 až 5 článků nebo studií, seřazené od nejsnazšího. Aspoň jeden má být srozumitelný i pro děti. Žádný nesmí být pro děti nevhodný. Hledej videa s dobrou animací nebo skutečnými záběry, aspoň jedno zkus česky. `kanal` je autor, `delka` třeba "9:09", když ji zdroj uvádí, jinak prázdná. O videu piš jen to, co víš z popisu nebo přepisu. Název piš bez jména kanálu. Jen adresy, které se ti objevily ve výsledcích vyhledávání nebo na otevřené stránce. `proc` řekne jednou větou, co se tam člověk dozví navíc. `jazyk` je cs, en, fr nebo de. Aspoň jeden zdroj česky, pokud existuje kvalitní.
 - **fakta:** každé tvrzení se zdrojem (`url`, nebo `"vypocet: vzorec"`) a `citace`: rozhodující úryvek ze zdroje, nejvýš 14 slov v původním jazyce. U výpočtu prázdná. Slouží kontrole, čtenář ho nevidí.
+- **stitky:** jeden nebo dva další štítky k oboru dne, podle toho, o čem lekce opravdu je. Hackeři z roku 1834 jsou historie, ale taky logika a technika. Vybírej jen z tohohle seznamu (česky / anglicky): historie / history, logika / logic, matematika / mathematics, vesmír / space, fyzika / physics, technika / technology, chemie / chemistry, doprava / transport, stavby / building, biologie / biology, medicína / medicine, psychologie / psychology, pohyb / movement, příroda / nature, moře / the sea, počasí / weather, zeměpis / geography, obchod / trade, peníze / money, společnost / society, umění / art, jazyk / language, omyly / mistakes, objevy / discoveries. Neopakuj obor dne.
 - **barvy:** `pozadi` velmi tmavé, `pozadi2` stejný odstín o něco světlejší, ale pořád tmavý, `akcent` jasný. Hodí se k tématu.
 
 ## Formát
@@ -53,7 +54,7 @@ Odpověz jen jedním JSON, bez textu okolo. Uvozovky uvnitř textu piš české 
 
 ```json
 {
- "id":"", "barvy":{"pozadi":"#…","pozadi2":"#…","akcent":"#…"}, "datum":"", "obor":{}, "titul":{}, "uvod":{},
+ "id":"", "barvy":{"pozadi":"#…","pozadi2":"#…","akcent":"#…"}, "datum":"", "obor":{}, "stitky":[{},{}], "titul":{}, "uvod":{},
  "zahada":{"otazka":{}, "moznosti":[{"t":{}},{"t":{},"proc":{}}], "odpoved":{}},
  "kratce":[{},{},{}],
  "nakres":{"kroky":[{"popis":{},"lenoch":{}}]},

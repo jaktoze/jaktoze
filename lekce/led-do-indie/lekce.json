@@ -35,6 +35,16 @@
   "cs": "historie",
   "en": "history"
  },
+ "stitky": [
+  {
+   "cs": "obchod",
+   "en": "trade"
+  },
+  {
+   "cs": "fyzika",
+   "en": "physics"
+  }
+ ],
  "barvy": {
   "pozadi": "#06283d",
   "pozadi2": "#0f5a78",

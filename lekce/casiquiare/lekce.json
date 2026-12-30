@@ -49,6 +49,16 @@
   "cs": "Země a zeměpis",
   "en": "Earth and geography"
  },
+ "stitky": [
+  {
+   "cs": "historie",
+   "en": "history"
+  },
+  {
+   "cs": "příroda",
+   "en": "nature"
+  }
+ ],
  "barvy": {
   "pozadi": "#062b2f",
   "pozadi2": "#0f5a4e",

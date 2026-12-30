@@ -10,6 +10,16 @@
   "cs": "peníze a společnost",
   "en": "money and society"
  },
+ "stitky": [
+  {
+   "cs": "doprava",
+   "en": "transport"
+  },
+  {
+   "cs": "historie",
+   "en": "history"
+  }
+ ],
  "titul": {
   "cs": "Bedna, která změnila obchod",
   "en": "The box that changed trade"

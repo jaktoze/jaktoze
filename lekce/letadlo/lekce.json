@@ -10,6 +10,16 @@
   "cs": "fyzika a technika",
   "en": "physics and technology"
  },
+ "stitky": [
+  {
+   "cs": "doprava",
+   "en": "transport"
+  },
+  {
+   "cs": "omyly",
+   "en": "mistakes"
+  }
+ ],
  "titul": {
   "cs": "Co drží letadlo ve vzduchu",
   "en": "What holds a plane up"

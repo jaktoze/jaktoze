@@ -9,6 +9,12 @@
   "cs": "vesmír a matematika",
   "en": "space and mathematics"
  },
+ "stitky": [
+  {
+   "cs": "fyzika",
+   "en": "physics"
+  }
+ ],
  "barvy": {
   "pozadi": "#2a1002",
   "pozadi2": "#a34a0a",

@@ -9,6 +9,16 @@
   "cs": "tělo a mozek",
   "en": "body and brain"
  },
+ "stitky": [
+  {
+   "cs": "psychologie",
+   "en": "psychology"
+  },
+  {
+   "cs": "biologie",
+   "en": "biology"
+  }
+ ],
  "barvy": {
   "pozadi": "#0b1030",
   "pozadi2": "#1d2a63",

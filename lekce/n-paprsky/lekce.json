@@ -74,6 +74,16 @@
   "cs": "slavné omyly a objevy",
   "en": "famous mistakes and discoveries"
  },
+ "stitky": [
+  {
+   "cs": "fyzika",
+   "en": "physics"
+  },
+  {
+   "cs": "psychologie",
+   "en": "psychology"
+  }
+ ],
  "barvy": {
   "pozadi": "#120a24",
   "pozadi2": "#43307a",

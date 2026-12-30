@@ -65,6 +65,16 @@
   "cs": "historie",
   "en": "history"
  },
+ "stitky": [
+  {
+   "cs": "logika",
+   "en": "logic"
+  },
+  {
+   "cs": "technika",
+   "en": "technology"
+  }
+ ],
  "barvy": {
   "pozadi": "#2a1408",
   "pozadi2": "#5c3418",

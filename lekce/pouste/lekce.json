@@ -10,6 +10,16 @@
   "cs": "Země a zeměpis",
   "en": "Earth and geography"
  },
+ "stitky": [
+  {
+   "cs": "počasí",
+   "en": "weather"
+  },
+  {
+   "cs": "fyzika",
+   "en": "physics"
+  }
+ ],
  "titul": {
   "cs": "Proč leží velké pouště ve dvou pásech",
   "en": "Why the great deserts lie in two belts"

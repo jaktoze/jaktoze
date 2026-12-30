@@ -5,6 +5,16 @@
   "cs": "fyzika a technika",
   "en": "physics and technology"
  },
+ "stitky": [
+  {
+   "cs": "vesmír",
+   "en": "space"
+  },
+  {
+   "cs": "moře",
+   "en": "the sea"
+  }
+ ],
  "titul": {
   "cs": "Proč přichází příliv dvakrát denně",
   "en": "Why high tide comes twice a day"

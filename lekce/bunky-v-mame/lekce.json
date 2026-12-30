@@ -52,6 +52,16 @@
   "cs": "tělo a mozek",
   "en": "body and brain"
  },
+ "stitky": [
+  {
+   "cs": "biologie",
+   "en": "biology"
+  },
+  {
+   "cs": "medicína",
+   "en": "medicine"
+  }
+ ],
  "barvy": {
   "pozadi": "#2a0a22",
   "pozadi2": "#8a2f6a",

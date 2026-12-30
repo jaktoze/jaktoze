@@ -102,6 +102,12 @@
   "cs": "fyzika a technika",
   "en": "physics and technology"
  },
+ "stitky": [
+  {
+   "cs": "pohyb",
+   "en": "movement"
+  }
+ ],
  "barvy": {
   "pozadi": "#0a2412",
   "pozadi2": "#2a7a3e",

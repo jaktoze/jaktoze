@@ -40,7 +40,7 @@ def zapis(p, x):
     if not p.exists() or p.read_text(encoding='utf-8') != x: p.write_text(x, encoding='utf-8'); print('nové', p.relative_to(K))
 VSE = json.load(open(K / 'tyden.json', encoding='utf-8')); VEN = [w for w in VSE if w['datum'] <= DNES and not w.get('vypnuto')]
 VEN.sort(key=lambda w: w['datum'], reverse=True)
-def karta(w, l): return f'''<a class="karta" href="{adresa(w['id'], l)}" style="--ob:{OBB.get(w['obor']['cs'], '#d6e9fb')}"><span class="ob"><img src="/lekce/{w['id']}/obal.jpg" alt="" loading="lazy" width="600" height="600"></span><span class="ka"><small class="obr2">{e(w['obor'][l])}</small><span class="na">{e(w['titul'][l])}</span><span class="uv">{e(w.get('uvod', {}).get(l, ''))}</span><small class="dt">{den(w['datum'], l)}</small></span></a>'''
+def karta(w, l): return f'''<a class="karta" href="{adresa(w['id'], l)}" style="--ob:{OBB.get(w['obor']['cs'], '#d6e9fb')}"><span class="ob"><img src="/lekce/{w['id']}/obal.jpg" alt="" loading="lazy" width="600" height="600"></span><span class="ka"><small class="obr2">{e(', '.join(o[l] for o in [w['obor'], *w.get('stitky', [])]))}</small><span class="na">{e(w['titul'][l])}</span><span class="uv">{e(w.get('uvod', {}).get(l, ''))}</span><small class="dt">{den(w['datum'], l)}</small></span></a>'''
 for w in VSE: # co ještě nevyšlo nebo je vypnuté, stránku nemá
     if w not in VEN:
         for p in (K / f"lekce/{w['id']}/index.html", K / f"lekce/{w['id']}/en/index.html"):
@@ -54,7 +54,7 @@ for w in VEN:
         kroky = ''.join(f'''<figure>{f'<img src="/lekce/{id}/krok-{n}.webp" alt="{e(k["popis"][l])}" width="900" height="620" loading="lazy">' if l == 'cs' and (D / f'krok-{n}.webp').exists() else ''}<figcaption>{e(k['popis'][l])}</figcaption></figure>''' for n, k in enumerate(L['nakres']['kroky'], 1))
         og = f'/lekce/{id}/og.jpg' if l == 'cs' and (D / 'og.jpg').exists() else f'/lekce/{id}/obal.jpg'
         cta = f'''<p class="jdi"><a class="a" href="/#{id}">{t['cta']}</a></p>'''
-        telo = f'''<main class="in clanek"><p class="mute">{e(L['obor'][l][0].upper() + L['obor'][l][1:])}, {den(w['datum'], l)}</p><h1>{e(L['titul'][l])}</h1><p class="uvod">{e(L['uvod'][l])}</p>{cta}
+        telo = f'''<main class="in clanek"><p class="mute">{e((lambda x: x[0].upper() + x[1:])(', '.join(o[l] for o in [L['obor'], *L.get('stitky', [])])))}, {den(w['datum'], l)}</p><h1>{e(L['titul'][l])}</h1><p class="uvod">{e(L['uvod'][l])}</p>{cta}
 <h2>{e(L['zahada']['otazka'][l])}</h2><p>{e(L['zahada']['odpoved'][l])}</p>
 <h2>{t['krok']}</h2><div class="kroky2">{kroky}</div>
 {''.join(f"<h2>{e(o['h'][l])}</h2>{P(o['p'])}" for o in L['text'] + [L['priklad']])}

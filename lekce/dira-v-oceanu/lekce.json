@@ -45,6 +45,16 @@
   "cs": "Země a zeměpis",
   "en": "Earth and geography"
  },
+ "stitky": [
+  {
+   "cs": "fyzika",
+   "en": "physics"
+  },
+  {
+   "cs": "moře",
+   "en": "the sea"
+  }
+ ],
  "barvy": {
   "pozadi": "#04182b",
   "pozadi2": "#0e4a86",

@@ -10,6 +10,16 @@
   "cs": "vesmír a matematika",
   "en": "space and mathematics"
  },
+ "stitky": [
+  {
+   "cs": "logika",
+   "en": "logic"
+  },
+  {
+   "cs": "fyzika",
+   "en": "physics"
+  }
+ ],
  "titul": {
   "cs": "Proč je v noci tma",
   "en": "Why the night sky is dark"
