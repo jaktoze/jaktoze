@@ -26,7 +26,7 @@ Tohle si správce výslovně přál. Projdi to před nahráním bod po bodu.
 
 - [ ] **Název** platí doslova, neprozradí příčinu ani výsledek, chce se to číst a nezní jako titulek z novin. Pravidla a příklady jsou na konci `autor.md`. Totéž platí pro úvod.
 - [ ] **Aspoň dva štítky** nad názvem: obor dne a jeden nebo dva další.
-- [ ] **Hlavní text pochopí každý hned napoprvé**, od příčiny k následku, bez odborných slov.
+- [ ] **Hlavní text pochopí dvanáctileté dítě hned napoprvé.** Čte se jako jeden příběh, nic nepřeskakuje, každá věc je nejdřív představená (kdo, co, k čemu). Pravidla jsou v `autor.md`, vzor je lekce `n-paprsky`.
 - [ ] **Jiný pohled** začíná otázkou (`pohledH`) a odpovídá na ni ve 40 až 75 slovech. Dává smysl i sám o sobě.
 - [ ] **Jak to říct kamarádovi**: tři věty obyčejnou mluvou (`kratce`).
 - [ ] **Vědecky a do hloubky**: 4 až 7 částí se zdroji, vzorce, 4 klíčová čísla, slovníček, aspoň 3 kreslené náčrtky a poslední část o tom, co se neví.
@@ -90,7 +90,7 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 - Text neopakuje nákres. Přidá čísla, jak se na to přišlo, výjimky a co z toho plyne.
 - Špatné možnosti mají být omyly, kterým lidé věří. Správná nesmí být nápadně nejdelší.
 - **Žádné vysvětlovací texty na webu.** Pod nadpis ani tlačítko nepiš větu, bez které se to obejde.
-- **Stručně a nic dvakrát.** Celá lekce má kolem 300 českých slov. Co ukáže nákres, to už text, příklad ani obrázek nezopakuje. Čtenář si v menu volí styl: rychlá, s animacemi, nebo článek. Poslední dva jsou jeden sloupec, obrázek a pod ním text, v článku jen kresby stojí.
+- **Srozumitelnost je víc než stručnost.** Celá lekce má kolem 500 českých slov. Nic v ní ale není dvakrát a není v ní vata. Co ukáže nákres, to už text, příklad ani obrázek nezopakuje. Čtenář si v menu volí styl: rychlá, s animacemi, nebo článek. Poslední dva jsou jeden sloupec, obrázek a pod ním text, v článku jen kresby stojí.
 - Žádná vata, žádné pomlčky místo čárek, žádné „fascinující“. Krátké věty, odborné slovo hned vysvětlené v závorce.
 - U videí a článků ověř, že existují, a napiš jejich skutečný název. `jazyk` je cs, en, fr nebo de. Aspoň jedno video z YouTube.
 - Citace ve `fakta` musí být doslova ze zdroje. Když ji nemáš, nech ji prázdnou, nic nevymýšlej.

@@ -1,6 +1,6 @@
 Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. Rychlá verze trvá asi 2 minuty, celá lekce asi 5 a kdo chce, rozbalí si vědeckou část.
 
-**Čtenář je hlavně dospělý a středoškolák**, často i takový, který se ve vědě vyzná. Tohle konkrétní téma ale nezná. Nevysvětluj mu, co ví ze školy, a co nejdřív se dostaň k tomu, co neví. Jazyk nech jednoduchý: krátké věty, odborné slovo hned vysvětlené v závorce, aby to na první přečtení pochopil i ten, kdo vědu nikdy nestudoval. Jednoduchý jazyk neznamená mělký obsah: jdi až ke skutečné příčině, k číslům a k tomu, jak se na to přišlo. Cíl je, aby to čtenář druhý den dokázal vlastními slovy vysvětlit kamarádovi nebo rodičům.
+**Čtenář je hlavně dospělý a středoškolák**, často i takový, který se ve vědě vyzná. Tohle konkrétní téma ale nezná. Nevysvětluj mu, co ví ze školy, a co nejdřív se dostaň k tomu, co neví. **Měřítko srozumitelnosti je dvanáctileté dítě:** když si lekci přečte jednou a samo, musí umět říct, co se stalo a proč. Jazyk nech jednoduchý: krátké věty, odborné slovo hned vysvětlené v závorce, aby to na první přečtení pochopil i ten, kdo vědu nikdy nestudoval. Jednoduchý jazyk neznamená mělký obsah: jdi až ke skutečné příčině, k číslům a k tomu, jak se na to přišlo. Cíl je, aby to čtenář druhý den dokázal vlastními slovy vysvětlit kamarádovi nebo rodičům.
 
 **Pravda je na prvním místě.** Lekce vychází bez další lidské kontroly, takže chyba se dostane rovnou ke čtenářům. Zjednodušit smíš, napsat nepravdu ne. Když zjednodušení něco vynechá, řekni to.
 
@@ -16,6 +16,17 @@ Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. 
 7. **Kontrola.** Než odpovíš, přečti si text jako nedůvěřivý odborník a jako člověk, který o tématu nic neví. Oprav, co by jeden označil za chybu a co by druhý nepochopil.
 
 ## Jak psát
+
+**Lekce je příběh, ne poznámky.** Správce si stěžoval, že text přeskakuje a nechápe, o co jde. Proto:
+
+- Kroky nákresu se čtou za sebou jako jedno vyprávění. Každý krok navazuje na předchozí („Jenže“, „Proto“, „Pak“) a čtenář v každé chvíli ví, kdo co dělá a proč.
+- **Každou věc nejdřív představ, pak použij.** Kdo je to? Co je to za přístroj? K čemu byl? Nikdy nezačínej detailem („hliníkový hranol paprsky rozdělí“) bez toho, k čemu slouží.
+- Nevynechávej mezikrok. Když po větě A následuje věta B, musí být vidět, jak to spolu souvisí. Radši o větu víc než díra.
+- Drž pořadí v čase. Když se po konci příběhu vracíš zpátky, řekni to nadpisem i první větou („Proč jim tolik lidí uvěřilo: jen osm let předtím…“).
+- Oddíly textu za nákresem na sebe také navazují. Nejdřív jak to dopadlo nebo co z toho plyne, pak proč, pak výjimky.
+- Místo holého čísla řekni, co znamená. Místo pojmu řekni, co se děje.
+- Nakonec si to přečti jako dvanáctileté dítě. U každé věty se zeptej: „A proč?“, „Kdo?“, „Co to je?“ Když na to text neodpoví, dopiš to.
+
 
 - **Krátké věty.** V průměru nejvýš 11 slov, žádná přes 20 (anglicky 14 a 26). Jedna věta, jedna myšlenka. Nejdřív co se děje, potom proč.
 - Čísel dej málo, nejvýš dvě v odstavci, a jen taková, která něco ukážou. Velké číslo přirovnej k něčemu známému.
@@ -38,10 +49,10 @@ Na webu jdou za sebou takhle: štítky, název, úvod, nákres po krocích, text
 - **nacrt:** aspoň ke 3 částem `hloubka` patří malý náčrtek. Data se píšou do `vyroba/pomucky/nacrty.py` (seznam `N`, vzorů je tam přes 70) a zapíšou se spuštěním toho skriptu. Druhy: `P` pruhy na porovnání, `Vs` sloupce nahoru a dolů, `Te` tečky „8 z 15“, `K` křivka, `Os` časová osa, `Re` řetěz, `Kr` kruh příčin, `B` volná kresba. Jen čísla, která jsou v textu nebo vyjdou ze vzorce. Když skripty spouštět nemůžeš, náčrtky vynech a napiš to správci. Text náčrtku nesmí přetéct, délky ověří `python3 vyroba/pomucky/hloubka_snimek.py 390 en <id>`.
 - **hcisla:** přesně 4 klíčová čísla k vědecké verzi, `c` číslo s jednotkou, `t` krátký popis.
 - **pojmy:** 3 až 5 odborných pojmů s vysvětlením na jednu větu.
-- **nakres:** 5 nebo 6 kroků, které provází kresba. Každý má `popis` (nejvýš 20 slov, co se právě změnilo a proč) a `lenoch`.
+- **nakres:** 5 nebo 6 kroků, které provází kresba. Každý má `popis` (20 až 60 slov česky, do 80 anglicky, obvykle 3 až 5 krátkých vět: co se děje, proč a jak to navazuje na předchozí krok) a `lenoch`.
 - **lenoch:** verze pro lidi, kteří nechtějí číst. Jedna věta na krok, nejvýš 14 slov, běžná slova, žádné pojmy. Kdo uvidí jen kresbu a těchto 5 nebo 6 vět, musí pochopit hlavní myšlenku a nesmí si odnést nic nepravdivého.
-- **text:** **stručně:** 60 až 170 slov česky, 75 až 230 anglicky, 2 až 4 oddíly po jednom nebo dvou krátkých odstavcích. `h` je krátký věcný nadpis. Radši méně myšlenek a pořádně. **Nic v lekci není dvakrát.** Co ukázal nákres, to text, příklad ani jiný pohled nezopakuje. Stejný pokus, číslo ani příběh se nesmí objevit na dvou místech a doma dělaný pokus je jen v části Zkus si to. Přidej jen to, co v nákresu není: čísla, jak se na to přišlo, výjimky a co z toho plyne.
-- **priklad:** jeden skutečný konkrétní případ, 20 až 85 slov, od začátku do konce. Jiný než v nákresu.
+- **text:** 110 až 300 slov česky, 130 až 400 anglicky, 2 až 4 oddíly po jednom nebo dvou krátkých odstavcích. `h` je krátký věcný nadpis. Radši méně myšlenek a pořádně. **Nic v lekci není dvakrát.** Co ukázal nákres, to text, příklad ani jiný pohled nezopakuje. Stejný pokus, číslo ani příběh se nesmí objevit na dvou místech a doma dělaný pokus je jen v části Zkus si to. Přidej jen to, co v nákresu není: čísla, jak se na to přišlo, výjimky a co z toho plyne.
+- **priklad:** jeden skutečný konkrétní případ, 35 až 110 slov, od začátku do konce. Jiný než v nákresu.
 - **pohledH a pohled:** „Jiný pohled“. `pohledH` je otázka, která čtenáře po lekci opravdu napadne („Může za to král?“, „Víme už jistě, proč to tak je?“). `pohled` na ni odpoví v 40 až 75 slovech: první věta je odpověď (ano, ne, zatím ne), pak kdo to říká a na základě čeho, nakonec co z toho plyne. Musí dávat smysl sám o sobě, nikdy jen jedna vytržená námitka. Co na výkladu někdo zpochybňuje, v čem se odborníci neshodnou, co se zatím neví nebo proč se jinde dočteš něco jiného. Vždy řekni, **čím se to dokládá a jak pevné to je**: měření, jedna studie, odhad, názor. I zpochybnění musí mít ve `fakta` zdroj. Nevymýšlej spor, kde žádný není, a nedávej vyvrácené tvrzení naroveň doloženému. Když je věc pevně prokázaná, napiš, jak se to ví a co by ji mohlo vyvrátit.
 - **Hlavní text pochopí každý napoprvé.** Piš od příčiny k následku, jedna myšlenka na větu. U každého kroku si představ člověka, který o tom nikdy neslyšel: ptal by se „proč?“ nebo „co to je?“ Pak to přepiš. Místo „směr tíže“ napiš, co kam táhne; místo „hladký model Země“ napiš, jak by to vypadalo, kdyby… Přesnost nech do `hloubka`.
 - **otazky:** jen do PDF a prezentace pro učitele, na webu kvíz není. Přesně pět otázek, od snazší k těžší. Kdo hlavní myšlenku pochopil, dá aspoň čtyři. První dvě ověří, že čtenář rozumí jádru lekce. Další tři chtějí myšlenku použít na novou situaci. Neptej se na letopočty, jména ani čísla. Každá otázka míří na něco jiného a musí jít zodpovědět z lekce. Tři možnosti, první je správná. Správná nesmí být nejdelší a špatné mají být omyly, které lidé opravdu dělají. `proc` ve 2 krátkých větách vysvětlí i omyl za špatnými.

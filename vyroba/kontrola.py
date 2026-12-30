@@ -60,10 +60,10 @@ for i, x in enumerate(L["kratce"]):
     if slov(x["cs"]) > 18 or slov(x["en"]) > 24: err(f"kratce {i+1}: nejvýš 18 slov česky, 24 anglicky")
 for j in ("cs", "en"):
     n = sum(slov(p[j]) for o in L["text"] for p in o["p"]); print(f"text {j}: {n} slov")
-    m = (60, 170) if j == 'cs' else (75, 230)
+    m = (110, 300) if j == 'cs' else (130, 400)
     if not m[0] <= n <= m[1]: err(f"text {j}: {n} slov, má být {m[0]} až {m[1]}")
     n = sum(slov(p[j]) for p in L["priklad"]["p"]); print(f"příklad {j}: {n} slov")
-    if not 20 <= n <= 85: err(f"příklad {j}: {n} slov, má být 20 až 85")
+    if not 35 <= n <= (110 if j == 'cs' else 140): err(f"příklad {j}: {n} slov, má být 35 až 110 česky, 35 až 140 anglicky")
     n = sum(slov(p[j]) for p in L["pohled"])
     if not (40 if j == "cs" else 45) <= n <= (75 if j == "cs" else 95): err(f"jiný pohled {j}: {n} slov, má být 40 až 75 česky, 45 až 95 anglicky")
     if slov(L.get("pohledH", {}).get(j, "")) not in range(3, 11): err(f"jiný pohled {j}: chybí otázka pohledH (3 až 10 slov)")
@@ -76,7 +76,7 @@ if len(L["otazky"]) != 5 or any(len(o["a"]) != 3 for o in L["otazky"]): err("ot�
 # věty musí být krátké, aby lekci zvládl i jedenáctiletý
 for j, prum, nej in (("cs", 11, 20), ("en", 14, 26)):
     vse = []
-    for cast in (L["kratce"], [p for o in L["text"] for p in o["p"]], L["priklad"]["p"], L["pohled"], [q["proc"] for q in L["otazky"]], [m["proc"] for m in z["moznosti"][1:]], z.get("napovedy", []), [z["odpoved"]]):
+    for cast in ([x["popis"] for x in L["nakres"]["kroky"]], L["kratce"], [p for o in L["text"] for p in o["p"]], L["priklad"]["p"], L["pohled"], [q["proc"] for q in L["otazky"]], [m["proc"] for m in z["moznosti"][1:]], z.get("napovedy", []), [z["odpoved"]]):
         for p in cast:
             for v in re.split(r"(?<=[.!?:])\s+(?=[„“\"A-ZÁ-Ž0-9])", p[j]):
                 vse.append(slov(v))
@@ -111,7 +111,8 @@ K = L["nakres"]["kroky"]
 if not 5 <= len(K) <= 6: err("nákres: 5 nebo 6 kroků")
 for i, x in enumerate(K, 1):
     for j in ("cs", "en"):
-        if slov(x["popis"][j]) > 30: err(f"krok {i} {j}: popis přes 30 slov")
+        n = slov(x["popis"][j])
+        if not 20 <= n <= (60 if j == 'cs' else 80): err(f"krok {i} {j}: popis má {n} slov, má být 20 až 60 česky, 20 až 80 anglicky")
         if slov(x["lenoch"][j]) > 14: err(f"krok {i} {j}: líná věta má {slov(x['lenoch'][j])} slov, nejvýš 14")
 import slova
 E += slova.projdi(sys.argv[1])

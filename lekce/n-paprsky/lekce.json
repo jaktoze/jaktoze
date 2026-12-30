@@ -94,8 +94,8 @@
   "en": "The rays not everyone could see"
  },
  "uvod": {
-  "cs": "V roce 1903 oznámil francouzský fyzik René Blondlot nové neviditelné paprsky. Vyšlo o nich asi 300 článků. Pak se na ně přijel podívat kolega z Ameriky.",
-  "en": "In 1903 the French physicist René Blondlot announced a new kind of invisible ray. About 300 papers were published on it. Then a colleague from America came to have a look."
+  "cs": "Na jaře 1903 oznámil francouzský fyzik René Blondlot, že objevil nové neviditelné paprsky. Nazval je paprsky N podle města Nancy, kde pracoval. Přes sto vědců je vidělo taky. Jiní neviděli vůbec nic. Kdo měl pravdu?",
+  "en": "In spring 1903 the French physicist René Blondlot announced that he had found new invisible rays. He called them N-rays after Nancy, the city where he worked. Over a hundred scientists saw them too. Others saw nothing at all. Who was right?"
  },
  "zahada": {
   "otazka": {
@@ -2269,8 +2269,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Takhle to mělo fungovat: hliníkový hranol paprsky rozdělí a slabý proužek se místy rozjasní.",
-     "en": "This is how it should have worked: an aluminium prism splits the rays, and a faint strip brightens in places."
+     "cs": "Paprsky N samy vidět nejsou, a tak je Blondlot hledal oklikou. Poslal je na hranol (trojúhelníkový kus hliníku), který je měl rozdělit. Za ním byly proužky, které ve tmě slabě svítí. Kam paprsek dopadl, tam se měl proužek trochu rozjasnit.",
+     "en": "You cannot see N-rays themselves, so Blondlot looked for them indirectly. He sent them at a prism (a triangular piece of aluminium) that was meant to split them. Behind it were strips that glow faintly in the dark. Where a ray landed, the strip was meant to get a little brighter."
     },
     "lenoch": {
      "cs": "Paprsky měl rozdělit hranol a rozjasnit slabé proužky.",
@@ -2279,8 +2279,8 @@
    },
    {
     "popis": {
-     "cs": "Změna jasu byla na hranici toho, co oko pozná. A pozorovatelé věděli, kdy ji mají vidět.",
-     "en": "The change in brightness was at the limit of what an eye can tell. And the observers knew when to expect it."
+     "cs": "Jenže ten rozdíl byl nepatrný. Oko ho ve tmě sotva poznalo. Rozhodoval přitom hlavně člověk: díval se a řekl, jestli proužek svítí víc. A ještě něco je důležité. Předem věděl, kdy by víc svítit měl.",
+     "en": "But the difference was tiny. In the dark the eye could barely tell. And it was mostly a person who decided: they looked and said whether the strip was brighter. One more thing matters. They knew in advance when it was supposed to be brighter."
     },
     "lenoch": {
      "cs": "Rozdíl byl skoro neviditelný a každý ho hledal jen okem.",
@@ -2289,8 +2289,8 @@
    },
    {
     "popis": {
-     "cs": "Přesto paprsky hlásilo asi 120 vědců a vyšlo kolem 300 článků, hlavně ve Francii.",
-     "en": "Still, about 120 scientists reported the rays and around 300 papers came out, mostly in France."
+     "cs": "Přesto se přidávali další a další. Paprsky hlásilo asi 120 vědců, hlavně z Francie, a vyšlo o nich kolem 300 článků. Když něco potvrdí tolik lidí, zdá se to jisté. Jenže všichni se dívali stejným způsobem, a tak mohli udělat i stejnou chybu.",
+     "en": "Still, more and more people joined in. About 120 scientists reported the rays, mostly in France, and some 300 papers came out. When so many people confirm something, it seems certain. But they were all looking in the same way, so they could all make the same mistake."
     },
     "lenoch": {
      "cs": "Paprsky potvrdilo přes sto vědců, i když nebyly.",
@@ -2299,8 +2299,8 @@
    },
    {
     "popis": {
-     "cs": "V roce 1904 přijel Američan Robert Wood a ve tmě vzal hranol. Blondlot dál hlásil stejné výsledky.",
-     "en": "In 1904 the American Robert Wood came and took the prism in the dark. Blondlot went on reporting the same results."
+     "cs": "Americký fyzik Robert Wood paprsky doma neviděl. V roce 1904 se proto vypravil za Blondlotem do Nancy. Pokus se dělal potmě. Wood při něm tajně vzal hranol, bez kterého to nemohlo fungovat. Blondlot o tom nevěděl a dál hlásil, že paprsky vidí.",
+     "en": "The American physicist Robert Wood could not see the rays at home. So in 1904 he went to visit Blondlot in Nancy. The experiment was done in the dark. Wood secretly took the prism, and without it nothing could work. Blondlot did not know and went on saying he could see the rays."
     },
     "lenoch": {
      "cs": "Wood vzal hranol. Blondlot viděl paprsky dál.",
@@ -2309,8 +2309,8 @@
    },
    {
     "popis": {
-     "cs": "Pak vyměnil pilník, který měl paprsky vydávat, za kus dřeva. Pozorovatelé je viděli dál.",
-     "en": "Then he swapped the file that was meant to give off rays for a piece of wood. The observers still saw them."
+     "cs": "Pak Wood zkusil ještě jednu věc. Paprsky měl vydávat i kovový pilník. Wood ho vyměnil za obyčejný kus dřeva a nikdo si toho nevšiml. Všichni paprsky „viděli“ dál. Neviděli tedy paprsky, ale to, co čekali, že uvidí.",
+     "en": "Then Wood tried one more thing. A metal file was also supposed to give off the rays. Wood swapped it for a plain piece of wood and nobody noticed. They all went on “seeing” the rays. So they were not seeing rays, but what they expected to see."
     },
     "lenoch": {
      "cs": "Místo pilníku bylo dřevo. Paprsky „svítily“ i tak.",
@@ -2319,8 +2319,8 @@
    },
    {
     "popis": {
-     "cs": "Obrana je jednoduchá: jeden člověk přístroj zapíná, druhý hádá a neví, co je pravda.",
-     "en": "The defence is simple: one person switches the device, the other guesses without knowing."
+     "cs": "Jak se takové chybě vyhnout? Kdo se dívá, nesmí vědět, co má vidět. Jeden člověk přístroj zapíná a vypíná a všechno si píše. Druhý sedí za zástěnou a jen hlásí, jestli to svítí. Když se trefí zhruba v půlce případů, jen hádal.",
+     "en": "How do you avoid a mistake like that? Whoever is watching must not know what to expect. One person switches the device on and off and writes it all down. The other sits behind a screen and just says whether it glows. If they are right about half the time, they were only guessing."
     },
     "lenoch": {
      "cs": "Kdo se dívá, nesmí vědět, co má vidět.",
@@ -2332,13 +2332,86 @@
  "text": [
   {
    "h": {
-    "cs": "Doba nových paprsků",
-    "en": "An age of new rays"
+    "cs": "Jak to dopadlo",
+    "en": "How it ended"
    },
    "p": [
     {
-     "cs": "V roce 1895 objevil Wilhelm Röntgen paprsky X a každý čekal další. Blondlot byl uznávaný fyzik a své paprsky pojmenoval podle města Nancy.",
-     "en": "In 1895 Wilhelm Röntgen discovered X-rays, and everyone expected more. Blondlot was a respected physicist and named his rays after the city of Nancy."
+     "cs": "Wood svou návštěvu popsal v časopise Nature, který čtou vědci po celém světě. Dopis vyšel 29. září 1904. Za pár měsíců už paprskům N skoro nikdo nevěřil. Jen Blondlot omyl nikdy nepřiznal.",
+     "en": "Wood described his visit in Nature, a journal read by scientists all over the world. His letter came out on 29 September 1904. Within months hardly anyone believed in N-rays. Only Blondlot never admitted the mistake."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.4,
+     4.2
+    ],
+    "prvky": {
+     "d": {
+      "typ": "dopis",
+      "pos": [
+       -0.9,
+       0
+      ],
+      "m": 1.9,
+      "kolebani": 1.5
+     },
+     "h": {
+      "typ": "hranol",
+      "dily": [
+       [
+        "tvar",
+        "#dfe4f2",
+        [
+         [
+          -0.62,
+          -0.5
+         ],
+         [
+          0.62,
+          -0.5
+         ],
+         [
+          0,
+          0.6
+         ]
+        ]
+       ]
+      ],
+      "pos": [
+       1.75,
+       -0.1
+      ],
+      "m": 1.1,
+      "videt": 1,
+      "vrstva": 4
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "Nature, 29. září 1904",
+       "en": "Nature, 29 September 1904"
+      },
+      "u": [
+       -0.9,
+       -1.2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Proč jim tolik lidí uvěřilo",
+    "en": "Why so many people believed"
+   },
+   "p": [
+    {
+     "cs": "Jen osm let před Blondlotem objevil Wilhelm Röntgen paprsky X. Najednou šly vyfotit kosti v živé ruce. Kdo by se pak divil, že existují i další neznámé paprsky? A Blondlot nebyl žádný podivín, ale uznávaný fyzik. Lidé mu věřili.",
+     "en": "Only eight years before Blondlot, Wilhelm Röntgen had discovered X-rays. Suddenly you could photograph the bones in a living hand. After that, who would be surprised by more unknown rays? And Blondlot was no crank, but a respected physicist. People trusted him."
     }
    ],
    "obr": {
@@ -2545,8 +2618,8 @@
    },
    "p": [
     {
-     "cs": "Paprsky N prý vydávalo Slunce, kovy i lidský mozek. Prý se daly i uložit do cihly.",
-     "en": "N-rays were said to come from the Sun, metals and even the human brain. Supposedly they could be stored in a brick."
+     "cs": "Čím víc lidí hledalo, tím víc toho našli. Paprsky N prý vydávalo Slunce, kovy, a dokonce lidský mozek. Prý se daly i uložit do cihly. Právě to mělo být podezřelé. Když něco najdeš úplně všude, může být chyba v tom, jak hledáš.",
+     "en": "The more people looked, the more they found. N-rays were said to come from the Sun, from metals and even from the human brain. Supposedly you could store them in a brick. That should have looked suspicious. When you find something absolutely everywhere, the fault may be in how you are looking."
     }
    ],
    "obr": {
@@ -2658,13 +2731,13 @@
   },
   {
    "h": {
-    "cs": "Kdo nic neviděl",
-    "en": "Those who saw nothing"
+    "cs": "„Máš málo citlivé oči“",
+    "en": "“Your eyes are not good enough”"
    },
    "p": [
     {
-     "cs": "Slavní fyzici jako lord Kelvin neviděli nic. Zastánci odpověděli, že nemají dost citlivé oči. Takové tvrzení nejde ničím vyvrátit.",
-     "en": "Famous physicists such as Lord Kelvin saw nothing. Supporters replied that their eyes were not sensitive enough. A claim like that cannot be disproved."
+     "cs": "Slavní fyzici, třeba lord Kelvin, paprsky neviděli. Zastánci jim odpověděli, že nemají dost citlivé oči. Zkus se proti tomu bránit. Kdo paprsky vidí, ten je potvrdil. Kdo je nevidí, má prý špatné oči. Takové tvrzení nejde nijak vyvrátit, ani kdyby bylo úplně vymyšlené.",
+     "en": "Famous physicists such as Lord Kelvin did not see the rays. Supporters replied that their eyes were not sensitive enough. Try arguing with that. If you see the rays, you have confirmed them. If you do not, your eyes must be bad. A claim like that can never be disproved, even if it is completely made up."
     }
    ],
    "obr": {
@@ -2749,79 +2822,6 @@
      }
     ]
    }
-  },
-  {
-   "h": {
-    "cs": "Tři hodiny v Nancy",
-    "en": "Three hours in Nancy"
-   },
-   "p": [
-    {
-     "cs": "Woodův dopis vyšel v časopise Nature 29. září 1904. Za pár měsíců už paprskům skoro nikdo nevěřil. Blondlot omyl nikdy nepřiznal.",
-     "en": "Wood's letter appeared in the journal Nature on 29 September 1904. Within months almost nobody believed in the rays. Blondlot never admitted the mistake."
-    }
-   ],
-   "obr": {
-    "kamera": [
-     0,
-     0,
-     6.4,
-     4.2
-    ],
-    "prvky": {
-     "d": {
-      "typ": "dopis",
-      "pos": [
-       -0.9,
-       0
-      ],
-      "m": 1.9,
-      "kolebani": 1.5
-     },
-     "h": {
-      "typ": "hranol",
-      "dily": [
-       [
-        "tvar",
-        "#dfe4f2",
-        [
-         [
-          -0.62,
-          -0.5
-         ],
-         [
-          0.62,
-          -0.5
-         ],
-         [
-          0,
-          0.6
-         ]
-        ]
-       ]
-      ],
-      "pos": [
-       1.75,
-       -0.1
-      ],
-      "m": 1.1,
-      "videt": 1,
-      "vrstva": 4
-     }
-    },
-    "popisky": [
-     {
-      "text": {
-       "cs": "Nature, 29. září 1904",
-       "en": "Nature, 29 September 1904"
-      },
-      "u": [
-       -0.9,
-       -1.2
-      ]
-     }
-    ]
-   }
   }
  ],
  "priklad": {
@@ -2831,12 +2831,12 @@
   },
   "p": [
    {
-    "cs": "Kdo hodnotí nový lék, proto nesmí vědět, kdo ho dostal. Dánští vědci porovnali 16 studií, kde stejné pacienty posuzovali lidé, kteří to věděli, i ti, kteří ne.",
-    "en": "That is why whoever judges a new drug must not know who got it. Danish scientists compared 16 studies in which the same patients were judged by people who knew and people who did not."
+    "cs": "Stejné pravidlo dnes pomáhá, když se zkouší nový lék. Část pacientů ho dostane a část ne. Kdo pak posuzuje, jak se jim daří, nemá vědět, kdo lék dostal.",
+    "en": "The same rule helps today when a new drug is tested. Some patients get it and some do not. Whoever then judges how they are doing should not know who got the drug."
    },
    {
-    "cs": "Ti první viděli účinek v průměru o 68 procent větší. Nelhali, jen čekali, že něco uvidí.",
-    "en": "The first group saw an effect 68 per cent larger on average. They were not lying, they just expected to see something."
+    "cs": "Dánští vědci porovnali 16 studií, kde stejné pacienty posuzovali dvakrát: jednou lidé, kteří to věděli, a jednou lidé, kteří ne. Ti první viděli účinek v průměru o 68 procent větší. Nelhali. Jen čekali, že lék pomůže.",
+    "en": "Danish scientists compared 16 studies in which the same patients were judged twice: once by people who knew and once by people who did not. The first group saw an effect 68 per cent larger on average. They were not lying. They just expected the drug to help."
    }
   ],
   "obr": {
