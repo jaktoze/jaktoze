@@ -17,9 +17,15 @@ def texty(o, cesta=""):
             for k, v in o.items(): yield from texty(v, f"{cesta}.{k}")
     elif isinstance(o, list):
         for i, v in enumerate(o): yield from texty(v, f"{cesta}[{i}]")
-for k in "id barvy datum obor titul uvod stitky zahada kratce nakres text priklad pohled otazky badej dal fakta".split():
+for k in "id barvy datum obor titul uvod stitky zahada kratce nakres text priklad pohled hloubka otazky badej dal fakta".split():
     if k not in L: err(f"chybí část {k}")
 ST = ["historie"] + re.findall(r"'([^']+)':'#", re.search(r"'slavné omyly a objevy':'#\w+',(.*?)\}", open(pathlib.Path(D).resolve().parents[1] / "index.html", encoding="utf-8").read())[1])
+if "hloubka" in L:
+    if not 2 <= len(L["hloubka"]) <= 4: err("hloubka: 2 až 4 části")
+    for i, o in enumerate(L["hloubka"]):
+        n = sum(len(p["cs"].split()) for p in o["p"])
+        if not 15 <= n <= 75: err(f"hloubka {i+1}: {n} slov, má být 15 až 75")
+        if not o.get("zdroj") and "výpočet" not in " ".join(p["cs"] for p in o["p"]) and not re.search(r"krychle|výpočt", " ".join(p["cs"] for p in o["p"]).lower()): err(f"hloubka {i+1}: chybí zdroj")
 if "stitky" in L:
     s = [x.get("cs") for x in L["stitky"]]
     if not 1 <= len(s) <= 2 or len(set(s)) != len(s): err("stitky: jeden nebo dva různé")

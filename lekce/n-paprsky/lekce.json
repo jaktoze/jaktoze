@@ -185,16 +185,16 @@
  },
  "kratce": [
   {
-   "cs": "Paprsky N popsal v roce 1903 René Blondlot. Asi 120 vědců tvrdilo, že je vidí taky.",
-   "en": "René Blondlot described N-rays in 1903. About 120 scientists said they saw them too."
+   "cs": "Asi 120 vědců tvrdilo, že vidí nové paprsky, které vůbec neexistovaly.",
+   "en": "About 120 scientists said they could see new rays that did not exist at all."
   },
   {
-   "cs": "Poznávaly se jen okem ve tmě, a tak rozhodovalo očekávání.",
-   "en": "They were judged only by eye in the dark, so expectation decided."
+   "cs": "Viděli je, protože čekali, že je uvidí.",
+   "en": "They saw them because they expected to see them."
   },
   {
-   "cs": "Robert Wood vyndal potají část přístroje a paprsky „byly vidět“ dál.",
-   "en": "Robert Wood secretly removed part of the device, and the rays were still “seen”."
+   "cs": "Prozradil to fyzik, který ve tmě potají vyndal kus přístroje, a oni je hlásili dál.",
+   "en": "A physicist gave it away by secretly removing part of the device in the dark. They kept reporting the rays."
   }
  ],
  "nakres": {
@@ -2960,6 +2960,54 @@
   {
    "cs": "Často se vypráví, že Blondlot kvůli ostudě zešílel a umřel. Je to přinejmenším přehnané, žil ještě 26 let. Nebyl ani podvodník. Stejně se může splést každý, kdo si něco moc přeje.",
    "en": "It is often said that Blondlot went mad from shame and died. That is an exaggeration at best, he lived another 26 years. Nor was he a fraud. Anyone who wants something badly enough can make the same mistake."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Vliv očekávání v číslech",
+    "en": "Expectation in numbers"
+   },
+   "p": [
+    {
+     "cs": "Souhrn 16 studií s 2 854 pacienty porovnal hodnotitele, kteří věděli, kdo dostal léčbu, s těmi, kteří to nevěděli. Ti první nadhodnotili účinek v průměru o 68 procent. Proto se pokusy dělají zaslepené.",
+     "en": "A review of 16 trials with 2,854 patients compared assessors who knew who had been treated with those who did not. The former overstated the effect by 68 percent on average. That is why trials are blinded."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3589328"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Proč nestačily fotografie",
+    "en": "Why photographs were not enough"
+   },
+   "p": [
+    {
+     "cs": "Blondlot předkládal jako důkaz i fotografie. Rozdíly v jasu na nich ale vysvětlí nestejný osvit a vyvolání.",
+     "en": "Blondlot also offered photographs as proof. The differences in brightness on them, though, can be explained by uneven exposure and developing."
+    }
+   ],
+   "zdroj": [
+    "https://libraries.mit.edu/150books/2011/02/19/1904/"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Kdo paprsky nenašel",
+    "en": "Who failed to find them"
+   },
+   "p": [
+    {
+     "cs": "Neviděli je Kelvin, Crookes, Lummer ani Rubens. Robert Wood napsal svůj dopis 22. září 1904 a Nature ho vydal o týden později. Blondlot paprskům věřil ještě v roce 1926.",
+     "en": "Kelvin, Crookes, Lummer and Rubens did not see them. Robert Wood wrote his letter on 22 September 1904 and Nature printed it a week later. Blondlot still believed in the rays in 1926."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/N-ray",
+    "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays"
+   ]
   }
  ],
  "otazky": [

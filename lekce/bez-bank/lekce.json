@@ -165,16 +165,16 @@
  },
  "kratce": [
   {
-   "cs": "Hlavní irské banky byly v roce 1970 přes půl roku zavřené kvůli sporu o platy.",
-   "en": "In 1970 Ireland's main banks were shut for over six months in a dispute over pay."
+   "cs": "V Irsku zavřely v roce 1970 banky na půl roku a lidé si dál platili šeky.",
+   "en": "In 1970 the banks in Ireland closed for half a year, and people kept paying each other with cheques."
   },
   {
-   "cs": "Lidé dál platili šeky, i když je nikdo neproplácel.",
-   "en": "People went on paying by cheque, although nobody was cashing them."
+   "cs": "Fungovalo to, protože hostinští a prodavači věděli, komu můžou věřit.",
+   "en": "It worked because pub landlords and shopkeepers knew whom they could trust."
   },
   {
-   "cs": "Obchod se nezastavil, ale přibylo podvodů a dluhů.",
-   "en": "Trade did not stop, but fraud and debts grew."
+   "cs": "Hladké to ale nebylo, přibylo podvodů i dluhů.",
+   "en": "It was not smooth, though. There was more fraud and more debt."
   }
  ],
  "nakres": {
@@ -3187,7 +3187,7 @@
    },
    "p": [
     {
-     "cs": "Irsko mělo asi tři miliony obyvatel a 11 000 hospod. Podle ekonoma Antoina Murphyho hostinští a prodavači své zákazníky znali, a tak uměli odhadnout, kdo zaplatí.",
+     "cs": "Irsko mělo asi tři miliony obyvatel a 11 000 hospod. Podle ekonoma Antoina Murphyho hostinští a prodavači své zákazníky znali, a tak uměli odhadnout, kdo zaplatí.",
      "en": "Ireland had about three million people and 11,000 pubs. The economist Antoin Murphy says publicans and shopkeepers knew their customers, so they could judge who would pay."
     }
    ],
@@ -3588,6 +3588,56 @@
   {
    "cs": "Příběh se vypráví jako důkaz, že banky nepotřebujeme. Ekonom Malte Krueger nesouhlasí: obchod držela víra, že banky zase otevřou. A když v roce 1976 hrozila další stávka, mnohé obchody šeky odmítaly.",
    "en": "The story is told as proof that we do not need banks. The economist Malte Krueger disagrees: trade rested on the belief that the banks would reopen. And when another strike threatened in 1976, many shops refused cheques."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Kolik šeků leželo v šuplících",
+    "en": "How many cheques piled up"
+   },
+   "p": [
+    {
+     "cs": "Centrální banka odhadla neproplacené šeky na 5 miliard liber, skoro na trojnásobek ročního HDP. Jiný zdroj uvádí asi 10 milionů šeků za víc než 3 miliardy. Číslo je tak velké proto, že se platby jindy vyrovnají během pár dní.",
+     "en": "The central bank estimated the uncleared cheques at 5 billion pounds, almost three times yearly GDP. Another source gives about 10 million cheques worth over 3 billion. The figure is so large because payments normally settle within a few days."
+    }
+   ],
+   "zdroj": [
+    "https://elibrary.duncker-humblot.com/article/10029/download",
+    "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Co fungovalo dál",
+    "en": "What kept working"
+   },
+   "p": [
+    {
+     "cs": "Hlavní banky držely asi 60 procent vkladů, menší banky zhruba 20 a ty zůstaly otevřené. Britských liber v oběhu přibylo z 5 na asi 40 milionů. Platby za dovoz a vývoz řešily zahraniční banky.",
+     "en": "The main banks held about 60 percent of deposits, smaller banks roughly 20, and those stayed open. British pounds in circulation grew from 5 to about 40 million. Foreign banks handled payments for imports and exports."
+    }
+   ],
+   "zdroj": [
+    "https://elibrary.duncker-humblot.com/article/10029/download",
+    "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Dva výklady",
+    "en": "Two readings"
+   },
+   "p": [
+    {
+     "cs": "Antoin Murphy klade důraz na to, že lidé své dlužníky osobně znali. Malte Krueger na očekávání, že banky šeky nakonec zúčtují. Upozorňuje, že většině firem přibylo nedobytných dluhů a dlouho by to nevydrželo.",
+     "en": "Antoin Murphy stresses that people knew their debtors personally. Malte Krueger stresses the expectation that the banks would clear the cheques in the end. He points out that most firms had more bad debts and that it could not have lasted long."
+    }
+   ],
+   "zdroj": [
+    "https://reason.com/2015/07/14/when-the-irish-improvised-a-diy-banking/",
+    "https://elibrary.duncker-humblot.com/article/10029/download"
+   ]
   }
  ],
  "otazky": [

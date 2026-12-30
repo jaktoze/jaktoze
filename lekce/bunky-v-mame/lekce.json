@@ -163,16 +163,16 @@
  },
  "kratce": [
   {
-   "cs": "V těhotenství přejde pár buněk dítěte do těla mámy. Některé tam zůstanou desítky let.",
-   "en": "During pregnancy a few of the child's cells pass into the mother. Some stay for decades."
+   "cs": "V těhotenství se pár buněk dítěte dostane do mámy a můžou v ní zůstat desítky let.",
+   "en": "During pregnancy a few of the baby’s cells get into the mother and can stay for decades."
   },
   {
-   "cs": "Nejsnáz se poznají u maminek synů, podle chromozomu Y.",
-   "en": "They are easiest to spot in mothers of sons, by the Y chromosome."
+   "cs": "Vědci na to přišli tak, že u maminek synů našli mužskou DNA.",
+   "en": "Scientists found out when they discovered male DNA in mothers of sons."
   },
   {
-   "cs": "Jestli mámě pomáhají, nebo škodí, se zatím neví.",
-   "en": "Whether they help or harm the mother is not yet known."
+   "cs": "A jde to i obráceně: nejspíš v sobě máš pár buněk své mámy.",
+   "en": "It works the other way too: you probably carry a few of your mother’s cells."
   }
  ],
  "nakres": {
@@ -3016,8 +3016,8 @@
    },
    {
     "popis": {
-     "cs": "Buňky mámy mají chromozomy XX, buňky syna XY. Když se u ženy najde Y, buňka není její.",
-     "en": "The mother's cells have XX chromosomes, a son's have XY. If a Y is found in a woman, the cell is not hers."
+     "cs": "Jak se poznají? Ženy mají v buňkách chromozomy XX, muži XY. Najde-li se u mámy Y, buňka není její.",
+     "en": "How can you tell? Women’s cells have XX chromosomes, men’s XY. If a Y turns up in the mother, the cell is not hers."
     },
     "lenoch": {
      "cs": "Buňku syna prozradí chromozom Y.",
@@ -3900,6 +3900,54 @@
   {
    "cs": "Chromozom Y nemusí být od syna. Žena ho mohla získat od dvojčete, od staršího bratra přes mámu, nebo z těhotenství, o kterém nevěděla. U pár buněk může výsledek zkazit i nečistota v laboratoři.",
    "en": "A Y chromosome need not come from a son. A woman could have got it from a twin, from an older brother through her mother, or from a pregnancy she never knew about. With so few cells, contamination in the lab can also spoil the result."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Fetální mikrochimerismus",
+    "en": "Fetal microchimerism"
+   },
+   "p": [
+    {
+     "cs": "Tak se odborně říká tomu, že v mámě přežívá malý počet buněk plodu. Studie z roku 1996 našla mužskou DNA u šesti z osmi žen, nejdéle 27 let po porodu. Vysvětluje to progenitorovými buňkami, které se umějí dál dělit.",
+     "en": "That is the scientific name for a small number of fetal cells surviving in the mother. The 1996 study found male DNA in six of eight women, up to 27 years after birth. It explains this by progenitor cells, which can keep dividing."
+    }
+   ],
+   "zdroj": [
+    "https://pubmed.ncbi.nlm.nih.gov/8570620/"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Pomáhají, nebo škodí?",
+    "en": "Do they help or harm?"
+   },
+   "p": [
+    {
+     "cs": "U některých autoimunitních nemocí byly buňky častější, jinde studie vyšly opačně. Příčinná role prokázaná není. Jedna hypotéza říká, že zájmy matky a dítěte se zčásti shodují a zčásti střetávají, a buňky proto můžou dělat obojí.",
+     "en": "The cells were more common in some autoimmune diseases, while other studies found the opposite. No causal role has been proven. One hypothesis says the interests of mother and child partly agree and partly clash, so the cells may do both."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Volná DNA v krvi mámy",
+    "en": "Free DNA in the mother’s blood"
+   },
+   "p": [
+    {
+     "cs": "Z plodu může pocházet až šest procent volné DNA v krevní plazmě těhotné ženy. Vyšetření z krve tak může zčásti nahradit odběr plodové vody, který je rizikovější.",
+     "en": "Up to six percent of the free DNA in a pregnant woman’s blood plasma can come from the fetus. A blood test can therefore partly replace sampling the amniotic fluid, which is riskier."
+    }
+   ],
+   "zdroj": [
+    "https://www.scientificamerican.com/article/fetal-cells-microchimerism/",
+    "https://dnascience.plos.org/2012/10/25/male-dna-in-female-brains-revisited/"
+   ]
   }
  ],
  "otazky": [

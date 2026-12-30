@@ -116,16 +116,16 @@
  },
  "kratce": [
   {
-   "cs": "V žaludku umí žít bakterie Helicobacter pylori a stěna se kvůli ní zanítí.",
-   "en": "The bacterium Helicobacter pylori can live in the stomach and inflames its wall."
+   "cs": "Dlouho se myslelo, že vředy jsou ze stresu, ale často za ně může bakterie v žaludku.",
+   "en": "People long thought ulcers came from stress, but often a bacterium in the stomach is to blame."
   },
   {
-   "cs": "Lidé s vředy ji často měli, to ale ještě nic nedokázalo.",
-   "en": "People with ulcers often had it, but that alone proved nothing."
+   "cs": "Lékař Barry Marshall ji sám vypil, aby ukázal, že umí udělat zánět.",
+   "en": "The doctor Barry Marshall drank it himself to show that it can cause inflammation."
   },
   {
-   "cs": "Rozhodla léčba: bez bakterie se vředy vracely mnohem méně.",
-   "en": "Treatment settled it: without the bacterium, ulcers came back far less often."
+   "cs": "Rozhodla až léčba: kdo se bakterie zbavil, tomu se vředy vracely mnohem méně.",
+   "en": "Treatment settled it: once people got rid of the bacterium, ulcers came back far less often."
   }
  ],
  "nakres": {
@@ -5626,7 +5626,7 @@
    "citace": "18 out of 22 patients with gastric ulcer had the bacteria."
   },
   {
-   "tvrzeni": "Náhodná shoda asi 4 z 10 000",
+   "tvrzeni": "Náhodná shoda asi 4 z 10 000",
    "zdroj": "vypocet: C(87,45)/C(100,58) = 0,00044",
    "citace": ""
   },
@@ -5771,7 +5771,7 @@
    "citace": "649/1008 (64.4%) in no treatment"
   },
   {
-   "tvrzeni": "27 pokusů, 2 509 lidí",
+   "tvrzeni": "27 pokusů, 2 509 lidí",
    "zdroj": "https://www.cochrane.org/evidence/CD003840_antibiotics-people-peptic-ulcers-caused-helicobacter-pylori-infection",
    "citace": "27 trials 2509 participants"
   },
@@ -5821,7 +5821,7 @@
    "citace": "Jejich celkový podíl na vzniku VGD je více jak 95%."
   },
   {
-   "tvrzeni": "Dánská studie: 17 525 lidí",
+   "tvrzeni": "Dánská studie: 17 525 lidí",
    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126869",
    "citace": "This left a total sample of 17,525 individuals."
   },
@@ -5906,7 +5906,7 @@
    "citace": "Význam HP jako etiologického agens v posledních desetiletích klesá"
   },
   {
-   "tvrzeni": "Palmer 1954: 1 180 lidí, bakterie nenalezeny; čtyři ze 162 článků z let 1943 až 1953 zmiňují bakterie",
+   "tvrzeni": "Palmer 1954: 1 180 lidí, bakterie nenalezeny; čtyři ze 162 článků z let 1943 až 1953 zmiňují bakterie",
    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568761",
    "citace": "Out of 162 analyzed papers, only four mention bacteria as a possible cause"
   },
@@ -5940,6 +5940,68 @@
   {
    "cs": "Bakterie nestojí za každým vředem. U vředu v žaludku ji má podle příručky MSD 30 až 50 % lidí. Další častou příčinou jsou některé léky proti bolesti a roli může hrát i stres.",
    "en": "The bacterium is not behind every ulcer. According to the MSD Manual, 30 to 50% of people with a stomach ulcer have it. Some painkillers are another common cause, and stress may play a part too."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Jak Helicobacter pylori pluje hlenem",
+    "en": "How Helicobacter pylori swims"
+   },
+   "p": [
+    {
+     "cs": "Bakterie štěpí močovinu enzymem ureázou na amoniak. Žaludeční hlen je v kyselém prostředí gel, v neutrálním teče. V pokusu s hlenem z prasat v něm bakterie nejdřív uvázla a po poklesu kyselosti plavala rychlostí 27 mikrometrů za sekundu. Neprovrtává se tedy jako vývrtka.",
+     "en": "The bacterium splits urea into ammonia with the enzyme urease. Stomach mucus is a gel in acid but flows when neutral. In an experiment with pig mucus the bacterium was stuck at first, and once the acidity dropped it swam at 27 micrometres per second. So it does not bore through like a corkscrew."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Souhrn pokusů",
+    "en": "The review of trials"
+   },
+   "p": [
+    {
+     "cs": "U vředu na dvanáctníku shrnul přehled Cochrane 27 pokusů s 2 509 lidmi. Po léčbě se vřed vrátil u 12,9 procenta, bez ní u 64,4. U vředu v žaludku to bylo 16,3 a 52,4 procenta. Kvalitu důkazů hodnotí autoři jako nízkou.",
+     "en": "For duodenal ulcers the Cochrane review pooled 27 trials with 2,509 people. After treatment the ulcer returned in 12.9 percent, without it in 64.4. For stomach ulcers it was 16.3 and 52.4 percent. The authors rate the quality of the evidence as low."
+    }
+   ],
+   "zdroj": [
+    "https://www.cochrane.org/evidence/CD003840_antibiotics-people-peptic-ulcers-caused-helicobacter-pylori-infection"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Co Marshallův pokus dokázal",
+    "en": "What Marshall’s experiment proved"
+   },
+   "p": [
+    {
+     "cs": "Splnil třetí a čtvrtý Kochův postulát, tedy že bakterie u zdravého hostitele vyvolá nemoc a dá se z něj znovu získat. Platí to ale jen pro zánět žaludku, ne pro vřed.",
+     "en": "It met the third and fourth of Koch’s postulates: the microbe causes disease in a healthy host and can be recovered from it. But that holds only for inflammation of the stomach, not for an ulcer."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1246068"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Roli stresu nejde vyloučit",
+    "en": "Stress cannot be ruled out"
+   },
+   "p": [
+    {
+     "cs": "V dánské studii se 17 525 lidmi dostalo vřed 1,2 procenta nejvíc stresovaných a 0,4 procenta nejméně stresovaných. Po započtení dalších vlivů vyšlo riziko 2,24krát vyšší. Když se počítaly jen vředy s potvrzenou diagnózou, výsledek průkazný nebyl.",
+     "en": "In a Danish study of 17,525 people, 1.2 percent of the most stressed and 0.4 percent of the least stressed got an ulcer. After allowing for other factors the risk came out 2.24 times higher. Counting only ulcers with a confirmed diagnosis, the result was not conclusive."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126869"
+   ]
   }
  ],
  "badej": {

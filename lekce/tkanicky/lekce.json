@@ -209,16 +209,16 @@
  },
  "kratce": [
   {
-   "cs": "Při každém kroku dostane uzel ránu kolem 7 g, víc než na horské dráze.",
-   "en": "With every step the knot takes a blow of about 7 g, more than on a roller coaster."
+   "cs": "Každý krok dá uzlu ránu, která ho trochu povolí.",
+   "en": "Every step gives the knot a jolt that loosens it a little."
   },
   {
-   "cs": "Rány uzel povolují a švihání nohy tahá za volné konce.",
-   "en": "The blows loosen the knot, and the swinging leg tugs at the free ends."
+   "cs": "Švih nohy přitom tahá za volné konce, jako bys mašli rozvazoval rukou.",
+   "en": "Meanwhile the swinging leg tugs at the loose ends, as if you were untying the bow by hand."
   },
   {
-   "cs": "Mašle napříč botou drží líp než ta, která míří podél.",
-   "en": "A bow lying across the shoe holds better than one pointing along it."
+   "cs": "Dlouho se nic neděje, a pak to povolí během dvou kroků.",
+   "en": "For a long time nothing happens, and then it all gives way within two steps."
   }
  ],
  "nakres": {
@@ -2856,8 +2856,8 @@
    },
    {
     "popis": {
-     "cs": "Bota dopadne a prudce zastaví. Uzel dostane ránu 6 až 8 g a o kousek povolí.",
-     "en": "The shoe lands and stops hard. The knot takes a blow of 6 to 8 g and loosens a little."
+     "cs": "Bota dopadne a prudce zastaví. Uzel dostane ránu silnější než na horské dráze a o kousek povolí.",
+     "en": "The shoe lands and stops hard. The knot takes a jolt stronger than on a roller coaster and loosens a little."
     },
     "lenoch": {
      "cs": "Každý dopad nohy uzel trochu povolí.",
@@ -2866,8 +2866,8 @@
    },
    {
     "popis": {
-     "cs": "Noha švihne a zase zastaví. Volné konce letí dál (setrvačnost) a táhnou za uzel.",
-     "en": "The leg swings and stops again. The free ends fly on (inertia) and tug at the knot."
+     "cs": "Noha švihne a zase zastaví. Volné konce chtějí letět dál (setrvačnost), a tak za uzel zatáhnou.",
+     "en": "The leg swings and stops again. The loose ends want to keep flying (inertia), so they tug at the knot."
     },
     "lenoch": {
      "cs": "Při švihu letí konce dál a tahají za uzel.",
@@ -3591,6 +3591,54 @@
   {
    "cs": "Rychlou kamerou natočili jen jednu běžkyni a nezkoušeli různé tkaničky ani dvojitý uzel. Přesně říct, kdy uzel povolí, zatím neumějí.",
    "en": "They filmed only one runner with the fast camera and did not test different laces or the double knot. They still cannot say exactly when a knot will give way."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Proč se to zrychluje",
+    "en": "Why it speeds up"
+   },
+   "p": [
+    {
+     "cs": "Dopady uzel opakovaně stlačují a uvolňují, a tím v něm klesá tření. Setrvačnost konců a smyček přitom táhne proti sobě. Jakmile konce převáží, prodlouží se, jejich tah vzroste a děj se sám zrychluje.",
+     "en": "The impacts squeeze and release the knot again and again, which lowers the friction in it. Meanwhile the inertia of the ends and of the loops pull against each other. Once the ends win, they get longer, pull harder, and the process feeds itself."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Ambulák a babský uzel",
+    "en": "Reef knot and granny knot"
+   },
+   "p": [
+    {
+     "cs": "Pevná mašle je v základu ambulantní spojka: druhý uzlík je stočený opačně než první. Slabá odpovídá babskému uzlu, kde jsou oba stočené stejně. Ten se pod zatížením kroutí.",
+     "en": "A strong bow is basically a reef knot: the second half-knot is twisted the opposite way to the first. A weak one matches a granny knot, where both are twisted the same way. That one turns under load."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Co studie neumí",
+    "en": "What the study cannot do"
+   },
+   "p": [
+    {
+     "cs": "Nemá model, který by předpověděl, kdy uzel povolí, a nezkoumala vliv materiálu. Autoři ji berou jako první krok i k dalším zauzleným věcem, třeba k vláknům DNA.",
+     "en": "It has no model to predict when a knot will fail, and it did not examine the material. The authors see it as a first step towards other knotted things too, such as strands of DNA."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684",
+    "https://www.pbs.org/newshour/science/science-behind-shoelace-knot-doomed-fail"
+   ]
   }
  ],
  "otazky": [

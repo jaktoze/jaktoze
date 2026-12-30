@@ -128,16 +128,16 @@
  },
  "kratce": [
   {
-   "cs": "Obchodník Frederic Tudor poslal v roce 1833 z Bostonu do Kalkaty loď s ledem z rybníků.",
-   "en": "In 1833 the merchant Frederic Tudor sent a ship of pond ice from Boston to Calcutta."
+   "cs": "V roce 1833 poslal obchodník z Ameriky do Indie loď plnou ledu, čtyři měsíce přes tropy.",
+   "en": "In 1833 a merchant sent a ship full of ice from America to India, four months through the tropics."
   },
   {
-   "cs": "Kry srovnali těsně k sobě a obložili je pilinami, slámou a senem.",
-   "en": "The blocks were packed tightly together and surrounded with sawdust, straw and hay."
+   "cs": "Kry narovnali těsně k sobě a obložili pilinami, takže led tál jen po okrajích.",
+   "en": "The blocks were packed tightly and surrounded with sawdust, so the ice melted only at the edges."
   },
   {
-   "cs": "Ze 180 tun jich do Indie dorazilo asi 100.",
-   "en": "Of the 180 tons, about 100 reached India."
+   "cs": "Dorazila víc než polovina a vyšlo to levněji než místní led.",
+   "en": "More than half arrived, and it was cheaper than the local ice."
   }
  ],
  "nakres": {
@@ -4046,6 +4046,51 @@
   {
    "cs": "Čísla se liší. Tudor si do deníku zapsal, že dorazily dvě třetiny, tedy asi 120 tun. Kulhá i příběh o osamělém géniovi. Podle historika Andrewa Robichauda začala firma vydělávat až s vynálezcem Nathanielem Wyethem. A stála i na práci zotročených lidí.",
    "en": "The numbers differ. Tudor noted in his diary that two thirds arrived, about 120 tons. The tale of a lone genius is shaky too. The historian Andrew Robichaud says the firm made money only once the inventor Nathaniel Wyeth joined. And it also relied on the work of enslaved people."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Jak vychází 2 600 wattů",
+    "en": "Where 2,600 watts comes from"
+   },
+   "p": [
+    {
+     "cs": "Kilogram ledu potřebuje k roztání 334 kilojoulů. Pro 80 000 kilogramů je to asi 27 miliard joulů. Rozloženo do 120 dní, tedy do 10,4 milionu sekund, vyjde zhruba 2 600 wattů. Ohřátí vzniklé vody výpočet nezahrnuje.",
+     "en": "A kilogram of ice needs 334 kilojoules to melt. For 80,000 kilograms that is about 27 billion joules. Spread over 120 days, or 10.4 million seconds, it gives roughly 2,600 watts. Warming the resulting water is not included."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/Enthalpy_of_fusion"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Povrch a objem",
+    "en": "Surface and volume"
+   },
+   "p": [
+    {
+     "cs": "Teplo vstupuje povrchem. Krychle s dvakrát delší hranou má osmkrát větší objem, ale jen čtyřikrát větší povrch. Na stejné množství ledu tak připadne poloviční přítok tepla. Proto se vyplatilo vozit velký náklad pohromadě.",
+     "en": "Heat enters through the surface. A cube with sides twice as long has eight times the volume but only four times the surface. The same amount of ice then receives half the heat. That is why it paid to ship a large load packed together."
+    }
+   ]
+  },
+  {
+   "h": {
+    "cs": "Co se v pramenech liší",
+    "en": "Where the sources differ"
+   },
+   "p": [
+    {
+     "cs": "Kapitán Littlefield uvedl 100 tun, Tudorův deník dvě třetiny nákladu. Loď Tuscany připlula podle různých zdrojů 6. nebo 10. září 1833. Skoro 3 000 tun ročně vozily lodě do Kalkaty v roce 1847.",
+     "en": "Captain Littlefield gave 100 tons, Tudor’s diary two thirds of the cargo. The ship Tuscany arrived on 6 or 10 September 1833, depending on the source. In 1847 ships carried almost 3,000 tons to Calcutta."
+    }
+   ],
+   "zdroj": [
+    "https://www.americanheritage.com/cold-mine?page=show",
+    "https://scroll.in/article/720912/scroll_in"
+   ]
   }
  ],
  "otazky": [

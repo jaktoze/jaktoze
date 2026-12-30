@@ -120,16 +120,16 @@
  },
  "kratce": [
   {
-   "cs": "Při skoku očí na hodiny vznikne v obrazu mezera.",
-   "en": "When your eyes jump to a clock, a gap appears in what you see."
+   "cs": "Když přeskočíš očima na hodiny, obraz se na chviličku rozmaže.",
+   "en": "When your eyes jump to a clock, the picture blurs for a tiny moment."
   },
   {
-   "cs": "Mozek ji zpětně zaplní obrazem hodin.",
-   "en": "The brain fills it in afterwards with the image of the clock."
+   "cs": "Mozek tu šmouhu schová a místo ní ti ukáže hodiny.",
+   "en": "Your brain hides the blur and shows you the clock instead."
   },
   {
-   "cs": "Proto ti první sekunda připadá delší. Změřil to v roce 2001 tým Kielana Yarrowa.",
-   "en": "That is why the first second feels longer. Kielan Yarrow's team measured it in 2001."
+   "cs": "Proto ti první sekunda připadá delší, i když hodiny jdou normálně.",
+   "en": "That is why the first second feels longer, even though the clock runs normally."
   }
  ],
  "nakres": {
@@ -2166,8 +2166,8 @@
    },
    "p": [
     {
-     "cs": "Třicet lidí přeskočilo pohledem na počítadlo. Číslici stačilo svítit 0,88 sekundy a připadala jim jako celá sekunda. Po větším skoku stačilo 0,81.",
-     "en": "Thirty people jumped their eyes to a counter. A digit lit for 0.88 seconds felt like a full second. After a bigger jump 0.81 was enough."
+     "cs": "Třicet lidí přeskočilo pohledem na počítadlo. Číslici stačilo svítit 0,88 sekundy a připadala jim jako celá sekunda. Čím větší skok, tím silnější klam: po velkém skoku stačilo 0,81.",
+     "en": "Thirty people jumped their gaze to a counter. The digit only had to show for 0.88 seconds to feel like a whole second. The bigger the jump, the stronger the illusion: after a large jump 0.81 was enough."
     }
    ],
    "graf": {
@@ -2533,6 +2533,70 @@
   {
    "cs": "O vysvětlení se vedou spory. Podle pokusu Davida Melchera z roku 2020 se možná natáhne celý čas po skoku, nejen jeho začátek. Měřil ale jen 14 lidí.",
    "en": "The explanation is disputed. A 2020 experiment by David Melcher suggests that all the time after the jump may stretch, not just its start. But he tested only 14 people."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Chronostáze v číslech",
+    "en": "Chronostasis in numbers"
+   },
+   "p": [
+    {
+     "cs": "Klamu se říká chronostáze. Číslice připadala lidem jako sekunda při 880 milisekundách po skoku o 22 stupňů a při 811 po skoku o 55. Skoky trvaly asi 72 a 139 milisekund. Začátek pohledu kladli lidé asi 50 milisekund před pohyb očí.",
+     "en": "The illusion is called chronostasis. The digit felt like one second at 880 milliseconds after a 22-degree jump and at 811 after a 55-degree one. The jumps took about 72 and 139 milliseconds. People placed the start of the gaze about 50 milliseconds before the eyes moved."
+    }
+   ],
+   "zdroj": [
+    "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Co se při skoku tlumí",
+    "en": "What is damped during the jump"
+   },
+   "p": [
+    {
+     "cs": "Při rychlém pohybu očí (sakádě) je vnímání oslabené. Část oslabení začíná už v sítnici, přesný mechanismus je ale sporný. Úplně se vidění nevypne.",
+     "en": "During a fast eye movement (a saccade) perception is weakened. Part of this starts in the retina already, though the exact mechanism is disputed. Vision does not switch off completely."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7181657",
+    "https://cogsci.nl/blog/can-you-see-while-your-eyes-move"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Vyloučená vysvětlení",
+    "en": "Explanations ruled out"
+   },
+   "p": [
+    {
+     "cs": "Klam nezměnilo, když lidé přesunuli pozornost předem. Nevysvětlí ho ani zrychlené vnitřní hodiny: je stejně velký bez ohledu na to, jak dlouho číslice svítí.",
+     "en": "Moving attention in advance did not change the illusion. A faster internal clock does not explain it either: the effect is the same size no matter how long the digit is shown."
+    }
+   ],
+   "zdroj": [
+    "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf",
+    "https://openaccess.city.ac.uk/id/eprint/330/2/Action_arousal_and_subjective_time.pdf"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Námitka z roku 2020",
+    "en": "An objection from 2020"
+   },
+   "p": [
+    {
+     "cs": "David Melcher s kolegy pouštěl lidem po skoku očí tón. Skok kladli o něco dřív, tón zase později, než opravdu zazněl. Pouhý posun začátku to nevysvětlí. Měření mělo 14 lidí.",
+     "en": "David Melcher and colleagues played people a tone after the eye jump. People placed the jump a little earlier and the tone later than it really came. A shifted start alone does not explain that. The study had 14 people."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7547063"
+   ]
   }
  ],
  "otazky": [

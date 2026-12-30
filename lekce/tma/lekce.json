@@ -116,24 +116,24 @@
  },
  "kratce": [
   {
-   "cs": "V nekonečném a věčném vesmíru by pohled všude narazil na hvězdu a obloha by zářila.",
-   "en": "In an endless, eternal universe every line of sight would hit a star and the sky would glow."
+   "cs": "Kdyby byl vesmír nekonečný a věčný, byla by na každém kousku oblohy hvězda a noc by zářila.",
+   "en": "If the universe were endless and eternal, there would be a star on every bit of sky and the night would glow."
   },
   {
-   "cs": "Vesmír je ale starý 13,8 miliardy let a světlo z větší dálky ještě nedoletělo.",
-   "en": "But the universe is 13.8 billion years old, and light from farther away has not arrived yet."
+   "cs": "Jenže vesmír má začátek a světlo z větší dálky k nám ještě nedoletělo.",
+   "en": "But the universe had a beginning, and light from further away has not reached us yet."
   },
   {
-   "cs": "Hvězd, které už vidíme, je na celou oblohu málo.",
-   "en": "The stars we can already see are too few to fill the sky."
+   "cs": "Tma v noci tak prozrazuje, že hvězdy nesvítí odjakživa.",
+   "en": "So the dark night gives away that stars have not been shining forever."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Dvakrát dál se do výřezu vejdou čtyři hvězdy místo jedné. Od každé doletí čtvrtina světla.",
-     "en": "Twice as far away, four stars fit in the frame instead of one. Each sends us a quarter of the light."
+     "cs": "Hvězda dvakrát dál svítí čtyřikrát slaběji. Dvakrát dál je jich ale ve stejném výřezu čtyřikrát víc.",
+     "en": "A star twice as far away looks four times fainter. But twice as far away there are four times as many in the same patch."
     },
     "lenoch": {
      "cs": "Dvakrát dál jsou hvězdy čtyřikrát slabší, ale je jich čtyřikrát víc.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Slábnutí a přibývání se vyruší. Každá další vrstva hvězd přidá do sloupce stejný díl.",
-     "en": "Fading and growing numbers cancel out. Every further layer of stars adds the same share to the column."
+     "cs": "Vyjde to nastejno. Každá další vrstva hvězd přidá stejně světla.",
+     "en": "It comes out even. Every further layer of stars adds the same amount of light."
     },
     "lenoch": {
      "cs": "Každá další vrstva hvězd proto přidá stejně světla.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Vymyšlený vesmír bez konce a bez počátku. Hvězdy zakryly každé místo a obloha září.",
-     "en": "An imaginary universe with no end and no beginning. Stars cover every spot and the sky glows."
+     "cs": "Kdyby byl vesmír nekonečný a trval odjakživa, hvězdy by zakryly celou oblohu a noc by zářila.",
+     "en": "If the universe were endless and had always existed, stars would cover the whole sky and the night would glow."
     },
     "lenoch": {
      "cs": "Kdyby vrstvy nikdy nekončily a svítily odjakživa, zářila by celá obloha.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Prach nepomůže. Pohlcené světlo ho zahřívá, až se sám rozzáří.",
-     "en": "Dust does not help. The light it absorbs heats it until it glows too."
+     "cs": "Nepomohl by ani prach. Světlo by ho zahřívalo, až by se sám rozzářil.",
+     "en": "Even dust would not help. The light would heat it until it glowed too."
     },
     "lenoch": {
      "cs": "Ani prach by oblohu neztmavil. Světlo by ho rozpálilo a svítil by taky.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Skutečný vesmír má počátek. Zevnitř kruhu už světlo doletělo, zvenku je ještě na cestě. Měřítko neodpovídá.",
-     "en": "The real universe had a beginning. Light from inside the circle has arrived, light from outside is still on its way. Not to scale."
+     "cs": "Vesmír ale má začátek. Vidíme jen světlo, které už k nám stihlo doletět. To ostatní je ještě na cestě.",
+     "en": "But the universe had a beginning. We see only the light that has had time to reach us. The rest is still on its way."
     },
     "lenoch": {
      "cs": "Hvězdy nesvítí odjakživa. Světlo z větší dálky k nám ještě nedoletělo.",
@@ -182,8 +182,8 @@
    },
    {
     "popis": {
-     "cs": "Z největší dálky přichází záře žhavého plynu z mladého vesmíru. Rozpínání její vlny natáhlo asi 1 100krát, a tak ji oko nevidí.",
-     "en": "From farthest away comes the glow of hot gas from the young universe. Expansion stretched its waves about 1,100 times, so the eye cannot see it."
+     "cs": "Z největší dálky přichází záře mladého vesmíru. Vesmír se rozpíná a její vlny natáhl, takže ji oko nevidí.",
+     "en": "From the greatest distance comes the glow of the young universe. As space expanded it stretched the waves, so the eye cannot see them."
     },
     "lenoch": {
      "cs": "Ještě něco: letí k nám i záře z doby před hvězdami. Oko ji nevidí.",
@@ -4120,12 +4120,8 @@
    },
    "p": [
     {
-     "cs": "Hvězdy jsou strašně daleko od sebe. Aby pohled všude narazil na hvězdu, musel by podle hrubého odhadu dosáhnout přes bilionkrát dál.",
-     "en": "Stars are terribly far apart. By a rough estimate, your sight would have to reach over a trillion times farther to hit a star everywhere."
-    },
-    {
-     "cs": "Stojíš tedy v malém lesíku a mezi kmeny vidíš ven. V roce 1848 to napadlo i spisovatele Edgara Allana Poea.",
-     "en": "So you are standing in a small wood and can see out between the trunks. The writer Edgar Allan Poe had the same idea in 1848."
+     "cs": "Hvězdy jsou od sebe strašně daleko a světlo z těch vzdálenějších ještě nedorazilo. Je to, jako bys stál v malém lesíku: mezi kmeny vidíš ven. V roce 1848 to napadlo i spisovatele Edgara Allana Poea.",
+     "en": "Stars are terribly far apart and light from the more distant ones has not arrived yet. It is as if you stood in a small wood: you can see out between the trunks. In 1848 this occurred to the writer Edgar Allan Poe too."
     }
    ]
   },
@@ -4136,7 +4132,7 @@
    },
    "p": [
     {
-     "cs": "Ta stará záře vznikla asi 380 000 let po začátku vesmíru. Dnes jsou z ní mikrovlny (záření jako v mikrovlnné troubě) a přicházejí ze všech směrů.",
+     "cs": "Ta stará záře vznikla asi 380 000 let po začátku vesmíru. Dnes jsou z ní mikrovlny (záření jako v mikrovlnné troubě) a přicházejí ze všech směrů.",
      "en": "That old glow dates from about 380,000 years after the beginning of the universe. Today it is microwaves (the kind used in a microwave oven), coming from every direction."
     }
    ]
@@ -4429,7 +4425,7 @@
     }
    ],
    "proc": {
-    "cs": "Letí k nám světlo z doby asi 380 000 let po začátku vesmíru. Rozpínání mu natáhlo vlny asi 1 100krát, a tak je z něj mikrovlnné záření.",
+    "cs": "Letí k nám světlo z doby asi 380 000 let po začátku vesmíru. Rozpínání mu natáhlo vlny asi 1 100krát, a tak je z něj mikrovlnné záření.",
     "en": "Light from about 380,000 years after the start of the universe still reaches us. Expansion stretched its waves about 1,100 times, so now it is microwaves."
    }
   }
@@ -4554,8 +4550,8 @@
    "citace": "vzájemně zakrývat stejně jako se zakrývají kmeny stromů"
   },
   {
-   "tvrzeni": "Na oblohu se vejde asi 180 000 slunečních kotoučků",
-   "zdroj": "vypocet: 4*pi/(pi*(R_slunce/AU)^2) = 185 000, na polovinu 92 000 (zdroj uvádí 90 000)",
+   "tvrzeni": "Na oblohu se vejde asi 180 000 slunečních kotoučků",
+   "zdroj": "vypocet: 4*pi/(pi*(R_slunce/AU)^2) = 185 000, na polovinu 92 000 (zdroj uvádí 90 000)",
    "citace": ""
   },
   {
@@ -4644,7 +4640,7 @@
    "citace": "the early Universe was opaque, like being in fog"
   },
   {
-   "tvrzeni": "380 000 let, 3000 K",
+   "tvrzeni": "380 000 let, 3000 K",
    "zdroj": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_and_the_cosmic_microwave_background",
    "citace": "After about 380,000 years, it had cooled to around 3000 Kelvin"
   },
@@ -4819,6 +4815,70 @@
   {
    "cs": "Často se píše, že za tmu může rozpínání vesmíru. Světlo hvězd ale podle výpočtů zeslabuje jen na polovinu až třetinu. Oblohu by hvězdy nezaplnily ani bez něj.",
    "en": "It is often said that the expansion of the universe makes the night dark. By calculation it only dims starlight to a half or a third. Stars would not fill the sky even without it."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Vrstvy hvězd",
+    "en": "Shells of stars"
+   },
+   "p": [
+    {
+     "cs": "Ve slupce ve vzdálenosti r je hvězd úměrně r² a každá svítí úměrně 1/r². Příspěvek slupky proto na vzdálenosti nezávisí. Součet neroste do nekonečna, protože se hvězdy zakrývají. Obloha by skončila s jasem povrchu hvězdy.",
+     "en": "A shell at distance r holds stars in proportion to r², and each shines in proportion to 1/r². So the contribution of a shell does not depend on distance. The sum does not grow to infinity, because stars hide one another. The sky would end up as bright as the surface of a star."
+    }
+   ],
+   "zdroj": [
+    "https://courses.ems.psu.edu/astro801/content/l10_p2.html",
+    "https://www.aldebaran.cz/produkty/tma/11_18.pdf"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Co rozhoduje",
+    "en": "What decides it"
+   },
+   "p": [
+    {
+     "cs": "Vesmír je starý asi 13,8 miliardy let a hvězdy svítí jen omezenou dobu. Lord Kelvin se k tomuhle vysvětlení dostal v roce 1901, Edward Harrison ho v roce 1964 dotáhl: rozhoduje konečné stáří hvězd.",
+     "en": "The universe is about 13.8 billion years old and stars shine only for a limited time. Lord Kelvin reached this explanation in 1901, and Edward Harrison completed it in 1964: what decides is the finite age of the stars."
+    }
+   ],
+   "zdroj": [
+    "https://www.uwa.edu.au/news/Article/2023/June/Why-is-the-sky-dark-at-night-The-200-year-history-of-a-question-that-transformed-our-understanding-of-th"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Kdy pomáhá rozpínání",
+    "en": "Where expansion matters"
+   },
+   "p": [
+    {
+     "cs": "Světlo galaxií zeslabí rozpínání jen dvakrát až třikrát. Podstatné je u reliktního záření. To vzniklo asi 380 000 let po počátku při teplotě kolem 3 000 kelvinů a dnes má 2,7 kelvinu.",
+     "en": "Expansion dims the light of galaxies only two to three times. It matters for the cosmic microwave background. That arose about 380,000 years after the beginning at around 3,000 kelvins and today is at 2.7 kelvins."
+    }
+   ],
+   "zdroj": [
+    "https://ned.ipac.caltech.edu/level5/March06/Overduin/Overduin3.html",
+    "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_and_the_cosmic_microwave_background"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Měření za Plutem",
+    "en": "Measured beyond Pluto"
+   },
+   "p": [
+    {
+     "cs": "Sonda New Horizons fotila 15 míst na obloze ze vzdálenosti 57 astronomických jednotek od Slunce. Astronomové zakryli známé zdroje. Zbylé světlo zhruba odpovídá tomu, co mají vyzařovat vzdálené galaxie.",
+     "en": "The New Horizons probe photographed 15 patches of sky from 57 astronomical units from the Sun. Astronomers masked the known sources. The light left over roughly matches what distant galaxies should give off."
+    }
+   ],
+   "zdroj": [
+    "https://arxiv.org/pdf/2407.06273"
+   ]
   }
  ],
  "badej": {

@@ -76,7 +76,7 @@
      "en": "They take a shorter route"
     },
     "proc": {
-     "cs": "Trasa je pro obě flotily stejná, 3 000 mil jedním směrem.",
+     "cs": "Trasa je pro obě flotily stejná, 3 000 mil jedním směrem.",
      "en": "The route is the same for both fleets, 3,000 miles each way."
     }
    },
@@ -116,16 +116,16 @@
  },
  "kratce": [
   {
-   "cs": "V roce 1956 poslal Američan Malcom McLean na moře loď s 58 velkými bednami.",
-   "en": "In 1956 the American Malcom McLean sent a ship to sea with 58 big boxes."
+   "cs": "Dřív se loď nakládala kus po kusu a spoustu času jen stála v přístavu.",
+   "en": "Ships used to be loaded piece by piece and spent much of their time just sitting in port."
   },
   {
-   "cs": "Jeřáb přesune bednu i se zbožím, a tak loď míň stojí v přístavu.",
-   "en": "A crane moves the box with everything in it, so the ship spends less time in port."
+   "cs": "Pak majitele kamionů napadlo dát všechno do jedné bedny a přendávat jen tu bednu.",
+   "en": "Then a truck owner thought of putting everything in one box and moving only the box."
   },
   {
-   "cs": "Funguje to, jen když stejná bedna sedí na loď, vlak i kamion.",
-   "en": "It works only if the same box fits a ship, a train and a truck."
+   "cs": "Funguje to proto, že stejná bedna sedí na loď, vlak i kamion.",
+   "en": "It works because the same box fits a ship, a train and a truck."
   }
  ],
  "nakres": {
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Sto mincí je odhad ceny jednoho kamionu léků z Chicaga do Nancy kolem roku 1960. Skoro polovinu spolkly přístavy, plavba asi čtvrtinu.",
-     "en": "A hundred coins stand for the estimated cost of one truckload of medicine from Chicago to Nancy around 1960. Ports took almost half, the voyage about a quarter."
+     "cs": "Sto mincí je cena cesty jednoho kamionu léků z Ameriky do Francie kolem roku 1960. Skoro polovinu spolkly přístavy.",
+     "en": "A hundred coins stand for the cost of sending one truckload of medicine from America to France around 1960. Ports swallowed almost half."
     },
     "lenoch": {
      "cs": "Skoro polovinu ceny dopravy spolkly přístavy, víc než cesta po moři.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Oranžová je stání v přístavech. Podle výpočtu z roku 1959 klesne z 8,5 dne na 2, a tak stačí dvě lodě místo tří.",
-     "en": "Orange is time in port. A 1959 calculation has it falling from 8.5 days to 2, so two ships do the work of three."
+     "cs": "Oranžová je čekání v přístavu. S bednami mělo klesnout z 8,5 dne na 2, a tak místo tří lodí stačí dvě.",
+     "en": "Orange is waiting in port. With boxes it was to drop from 8.5 days to 2, so two ships can do the work of three."
     },
     "lenoch": {
      "cs": "Loď méně stojí v přístavu, a tak stihne víc cest.",
@@ -182,8 +182,8 @@
    },
    {
     "popis": {
-     "cs": "Jedna bedna je jedna země. Ze 157 zemí jich 122 zavedlo kontejnery mezi lety 1966 a 1983.",
-     "en": "One box is one country. Of 157 countries, 122 adopted containers between 1966 and 1983."
+     "cs": "Každá bedna je jedna země. Mezi lety 1966 a 1983 přešlo na kontejnery 122 zemí ze 157.",
+     "en": "Each box is one country. Between 1966 and 1983, 122 of 157 countries switched to containers."
     },
     "lenoch": {
      "cs": "Od plavby Ideal X uplynulo 27 let, než bedny přijala většina zemí.",
@@ -7412,7 +7412,7 @@
   },
   "p": [
    {
-    "cs": "V lednu 1978 připlula do Seattlu kontejnerová loď z Tokia. Za 31 hodin a 15 minut tam přesunuli 1 565 beden, asi 50 za hodinu.",
+    "cs": "V lednu 1978 připlula do Seattlu kontejnerová loď z Tokia. Za 31 hodin a 15 minut tam přesunuli 1 565 beden, asi 50 za hodinu.",
     "en": "In January 1978 a container ship from Tokyo reached Seattle. In 31 hours and 15 minutes they moved 1,565 boxes, about 50 an hour."
    },
    {
@@ -8192,7 +8192,7 @@
    "citace": "Reduction in pilferage"
   },
   {
-   "tvrzeni": "Trasa 3 000 mil, 10 000 tun týdně",
+   "tvrzeni": "Trasa 3 000 mil, 10 000 tun týdně",
    "zdroj": "https://nap.nationalacademies.org/read/18522/chapter/6",
    "citace": "10, 000 tons of cargo per week is to be provided"
   },
@@ -8237,7 +8237,7 @@
    "citace": "about one million dollars more than its conventional counterpart"
   },
   {
-   "tvrzeni": "2 100 kontejnerů za 4,2 milionu dolarů",
+   "tvrzeni": "2 100 kontejnerů za 4,2 milionu dolarů",
    "zdroj": "https://nap.nationalacademies.org/read/18522/chapter/6",
    "citace": "a total of 2, 100 containers costing about $4, 200, 000"
   },
@@ -8427,7 +8427,7 @@
    "citace": "put its first containerships into service between New York and Venezuela in 1960"
   },
   {
-   "tvrzeni": "Smlouvy 1960 a 1966 (fond 29 milionů, zrušená záruka), druhý zdroj; tabulka hodin obsahuje 26 701 377 a 14 837 569, roky v ní nejsou čitelné",
+   "tvrzeni": "Smlouvy 1960 a 1966 (fond 29 milionů, zrušená záruka), druhý zdroj; tabulka hodin obsahuje 26 701 377 a 14 837 569, roky v ní nejsou čitelné",
    "zdroj": "https://ageconsearch.umn.edu/record/318821/files/agecon-trf-0951.pdf",
    "citace": "26 , 701 ,377"
   },
@@ -8496,6 +8496,69 @@
   {
    "cs": "Čekal bys, že doprava hned zlevnila. V 70. letech ale do Evropy zdražila, protože prudce zdražilo palivo i přístavy. Ekonom David Hummels soudí, že kontejnery přesto šetřily.",
    "en": "You would expect shipping to get cheaper at once. But in the 1970s shipping to Europe got more expensive, because fuel and ports did. The economist David Hummels believes containers still saved money."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Výpočet z roku 1959",
+    "en": "The 1959 calculation"
+   },
+   "p": [
+    {
+     "cs": "Americká studie počítala trasu 3 000 mil a 10 000 tun týdně. Běžná loď by byla 12,5 dne na moři a 8,5 v přístavu, kontejnerová 12 a 2. Přeprava tuny vyšla asi o 45 procent levněji.",
+     "en": "An American study modelled a 3,000-mile route with 10,000 tons a week. An ordinary ship would spend 12.5 days at sea and 8.5 in port, a container ship 12 and 2. Moving a ton came out about 45 percent cheaper."
+    }
+   ],
+   "zdroj": [
+    "https://nap.nationalacademies.org/read/18522/chapter/6"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Práce v přístavu",
+    "en": "Work in the port"
+   },
+   "p": [
+    {
+     "cs": "V Británii a v Evropě vzrostl výkon mezi lety 1965 a 1970/71 z 1,7 na 30 tun za hodinu práce. Pojištění mezi Austrálií a Evropou kleslo z 24 na 4 pence za tunu.",
+     "en": "In Britain and Europe output rose between 1965 and 1970/71 from 1.7 to 30 tons per hour of work. Insurance between Australia and Europe fell from 24 to 4 pence per ton."
+    }
+   ],
+   "zdroj": [
+    "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Boj o rozměry",
+    "en": "The fight over sizes"
+   },
+   "p": [
+    {
+     "cs": "McLean používal bedny dlouhé 33 stop, firma Matson 24. Mezinárodní organizace pro normy (ISO) přijala společné rozměry v roce 1964. O rohových dílech, za které se bedna chytá, se jednalo ještě v roce 1967.",
+     "en": "McLean used 33-foot boxes, the Matson company 24-foot ones. The International Organization for Standardization (ISO) adopted common sizes in 1964. The corner fittings by which a box is gripped were still being negotiated in 1967."
+    }
+   ],
+   "zdroj": [
+    "https://sea.museum/2018/04/18/setting-the-standard",
+    "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Vzrostl díky nim obchod?",
+    "en": "Did they make trade grow?"
+   },
+   "p": [
+    {
+     "cs": "Ze 157 zemí jich 122 zavedlo kontejnery mezi lety 1966 a 1983, dalších 35 ani do roku 1990. Studie spočítala velký růst obchodu. Její autoři ale varují, že čísla pro celý svět příčinu nedokazují.",
+     "en": "Of 157 countries, 122 adopted containers between 1966 and 1983, and 35 had not by 1990. The study found a large growth in trade. Its authors warn, though, that figures for the whole world do not prove the cause."
+    }
+   ],
+   "zdroj": [
+    "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"
+   ]
   }
  ],
  "badej": {

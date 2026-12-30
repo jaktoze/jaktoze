@@ -142,16 +142,16 @@
  },
  "kratce": [
   {
-   "cs": "Casiquiare odvádí asi čtvrtinu vody horního Orinoka do povodí Amazonky.",
-   "en": "The Casiquiare carries about a quarter of the upper Orinoco’s water into the Amazon basin."
+   "cs": "V Jižní Americe je řeka, která odtéká z jedné velké řeky do druhé.",
+   "en": "In South America there is a river that flows out of one great river and into another."
   },
   {
-   "cs": "Voda nejspíš při povodních přetekla nízké rozvodí a vyhloubila si koryto.",
-   "en": "Water most likely spilled over a low divide in floods and cut itself a channel."
+   "cs": "Je tam skoro rovina, takže ji voda při povodních nejspíš přetekla a vyhloubila si koryto.",
+   "en": "It is nearly flat there, so water most likely spilled across in floods and cut itself a channel."
   },
   {
-   "cs": "Podle studie z roku 2018 Amazonka časem získá celý horní tok Orinoka.",
-   "en": "A 2018 study says the Amazon will in time take over the whole upper Orinoco."
+   "cs": "Slavný zeměpisec tvrdil, že to nejde, a do mapy tam nakreslil hory.",
+   "en": "A famous geographer said it could not be, and drew mountains there on his map."
   }
  ],
  "nakres": {
@@ -3471,6 +3471,53 @@
   {
    "cs": "Čísla se liší podle toho, kdo a kdy měřil. Jiná práce uvádí 12 procent vody v suchu a 20 procent za povodní. Někteří geologové navíc nevidí hlavní příčinu v povodních, ale v pohybech zemské kůry.",
    "en": "The numbers depend on who measured and when. Another work gives 12 percent of the water in dry times and 20 percent in floods. And some geologists see the main cause not in floods but in movements of the Earth’s crust."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Bifurkace a říční pirátství",
+    "en": "Bifurcation and river capture"
+   },
+   "p": [
+    {
+     "cs": "Místu, kde se řeka dělí do dvou povodí, se říká bifurkace. Když jedna řeka druhé postupně převezme tok, je to načepování neboli říční pirátství. Podle Stokesové, Goldberga a Perrona tak Orinoko přijde asi o 40 000 kilometrů čtverečních horního povodí.",
+     "en": "A place where a river splits into two basins is called a bifurcation. When one river gradually takes over the course of another, it is river capture or stream piracy. According to Stokes, Goldberg and Perron, the Orinoco will lose about 40,000 square kilometres of its upper basin this way."
+    }
+   ],
+   "zdroj": [
+    "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Řeka v číslech",
+    "en": "The river in numbers"
+   },
+   "p": [
+    {
+     "cs": "Spád je asi 21 metrů na 356,4 kilometru, tedy 6 centimetrů na kilometr. Koryto se rozšíří z 88 metrů na 320. Voda zkyselá z pH 5,87 na asi 4,2. Podíl odebrané vody byl v letech 1970 až 1975 v průměru asi 25 procent.",
+     "en": "The drop is about 21 metres over 356.4 kilometres, or 6 centimetres per kilometre. The channel widens from 88 metres to 320. The water turns more acidic, from pH 5.87 to about 4.2. The share of water taken averaged about 25 percent in 1970 to 1975."
+    }
+   ],
+   "zdroj": [
+    "https://www.mdpi.com/2073-4441/11/10/2068/htm"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Spor o příčinu",
+    "en": "The dispute over the cause"
+   },
+   "p": [
+    {
+     "cs": "Stokesová a kolegové vidí příčinu v zanášení Orinoka a v sezónním zaplavování rozvodí. Grohmann a kolegové kladou důraz na tektoniku, tedy na pohyby zemské kůry.",
+     "en": "Stokes and colleagues see the cause in sediment building up in the Orinoco and in seasonal flooding of the divide. Grohmann and colleagues stress tectonics, that is, movements of the Earth’s crust."
+    }
+   ],
+   "zdroj": [
+    "https://www.mdpi.com/2073-4441/11/10/2068/htm"
+   ]
   }
  ],
  "otazky": [

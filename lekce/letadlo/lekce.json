@@ -116,24 +116,24 @@
  },
  "kratce": [
   {
-   "cs": "Křídlo letí trochu natočené a vzduch za ním odchází šikmo dolů.",
-   "en": "A wing flies slightly tilted, and the air behind it leaves at a downward slant."
+   "cs": "Křídlo tlačí vzduch dolů a vzduch na oplátku tlačí křídlo nahoru.",
+   "en": "The wing pushes air down, and in return the air pushes the wing up."
   },
   {
-   "cs": "Křídlo tlačí vzduch dolů, a vzduch proto tlačí křídlo nahoru.",
-   "en": "The wing pushes air down, so the air pushes the wing up."
+   "cs": "Že horní vzduch musí dohnat ten spodní, není pravda. Horní je vzadu dřív.",
+   "en": "It is not true that the upper air has to catch up with the lower. The upper air gets to the back first."
   },
   {
-   "cs": "Horní vzduch letí rychleji, ale nic ho nenutí dohnat ten spodní.",
-   "en": "The upper air is faster, but nothing makes it catch up with the lower air."
+   "cs": "Proto letadla umějí létat i vzhůru nohama, stačí křídlo víc natočit.",
+   "en": "That is why planes can fly upside down too. The wing just has to be tilted more."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Křídlo v řezu letí doleva. Dva sousední balíčky vzduchu se u přední hrany rozdělí.",
-     "en": "A wing cut across, flying left. Two neighbouring parcels of air split at the front edge."
+     "cs": "Křídlo rozříznuté napříč letí doleva. Sleduj dva kousky vzduchu, které se o přední hranu rozdělí.",
+     "en": "A wing cut across, flying to the left. Follow two bits of air that split at the front edge."
     },
     "lenoch": {
      "cs": "Vzduch se před křídlem rozdělí. Část jde horem, část spodem.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Kde vzduch zatáčí, mění se jeho tlak. Shora tlačí na křídlo méně než zdola.",
-     "en": "Where air curves, its pressure changes. It presses on the wing less from above than from below."
+     "cs": "Můžeš se na to dívat i přes tlak. Shora vzduch tlačí na křídlo méně než zdola, a tak ho zvedá.",
+     "en": "You can look at it through pressure too. Air pushes on the wing less from above than from below, so it lifts it."
     },
     "lenoch": {
      "cs": "Shora tlačí vzduch na křídlo méně než zdola. Rozdíl ho zvedá.",
@@ -182,8 +182,8 @@
    },
    {
     "popis": {
-     "cs": "Křídlo vzhůru nohama. Když má přední hranu dost vysoko, vzduch za ním odchází dolů a křídlo dál zvedá.",
-     "en": "A wing upside down. With its front edge high enough, air still leaves downwards and the wing keeps lifting."
+     "cs": "Letadlo umí letět i vzhůru nohama. Stačí zvednout přední hranu křídla, aby vzduch zase odcházel dolů.",
+     "en": "A plane can fly upside down too. It only has to raise the front edge of the wing so that the air leaves downwards again."
     },
     "lenoch": {
      "cs": "I převrácené křídlo zvedá letadlo, když je natočené tak, aby ohýbalo vzduch dolů.",
@@ -1449,7 +1449,7 @@
   },
   "p": [
    {
-    "cs": "Malé letadlo Cessna 172 smí při startu vážit 1 043 kilogramů. Unese ho rozdíl tlaku jen asi 0,6 procenta běžného tlaku vzduchu.",
+    "cs": "Malé letadlo Cessna 172 smí při startu vážit 1 043 kilogramů. Unese ho rozdíl tlaku jen asi 0,6 procenta běžného tlaku vzduchu.",
     "en": "The small Cessna 172 may weigh 1,043 kilograms at take-off. A pressure difference of only about 0.6 per cent of normal air pressure carries it."
    },
    {
@@ -1680,7 +1680,7 @@
    "popisky": [
     {
      "text": {
-      "cs": "1 043 kg",
+      "cs": "1 043 kg",
       "en": "1,043 kg"
      },
      "u": [
@@ -2075,7 +2075,7 @@
    "citace": "Even a thin flat object such as a barn door will produce lift"
   },
   {
-   "tvrzeni": "Cessna 172F: vzletová hmotnost 1 043 kg",
+   "tvrzeni": "Cessna 172F: vzletová hmotnost 1 043 kg",
    "zdroj": "https://www.gccports.com/aircraft-technical-data-details/cessna-172-skyhawk-early-models-175-skylark",
    "citace": "1043kg (2300lb)"
   },
@@ -2100,7 +2100,7 @@
    "citace": "130 mph"
   },
   {
-   "tvrzeni": "Cessna 172F: vzletová hmotnost 2 300 liber",
+   "tvrzeni": "Cessna 172F: vzletová hmotnost 2 300 liber",
    "zdroj": "https://172guide.com/models/172F-65.htm",
    "citace": "2300"
   },
@@ -2240,6 +2240,65 @@
   {
    "cs": "Ani rozšířené vysvětlení není celé špatně. Vzduch nad křídlem opravdu letí rychleji a tlak je tam nižší. Špatný je jen důvod, proč má zrychlit.",
    "en": "Even the common explanation is not all wrong. Air above the wing really is faster and its pressure lower. Only the reason given for its speed is wrong."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Tlak v zatáčce",
+    "en": "Pressure in a curve"
+   },
+   "p": [
+    {
+     "cs": "Aby proud zatáčel, musí být na vnější straně oblouku vyšší tlak než na vnitřní. U horního povrchu křídla proto tlak klesne pod tlak okolí. Kde tlak podél dráhy klesá, tam rychlost roste (Bernoulliho rovnice). Rychlost a tlak se ovlivňují navzájem.",
+     "en": "For a flow to curve, the pressure must be higher on the outside of the bend than on the inside. So at the top surface of the wing the pressure falls below that of the surroundings. Where pressure drops along the path, speed rises (Bernoulli’s equation). Speed and pressure affect each other."
+    }
+   ],
+   "zdroj": [
+    "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Proč delší cesta nestačí",
+    "en": "Why the longer path falls short"
+   },
+   "p": [
+    {
+     "cs": "Horní strana křídla malého letadla bývá delší o 1,5 až 2,5 procenta. Kdyby se vzduch musel vzadu potkat, dalo by to Cessně podle našeho výpočtu jen 9 až 16 procent potřebné síly.",
+     "en": "The top side of a small plane’s wing is usually 1.5 to 2.5 percent longer. If the air had to meet up at the back, by our calculation that would give a Cessna only 9 to 16 percent of the force it needs."
+    }
+   ],
+   "zdroj": [
+    "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Úhel náběhu a odtržení",
+    "en": "Angle of attack and stall"
+   },
+   "p": [
+    {
+     "cs": "Vztlak roste s úhlem náběhu téměř rovnoměrně zhruba do 10 stupňů. Při větším úhlu proud u přední hrany nestačí sledovat povrch a odtrhne se (přetažení). Vztlak pak prudce klesne.",
+     "en": "Lift grows almost evenly with the angle of attack up to about 10 degrees. At a larger angle the flow near the front edge cannot follow the surface and separates (a stall). Lift then drops sharply."
+    }
+   ],
+   "zdroj": [
+    "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-inclination-on-lift-interactive/"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Odkud jsou proudy v nákresu",
+    "en": "Where the drawn flow comes from"
+   },
+   "p": [
+    {
+     "cs": "Spočítali jsme potenciální proudění kolem Žukovského profilu s Kuttovou podmínkou. Úhel nulového vztlaku vyšel minus 4,16 stupně. Proto stejná síla potřebuje normálně 5 stupňů a na zádech asi 13. Je to vlastní výpočet bez tření.",
+     "en": "We computed the potential flow around a Joukowsky airfoil with the Kutta condition. The zero-lift angle came out at minus 4.16 degrees. That is why the same force needs 5 degrees normally and about 13 upside down. It is our own calculation, without friction."
+    }
+   ]
   }
  ],
  "badej": {

@@ -116,24 +116,24 @@
  },
  "kratce": [
   {
-   "cs": "U rovníku teplý vzduch stoupá, ochladí se a prší z něj.",
-   "en": "At the equator warm air rises, cools and rains out."
+   "cs": "U rovníku vzduch stoupá, ochladí se a všechna voda z něj vyprší.",
+   "en": "At the equator air rises, cools and rains out nearly all its water."
   },
   {
-   "cs": "Suchý pak klesá kolem 30. stupně, protože ho otáčení Země stočí na východ.",
-   "en": "The dry air then sinks near 30 degrees, because the turning Earth bends it eastwards."
+   "cs": "Suchý vzduch pak klesne o kus dál na sever a na jih a cestou se ohřeje.",
+   "en": "The dry air then sinks some way to the north and south, warming as it goes."
   },
   {
-   "cs": "Klesající vzduch se ohřívá a mraky v něm zmizí.",
-   "en": "Sinking air warms up and its clouds disappear."
+   "cs": "Proto leží Sahara i pouště v Austrálii zhruba stejně daleko od rovníku.",
+   "en": "That is why the Sahara and the deserts of Australia lie about equally far from the equator."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Oranžově jsou velké pouště. Většina leží kolem 30. stupně, tedy třetinu cesty od rovníku k pólu.",
-     "en": "The big deserts are orange. Most lie near 30 degrees, a third of the way from the equator to the pole."
+     "cs": "Oranžově jsou velké pouště. Většina leží v pásu kolem 30. stupně, třetinu cesty od rovníku k pólu.",
+     "en": "The big deserts are orange. Most lie in a belt around 30 degrees, a third of the way from the equator to the pole."
     },
     "lenoch": {
      "cs": "Velké pouště leží hlavně ve dvou pásech, na sever a na jih od rovníku.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Řez od rovníku k 30. stupni. Teplý vlhký vzduch stoupá, chladne a voda z něj vyprší.",
-     "en": "A slice from the equator to 30 degrees. Warm moist air rises, cools and its water rains out."
+     "cs": "U rovníku se vzduch ohřeje a stoupá. Ve výšce vychladne a voda z něj vyprší.",
+     "en": "At the equator the air heats up and rises. High up it cools and its water falls as rain."
     },
     "lenoch": {
      "cs": "U rovníku teplý vzduch stoupá, ochladí se a prší z něj.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Suchý vzduch odteče ve výšce pryč a kolem 30. stupně klesá.",
-     "en": "The dry air flows away high up and sinks near 30 degrees."
+     "cs": "Suchý vzduch pak ve výšce odteče pryč a kolem 30. stupně klesne zpátky k zemi.",
+     "en": "The dry air then flows away high up and sinks back to the ground around 30 degrees."
     },
     "lenoch": {
      "cs": "Nahoře odteče pryč, už skoro bez vody, a nad pouští klesne.",
@@ -162,8 +162,8 @@
    },
    {
     "popis": {
-     "cs": "Okolí klesající vzduch stlačuje, a tím ho ohřívá. Teplejší vzduch pojme víc páry, a tak mráček zmizí.",
-     "en": "Its surroundings squeeze the sinking air and so warm it. Warmer air can hold more vapour, so the little cloud vanishes."
+     "cs": "Klesající vzduch se stlačuje, a tím ohřívá. Teplý vzduch vodu drží v sobě, a tak z něj neprší.",
+     "en": "Sinking air is squeezed, which warms it. Warm air holds on to its water, so no rain falls."
     },
     "lenoch": {
      "cs": "Cestou dolů se vzduch stlačí a ohřeje. Mraky v něm zmizí.",
@@ -172,8 +172,8 @@
    },
    {
     "popis": {
-     "cs": "Čárkovaně je cesta vzduchu, kdyby se Země neotáčela. Ve skutečnosti se stočí na východ a k pólu nedojde.",
-     "en": "The dashed line is the air's path if the Earth did not turn. In reality it bends eastwards and never reaches the pole."
+     "cs": "Proč klesá právě tady? Země se otáčí a stáčí vzduch na východ. Bez toho by došel až k pólu (čárkovaně).",
+     "en": "Why does it sink right here? The Earth turns and bends the air eastwards. Otherwise it would reach the pole (dashed line)."
     },
     "lenoch": {
      "cs": "Země se otáčí a stočí vzduch na východ. Klesne proto už kolem 30. stupně.",
@@ -2328,8 +2328,8 @@
    },
    "p": [
     {
-     "cs": "Když klesající vzduch cestou neztrácí teplo, ohřeje se asi o 10 °C na každý kilometr. Žádná nová pára do něj přitom nepřibyde.",
-     "en": "If sinking air loses no heat on the way, it warms by about 10 °C for every kilometre. No new vapour joins it."
+     "cs": "Vzduch se cestou dolů ohřeje asi o 10 °C na každý kilometr. Nová voda do něj přitom nepřibude, a tak je čím dál sušší.",
+     "en": "On the way down air warms by about 10 °C for every kilometre. No new water is added, so it gets drier and drier."
     }
    ]
   },
@@ -2340,8 +2340,8 @@
    },
    "p": [
     {
-     "cs": "Zem na rovníku uhání na východ asi 465 metrů za sekundu, na 30. stupni jen 403. Vzduch si rychlost od rovníku nese s sebou, a tak zem pod sebou předbíhá.",
-     "en": "At the equator the ground races eastwards at about 465 metres per second, at 30 degrees only 403. The air carries its speed from the equator and overtakes the ground below."
+     "cs": "Zem na rovníku uhání na východ rychleji než místa dál na sever a na jih. Vzduch si tu rychlost nese s sebou. Zem pod sebou proto předbíhá a stáčí se.",
+     "en": "The ground at the equator races east faster than places further north or south. The air carries that speed along. So it overtakes the ground beneath it and curves."
     }
    ]
   },
@@ -2352,7 +2352,7 @@
    },
    "p": [
     {
-     "cs": "Za poušť se počítá i Antarktida, také nad ní vzduch klesá. A Sahara je suchá jen asi 5 000 let. Předtím byla zelenější.",
+     "cs": "Za poušť se počítá i Antarktida, také nad ní vzduch klesá. A Sahara je suchá jen asi 5 000 let. Předtím byla zelenější.",
      "en": "Antarctica counts as a desert too, and air sinks above it as well. And the Sahara has been this dry for only about 5,000 years. Before that it was greener."
     }
    ]
@@ -2641,7 +2641,7 @@
    "citace": "the hot land deserts of the world primarily lie within the persistent belts"
   },
   {
-   "tvrzeni": "Lagos přes 1 500 mm ročně (zdroj uvádí asi 75 palců = 1 905 mm, jiné údaje jsou nižší, proto spodní mez)",
+   "tvrzeni": "Lagos přes 1 500 mm ročně (zdroj uvádí asi 75 palců = 1 905 mm, jiné údaje jsou nižší, proto spodní mez)",
    "zdroj": "https://courseware.e-education.psu.edu/courses/earth105new/content/lesson09/02.html",
    "citace": "close to 75 inches of rain annually"
   },
@@ -2781,7 +2781,7 @@
    "citace": "descent over the eastern Sahara, Mediterranean, and Kyzylkum Desert"
   },
   {
-   "tvrzeni": "Dnešní Sahara je stará asi 5 000 let; předtím ji zavlažoval letní monzun",
+   "tvrzeni": "Dnešní Sahara je stará asi 5 000 let; předtím ji zavlažoval letní monzun",
    "zdroj": "https://ziva.avcr.cz/files/ziva/pdf/cesty-saharskeho-prachu.pdf",
    "citace": "Sahara v dnešní podobě vznikla před pouhými pěti tisíci let."
   },
@@ -2851,7 +2851,7 @@
    "citace": "The adiabatically warmed air aloft and the cold air in contact"
   },
   {
-   "tvrzeni": "Terén stoupá asi do 1 000 m",
+   "tvrzeni": "Terén stoupá asi do 1 000 m",
    "zdroj": "https://met.dgf.uchile.cl/~rgarreau/PUBS/ASTRO2010.pdf",
    "citace": "terrain elevation rising from sea level to about 1000 m ASL"
   },
@@ -2896,7 +2896,7 @@
    "citace": "high-pressure regions over the subtropical oceans and the world's hot deserts"
   },
   {
-   "tvrzeni": "Vzdálenost rovník až 30° je 3 336 km",
+   "tvrzeni": "Vzdálenost rovník až 30° je 3 336 km",
    "zdroj": "vypocet: 6371*pi/6",
    "citace": ""
   },
@@ -2951,12 +2951,12 @@
    "citace": "are located far from the monsoon region on the eastern continent"
   },
   {
-   "tvrzeni": "Vlhké období Sahary končilo před 7 000 až 5 000 lety, ne všude naráz",
+   "tvrzeni": "Vlhké období Sahary končilo před 7 000 až 5 000 lety, ne všude naráz",
    "zdroj": "https://www.nature.com/scitable/knowledge/library/green-sahara-african-humid-periods-paced-by-82884405/",
    "citace": "Towards the end of the African Humid Period between 7,000 and 5,000 years ago"
   },
   {
-   "tvrzeni": "Cyklus osy, který řídí letní slunce a africký monzun, má asi 20 000 let",
+   "tvrzeni": "Cyklus osy, který řídí letní slunce a africký monzun, má asi 20 000 let",
    "zdroj": "https://www.nature.com/scitable/knowledge/library/green-sahara-african-humid-periods-paced-by-82884405/",
    "citace": "each paced by the characteristic orbital precession beat of 20,000 years"
   },
@@ -2991,6 +2991,71 @@
   {
    "cs": "Dva pásy jsou zjednodušení. Severní pouště zůstávají suché i v létě, kdy tenhle koloběh slábne, a vědci se o důvodu přou.",
    "en": "Two belts are a simplification. The northern deserts stay dry even in summer, when this circulation weakens, and scientists disagree about why."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Hadleyova buňka",
+    "en": "The Hadley cell"
+   },
+   "p": [
+    {
+     "cs": "Koloběhu, který stoupá u rovníku a klesá v subtropech, se říká Hadleyova buňka. Vzduch stoupá do 12 až 15 kilometrů. Ve výšce ztrácí teplo vyzařováním a pomalu klesá. Z hladiny 200 hektopascalů na 500 se dostane asi za osm dní.",
+     "en": "The loop that rises at the equator and sinks in the subtropics is called the Hadley cell. The air rises to 12 to 15 kilometres. High up it loses heat by radiation and slowly sinks. It takes about eight days to get from the 200 to the 500 hectopascal level."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/Hadley_cell",
+    "https://atmos.uw.edu/~salathe/papers/subtropwv/subtropwv.html"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Proč se suší",
+    "en": "Why it dries out"
+   },
+   "p": [
+    {
+     "cs": "Nenasycený vzduch se klesáním ohřívá o 9,8 °C na kilometr. Nasycený se při výstupu ochlazuje v průměru jen asi o 6, protože ho ohřívá srážející se pára. Množství páry, které vzduch pojme, roste asi o 7 procent na stupeň, a tak relativní vlhkost při klesání rychle padá.",
+     "en": "Unsaturated air warms by 9.8 °C per kilometre as it sinks. Saturated air cools by only about 6 on average as it rises, because condensing vapour warms it. The amount of vapour air can hold grows by about 7 percent per degree, so relative humidity drops fast on the way down."
+    }
+   ],
+   "zdroj": [
+    "https://meted.ucar.edu/ams/wim_2014/6b.html",
+    "https://courses.ems.psu.edu/earth103/node/558"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Kde buňka končí",
+    "en": "Where the cell ends"
+   },
+   "p": [
+    {
+     "cs": "Vzduch si cestou k pólu nese moment hybnosti, a proto ve výšce zrychluje na východ. Skutečný proud je slabší kvůli tření a vírům. Proč buňka končí právě v subtropech, vysvětlují tři různé teorie.",
+     "en": "On its way to the pole the air carries its angular momentum, so high up it speeds up eastwards. The real stream is weaker because of friction and eddies. Three different theories explain why the cell ends in the subtropics."
+    }
+   ],
+   "zdroj": [
+    "https://gfd.whoi.edu/wp-content/uploads/sites/18/2018/03/Lecture_10a_Vallis_218264.pdf"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Proč je sucho i v létě",
+    "en": "Why summers are dry too"
+   },
+   "p": [
+    {
+     "cs": "V létě je Hadleyova buňka nejslabší, sucho ale trvá. Podle Rodwella a Hoskinse vyvolá asijský monzun vlny v atmosféře, které na západ od něj stlačují vzduch dolů, hlavně nad východní Saharou a Středomořím.",
+     "en": "The Hadley cell is weakest in summer, yet the drought persists. According to Rodwell and Hoskins, the Asian monsoon sets off waves in the atmosphere that push air down to its west, mainly over the eastern Sahara and the Mediterranean."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/Rodwell%E2%80%93Hoskins_mechanism",
+    "https://angeo.copernicus.org/articles/27/3631/2009/angeo-27-3631-2009.pdf"
+   ]
   }
  ],
  "badej": {

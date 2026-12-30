@@ -96,7 +96,7 @@
     "en": "The Moon does not pull only on water. It also pulls the solid Earth, which is constantly falling towards it and missing, because it is moving sideways too."
    },
    {
-    "cs": "Gravitace slábne se vzdáleností. Odvrácená strana Země je od Měsíce asi o 12 700 km dál než přivrácená.",
+    "cs": "Gravitace slábne se vzdáleností. Odvrácená strana Země je od Měsíce asi o 12 700 km dál než přivrácená.",
     "en": "Gravity weakens with distance. The far side of Earth is about 12,700 km farther from the Moon than the near side."
    },
    {
@@ -111,24 +111,24 @@
  },
  "kratce": [
   {
-   "cs": "Měsíc táhne nejvíc za bližší vodu a nejmíň za tu vzdálenou.",
-   "en": "The Moon pulls hardest on the nearer water and least on the far water."
+   "cs": "Měsíc táhne moře k sobě, ale každou stranu Země jinak silně.",
+   "en": "The Moon pulls the sea towards it, but not equally hard on each side of the Earth."
   },
   {
-   "cs": "Voda se nahrne na dvě místa: k Měsíci a přesně naproti.",
-   "en": "Water gathers in two places: towards the Moon and exactly opposite."
+   "cs": "Voda se proto nahrne na dvě místa, k Měsíci a přesně naproti.",
+   "en": "So water piles up in two places, facing the Moon and exactly opposite."
   },
   {
-   "cs": "Země se pod nimi otočí, a tak přijde příliv dvakrát denně.",
-   "en": "The Earth turns beneath them, so high tide comes twice a day."
+   "cs": "Země se pod nimi otočí, a tak přijde příliv dvakrát za den.",
+   "en": "The Earth turns beneath them, and that is why the tide comes twice a day."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Měsíc táhne bližší vodu asi o 3 % silněji než střed Země, vzdálenou o 3 % slaběji. Rozdíl je zvětšený.",
-     "en": "The Moon pulls the nearer water about 3% harder than the Earth's centre, the far water 3% weaker. The difference is enlarged."
+     "cs": "Měsíc přitahuje moře. Tu stranu Země, která je k němu blíž, táhne o trochu víc než tu vzdálenější.",
+     "en": "The Moon pulls on the sea. It pulls the side of the Earth nearer to it a little harder than the far side."
     },
     "lenoch": {
      "cs": "Měsíc táhne nejvíc za bližší vodu a nejmíň za vzdálenou.",
@@ -137,8 +137,8 @@
    },
    {
     "popis": {
-     "cs": "Země k Měsíci pořád padá, jen ho míjí. Bližší voda by padala rychleji, vzdálená pomaleji. Obě se od středu vzdalují.",
-     "en": "The Earth keeps falling towards the Moon and missing it. Nearer water would fall faster, far water slower. Both move away from the centre."
+     "cs": "Bližší voda se proto předbíhá před Zemi a vzdálená za ní zaostává. Moře chce na obě strany.",
+     "en": "So the near water runs ahead of the Earth and the far water lags behind. The sea wants to go both ways."
     },
     "lenoch": {
      "cs": "Bližší voda tak Zemi předbíhá a vzdálená za ní zaostává.",
@@ -147,8 +147,8 @@
    },
    {
     "popis": {
-     "cs": "Šipky ukazují, co z tahu zbude: po stranách ven, nahoře a dole k Zemi.",
-     "en": "The arrows show what is left of the pull: outwards at the sides, inwards at the top and bottom."
+     "cs": "Šipky ukazují, kam to vodu táhne: k Měsíci a na opačné straně od něj pryč.",
+     "en": "The arrows show where the water is drawn: towards the Moon, and on the opposite side away from it."
     },
     "lenoch": {
      "cs": "Zbytek tahu míří po stranách ven, nahoře a dole k Zemi.",
@@ -157,8 +157,8 @@
    },
    {
     "popis": {
-     "cs": "Zvednout vodu tyhle síly nedokážou. Posouvají ji po povrchu ke dvěma místům.",
-     "en": "These forces cannot lift the water. They slide it along the surface towards two places."
+     "cs": "Měsíc vodu nezvedne, na to je slabý. Jen ji posouvá po povrchu, až se na dvou místech nahromadí.",
+     "en": "The Moon cannot lift the water, it is too weak for that. It only slides it along the surface until it piles up in two places."
     },
     "lenoch": {
      "cs": "Vodu to nezvedne, ale posune ji po povrchu.",
@@ -167,8 +167,8 @@
    },
    {
     "popis": {
-     "cs": "Pohled na severní pól. Červený bod projde za jedno otočení dvěma přílivy. Pevniny tu chybějí a výška vody je zvětšená.",
-     "en": "Looking down on the North Pole. In one turn the red dot passes through two high tides. Continents are left out and heights enlarged."
+     "cs": "Země se pod oběma kopci vody otáčí. Červený bod jimi za den projede dvakrát, a tak má dva přílivy.",
+     "en": "The Earth turns beneath both humps of water. The red dot passes through them twice a day, so it gets two tides."
     },
     "lenoch": {
      "cs": "Zjednodušeně: voda se nahrne na dvě místa a Země se pod nimi otáčí.",
@@ -177,8 +177,8 @@
    },
    {
     "popis": {
-     "cs": "Skutečný oceán dělí pevniny, a tak v něm vlna krouží. Jeden oběh trvá 12 hodin 25 minut.",
-     "en": "Continents divide the real ocean, so the wave circles inside it. One lap takes 12 hours 25 minutes."
+     "cs": "Ve skutečnosti stojí vodě v cestě pevniny. Příliv proto v oceánu krouží dokola, jednou za 12 hodin 25 minut.",
+     "en": "In reality land is in the way. So the tide circles around the ocean, once every 12 hours 25 minutes."
     },
     "lenoch": {
      "cs": "Ve skutečném moři příliv často krouží dokola jako vlna.",
@@ -1709,12 +1709,8 @@
    },
    "p": [
     {
-     "cs": "Zemská tíže je asi devětmilionkrát silnější než rozdíl v tahu Měsíce. Hladina se proto jen nepatrně nakloní, nejvýš o 8 centimetrů na 1 000 kilometrů.",
-     "en": "The Earth's gravity is about nine million times stronger than the difference in the Moon's pull. The surface only tilts slightly, at most 8 centimetres over 1,000 kilometres."
-    },
-    {
-     "cs": "Moře je ale obrovské. Na Zemi celé pokryté klidnou vodou by z toho byl asi půlmetrový příliv.",
-     "en": "But the sea is huge. On an Earth covered entirely by calm water, that would add up to a tide of about half a metre."
+     "cs": "Měsíc zvládne hladinu jen nepatrně naklonit, nejvýš o 8 centimetrů na 1 000 kilometrů. Moře je ale obrovské, a tak se to sečte. Na Zemi celé pokryté vodou by byl příliv asi půl metru.",
+     "en": "The Moon can tilt the surface only very slightly, by 8 centimetres in 1,000 kilometres at most. But the sea is huge, so it adds up. On an Earth covered with water the tide would be about half a metre."
     }
    ]
   },
@@ -1725,12 +1721,8 @@
    },
    "p": [
     {
-     "cs": "Vlna by musela na rovníku běžet 450 metrů za sekundu, aby Měsíci stačila. V oceánu zvládne jen asi 200.",
-     "en": "At the equator the wave would have to run at 450 metres per second to keep up with the Moon. In the ocean it manages only about 200."
-    },
-    {
-     "cs": "Každé moře se proto houpe po svém. V Mexickém zálivu přijde příliv na mnoha místech jen jednou denně.",
-     "en": "So each sea sways in its own way. In many parts of the Gulf of Mexico, high tide comes only once a day."
+     "cs": "Aby kopec vody stačil Měsíci, musel by oběhnout Zemi za den. Na to je příliš pomalý. Každé moře se proto houpe po svém. V Mexickém zálivu je na mnoha místech příliv jen jednou denně.",
+     "en": "To keep up with the Moon, a hump of water would have to circle the Earth in a day. It is too slow for that. So every sea sways in its own way. In many places in the Gulf of Mexico high tide comes only once a day."
     }
    ]
   },
@@ -1741,12 +1733,8 @@
    },
    "p": [
     {
-     "cs": "Slunce táhne Zemi asi 180krát silněji než Měsíc. Je ale tak daleko, že obě strany táhne skoro stejně, a jeho příliv je víc než dvakrát menší.",
-     "en": "The Sun pulls the Earth about 180 times harder than the Moon. But it is so far away that it pulls both sides almost equally, so its tide is less than half the size."
-    },
-    {
-     "cs": "V novu a v úplňku se oba přílivy sečtou a moře stoupá nejvíc.",
-     "en": "At new moon and full moon the two tides add up and the sea rises highest."
+     "cs": "Moře táhne i Slunce, ale protože je daleko, jeho příliv je víc než dvakrát menší. V novu a v úplňku táhnou Slunce a Měsíc spolu a moře stoupá nejvíc.",
+     "en": "The Sun pulls on the sea too, but being far away its tide is less than half as big. At new and full moon the Sun and Moon pull together and the sea rises most."
     }
    ],
    "obr": {
@@ -2268,12 +2256,12 @@
    "citace": ""
   },
   {
-   "tvrzeni": "Vstupní hodnoty výpočtů: hmotnost Měsíce 0,07346e24 kg, vzdálenost 384 400 km, poloměr Země 6371 km (parafráze tabulky)",
+   "tvrzeni": "Vstupní hodnoty výpočtů: hmotnost Měsíce 0,07346e24 kg, vzdálenost 384 400 km, poloměr Země 6371 km (parafráze tabulky)",
    "zdroj": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
    "citace": "0.3844"
   },
   {
-   "tvrzeni": "Společné těžiště 4 668 km od středu Země",
+   "tvrzeni": "Společné těžiště 4 668 km od středu Země",
    "zdroj": "vypocet: d*mM/(mZ+mM)",
    "citace": ""
   },
@@ -2293,8 +2281,8 @@
    "citace": ""
   },
   {
-   "tvrzeni": "Odvrácená strana je o průměr Země dál, asi 12 700 km",
-   "zdroj": "vypocet: 2*6371 km = 12 742 km",
+   "tvrzeni": "Odvrácená strana je o průměr Země dál, asi 12 700 km",
+   "zdroj": "vypocet: 2*6371 km = 12 742 km",
    "citace": ""
   },
   {
@@ -2353,13 +2341,13 @@
    "citace": ""
   },
   {
-   "tvrzeni": "Největší sklon hladiny 8,4 cm na 1 000 km (při 45 stupních)",
+   "tvrzeni": "Největší sklon hladiny 8,4 cm na 1 000 km (při 45 stupních)",
    "zdroj": "vypocet: 1,5*G*mM*R/(d^3*g)",
    "citace": ""
   },
   {
-   "tvrzeni": "Od místa pod Měsícem k pásu odlivu je 10 000 km",
-   "zdroj": "vypocet: pi/2*6371 km = 10 008 km",
+   "tvrzeni": "Od místa pod Měsícem k pásu odlivu je 10 000 km",
+   "zdroj": "vypocet: pi/2*6371 km = 10 008 km",
    "citace": ""
   },
   {
@@ -2408,7 +2396,7 @@
    "citace": "no experiment was successful in detecting positive shielding results."
   },
   {
-   "tvrzeni": "Přílivová vlna by na rovníku potřebovala asi 450 m/s (1 620 km/h)",
+   "tvrzeni": "Přílivová vlna by na rovníku potřebovala asi 450 m/s (1 620 km/h)",
    "zdroj": "https://geo.libretexts.org/Courses/American_Meteorological_Society/Introduction_to_Ocean_Sciences_6e_(Segar)/10%3A_Tides/10.04%3A_Tides_in_the_Earth's_Oceans",
    "citace": "the wave would have to travel at about 1620 km•h–1."
   },
@@ -2597,6 +2585,68 @@
   {
    "cs": "Často se píše, že druhý příliv dělá odstředivá síla (ta, co tě v zatáčce tlačí ven). Při oběhu Země s Měsícem je ale všude stejná, takže rozdíl neudělá.",
    "en": "It is often said that centrifugal force (the one that pushes you outwards in a bend) makes the second tide. But as the Earth and Moon circle each other it is the same everywhere, so it makes no difference between the sides."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Slapové zrychlení",
+    "en": "Tidal acceleration"
+   },
+   "p": [
+    {
+     "cs": "Rozdíl tahu na přivrácené a odvrácené straně je přibližně 2GMR/d³. M je hmotnost Měsíce, R poloměr Země a d jejich vzdálenost. Kolmo na směr k Měsíci míří dovnitř a je poloviční. Vodu posouvá vodorovná složka, která je přímo pod Měsícem nulová.",
+     "en": "The difference in pull on the near and far sides is roughly 2GMR/d³. M is the mass of the Moon, R the radius of the Earth and d the distance between them. At right angles to the Moon it points inwards and is half as strong. The horizontal part moves the water, and it is zero directly under the Moon."
+    }
+   ],
+   "zdroj": [
+    "https://www.tidesandcurrents.noaa.gov/restles3"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Rovnovážný příliv",
+    "en": "Equilibrium tide"
+   },
+   "p": [
+    {
+     "cs": "Na Zemi celé pokryté klidnou vodou by hladina stoupla asi o 36 centimetrů a klesla o 18. Účinek ubývá s třetí mocninou vzdálenosti. Slunce proto působí asi 2,2krát slaběji, i když Zemi přitahuje zhruba 180krát silněji.",
+     "en": "On an Earth covered with still water the surface would rise by about 36 centimetres and fall by 18. The effect fades with the cube of distance. So the Sun acts about 2.2 times more weakly, although it pulls the Earth about 180 times harder."
+    }
+   ],
+   "zdroj": [
+    "https://www.physics.muni.cz/~tomtyc/slapy-text.pdf"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Dynamický příliv",
+    "en": "Dynamic tide"
+   },
+   "p": [
+    {
+     "cs": "Aby vlna na rovníku stačila Měsíci, potřebovala by asi 450 metrů za sekundu. V hloubce 4 kilometry zvládne √(gh), tedy asi 200. Skutečný příliv je proto vynucené kmitání oceánských pánví. Otáčení Země je stáčí kolem míst s nulovým přílivem, kterým se říká amfidromické body.",
+     "en": "To keep up with the Moon at the equator, the wave would need about 450 metres per second. In water 4 kilometres deep it manages √(gh), about 200. The real tide is therefore a forced oscillation of ocean basins. The Earth’s rotation swings it around points with no tide, called amphidromic points."
+    }
+   ],
+   "zdroj": [
+    "https://geo.libretexts.org/Bookshelves/Oceanography/Coastal_Dynamics_(Bosboom_and_Stive)/03%3A_Ocean_waves/3.08%3A_Propagation_of_the_tide/3.8.01%3A_Dynamic_theory_of_tides"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Rezonance v zálivu Fundy",
+    "en": "Resonance in the Bay of Fundy"
+   },
+   "p": [
+    {
+     "cs": "Záliv spolu s Mainským zálivem kývá zhruba po 13,3 hodiny, příliv přichází po 12,4. Oba rytmy jsou si blízké, a tak se kmity zesilují: z 0,9 metru na kraji oceánu až na 13,6 metru v ústích řek.",
+     "en": "Together with the Gulf of Maine the bay swings with a period of about 13.3 hours, while the tide arrives every 12.4. The two rhythms are close, so the swings grow from 0.9 metres at the ocean edge to as much as 13.6 metres in the river mouths."
+    }
+   ],
+   "zdroj": [
+    "https://journals.lib.unb.ca/index.php/ag/article/download/729/1081"
+   ]
   }
  ],
  "badej": {

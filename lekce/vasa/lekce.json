@@ -116,24 +116,24 @@
  },
  "kratce": [
   {
-   "cs": "Nakloněnou loď voda víc zvedá na nižším boku, a tak se narovná.",
-   "en": "Water lifts a leaning ship more on her lower side, so she comes upright."
+   "cs": "Švédský král si nechal postavit obří válečnou loď a ta se po dvaceti minutách potopila.",
+   "en": "The Swedish king had a giant warship built, and it sank after twenty minutes."
   },
   {
-   "cs": "Vasa byla nahoře moc těžká a narovnávala se jen slabě.",
-   "en": "The Vasa was too heavy at the top and righted herself only weakly."
+   "cs": "Nahoře byla moc těžká, takže když ji vítr naklonil, skoro se nedokázala narovnat.",
+   "en": "It was too heavy at the top, so when the wind tilted it, it could hardly right itself."
   },
   {
-   "cs": "V roce 1628 ji naklonil vítr a voda natekla okny pro děla.",
-   "en": "In 1628 the wind tipped her and water poured in through the gun windows."
+   "cs": "Pak jí voda natekla otevřenými okny pro děla. A že se moc kýve, se vědělo už před plavbou.",
+   "en": "Then water poured in through the open windows for the guns. And they knew it wobbled before it ever sailed."
   }
  ],
  "nakres": {
   "kroky": [
    {
     "popis": {
-     "cs": "Tíha táhne loď dolů, vztlak (síla vody, která loď nadnáší) nahoru. Leží přesně nad sebou, a tak loď stojí rovně.",
-     "en": "Weight pulls the ship down, buoyancy (the upward push of the water) pushes her up. They line up exactly, so she sits upright."
+     "cs": "Váha táhne loď dolů, vztlak (síla vody) ji zvedá nahoru. Když jsou přesně nad sebou, loď stojí rovně.",
+     "en": "Its weight pulls the ship down, buoyancy (the push of the water) lifts it up. When they are exactly in line, the ship stands upright."
     },
     "lenoch": {
      "cs": "Tíha táhne loď dolů, voda ji tlačí nahoru.",
@@ -142,8 +142,8 @@
    },
    {
     "popis": {
-     "cs": "Vítr loď naklonil. Nižší bok zvedá voda víc a loď se otáčí zpátky. Posun je zvětšený.",
-     "en": "Wind has tipped the ship. The water lifts the lower side more and turns her back. The shift is enlarged."
+     "cs": "Vítr loď naklonil. Bok, který je hlouběji, zvedá voda víc, a tak se loď vrátí zpátky. Posun je zvětšený.",
+     "en": "The wind has tilted the ship. Water lifts the deeper side more, so the ship swings back. The shift is exaggerated."
     },
     "lenoch": {
      "cs": "Při náklonu voda víc zvedá potopenější bok. Loď se narovná.",
@@ -152,8 +152,8 @@
    },
    {
     "popis": {
-     "cs": "Vasa byla nad vodou moc těžká. Její váha se vyklání skoro tak daleko jako síla vody, a tak se vrací slabě.",
-     "en": "The Vasa was too heavy above water. Her weight swings out almost as far as the water's push, so she returns weakly."
+     "cs": "Vasa byla nahoře moc těžká. Když se naklonila, váha ji táhla dál na stranu a voda ji vracela jen slabě.",
+     "en": "Vasa was too heavy at the top. When it leaned, its weight pulled it further over and the water pushed it back only weakly."
     },
     "lenoch": {
      "cs": "Vasa byla nahoře moc těžká, a tak se narovnávala jen slabě.",
@@ -3622,7 +3622,7 @@
    },
    "p": [
     {
-     "cs": "Vasa byla nová válečná loď švédského krále se 64 děly. Vyplula 10. srpna 1628 ze Stockholmu a urazila asi 1 300 metrů.",
+     "cs": "Vasa byla nová válečná loď švédského krále se 64 děly. Vyplula 10. srpna 1628 ze Stockholmu a urazila asi 1 300 metrů.",
      "en": "The Vasa was the Swedish king's new warship with 64 guns. She left Stockholm on 10 August 1628 and covered about 1,300 metres."
     },
     {
@@ -4095,7 +4095,7 @@
    "citace": "on the sea bed at a depth of 32 metres"
   },
   {
-   "tvrzeni": "asi 1 300 m, dvacet minut",
+   "tvrzeni": "asi 1 300 m, dvacet minut",
    "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
    "citace": "covering barely 1300 metres"
   },
@@ -4135,9 +4135,9 @@
    "citace": "The metacentric height (GM) is a measurement of the initial static stability"
   },
   {
-   "tvrzeni": "výtlak při vyplutí 1 200 až 1 250 t",
+   "tvrzeni": "výtlak při vyplutí 1 200 až 1 250 t",
    "zdroj": "https://faq.vasamuseet.se/category/45/article/1262?lang=en",
-   "citace": "On departure, Vasa's displacement was 1 200 000–1 250 000 kg."
+   "citace": "On departure, Vasa's displacement was 1 200 000–1 250 000 kg."
   },
   {
    "tvrzeni": "příliš vysoká a těžká horní část proti malé ponořené",
@@ -4170,7 +4170,7 @@
    "citace": "The guns weighed little over 60 tonnes"
   },
   {
-   "tvrzeni": "24liberní dělo vážilo asi 1 200 kg, 48 kusů je 57,6 t",
+   "tvrzeni": "24liberní dělo vážilo asi 1 200 kg, 48 kusů je 57,6 t",
    "zdroj": "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/1628-vasa",
    "citace": "weighing about 1,200 kilograms each"
   },
@@ -4185,7 +4185,7 @@
    "citace": ""
   },
   {
-   "tvrzeni": "60 t z 1 200 až 1 250 t je asi 5 %",
+   "tvrzeni": "60 t z 1 200 až 1 250 t je asi 5 %",
    "zdroj": "vypocet: 60/1200 = 0,050; 60/1250 = 0,048",
    "citace": ""
   },
@@ -4420,7 +4420,7 @@
    "citace": "gave more space for ballast"
   },
   {
-   "tvrzeni": "asi 1 000 lidí, 900 vojáků do třicetileté války",
+   "tvrzeni": "asi 1 000 lidí, 900 vojáků do třicetileté války",
    "zdroj": "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/applet",
    "citace": "She had about 1,000 men on board, of which 900 were soldiers."
   },
@@ -4514,6 +4514,56 @@
   {
    "cs": "Často se píše, že loď pokazil král změnami během stavby. Archeolog Fred Hocker pro to ve dřevě doklad nenašel. Chyba byla podle něj už v prvním plánu.",
    "en": "It is often said that the king ruined the ship with changes during construction. The archaeologist Fred Hocker found no evidence of that in the timber. He believes the mistake was in the plan from the start."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Metacentrická výška",
+    "en": "Metacentric height"
+   },
+   "p": [
+    {
+     "cs": "Vztlak působí ve středu vytlačené vody, který se při náklonu posouvá k nižšímu boku. Bod, nad kterým se vztlak při malém náklonu protíná s osou lodi, je metacentrum. Loď se narovná, jen když leží nad těžištěm. Jejich vzdálenost (metacentrická výška) měří počáteční stabilitu.",
+     "en": "Buoyancy acts at the centre of the displaced water, which shifts towards the lower side as the ship leans. The point where its line crosses the ship’s centreline at small angles is the metacentre. The ship rights itself only if this lies above the centre of gravity. The distance between them, the metacentric height, measures initial stability."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/Metacenter",
+    "https://engines.egr.uh.edu/episode/1854"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Kolik co vážilo",
+    "en": "What weighed how much"
+   },
+   "p": [
+    {
+     "cs": "Výtlak při vyplutí byl 1 200 až 1 250 tun. Loď nesla 48 čtyřiadvacetiliberních děl po asi 1,2 tuny. Všechna děla dohromady měla něco přes 60 tun, tedy kolem pěti procent.",
+     "en": "The displacement at departure was 1,200 to 1,250 tonnes. The ship carried 48 twenty-four-pounders of about 1.2 tonnes each. All the guns together weighed a little over 60 tonnes, around five percent."
+    }
+   ],
+   "zdroj": [
+    "https://faq.vasamuseet.se/category/45/article/1262?lang=en",
+    "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/1628-vasa"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Spor o okna pro děla",
+    "en": "The dispute over the gunports"
+   },
+   "p": [
+    {
+     "cs": "Podle jednoho odborníka by se loď se zavřenými okny pro děla nepotopila. Muzeum píše jen, že by se možná narovnala. Lodě té doby přitom běžně pluly se zavřenou spodní řadou.",
+     "en": "One expert argues that with the gunports closed the ship would not have sunk. The museum says only that it might have righted itself. Ships of the time commonly sailed with the lower row closed."
+    }
+   ],
+   "zdroj": [
+    "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
+    "https://en.wikipedia.org/wiki/Vasa_(ship)"
+   ]
   }
  ],
  "badej": {

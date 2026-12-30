@@ -43,7 +43,8 @@ Každý den v týdnu má svůj obor:
 
 1. Stáhni nejnovější stav projektu. Správce mění věci i přes web.
 2. **Zdroje.** Přednost mají studie, muzea, univerzity a původní dokumenty. Hledej i zdroj, který s hlavním výkladem nesouhlasí, ten patří do `pohled`. Populární verze příběhů bývají nepřesné, ověř je v původním zdroji.
-3. **Text a kvíz** do `lekce/<id>/lekce.json`, se `"styl":"skicak"`. Kvíz má přesně pět otázek, první možnost je správná.
+3. **Text** do `lekce/<id>/lekce.json`, se `"styl":"skicak"`. Hlavní text musí pochopit každý napoprvé. Na konci jsou tři věty pro kamaráda (`kratce`) a sbalená vědecká verze (`hloubka`). Otázky (`otazky`, přesně pět, první možnost správná) jsou jen do PDF a prezentace.
+   Do řady dní se počítá dočtená lekce, kvíz na webu není.
 4. **Fakta znovu**, jako bys lekci nepsal. Co nejde doložit, oprav nebo vyhoď.
 5. **Kresby:** `nakres.kresba`, `badej.kresba` (3 kroky), `obr` nebo `graf` ke každému oddílu a `znak`.
 6. **Podívej se na ně.** Bez prohlédnutí snímků lekce není hotová:

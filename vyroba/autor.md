@@ -31,12 +31,15 @@ Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. 
 ## Části lekce
 
 - **zahada:** otázka „Co myslíš?“ pro učitele. Je jen v PDF, v prezentaci a na stránce pro vyhledávače, v lekci na webu se neukazuje, takže na ni text neodkazuje. `otazka` má nejvýš 18 slov. Šest možností po nejvýš 8 slovech, první je správná, ostatní jsou omyly, kterým lidé opravdu věří, a mají `proc`. Správná nesmí být nápadně nejdelší. `odpoved` je jedna až tři věty, které řeknou proč.
-- **kratce:** celá myšlenka ve třech krátkých bodech, každý jedna nebo dvě věty a nejvýš 18 slov. Tohle si má čtenář odnést a říct to dál, takže tak, jak by to řekl nahlas. U vynálezu, objevu nebo události začíná první věta tím, kdo, kdy a proč, a první oddíl `text` to rozvede. Když je autorství sporné, řekni to.
+- **kratce:** tři věty, jak by to člověk řekl nahlas kamarádovi, každá nejvýš 18 slov. Na webu jsou na konci lekce v bublině „Jak to říct kamarádovi“ a čtou se jako jeden souvislý odstavec. Obyčejná mluva, žádná odborná slova, co se stalo nebo proč to tak je. Musí dávat smysl i někomu, kdo lekci nečetl.
+- **hloubka:** 2 až 4 části pro toho, kdo to chce vědecky (na webu sbalené pod „Vědecky a do hloubky“). Každá má krátký nadpis `h`, jeden odstavec `p` (15 až 75 slov) a `zdroj` (odkaz nebo seznam odkazů). Tady patří odborné názvy, vzorce, přesná čísla, podmínky pokusu, spory mezi vědci a meze studií. Neopakuj hlavní text a nic si nevymýšlej.
 - **nakres:** 5 nebo 6 kroků, které provází kresba. Každý má `popis` (nejvýš 20 slov, co se právě změnilo a proč) a `lenoch`.
 - **lenoch:** verze pro lidi, kteří nechtějí číst. Jedna věta na krok, nejvýš 14 slov, běžná slova, žádné pojmy. Kdo uvidí jen kresbu a těchto 5 nebo 6 vět, musí pochopit hlavní myšlenku a nesmí si odnést nic nepravdivého.
 - **text:** **stručně:** 60 až 170 slov česky, 75 až 230 anglicky, 2 až 4 oddíly po jednom nebo dvou krátkých odstavcích. `h` je krátký věcný nadpis. Radši méně myšlenek a pořádně. **Nic v lekci není dvakrát.** Co ukázal nákres, to text, příklad ani jiný pohled nezopakuje. Stejný pokus, číslo ani příběh se nesmí objevit na dvou místech a doma dělaný pokus je jen v části Zkus si to. Přidej jen to, co v nákresu není: čísla, jak se na to přišlo, výjimky a co z toho plyne.
 - **priklad:** jeden skutečný konkrétní případ, 20 až 85 slov, od začátku do konce. Jiný než v nákresu.
 - **pohled:** „Jiný pohled“, 15 až 75 slov v jednom odstavci. Co na výkladu někdo zpochybňuje, v čem se odborníci neshodnou, co se zatím neví nebo proč se jinde dočteš něco jiného. Vždy řekni, **čím se to dokládá a jak pevné to je**: měření, jedna studie, odhad, názor. I zpochybnění musí mít ve `fakta` zdroj. Nevymýšlej spor, kde žádný není, a nedávej vyvrácené tvrzení naroveň doloženému. Když je věc pevně prokázaná, napiš, jak se to ví a co by ji mohlo vyvrátit.
+- **Hlavní text pochopí každý napoprvé.** Piš od příčiny k následku, jedna myšlenka na větu. U každého kroku si představ člověka, který o tom nikdy neslyšel: ptal by se „proč?“ nebo „co to je?“ Pak to přepiš. Místo „směr tíže“ napiš, co kam táhne; místo „hladký model Země“ napiš, jak by to vypadalo, kdyby… Přesnost nech do `hloubka`.
+- `otazky` se na webu neukazují, jsou jen v PDF a prezentaci pro učitele.
 - **otazky:** kvíz na konci, přesně pět otázek, od snazší k těžší. Kdo hlavní myšlenku pochopil, dá aspoň čtyři. První dvě ověří, že čtenář rozumí jádru lekce. Další tři chtějí myšlenku použít na novou situaci. Neptej se na letopočty, jména ani čísla. Každá otázka míří na něco jiného a musí jít zodpovědět z lekce. Tři možnosti, první je správná. Správná nesmí být nejdelší a špatné mají být omyly, které lidé opravdu dělají. `proc` ve 2 krátkých větách vysvětlí i omyl za špatnými.
 - **badej:** „Bádej dál“, aby čtenář mohl hned pokračovat.
   - `zkus`: pokus nebo pozorování doma, do 5 minut a z běžných věcí, celý popsaný ve 2 až 4 větách. Musí ho bezpečně zvládnout jedenáctiletý sám: žádný oheň, elektřina ze zásuvky, chemikálie, léky, jídlo na zkoušku, výšky ani hluboká voda. Napiš, co má vidět, a jen když to opravdu vyjde.
@@ -57,6 +60,7 @@ Odpověz jen jedním JSON, bez textu okolo. Uvozovky uvnitř textu piš české 
  "id":"", "barvy":{"pozadi":"#…","pozadi2":"#…","akcent":"#…"}, "datum":"", "obor":{}, "stitky":[{},{}], "titul":{}, "uvod":{},
  "zahada":{"otazka":{}, "moznosti":[{"t":{}},{"t":{},"proc":{}}], "odpoved":{}},
  "kratce":[{},{},{}],
+ "hloubka":[{"h":{},"p":[{}],"zdroj":["https://…"]}],
  "nakres":{"kroky":[{"popis":{},"lenoch":{}}]},
  "text":[{"h":{},"p":[{},{}]}],
  "priklad":{"h":{},"p":[{},{}]},

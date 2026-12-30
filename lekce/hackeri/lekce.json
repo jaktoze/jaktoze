@@ -176,16 +176,16 @@
  },
  "kratce": [
   {
-   "cs": "V letech 1834 až 1836 zneužili bratři Blancové francouzský státní telegraf.",
-   "en": "From 1834 to 1836 the Blanc brothers misused the French state telegraph."
+   "cs": "Dva bratři si v roce 1834 podplatili telegrafistu, aby jim tajně posílal zprávy o cenách na burze.",
+   "en": "In 1834 two brothers bribed a telegraph operator to send them secret news about stock prices."
   },
   {
-   "cs": "Podplacený telegrafista vložil do zprávy znak navíc a označil ho za překlep.",
-   "en": "A bribed operator slipped an extra sign into a message and marked it as a typo."
+   "cs": "Schovával je jako překlep, takže si jich úředníci nevšímali.",
+   "en": "He hid the news as typing errors, so the clerks took no notice."
   },
   {
-   "cs": "Úředník ho vynechal, pomocník bratrů si ho ale přečetl z věže.",
-   "en": "The clerk left it out, but the brothers' helper read it off the tower."
+   "cs": "Soud je skoro nepotrestal, protože na to ještě nebyl zákon.",
+   "en": "The court hardly punished them, because there was no law against it yet."
   }
  ],
  "nakres": {
@@ -3259,6 +3259,55 @@
   {
    "cs": "Často se píše o 121 falešných zprávách. Doložených je ale jen 121 balíčků z Paříže. Kolik znaků pak prošlo telegrafem, nevíme.",
    "en": "People often write about 121 false messages. But only 121 parcels from Paris are documented. How many signs went through the telegraph, we do not know."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Skrytý kanál",
+    "en": "A covert channel"
+   },
+   "p": [
+    {
+     "cs": "Dnes by se tomu řeklo skrytý kanál. Zprávu nesla chyba, kterou pravidla přikazovala poslat dál i se značkou „erreur“, jež ji ruší. Úředník zrušený znak vynechal. Kdo se ale díval na ramena věže, viděl oba.",
+     "en": "Today it would be called a covert channel. The message travelled in an error that the rules required to be passed on along with the “erreur” sign cancelling it. The clerk left the cancelled sign out. Anyone watching the arms of the tower saw both."
+    }
+   ],
+   "zdroj": [
+    "https://artwaste.land/strata/the-error-was-the-message/",
+    "https://www.schneier.com/blog/archives/2018/05/1834_the_first_.html"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Síť a slovník",
+    "en": "The network and the codebook"
+   },
+   "p": [
+    {
+     "cs": "Slovník z roku 1799 měl 8 464 položek a četli ho jen ředitelé linek. V noci a v mlze telegraf nefungoval. V roce 1845 měřila síť asi 5 000 kilometrů a spojovala kolem třiceti měst.",
+     "en": "The codebook of 1799 had 8,464 entries and only the line directors could read it. The telegraph did not work at night or in fog. In 1845 the network was about 5,000 kilometres long and linked around thirty towns."
+    }
+   ],
+   "zdroj": [
+    "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Kolik to stálo",
+    "en": "What it cost"
+   },
+   "p": [
+    {
+     "cs": "Bratři obchodovali se státním dluhopisem. Rukavice šly poštou, když cena stoupla aspoň o 25 centimů. Dva telegrafisté v Tours měli dostat 1 500 franků hned a 150 každý měsíc.",
+     "en": "The brothers traded in a government bond. Gloves went by post when the price rose by at least 25 centimes. Two telegraph operators in Tours were to get 1,500 francs at once and 150 every month."
+    }
+   ],
+   "zdroj": [
+    "https://artwaste.land/strata/the-error-was-the-message/",
+    "https://www.retronews.fr/justice/echo-de-presse/2018/10/10/laffaire-des-telegraphes-ou-la-premiere-cyber-attaque-de-lhistoire"
+   ]
   }
  ],
  "otazky": [

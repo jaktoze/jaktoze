@@ -116,16 +116,16 @@
  },
  "kratce": [
   {
-   "cs": "Dráty z očních buněk vedou do mozku dírou v zadní stěně oka.",
-   "en": "The wires from the cells in your eye reach the brain through a hole in the back of the eye."
+   "cs": "V oku máš místo, kterým nic nevidíš, protože tudy vedou nervy ven z oka.",
+   "en": "There is a spot in your eye that sees nothing, because that is where the nerves leave the eye."
   },
   {
-   "cs": "V té díře žádné buňky na světlo nejsou.",
-   "en": "There are no light-sensing cells in that hole."
+   "cs": "Nevšimneš si toho, protože jedno oko zaskočí za druhé.",
+   "en": "You do not notice, because one eye covers for the other."
   },
   {
-   "cs": "Mozek prázdné místo vyplní podle okolí a neřekne ti to.",
-   "en": "The brain fills the empty spot from its surroundings and does not tell you."
+   "cs": "A když jedno zavřeš, mozek si prázdné místo prostě domyslí podle okolí.",
+   "en": "And if you close one, the brain simply makes up the empty spot from what is around it."
   }
  ],
  "nakres": {
@@ -3616,6 +3616,71 @@
   {
    "cs": "Někdo říká, že je naše oko postavené špatně. Pokusy hlavně na očích morčat ale ukázaly, že některé buňky vedou světlo mezi dráty skoro beze ztrát.",
    "en": "Some say our eye is badly built. But experiments, mostly on guinea pig eyes, showed that some cells guide light between the wires with almost no loss."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Poloha a velikost",
+    "en": "Position and size"
+   },
+   "p": [
+    {
+     "cs": "Střed slepé skvrny leží asi 15 až 16 stupňů na vnější straně zorného pole. Měří zhruba 5 krát 7 stupňů, studie se v průměrech liší. Odpovídá místu, kudy odchází zrakový nerv. Ten má v průměru 1,02 milionu vláken.",
+     "en": "The centre of the blind spot lies about 15 to 16 degrees out in the visual field. It measures roughly 5 by 7 degrees, though studies differ. It matches the place where the optic nerve leaves the eye. The nerve has 1.02 million fibres on average."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568268",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11306597"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Obrácená sítnice",
+    "en": "The inverted retina"
+   },
+   "p": [
+    {
+     "cs": "V lidské sítnici leží tyčinky a čípky vzadu a gangliové buňky vpředu. Oko obratlovců totiž vzniká z výběžku mozku. U hlavonožců vzniká sítnice ze ztluštělého povrchu těla, světločivné buňky míří ke světlu a slepá skvrna chybí.",
+     "en": "In the human retina the rods and cones sit at the back and the ganglion cells in front. That is because the vertebrate eye grows out of the brain. In cephalopods the retina forms from thickened body surface, the light-sensitive cells face the light and there is no blind spot."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578360",
+    "https://www.ncbi.nlm.nih.gov/books/NBK11533/"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Jak mozek doplňuje",
+    "en": "How the brain fills in"
+   },
+   "p": [
+    {
+     "cs": "U makaků reagovalo na velkou plochu přes slepou skvrnu 20 z 82 měřených buněk v mozku. K doplnění stačí, když barva přesáhne okraj skvrny o 0,05 stupně. Doplnění je tedy aktivní děj, ne jen přehlédnutí mezery.",
+     "en": "In macaques, 20 of 82 measured brain cells responded to a large surface covering the blind spot. Filling-in works as soon as the colour reaches 0.05 degrees beyond the edge of the spot. So it is an active process, not just a failure to notice the gap."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773023",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3119792"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Pokus z roku 2017",
+    "en": "The 2017 experiment"
+   },
+   "p": [
+    {
+     "cs": "První pokus měl 24 lidí. Když jeden z kruhů ležel na slepé skvrně, šance, že ho vyberou, vzrostla asi o 15 procentních bodů. Autoři čekali opak a vlastní vysvětlení označují za předběžné.",
+     "en": "The first experiment had 24 people. When one of the circles lay on the blind spot, the chance of picking it rose by about 15 percentage points. The authors expected the opposite and call their own explanation tentative."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845"
+   ]
   }
  ],
  "badej": {

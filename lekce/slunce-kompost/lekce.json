@@ -116,16 +116,16 @@
  },
  "kratce": [
   {
-   "cs": "Metr krychlový ze středu Slunce topí asi 276 watty, podobně jako kompost.",
-   "en": "A cubic metre from the centre of the Sun gives about 276 watts, much like compost."
+   "cs": "Střed Slunce topí na svou velikost asi jako hromada kompostu a ty topíš pětkrát víc.",
+   "en": "For its size the centre of the Sun heats about like a pile of compost, and you give off five times more."
   },
   {
-   "cs": "Tvoje tělo topí na svou velikost asi pětkrát víc.",
-   "en": "For its size, your body gives about five times more."
+   "cs": "Žhavé je proto, že je obrovské a teplo z něj uniká strašně pomalu.",
+   "en": "It is hot because it is enormous and heat escapes from it terribly slowly."
   },
   {
-   "cs": "Slunce je žhavé, protože je obrovské a teplo z něj uniká pomalu.",
-   "en": "The Sun is hot because it is huge and its heat escapes slowly."
+   "cs": "Proto musí být pokusný reaktor na Zemi ještě desetkrát žhavější.",
+   "en": "That is why a test reactor on Earth has to be ten times hotter still."
   }
  ],
  "nakres": {
@@ -1853,8 +1853,8 @@
    },
    {
     "popis": {
-     "cs": "Desetkrát širší koule topí tisíckrát víc, ale povrch má jen stokrát větší. Proto se rozpálí.",
-     "en": "A ball ten times wider gives a thousand times more heat, but its surface is only a hundred times bigger. So it gets hot."
+     "cs": "Desetkrát širší koule topí tisíckrát víc, ale povrch, kterým teplo uniká, má jen stokrát větší. Proto se rozpálí.",
+     "en": "A ball ten times wider makes a thousand times more heat, but the surface it escapes through is only a hundred times larger. So it gets hot."
     },
     "lenoch": {
      "cs": "Čím větší koule, tím hůř se teplo dostává ven.",
@@ -1863,7 +1863,7 @@
    },
    {
     "popis": {
-     "cs": "Světlo z jádra pořád do něčeho naráží. Podle odhadu mu cesta ven trvá asi 170 000 let.",
+     "cs": "Světlo z jádra pořád do něčeho naráží. Podle odhadu mu cesta ven trvá asi 170 000 let.",
      "en": "Light from the core keeps bumping into things. By one estimate it takes about 170,000 years to get out."
     },
     "lenoch": {
@@ -1873,8 +1873,8 @@
    },
    {
     "popis": {
-     "cs": "Slunce se samo hlídá. Kdyby střed topil víc, roztáhl by se, zchladl a topení by zesláblo.",
-     "en": "The Sun controls itself. If its centre gave more heat, it would expand, cool and weaken again."
+     "cs": "Slunce se samo hlídá. Kdyby střed topil víc, nafoukl by se, trochu zchladl a zase by zeslábl.",
+     "en": "The Sun keeps itself in check. If the centre made more heat, it would swell, cool a little and weaken again."
     },
     "lenoch": {
      "cs": "Když střed topí moc, roztáhne se a sám se zklidní.",
@@ -2432,6 +2432,69 @@
   {
    "cs": "Srovnání s kompostem ber s rezervou, každá hromada topí jinak. A číslo 276 wattů pochází z modelů, ne z teploměru. Na kilogram navíc Slunce topí ještě slaběji, protože je jeho střed 150krát hustší než voda.",
    "en": "Take the compost comparison loosely, every heap is different. And the 276 watts come from models, not a thermometer. Per kilogram the Sun is weaker still, because its centre is 150 times denser than water."
+  }
+ ],
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Výkon na objem",
+    "en": "Power per volume"
+   },
+   "p": [
+    {
+     "cs": "Modely dávají ve středu Slunce 276,5 wattu na metr krychlový při hustotě 150 gramů na centimetr krychlový. U okraje jádra je to už jen 6,9 wattu. V jádru vzniká 99 procent výkonu, celkem asi 3,86 × 10²⁶ wattů.",
+     "en": "Models give 276.5 watts per cubic metre at the centre of the Sun, at a density of 150 grams per cubic centimetre. At the edge of the core it is only 6.9 watts. The core makes 99 percent of the output, about 3.86 × 10²⁶ watts in all."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/Solar_core"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Srovnání s člověkem",
+    "en": "Compared with a person"
+   },
+   "p": [
+    {
+     "cs": "Člověk se 100 watty a objemem 0,07 metru krychlového vychází na 1 430 wattů na metr krychlový, tedy pětkrát víc než střed Slunce. Na kilogram je to asi 1,4 wattu proti 0,0018, rozdíl je zhruba osmisetnásobný.",
+     "en": "A person giving 100 watts from 0.07 cubic metres comes to 1,430 watts per cubic metre, five times the centre of the Sun. Per kilogram it is about 1.4 watts against 0.0018, roughly an eight-hundredfold difference."
+    }
+   ],
+   "zdroj": [
+    "https://c21.phas.ubc.ca/article/heat-balance-in-the-human-body-2",
+    "https://en.wikipedia.org/wiki/Solar_core"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Pojistka uvnitř Slunce",
+    "en": "The safety valve inside the Sun"
+   },
+   "p": [
+    {
+     "cs": "Kdyby fúze zesílila, jádro se ohřeje a roztáhne. Hustota i teplota klesnou a fúze zase zeslábne. Při slabší fúzi je to naopak. Proto Slunce svítí tak rovnoměrně.",
+     "en": "If fusion grew stronger, the core would heat up and expand. Density and temperature would fall and fusion would weaken again. With weaker fusion it is the other way round. That is why the Sun shines so steadily."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/Solar_core"
+   ]
+  },
+  {
+   "h": {
+    "cs": "Proč ITER potřebuje víc stupňů",
+    "en": "Why ITER needs more degrees"
+   },
+   "p": [
+    {
+     "cs": "Tlak ze středu Slunce na Zemi napodobit nejde. Reaktory proto spojují deuterium s tritiem, které reagují snáz než obyčejný vodík, a míří na 150 milionů stupňů.",
+     "en": "The pressure at the Sun’s centre cannot be copied on Earth. Reactors therefore fuse deuterium with tritium, which react more easily than ordinary hydrogen, and aim for 150 million degrees."
+    }
+   ],
+   "zdroj": [
+    "https://iter.org/node/18506"
+   ]
   }
  ],
  "otazky": [
