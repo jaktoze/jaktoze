@@ -106,6 +106,11 @@ N={
  1:Kr('Eva chce, co má Petr|Eva wants what Petr has','Petr chce, co má Jana|Petr wants what Jana has','Jana chce, co má Ivo|Jana wants what Ivo has','Ivo chce, co má Eva|Ivo wants what Eva has'),
  2:P(('2 dvojice|2 pairs','4 sály|4 rooms',4,M),('3 dvojice|3 pairs','6 sálů|6 rooms',6,M),('10 dvojic|10 pairs','20 sálů|20 rooms',20,C)),
  4:P(('Nalezené shody|Matches found','2 246|2,246',2246,S),('Transplantace|Transplants','172',172,Z))}}
+def vic(n,p=5/9): return sum(math.comb(n,k)*p**k*(1-p)**(n-k) for k in range(n//2+1,n+1))/(1 if n%2 else 1)
+N['kostky']={0:P(('Devítka porazí|The nine beats','3 ze 3|3 of 3',3,C),('Pětka porazí|The five beats','2 ze 3|2 of 3',2,C),('Jednička porazí|The one beats','0 ze 3|0 of 3',0,C)),
+ 2:Kr('4 4 4 4 0 0','3 3 3 3 3 3','6 6 2 2 2 2','5 5 5 1 1 1'),
+ 3:P(('Modré : červené|Blue : red','42 : 37',[42,2,37],[M,'#fff',C]),('Zelené : modré|Green : blue','44 : 33',[44,4,33],[Z,'#fff',M]),('Červené : zelené|Red : green','42 : 37',[42,2,37],[C,'#fff',Z])),
+ 4:K([0,300],[.5,1.03],[([[n,round(vic(n),4)] for n in range(1,301,6)],O)],[(9,vic(9),'9 kol: 63 %|9 rounds: 63%',C,14,14,'start'),(100,vic(101),'100 kol: 85 %|100 rounds: 85%',C,12,20,'start'),(300,vic(299),'',C)],[(1,'1'),(100,'100'),(200,'200'),(300,'300')],[(.5,'50 %|50%'),(1,'100 %|100%')],ox='počet kol|number of rounds')}
 def vloz(id):
     f=f'{V}{id}/lekce.json';d=json.load(open(f))
     for i,o in enumerate(d['hloubka']): o.pop('nacrt',None);(o.update(nacrt=N[id][i]) if i in N.get(id,{}) else None)
