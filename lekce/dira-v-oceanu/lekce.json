@@ -61,8 +61,8 @@
   "akcent": "#7fe0d0"
  },
  "titul": {
-  "cs": "Důlek v moři hluboký sto metrů",
-  "en": "The hundred-metre dent in the sea"
+  "cs": "Proč je oceán u Indie níž",
+  "en": "Why the ocean near India is lower"
  },
  "uvod": {
   "cs": "Hladina moře není všude stejně vysoko. Jižně od Indie je prohnutá dolů asi o sto metrů, ale tak zvolna, že to na lodi nikdo nepozná.",
@@ -1772,8 +1772,8 @@
      },
      "hybatko": {
       "co": {
-       "cs": "Přeleť důlek",
-       "en": "Fly over the dent"
+       "cs": "Přeleť to místo",
+       "en": "Fly over it"
       },
       "zmeny": {
        "sa": {
@@ -2224,8 +2224,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Tady je ten důlek. Je skoro tak velký jako celá Indie.",
-     "en": "Here is the dent. It is almost as big as the whole of India."
+     "cs": "Tady je hladina asi o sto metrů níž, než by měla být. To místo je skoro tak velké jako celá Indie.",
+     "en": "Here the sea is about a hundred metres lower than it should be. The area is almost as big as the whole of India."
     },
     "lenoch": {
      "cs": "Jižně od Indie je hladina asi o sto metrů níž.",
@@ -2244,8 +2244,8 @@
    },
    {
     "popis": {
-     "cs": "Pod důlkem je ale Země lehčí a táhne slaběji. Okolí si vodu stáhlo k sobě a uprostřed jí ubylo.",
-     "en": "Under the dent the Earth is lighter and pulls less. The surroundings drew the water towards them, so there is less in the middle."
+     "cs": "Pod tímhle místem je ale Země lehčí a táhne slaběji. Okolí si vodu stáhlo k sobě a uprostřed jí ubylo.",
+     "en": "Under this place the Earth is lighter and pulls less. The surroundings drew the water towards them, so there is less in the middle."
     },
     "lenoch": {
      "cs": "Kde je Země lehčí, tam vodu neudrží. Odtáhne ji okolí.",
@@ -2264,12 +2264,12 @@
    },
    {
     "popis": {
-     "cs": "Jak se to pozná? Družice pošle k hladině signál a čeká, až se vrátí. Nad důlkem letí déle.",
-     "en": "How can we tell? A satellite sends a signal to the surface and waits for it to return. Over the dent it takes longer."
+     "cs": "Jak se to pozná? Družice pošle k hladině signál a čeká, až se vrátí. Nad nižší hladinou letí déle.",
+     "en": "How can we tell? A satellite sends a signal to the surface and waits for it to return. Over the lower sea it takes longer."
     },
     "lenoch": {
-     "cs": "Družice pozná důlek podle toho, že signál letí déle.",
-     "en": "A satellite spots the dent because the signal takes longer."
+     "cs": "Družice pozná nižší hladinu podle toho, že signál letí déle.",
+     "en": "A satellite spots the lower sea because the signal takes longer."
     }
    },
    {
@@ -2649,8 +2649,8 @@
    },
    "p": [
     {
-     "cs": "Důlek je široký asi dva tisíce kilometrů. Kdyby měřil jen metr, byl by hluboký míň, než je tloušťka papíru.",
-     "en": "The dent is about two thousand kilometres wide. Shrunk to one metre, it would be shallower than the thickness of a sheet of paper."
+     "cs": "Celé místo je široké asi dva tisíce kilometrů. Kdyby měřilo jen metr, bylo by hluboké míň, než je tloušťka papíru.",
+     "en": "The whole area is about two thousand kilometres wide. Shrunk to one metre, it would be shallower than the thickness of a sheet of paper."
     }
    ],
    "obr": {
@@ -2822,8 +2822,8 @@
    },
    "p": [
     {
-     "cs": "Attreyee Ghoshová a Debanjan Pal z Indie nechali počítač přehrát 140 milionů let v nitru Země. Podobný důlek vyšel, jen když pod oceán stoupala horká hornina.",
-     "en": "Attreyee Ghosh and Debanjan Pal from India had a computer replay 140 million years inside the Earth. A similar dent appeared only when hot rock rose under the ocean."
+     "cs": "Attreyee Ghoshová a Debanjan Pal z Indie nechali počítač přehrát 140 milionů let v nitru Země. Podobně nízká hladina vyšla, jen když pod oceán stoupala horká hornina.",
+     "en": "Attreyee Ghosh and Debanjan Pal from India had a computer replay 140 million years inside the Earth. A similarly low sea appeared only when hot rock rose under the ocean."
     }
    ]
   }
@@ -2922,8 +2922,8 @@
  "otazky": [
   {
    "q": {
-    "cs": "Proč voda nenateče zpátky do důlku?",
-    "en": "Why does water not flow back into the dent?"
+    "cs": "Proč voda nenateče zpátky tam, kde je hladina níž?",
+    "en": "Why does water not flow back to where the sea is lower?"
    },
    "a": [
     {
@@ -2970,8 +2970,8 @@
   },
   {
    "q": {
-    "cs": "Loď pluje od okraje důlku do středu. Co pozná posádka?",
-    "en": "A ship sails from the edge of the dent to its middle. What does the crew notice?"
+    "cs": "Loď pluje z okraje tohohle místa do středu. Co pozná posádka?",
+    "en": "A ship sails from the edge of this area to its middle. What does the crew notice?"
    },
    "a": [
     {
@@ -2994,8 +2994,8 @@
   },
   {
    "q": {
-    "cs": "Důlek vyšel v počítači, jen když pod oceán stoupala horká hornina. Co z toho plyne?",
-    "en": "The dent appeared in the computer only when hot rock rose under the ocean. What does that tell us?"
+    "cs": "Nižší hladina vyšla v počítači, jen když pod oceán stoupala horká hornina. Co z toho plyne?",
+    "en": "The lower sea appeared in the computer only when hot rock rose under the ocean. What does that tell us?"
    },
    "a": [
     {
@@ -3012,8 +3012,8 @@
     }
    ],
    "proc": {
-    "cs": "Počítač ukazuje, co by důlek mohlo způsobit. Není to ale totéž co změřit, co pod oceánem opravdu je.",
-    "en": "The computer shows what could cause the dent. That is not the same as measuring what is really under the ocean."
+    "cs": "Počítač ukazuje, co by nižší hladinu mohlo způsobit. Není to ale totéž co změřit, co pod oceánem opravdu je.",
+    "en": "The computer shows what could cause the lower sea. That is not the same as measuring what is really under the ocean."
    }
   },
   {
