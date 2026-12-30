@@ -1,0 +1,4547 @@
+{
+ "id": "casiquiare",
+ "datum": "2027-01-07",
+ "styl": "skicak",
+ "znak": {
+  "typ": "jmeno",
+  "dily": [
+   [
+    "krivka",
+    "#5ab8ff",
+    [
+     [
+      0.9,
+      0.6
+     ],
+     [
+      0.2,
+      0.35
+     ],
+     [
+      -0.9,
+      0.6
+     ]
+    ],
+    0.26
+   ],
+   [
+    "krivka",
+    "#5ab8ff",
+    [
+     [
+      0.2,
+      0.35
+     ],
+     [
+      0.05,
+      -0.2
+     ],
+     [
+      0.15,
+      -0.85
+     ]
+    ],
+    0.2
+   ]
+  ]
+ },
+ "obor": {
+  "cs": "Země a zeměpis",
+  "en": "Earth and geography"
+ },
+ "barvy": {
+  "pozadi": "#062b2f",
+  "pozadi2": "#0f5a4e",
+  "akcent": "#7fe0b0"
+ },
+ "titul": {
+  "cs": "Řeka, která neměla existovat",
+  "en": "The river that should not exist"
+ },
+ "uvod": {
+  "cs": "V květnu 1800 pluli Alexander von Humboldt a Aimé Bonpland deset dní po řece Casiquiare. Slavný zeměpisec Buache přitom tvrdil, že nic takového není.",
+  "en": "In May 1800 Alexander von Humboldt and Aimé Bonpland spent ten days on the river Casiquiare. The famous geographer Buache had insisted that no such thing was there."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Dvě velké řeky dělí vyvýšené místo. Jak se voda z Orinoka dostala k Amazonce?",
+   "en": "High ground separates two great rivers. How did water from the Orinoco reach the Amazon?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Při povodních přetekla nízkou rovinu",
+     "en": "It spilled over a low plain in floods"
+    }
+   },
+   {
+    "t": {
+     "cs": "Lidé tam vykopali kanál pro lodě",
+     "en": "People dug a canal there for ships"
+    },
+    "proc": {
+     "cs": "Casiquiare se někdy říká kanál, vznikla ale sama. Místní lidé o ní věděli už před příchodem Španělů.",
+     "en": "The Casiquiare is sometimes called a canal, but it formed by itself. Local people knew it before the Spanish came."
+    }
+   },
+   {
+    "t": {
+     "cs": "Teče jeskyní pod vysokými horami",
+     "en": "It runs through a cave under high mountains"
+    },
+    "proc": {
+     "cs": "Hory tam nejsou, byly jen na mapách. Řeka teče celou cestu pod širým nebem.",
+     "en": "There are no mountains there, only on old maps. The river runs in the open all the way."
+    }
+   },
+   {
+    "t": {
+     "cs": "Amazonka ji přitáhla svou velikostí",
+     "en": "The huge Amazon pulled it in"
+    },
+    "proc": {
+     "cs": "Velikost řeky vodu nepřitahuje. Rozhoduje jen to, kudy vede cesta z kopce.",
+     "en": "The size of a river does not pull water. Only the way downhill matters."
+    }
+   },
+   {
+    "t": {
+     "cs": "Moře tlačí Orinoko zpátky do země",
+     "en": "The sea pushes the Orinoco back inland"
+    },
+    "proc": {
+     "cs": "Místo, kde se řeka dělí, je od moře přes tisíc kilometrů. Tak daleko příliv nedosáhne.",
+     "en": "The place where the river splits is far inland. The tide does not reach that far."
+    }
+   },
+   {
+    "t": {
+     "cs": "Voda tam teče do kopce",
+     "en": "Water flows uphill there"
+    },
+    "proc": {
+     "cs": "Voda teče vždycky z kopce. Od Orinoka k Rio Negro klesne koryto asi o 21 metrů.",
+     "en": "Water always flows downhill. From the Orinoco to the Rio Negro the channel drops about 21 metres."
+    }
+   }
+  ],
+  "odpoved": {
+   "cs": "Obě řeky tu dělí jen nízká rovina. Voda ji při povodních nejspíš přetekla a časem si v ní vyhloubila koryto.",
+   "en": "Only a low plain separates the two rivers here. Water most likely spilled over it in floods and in time cut a channel."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Casiquiare odvádí asi čtvrtinu vody horního Orinoka do povodí Amazonky.",
+   "en": "The Casiquiare carries about a quarter of the upper Orinoco’s water into the Amazon basin."
+  },
+  {
+   "cs": "Voda nejspíš při povodních přetekla nízké rozvodí a vyhloubila si koryto.",
+   "en": "Water most likely spilled over a low divide in floods and cut itself a channel."
+  },
+  {
+   "cs": "Podle studie z roku 2018 Amazonka časem získá celý horní tok Orinoka.",
+   "en": "A 2018 study says the Amazon will in time take over the whole upper Orinoco."
+  }
+ ],
+ "nakres": {
+  "kresba": {
+   "prvky": {
+    "pa": {
+     "typ": "palma",
+     "pos": [
+      -2.45,
+      -0.55
+     ],
+     "m": 1.35,
+     "kolebani": 2,
+     "vrstva": 1,
+     "videt": 1
+    },
+    "pb": {
+     "typ": "palma",
+     "pos": [
+      2.5,
+      -0.5
+     ],
+     "m": 1.15,
+     "kolebani": -2,
+     "vrstva": 1,
+     "videt": 1
+    },
+    "br": {
+     "typ": "kopce",
+     "pos": [
+      0,
+      -0.45
+     ],
+     "vlna": 0.08,
+     "delka": 1,
+     "barva": "#5bbf74",
+     "videt": 1,
+     "vrstva": 0.5
+    },
+    "mo": {
+     "typ": "more",
+     "pos": [
+      0,
+      -1.0
+     ],
+     "vlna": 0.07,
+     "delka": 1,
+     "barva": "#8fd3ff",
+     "videt": 1,
+     "vrstva": 3
+    },
+    "ka": {
+     "typ": "kanoe",
+     "dily": [
+      [
+       "tvar",
+       "#b98a5a",
+       [
+        [
+         -2.1,
+         0.42
+        ],
+        [
+         -1.6,
+         -0.18
+        ],
+        [
+         1.6,
+         -0.18
+        ],
+        [
+         2.1,
+         0.42
+        ],
+        [
+         1.5,
+         0.18
+        ],
+        [
+         -1.5,
+         0.18
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#8a5a34",
+       [
+        [
+         -1.35,
+         0.0
+        ],
+        [
+         1.35,
+         0.0
+        ]
+       ],
+       0.05
+      ]
+     ],
+     "pos": [
+      0,
+      -0.85
+     ],
+     "m": 1.05,
+     "vznaseni": 0.05,
+     "kolebani": 1,
+     "videt": 1,
+     "vrstva": 2.6
+    },
+    "m1": {
+     "typ": "clovek",
+     "pos": [
+      -0.6,
+      -0.85
+     ],
+     "m": 1.15,
+     "barva": "#5ab8ff",
+     "videt": 1,
+     "vrstva": 2.5,
+     "vznaseni": 0.05
+    },
+    "m2": {
+     "typ": "clovek",
+     "pos": [
+      0.55,
+      -0.85
+     ],
+     "m": 1.15,
+     "barva": "#5fcb6d",
+     "videt": 1,
+     "vrstva": 2.5,
+     "vznaseni": 0.05
+    },
+    "ve": {
+     "typ": "veslo",
+     "dily": [
+      [
+       "cara",
+       "#8a5a34",
+       [
+        [
+         0,
+         0.9
+        ],
+        [
+         0.5,
+         -0.75
+        ]
+       ],
+       0.08
+      ],
+      [
+       "hladky",
+       "#8a5a34",
+       [
+        [
+         0.42,
+         -0.6
+        ],
+        [
+         0.62,
+         -0.65
+        ],
+        [
+         0.78,
+         -1.15
+        ],
+        [
+         0.56,
+         -1.15
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      0.95,
+      -0.55
+     ],
+     "videt": 1,
+     "vrstva": 2.8,
+     "kolebani": 8
+    },
+    "ko": {
+     "typ": "komar",
+     "dily": [
+      [
+       "hladky",
+       "#dfe8ff",
+       [
+        [
+         0.02,
+         0.03
+        ],
+        [
+         -0.12,
+         0.2
+        ],
+        [
+         -0.24,
+         0.2
+        ],
+        [
+         -0.16,
+         0.06
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#dfe8ff",
+       [
+        [
+         0.05,
+         0.03
+        ],
+        [
+         0.0,
+         0.24
+        ],
+        [
+         0.12,
+         0.24
+        ],
+        [
+         0.13,
+         0.05
+        ]
+       ]
+      ],
+      [
+       "elipsa",
+       "#1b2559",
+       -0.05,
+       0,
+       0.17,
+       0.045
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.15,
+       0.01,
+       0.06
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.18,
+         0
+        ],
+        [
+         0.32,
+         -0.09
+        ]
+       ],
+       0.022
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         -0.03
+        ],
+        [
+         0.04,
+         -0.14
+        ]
+       ],
+       0.018
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.09,
+         -0.03
+        ],
+        [
+         -0.12,
+         -0.14
+        ]
+       ],
+       0.018
+      ]
+     ],
+     "pos": [
+      0,
+      0.05
+     ],
+     "kopie": [
+      [
+       -1.9,
+       1.55
+      ],
+      [
+       -1.05,
+       2.0
+      ],
+      [
+       -0.1,
+       1.7
+      ],
+      [
+       0.85,
+       2.05
+      ],
+      [
+       1.75,
+       1.6
+      ],
+      [
+       -1.45,
+       1.15,
+       0.8
+      ],
+      [
+       1.35,
+       1.2,
+       0.8
+      ]
+     ],
+     "vznaseni": 0.12,
+     "videt": 1,
+     "vrstva": 5
+    },
+    "ze": {
+     "typ": "zeme",
+     "pos": [
+      0,
+      0
+     ],
+     "r": 13.2,
+     "lon": -60.5,
+     "lat": 2.6,
+     "barva": "#8fd3ff",
+     "pevnina": "#a9dca4",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "oh": {
+     "typ": "cara",
+     "body": [
+      [
+       -0.69,
+       -0.068
+      ],
+      [
+       -0.92,
+       0.024
+      ],
+      [
+       -1.236,
+       0.127
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.09,
+     "barva": "#2f7fd6",
+     "vrstva": 2,
+     "videt": 0
+    },
+    "od": {
+     "typ": "cara",
+     "body": [
+      [
+       -1.236,
+       0.127
+      ],
+      [
+       -1.514,
+       0.303
+      ],
+      [
+       -1.624,
+       0.695
+      ],
+      [
+       -1.46,
+       1.062
+      ],
+      [
+       -1.163,
+       1.164
+      ],
+      [
+       -0.707,
+       1.266
+      ],
+      [
+       -0.114,
+       1.426
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.11,
+     "barva": "#2f7fd6",
+     "vrstva": 2,
+     "videt": 0
+    },
+    "ne": {
+     "typ": "cara",
+     "body": [
+      [
+       -1.516,
+       -0.134
+      ],
+      [
+       -1.494,
+       -0.457
+      ],
+      [
+       -1.082,
+       -0.689
+      ],
+      [
+       -0.438,
+       -0.874
+      ],
+      [
+       0.115,
+       -1.311
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.1,
+     "barva": "#2f7fd6",
+     "vrstva": 2,
+     "videt": 0
+    },
+    "am": {
+     "typ": "cara",
+     "body": [
+      [
+       -2.151,
+       -1.509
+      ],
+      [
+       -1.607,
+       -1.192
+      ],
+      [
+       -0.804,
+       -1.424
+      ],
+      [
+       0.115,
+       -1.311
+      ],
+      [
+       1.149,
+       -1.148
+      ],
+      [
+       1.882,
+       -0.938
+      ],
+      [
+       2.36,
+       -0.658
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.15,
+     "barva": "#2f7fd6",
+     "vrstva": 2,
+     "videt": 0
+    },
+    "ca": {
+     "typ": "cara",
+     "body": [
+      [
+       -1.236,
+       0.127
+      ],
+      [
+       -1.31,
+       0.003
+      ],
+      [
+       -1.516,
+       -0.134
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12,
+     "barva": "#ff4a5f",
+     "vrstva": 2,
+     "videt": 0
+    },
+    "p1": {
+     "typ": "proud",
+     "body": [
+      [
+       -0.69,
+       -0.068
+      ],
+      [
+       -0.92,
+       0.024
+      ],
+      [
+       -1.236,
+       0.127
+      ],
+      [
+       -1.514,
+       0.303
+      ],
+      [
+       -1.624,
+       0.695
+      ],
+      [
+       -1.46,
+       1.062
+      ],
+      [
+       -1.163,
+       1.164
+      ],
+      [
+       -0.707,
+       1.266
+      ],
+      [
+       -0.114,
+       1.426
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.085,
+     "barva": "#d8efff",
+     "vrstva": 4,
+     "videt": 0,
+     "postup": 0.02
+    },
+    "p2": {
+     "typ": "proud",
+     "body": [
+      [
+       -1.236,
+       0.127
+      ],
+      [
+       -1.31,
+       0.003
+      ],
+      [
+       -1.516,
+       -0.134
+      ],
+      [
+       -1.494,
+       -0.457
+      ],
+      [
+       -1.082,
+       -0.689
+      ],
+      [
+       -0.438,
+       -0.874
+      ],
+      [
+       0.115,
+       -1.311
+      ],
+      [
+       1.149,
+       -1.148
+      ],
+      [
+       1.882,
+       -0.938
+      ],
+      [
+       2.36,
+       -0.658
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.095,
+     "barva": "#ffb3bd",
+     "vrstva": 4.5,
+     "videt": 0,
+     "postup": 0.02
+    },
+    "k2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       16.3,
+       -0.5
+      ],
+      [
+       16.9,
+       -0.85
+      ],
+      [
+       17.8,
+       -0.85
+      ],
+      [
+       19.0,
+       0.35
+      ],
+      [
+       20,
+       1.25
+      ],
+      [
+       21,
+       0.35
+      ],
+      [
+       22.2,
+       -0.85
+      ],
+      [
+       23.1,
+       -0.85
+      ],
+      [
+       23.7,
+       -0.5
+      ],
+      [
+       23.7,
+       -4.6
+      ],
+      [
+       16.3,
+       -4.6
+      ]
+     ],
+     "barva": "#a9dca4",
+     "rovne": 1,
+     "vrstva": 2,
+     "videt": 0
+    },
+    "v2a": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       16.3,
+       -0.62
+      ],
+      [
+       17.95,
+       -0.62
+      ],
+      [
+       17.95,
+       -1.2
+      ],
+      [
+       16.3,
+       -1.2
+      ]
+     ],
+     "barva": "#8fd3ff",
+     "rovne": 1,
+     "vrstva": 1,
+     "videt": 0
+    },
+    "v2b": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       22.0,
+       -0.62
+      ],
+      [
+       23.7,
+       -0.62
+      ],
+      [
+       23.7,
+       -1.2
+      ],
+      [
+       22.0,
+       -1.2
+      ]
+     ],
+     "barva": "#8fd3ff",
+     "rovne": 1,
+     "vrstva": 1,
+     "videt": 0
+    },
+    "mr": {
+     "typ": "mrak",
+     "pos": [
+      20,
+      2.35
+     ],
+     "m": 1.05,
+     "barva": "#dfe6f5",
+     "videt": 0,
+     "vrstva": 4,
+     "vznaseni": 0.05
+    },
+    "de": {
+     "typ": "kapka",
+     "pos": [
+      20,
+      1.72
+     ],
+     "m": 0.32,
+     "kopie": [
+      [
+       -2.2,
+       0.1
+      ],
+      [
+       -0.75,
+       -0.3
+      ],
+      [
+       0.75,
+       0.1
+      ],
+      [
+       2.2,
+       -0.3
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.05
+    },
+    "ka2": {
+     "typ": "kapka",
+     "pos": [
+      19.5,
+      1.45
+     ],
+     "m": 0.4,
+     "kopie": [
+      [
+       0,
+       0
+      ],
+      [
+       1.45,
+       1.4
+      ],
+      [
+       2.9,
+       2.8
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 3
+    },
+    "kb2": {
+     "typ": "kapka",
+     "pos": [
+      20.5,
+      1.45
+     ],
+     "m": 0.4,
+     "kopie": [
+      [
+       0,
+       0
+      ],
+      [
+       -1.45,
+       1.4
+      ],
+      [
+       -2.9,
+       2.8
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 3
+    },
+    "l3": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       36.3,
+       0.75
+      ],
+      [
+       36.7,
+       0.3
+      ],
+      [
+       37.2,
+       -1.2
+      ],
+      [
+       38.5,
+       -1.2
+      ],
+      [
+       39.2,
+       -0.12
+      ],
+      [
+       40,
+       -0.06
+      ],
+      [
+       40.7,
+       -0.25
+      ],
+      [
+       41.8,
+       -1.65
+      ],
+      [
+       43.0,
+       -1.65
+      ],
+      [
+       43.3,
+       -1.0
+      ],
+      [
+       43.7,
+       -0.7
+      ],
+      [
+       43.7,
+       -4.6
+      ],
+      [
+       36.3,
+       -4.6
+      ]
+     ],
+     "barva": "#a9dca4",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0
+    },
+    "w3": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       36.3,
+       -0.62
+      ],
+      [
+       38.75,
+       -0.62
+      ],
+      [
+       39.0,
+       -0.8
+      ],
+      [
+       39.0,
+       -2.4
+      ],
+      [
+       36.3,
+       -2.4
+      ]
+     ],
+     "barva": "#8fd3ff",
+     "rovne": 1,
+     "vrstva": 2,
+     "videt": 0
+    },
+    "n3": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       41.0,
+       -1.2
+      ],
+      [
+       43.6,
+       -1.2
+      ],
+      [
+       43.6,
+       -2.2
+      ],
+      [
+       41.0,
+       -2.2
+      ]
+     ],
+     "barva": "#8fd3ff",
+     "rovne": 1,
+     "vrstva": 2,
+     "videt": 0
+    },
+    "t3": {
+     "typ": "proud",
+     "body": [
+      [
+       38.8,
+       0.039999999999999994
+      ],
+      [
+       39.9,
+       -0.02
+      ],
+      [
+       40.75,
+       -0.2
+      ],
+      [
+       41.75,
+       -1.2
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.13,
+     "barva": "#5ab8ff",
+     "vrstva": 5,
+     "videt": 0,
+     "postup": 0
+    },
+    "u3a": {
+     "typ": "strom",
+     "vrstva": 5,
+     "videt": 0,
+     "kolebani": 1.5,
+     "pos": [
+      36.75,
+      0.42
+     ],
+     "m": 0.9
+    },
+    "u3b": {
+     "typ": "strom",
+     "vrstva": 5,
+     "videt": 0,
+     "kolebani": 1.5,
+     "pos": [
+      43.4,
+      -0.95
+     ],
+     "m": 0.9
+    },
+    "z5": {
+     "typ": "pozadi",
+     "barva": "#bfe3b4",
+     "videt": 0,
+     "vrstva": 0
+    },
+    "r5a": {
+     "typ": "cara",
+     "body": [
+      [
+       83.6,
+       0.75
+      ],
+      [
+       81.2,
+       0.6
+      ],
+      [
+       79.4,
+       0.95
+      ],
+      [
+       76.4,
+       1.2
+      ]
+     ],
+     "hladka": 1,
+     "tl": 1.0,
+     "barva": "#8fd3ff",
+     "vrstva": 1,
+     "videt": 0
+    },
+    "r5b": {
+     "typ": "cara",
+     "body": [
+      [
+       80.5,
+       0.55
+      ],
+      [
+       80.0,
+       -0.4
+      ],
+      [
+       79.6,
+       -1.3
+      ],
+      [
+       79.3,
+       -4.6
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.62,
+     "barva": "#8fd3ff",
+     "vrstva": 1,
+     "videt": 0
+    },
+    "d6": {
+     "typ": "kapka",
+     "pos": [
+      81.6,
+      0.55
+     ],
+     "m": 0.42,
+     "kopie": [
+      [
+       0,
+       0.55
+      ],
+      [
+       0,
+       -0.55
+      ],
+      [
+       1.1,
+       0.55
+      ],
+      [
+       1.1,
+       -0.55
+      ],
+      [
+       2.2,
+       0.55
+      ],
+      [
+       2.2,
+       -0.55
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.05
+    },
+    "d2": {
+     "typ": "kapka",
+     "pos": [
+      81.1,
+      0.55
+     ],
+     "m": 0.42,
+     "kopie": [
+      [
+       0,
+       0.55
+      ],
+      [
+       0,
+       -0.55
+      ]
+     ],
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.05
+    },
+    "z6": {
+     "typ": "pozadi",
+     "barva": "#bfe3b4",
+     "videt": 0,
+     "vrstva": 0
+    },
+    "e0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       96.6,
+       0.267
+      ],
+      [
+       97.248,
+       0.39
+      ],
+      [
+       97.248,
+       -0.266
+      ],
+      [
+       96.6,
+       -0.293
+      ]
+     ],
+     "barva": "#ecd9a6",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0,
+     "bez": 1
+    },
+    "e1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       97.218,
+       0.39
+      ],
+      [
+       97.866,
+       0.501
+      ],
+      [
+       97.866,
+       -0.278
+      ],
+      [
+       97.218,
+       -0.266
+      ]
+     ],
+     "barva": "#dbc899",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0,
+     "bez": 1
+    },
+    "e2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       97.836,
+       0.501
+      ],
+      [
+       98.485,
+       0.574
+      ],
+      [
+       98.485,
+       -0.343
+      ],
+      [
+       97.836,
+       -0.278
+      ]
+     ],
+     "barva": "#c9b68b",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0,
+     "bez": 1
+    },
+    "e3": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       98.455,
+       0.574
+      ],
+      [
+       99.103,
+       0.605
+      ],
+      [
+       99.103,
+       -0.46
+      ],
+      [
+       98.455,
+       -0.343
+      ]
+     ],
+     "barva": "#b8a47e",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0,
+     "bez": 1
+    },
+    "e4": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       99.073,
+       0.605
+      ],
+      [
+       99.721,
+       0.61
+      ],
+      [
+       99.721,
+       -0.61
+      ],
+      [
+       99.073,
+       -0.46
+      ]
+     ],
+     "barva": "#a69371",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0,
+     "bez": 1
+    },
+    "e5": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       99.691,
+       0.61
+      ],
+      [
+       100.339,
+       0.618
+      ],
+      [
+       100.339,
+       -0.763
+      ],
+      [
+       99.691,
+       -0.61
+      ]
+     ],
+     "barva": "#958264",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0,
+     "bez": 1
+    },
+    "e6": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       100.309,
+       0.618
+      ],
+      [
+       100.957,
+       0.659
+      ],
+      [
+       100.957,
+       -0.89
+      ],
+      [
+       100.309,
+       -0.763
+      ]
+     ],
+     "barva": "#847056",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0,
+     "bez": 1
+    },
+    "e7": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       100.927,
+       0.659
+      ],
+      [
+       101.575,
+       0.748
+      ],
+      [
+       101.575,
+       -0.972
+      ],
+      [
+       100.927,
+       -0.89
+      ]
+     ],
+     "barva": "#725f49",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0,
+     "bez": 1
+    },
+    "e8": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       101.545,
+       0.748
+      ],
+      [
+       102.194,
+       0.886
+      ],
+      [
+       102.194,
+       -1.01
+      ],
+      [
+       101.545,
+       -0.972
+      ]
+     ],
+     "barva": "#614d3c",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0,
+     "bez": 1
+    },
+    "e9": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       102.164,
+       0.886
+      ],
+      [
+       102.812,
+       1.05
+      ],
+      [
+       102.812,
+       -1.026
+      ],
+      [
+       102.164,
+       -1.01
+      ]
+     ],
+     "barva": "#4f3c2e",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0,
+     "bez": 1
+    },
+    "e10": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       102.782,
+       1.05
+      ],
+      [
+       103.43,
+       1.212
+      ],
+      [
+       103.43,
+       -1.048
+      ],
+      [
+       102.782,
+       -1.026
+      ]
+     ],
+     "barva": "#3e2a21",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 0,
+     "bez": 1
+    },
+    "pr0": {
+     "typ": "proud",
+     "body": [
+      [
+       98.9,
+       2.4
+      ],
+      [
+       98.8,
+       1.4
+      ],
+      [
+       99.2,
+       0.45
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12,
+     "barva": "#4a3226",
+     "vrstva": 2.5,
+     "videt": 0,
+     "rychlost": 0.35
+    },
+    "pr1": {
+     "typ": "proud",
+     "body": [
+      [
+       100.7,
+       -2.4
+      ],
+      [
+       100.5,
+       -1.5
+      ],
+      [
+       100.9,
+       -0.7
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12,
+     "barva": "#4a3226",
+     "vrstva": 2.5,
+     "videt": 0,
+     "rychlost": 0.35
+    },
+    "pr2": {
+     "typ": "proud",
+     "body": [
+      [
+       101.6,
+       2.4
+      ],
+      [
+       101.7,
+       1.6
+      ],
+      [
+       102.1,
+       0.85
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12,
+     "barva": "#4a3226",
+     "vrstva": 2.5,
+     "videt": 0,
+     "rychlost": 0.35
+    },
+    "t6": {
+     "typ": "strom",
+     "vrstva": 5,
+     "videt": 0,
+     "kolebani": 1.5,
+     "pos": [
+      97.5,
+      0.75
+     ],
+     "m": 0.7,
+     "kopie": [
+      [
+       0,
+       0
+      ],
+      [
+       0.95,
+       0.75,
+       0.9
+      ],
+      [
+       3.3,
+       0.95
+      ],
+      [
+       4.2,
+       1.6,
+       0.9
+      ],
+      [
+       6.7,
+       1.0
+      ],
+      [
+       0.4,
+       -3.6
+      ],
+      [
+       1.7,
+       -3.9,
+       1.1
+      ],
+      [
+       3.0,
+       -3.5
+      ],
+      [
+       6.6,
+       -4.6
+      ]
+     ]
+    },
+    "lo6": {
+     "typ": "kanoe",
+     "dily": [
+      [
+       "tvar",
+       "#b98a5a",
+       [
+        [
+         -2.1,
+         0.42
+        ],
+        [
+         -1.6,
+         -0.18
+        ],
+        [
+         1.6,
+         -0.18
+        ],
+        [
+         2.1,
+         0.42
+        ],
+        [
+         1.5,
+         0.18
+        ],
+        [
+         -1.5,
+         0.18
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#8a5a34",
+       [
+        [
+         -1.35,
+         0.0
+        ],
+        [
+         1.35,
+         0.0
+        ]
+       ],
+       0.05
+      ]
+     ],
+     "pos": [
+      99.4,
+      -0.02
+     ],
+     "m": 0.3,
+     "videt": 0,
+     "vrstva": 4,
+     "vznaseni": 0.03,
+     "kolebani": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0.35,
+     5.9,
+     5.0
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "pa": {
+       "videt": 0
+      },
+      "pb": {
+       "videt": 0
+      },
+      "br": {
+       "videt": 0
+      },
+      "mo": {
+       "videt": 0
+      },
+      "ka": {
+       "videt": 0
+      },
+      "m1": {
+       "videt": 0
+      },
+      "m2": {
+       "videt": 0
+      },
+      "ve": {
+       "videt": 0
+      },
+      "ko": {
+       "videt": 0
+      },
+      "ze": {
+       "videt": 1
+      },
+      "oh": {
+       "videt": 1
+      },
+      "od": {
+       "videt": 1
+      },
+      "ne": {
+       "videt": 1
+      },
+      "am": {
+       "videt": 1
+      },
+      "ca": {
+       "videt": 1
+      },
+      "p1": {
+       "videt": 1
+      },
+      "p2": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Pusť vodu",
+       "en": "Let the water run"
+      },
+      "zmeny": {
+       "p1": {
+        "postup": 1
+       },
+       "p2": {
+        "postup": 1
+       }
+      },
+      "tempo": 3.5
+     },
+     "kamera": [
+      0,
+      0.1,
+      5.9,
+      5.0
+     ]
+    },
+    {
+     "zmeny": {
+      "ze": {
+       "videt": 0
+      },
+      "oh": {
+       "videt": 0
+      },
+      "od": {
+       "videt": 0
+      },
+      "ne": {
+       "videt": 0
+      },
+      "am": {
+       "videt": 0
+      },
+      "ca": {
+       "videt": 0
+      },
+      "p1": {
+       "videt": 0
+      },
+      "p2": {
+       "videt": 0
+      },
+      "k2": {
+       "videt": 1
+      },
+      "v2a": {
+       "videt": 1
+      },
+      "v2b": {
+       "videt": 1
+      },
+      "mr": {
+       "videt": 1
+      },
+      "de": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Spusť déšť",
+       "en": "Make it rain"
+      },
+      "zmeny": {
+       "ka2": {
+        "videt": 1,
+        "pos": [
+         17.75,
+         -0.35
+        ]
+       },
+       "kb2": {
+        "videt": 1,
+        "pos": [
+         22.25,
+         -0.35
+        ]
+       }
+      },
+      "tempo": 2.4
+     },
+     "kamera": [
+      20,
+      0.62,
+      6.6,
+      5.3
+     ]
+    },
+    {
+     "zmeny": {
+      "k2": {
+       "videt": 0
+      },
+      "v2a": {
+       "videt": 0
+      },
+      "v2b": {
+       "videt": 0
+      },
+      "mr": {
+       "videt": 0
+      },
+      "de": {
+       "videt": 0
+      },
+      "ka2": {
+       "videt": 0
+      },
+      "kb2": {
+       "videt": 0
+      },
+      "l3": {
+       "videt": 1
+      },
+      "w3": {
+       "videt": 1
+      },
+      "n3": {
+       "videt": 1
+      },
+      "u3a": {
+       "videt": 1
+      },
+      "u3b": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Zvedni hladinu",
+       "en": "Raise the water"
+      },
+      "zmeny": {
+       "w3": {
+        "body": [
+         [
+          36.3,
+          0.12
+         ],
+         [
+          39.95,
+          0.12
+         ],
+         [
+          40.2,
+          -0.05
+         ],
+         [
+          40.2,
+          -2.4
+         ],
+         [
+          36.3,
+          -2.4
+         ]
+        ]
+       },
+       "t3": {
+        "videt": 1,
+        "postup": 1
+       }
+      },
+      "tempo": 2.6
+     },
+     "kamera": [
+      40,
+      -0.35,
+      6.8,
+      5.0
+     ]
+    },
+    {
+     "zmeny": {
+      "l3": {
+       "body": [
+        [
+         36.3,
+         0.75
+        ],
+        [
+         36.7,
+         0.3
+        ],
+        [
+         37.2,
+         -1.2
+        ],
+        [
+         38.5,
+         -1.2
+        ],
+        [
+         39.2,
+         -0.75
+        ],
+        [
+         40,
+         -0.69
+        ],
+        [
+         40.7,
+         -1.0
+        ],
+        [
+         41.8,
+         -1.65
+        ],
+        [
+         43.0,
+         -1.65
+        ],
+        [
+         43.3,
+         -1.0
+        ],
+        [
+         43.7,
+         -0.7
+        ],
+        [
+         43.7,
+         -4.6
+        ],
+        [
+         36.3,
+         -4.6
+        ]
+       ]
+      },
+      "w3": {
+       "body": [
+        [
+         36.3,
+         -0.45
+        ],
+        [
+         39.9,
+         -0.45
+        ],
+        [
+         40.15,
+         -0.6
+        ],
+        [
+         40.15,
+         -2.4
+        ],
+        [
+         36.3,
+         -2.4
+        ]
+       ]
+      },
+      "t3": {
+       "videt": 1,
+       "postup": 1,
+       "body": [
+        [
+         38.8,
+         -0.52
+        ],
+        [
+         39.9,
+         -0.58
+        ],
+        [
+         40.75,
+         -0.85
+        ],
+        [
+         41.75,
+         -1.2
+        ]
+       ],
+       "tl": 0.12
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Nech ji hloubit",
+       "en": "Let it dig"
+      },
+      "zmeny": {
+       "l3": {
+        "body": [
+         [
+          36.3,
+          0.75
+         ],
+         [
+          36.7,
+          0.3
+         ],
+         [
+          37.2,
+          -1.2
+         ],
+         [
+          38.5,
+          -1.2
+         ],
+         [
+          39.2,
+          -1.15
+         ],
+         [
+          40,
+          -1.0899999999999999
+         ],
+         [
+          40.7,
+          -1.4
+         ],
+         [
+          41.8,
+          -1.65
+         ],
+         [
+          43.0,
+          -1.65
+         ],
+         [
+          43.3,
+          -1.0
+         ],
+         [
+          43.7,
+          -0.7
+         ],
+         [
+          43.7,
+          -4.6
+         ],
+         [
+          36.3,
+          -4.6
+         ]
+        ]
+       },
+       "w3": {
+        "body": [
+         [
+          36.3,
+          -0.45
+         ],
+         [
+          40.1,
+          -0.45
+         ],
+         [
+          40.35,
+          -0.9
+         ],
+         [
+          40.35,
+          -2.4
+         ],
+         [
+          36.3,
+          -2.4
+         ]
+        ]
+       },
+       "n3": {
+        "body": [
+         [
+          40.2,
+          -1.2
+         ],
+         [
+          43.6,
+          -1.2
+         ],
+         [
+          43.6,
+          -2.2
+         ],
+         [
+          40.2,
+          -2.2
+         ]
+        ]
+       },
+       "t3": {
+        "body": [
+         [
+          38.8,
+          -0.8600000000000001
+         ],
+         [
+          39.9,
+          -0.92
+         ],
+         [
+          40.75,
+          -1.15
+         ],
+         [
+          41.75,
+          -1.2
+         ]
+        ],
+        "tl": 0.21
+       }
+      },
+      "tempo": 2.8
+     },
+     "kamera": [
+      40,
+      -0.35,
+      6.8,
+      5.0
+     ]
+    },
+    {
+     "zmeny": {
+      "l3": {
+       "videt": 0
+      },
+      "w3": {
+       "videt": 0
+      },
+      "n3": {
+       "videt": 0
+      },
+      "u3a": {
+       "videt": 0
+      },
+      "u3b": {
+       "videt": 0
+      },
+      "t3": {
+       "videt": 0
+      },
+      "z5": {
+       "videt": 1
+      },
+      "r5a": {
+       "videt": 1
+      },
+      "r5b": {
+       "videt": 1
+      },
+      "d6": {
+       "videt": 1
+      },
+      "d2": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Rozděl vodu",
+       "en": "Split the water"
+      },
+      "zmeny": {
+       "d6": {
+        "pos": [
+         77.35,
+         1.0
+        ]
+       },
+       "d2": {
+        "pos": [
+         79.5,
+         -1.7
+        ]
+       }
+      },
+      "tempo": 2.4
+     },
+     "kamera": [
+      80,
+      -0.25,
+      6.4,
+      5.2
+     ]
+    },
+    {
+     "zmeny": {
+      "z5": {
+       "videt": 0
+      },
+      "r5a": {
+       "videt": 0
+      },
+      "r5b": {
+       "videt": 0
+      },
+      "d6": {
+       "videt": 0
+      },
+      "d2": {
+       "videt": 0
+      },
+      "z6": {
+       "videt": 1
+      },
+      "t6": {
+       "videt": 1
+      },
+      "lo6": {
+       "videt": 1
+      },
+      "e0": {
+       "videt": 1
+      },
+      "e1": {
+       "videt": 1
+      },
+      "e2": {
+       "videt": 1
+      },
+      "e3": {
+       "videt": 1
+      },
+      "e4": {
+       "videt": 1
+      },
+      "e5": {
+       "videt": 1
+      },
+      "e6": {
+       "videt": 1
+      },
+      "e7": {
+       "videt": 1
+      },
+      "e8": {
+       "videt": 1
+      },
+      "e9": {
+       "videt": 1
+      },
+      "e10": {
+       "videt": 1
+      },
+      "pr0": {
+       "videt": 1
+      },
+      "pr1": {
+       "videt": 1
+      },
+      "pr2": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      100,
+      0,
+      6.2,
+      4.9
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "Orinoko",
+      "en": "Orinoco"
+     },
+     "u": [
+      -0.35,
+      0.95
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "Amazonka",
+      "en": "Amazon"
+     },
+     "u": [
+      1.15,
+      -1.75
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "Casiquiare",
+      "en": "Casiquiare"
+     },
+     "u": [
+      -2.15,
+      0.42
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "rozvodí",
+      "en": "divide"
+     },
+     "u": [
+      20,
+      0.5
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "jedna řeka",
+      "en": "one river"
+     },
+     "u": [
+      17.1,
+      -1.5
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "druhá řeka",
+      "en": "other river"
+     },
+     "u": [
+      22.9,
+      -1.5
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "Orinoko",
+      "en": "Orinoco"
+     },
+     "u": [
+      37.7,
+      -1.75
+     ],
+     "od": 2,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "Rio Negro",
+      "en": "Rio Negro"
+     },
+     "u": [
+      42.45,
+      -2.15
+     ],
+     "od": 2,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "nízké rozvodí",
+      "en": "low divide"
+     },
+     "u": [
+      40.0,
+      0.55
+     ],
+     "od": 2,
+     "do": 2,
+     "jen": 0
+    },
+    {
+     "text": {
+      "cs": "povodeň",
+      "en": "flood"
+     },
+     "u": [
+      40.2,
+      0.75
+     ],
+     "od": 2,
+     "do": 2,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "koryto",
+      "en": "channel"
+     },
+     "u": [
+      40.4,
+      -0.1
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "horní Orinoko",
+      "en": "upper Orinoco"
+     },
+     "u": [
+      82.4,
+      1.75
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "Casiquiare",
+      "en": "Casiquiare"
+     },
+     "u": [
+      80.95,
+      -1.75
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "dál k moři",
+      "en": "on to the sea"
+     },
+     "u": [
+      77.5,
+      2.0
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "začátek",
+      "en": "start"
+     },
+     "u": [
+      97.75,
+      -0.7
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "konec",
+      "en": "end"
+     },
+     "u": [
+      102.3,
+      -1.5
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "přítok z pralesa",
+      "en": "forest stream"
+     },
+     "u": [
+      100.2,
+      2.15
+     ],
+     "od": 5,
+     "do": 5
+    }
+   ]
+  },
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Na jihu Venezuely se z Orinoka odděluje Casiquiare. Přes Rio Negro doteče do Amazonky.",
+     "en": "In southern Venezuela the Casiquiare splits off from the Orinoco. Through the Rio Negro it reaches the Amazon."
+    },
+    "lenoch": {
+     "cs": "Orinoko se dělí: část vody teče až do Amazonky.",
+     "en": "The Orinoco splits: some of its water flows to the Amazon."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Tak to obvykle není. Mezi řekami bývá rozvodí (vyvýšené místo) a déšť z každé strany teče do jiné řeky.",
+     "en": "That is unusual. Between rivers there is normally a divide (high ground), and rain on each side runs to a different river."
+    },
+    "lenoch": {
+     "cs": "Řeky obvykle dělí kopec. Každá strana má svou vodu.",
+     "en": "Rivers are normally separated by a hill. Each side keeps its own water."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Tady je rozvodí skoro rovné. Když se Orinoko rozvodnilo, voda ho nejspíš přetekla.",
+     "en": "Here the divide is almost flat. When the Orinoco flooded, water most likely spilled over it."
+    },
+    "lenoch": {
+     "cs": "Tady je mezi nimi rovina. Při povodni ji voda přetekla.",
+     "en": "Here there is a plain. In a flood, water spilled across it."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Voda si vyhloubila koryto, které už nevysychá. K Rio Negro je víc než dvakrát větší spád, a tak hloubí dál.",
+     "en": "The water cut a channel that no longer dries out. The way to the Rio Negro is more than twice as steep, so it keeps digging."
+    },
+    "lenoch": {
+     "cs": "Voda si vyhloubila koryto a teče jím pořád.",
+     "en": "The water cut a channel and has kept flowing."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Z osmi kapek horního Orinoka odtečou tudy zhruba dvě. Podíl se během roku mění.",
+     "en": "Of eight drops of the upper Orinoco, about two leave this way. The share changes during the year."
+    },
+    "lenoch": {
+     "cs": "Tudy odtéká asi čtvrtina vody horního Orinoka.",
+     "en": "About a quarter of the upper Orinoco leaves this way."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Casiquiare cestou změní barvu. Přítoky do ní přinášejí tmavou kyselou vodu ze zbytků rostlin.",
+     "en": "The Casiquiare changes colour on the way. Side streams bring dark, acidic water from decaying plants."
+    },
+    "lenoch": {
+     "cs": "Cestou řeka ztmavne, přítoky nosí vodu z pralesa.",
+     "en": "The river darkens as forest streams join it."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Hory jen na papíře",
+    "en": "Mountains on paper only"
+   },
+   "p": [
+    {
+     "cs": "Buache věřil, že velké řeky vždycky dělí hory. Nakreslil je proto i sem a spojení řek označil za „zeměpisnou zrůdnost“.",
+     "en": "Buache believed that mountains always separate great rivers. So he drew some here too, and called the link between the rivers a “geographical monstrosity”."
+    },
+    {
+     "cs": "Jezuita Manuel Román přitom o spojení podal zprávu už v roce 1744. Vědci to ale úplně uznali, až když tudy proplul Humboldt.",
+     "en": "Yet the Jesuit Manuel Román had reported the link back in 1744. Scientists fully accepted it only once Humboldt had travelled the river."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0.35,
+     6.6,
+     4.3
+    ],
+    "prvky": {
+     "pa": {
+      "typ": "palma",
+      "pos": [
+       -2.45,
+       -0.55
+      ],
+      "m": 1.35,
+      "kolebani": 2,
+      "vrstva": 1,
+      "videt": 1
+     },
+     "pb": {
+      "typ": "palma",
+      "pos": [
+       2.5,
+       -0.5
+      ],
+      "m": 1.15,
+      "kolebani": -2,
+      "vrstva": 1,
+      "videt": 1
+     },
+     "br": {
+      "typ": "kopce",
+      "pos": [
+       0,
+       -0.45
+      ],
+      "vlna": 0.08,
+      "delka": 1,
+      "barva": "#5bbf74",
+      "videt": 1,
+      "vrstva": 0.5
+     },
+     "mo": {
+      "typ": "more",
+      "pos": [
+       0,
+       -1.0
+      ],
+      "vlna": 0.07,
+      "delka": 1,
+      "barva": "#8fd3ff",
+      "videt": 1,
+      "vrstva": 3
+     },
+     "ka": {
+      "typ": "kanoe",
+      "dily": [
+       [
+        "tvar",
+        "#b98a5a",
+        [
+         [
+          -2.1,
+          0.42
+         ],
+         [
+          -1.6,
+          -0.18
+         ],
+         [
+          1.6,
+          -0.18
+         ],
+         [
+          2.1,
+          0.42
+         ],
+         [
+          1.5,
+          0.18
+         ],
+         [
+          -1.5,
+          0.18
+         ]
+        ]
+       ],
+       [
+        "cara",
+        "#8a5a34",
+        [
+         [
+          -1.35,
+          0.0
+         ],
+         [
+          1.35,
+          0.0
+         ]
+        ],
+        0.05
+       ]
+      ],
+      "pos": [
+       0,
+       -0.85
+      ],
+      "m": 1.05,
+      "vznaseni": 0.05,
+      "kolebani": 1,
+      "videt": 1,
+      "vrstva": 2.6
+     },
+     "m1": {
+      "typ": "clovek",
+      "pos": [
+       -0.6,
+       -0.85
+      ],
+      "m": 1.15,
+      "barva": "#5ab8ff",
+      "videt": 1,
+      "vrstva": 2.5,
+      "vznaseni": 0.05
+     },
+     "m2": {
+      "typ": "clovek",
+      "pos": [
+       0.55,
+       -0.85
+      ],
+      "m": 1.15,
+      "barva": "#5fcb6d",
+      "videt": 1,
+      "vrstva": 2.5,
+      "vznaseni": 0.05
+     },
+     "ve": {
+      "typ": "veslo",
+      "dily": [
+       [
+        "cara",
+        "#8a5a34",
+        [
+         [
+          0,
+          0.9
+         ],
+         [
+          0.5,
+          -0.75
+         ]
+        ],
+        0.08
+       ],
+       [
+        "hladky",
+        "#8a5a34",
+        [
+         [
+          0.42,
+          -0.6
+         ],
+         [
+          0.62,
+          -0.65
+         ],
+         [
+          0.78,
+          -1.15
+         ],
+         [
+          0.56,
+          -1.15
+         ]
+        ]
+       ]
+      ],
+      "pos": [
+       0.95,
+       -0.55
+      ],
+      "videt": 1,
+      "vrstva": 2.8,
+      "kolebani": 8
+     },
+     "ko": {
+      "typ": "komar",
+      "dily": [
+       [
+        "hladky",
+        "#dfe8ff",
+        [
+         [
+          0.02,
+          0.03
+         ],
+         [
+          -0.12,
+          0.2
+         ],
+         [
+          -0.24,
+          0.2
+         ],
+         [
+          -0.16,
+          0.06
+         ]
+        ]
+       ],
+       [
+        "hladky",
+        "#dfe8ff",
+        [
+         [
+          0.05,
+          0.03
+         ],
+         [
+          0.0,
+          0.24
+         ],
+         [
+          0.12,
+          0.24
+         ],
+         [
+          0.13,
+          0.05
+         ]
+        ]
+       ],
+       [
+        "elipsa",
+        "#1b2559",
+        -0.05,
+        0,
+        0.17,
+        0.045
+       ],
+       [
+        "kruh",
+        "#1b2559",
+        0.15,
+        0.01,
+        0.06
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          0.18,
+          0
+         ],
+         [
+          0.32,
+          -0.09
+         ]
+        ],
+        0.022
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          0,
+          -0.03
+         ],
+         [
+          0.04,
+          -0.14
+         ]
+        ],
+        0.018
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          -0.09,
+          -0.03
+         ],
+         [
+          -0.12,
+          -0.14
+         ]
+        ],
+        0.018
+       ]
+      ],
+      "pos": [
+       0,
+       0.05
+      ],
+      "kopie": [
+       [
+        -1.9,
+        1.55
+       ],
+       [
+        -1.05,
+        2.0
+       ],
+       [
+        -0.1,
+        1.7
+       ],
+       [
+        0.85,
+        2.05
+       ],
+       [
+        1.75,
+        1.6
+       ],
+       [
+        -1.45,
+        1.15,
+        0.8
+       ],
+       [
+        1.35,
+        1.2,
+        0.8
+       ]
+      ],
+      "vznaseni": 0.12,
+      "videt": 1,
+      "vrstva": 5
+     }
+    },
+    "popisky": []
+   }
+  },
+  {
+   "h": {
+    "cs": "Z malé řeky velká",
+    "en": "A small river grows big"
+   },
+   "p": [
+    {
+     "cs": "Cesta měří 356 kilometrů a řeka na ní několikrát zesílí. V září 2000 to změřila výprava vědců.",
+     "en": "The journey is 356 kilometres long and the river grows several times over. A team of scientists measured it in September 2000."
+    }
+   ],
+   "graf": {
+    "typ": "slo",
+    "nadpis": {
+     "cs": "Kolik vody proteče za sekundu",
+     "en": "Water flowing past every second"
+    },
+    "casti": [
+     {
+      "t": {
+       "cs": "Začátek",
+       "en": "Start"
+      },
+      "p": {
+       "cs": "720 m³",
+       "en": "720 m³"
+      },
+      "k": 13.2,
+      "barva": "#d3b27c"
+     },
+     {
+      "t": {
+       "cs": "Konec",
+       "en": "End"
+      },
+      "p": {
+       "cs": "5 438 m³",
+       "en": "5,438 m³"
+      },
+      "k": 100,
+      "barva": "#6f4a30"
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Orinoko prohrává",
+    "en": "The Orinoco is losing"
+   },
+   "p": [
+    {
+     "cs": "Orinoko si za odbočkou zanáší dno bahnem a pískem, a tak teče pomaleji. Podle studie z roku 2018 proto Amazonka jednou získá celý jeho horní tok. Kdy to bude, nikdo neví.",
+     "en": "Past the fork, mud and sand build up on the Orinoco’s bed and slow it down. So, says a 2018 study, the Amazon will one day take over its whole upper part. Nobody knows when."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     -1.18,
+     0.15,
+     3.3,
+     2.15
+    ],
+    "kraj": 1,
+    "prvky": {
+     "ze": {
+      "typ": "zeme",
+      "pos": [
+       0,
+       0
+      ],
+      "r": 13.2,
+      "lon": -60.5,
+      "lat": 2.6,
+      "barva": "#8fd3ff",
+      "pevnina": "#a9dca4",
+      "videt": 1,
+      "vrstva": 1
+     },
+     "ob": {
+      "typ": "mnohouhelnik",
+      "body": [
+       [
+        -1.24,
+        0.129
+       ],
+       [
+        -1.193,
+        0.394
+       ],
+       [
+        -0.872,
+        0.37
+       ],
+       [
+        -0.644,
+        0.185
+       ],
+       [
+        -0.667,
+        -0.091
+       ],
+       [
+        -0.989,
+        -0.09
+       ]
+      ],
+      "barva": "#ffb59e",
+      "rovne": 1,
+      "vrstva": 2,
+      "videt": 1,
+      "hladky": 1
+     },
+     "oh": {
+      "typ": "cara",
+      "body": [
+       [
+        -0.69,
+        -0.068
+       ],
+       [
+        -0.92,
+        0.024
+       ],
+       [
+        -1.236,
+        0.127
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.05,
+      "barva": "#2f7fd6",
+      "vrstva": 3,
+      "videt": 1
+     },
+     "od": {
+      "typ": "cara",
+      "body": [
+       [
+        -1.236,
+        0.127
+       ],
+       [
+        -1.514,
+        0.303
+       ],
+       [
+        -1.624,
+        0.695
+       ],
+       [
+        -1.46,
+        1.062
+       ],
+       [
+        -1.163,
+        1.164
+       ],
+       [
+        -0.707,
+        1.266
+       ],
+       [
+        -0.114,
+        1.426
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.05,
+      "barva": "#2f7fd6",
+      "vrstva": 3,
+      "videt": 1
+     },
+     "ne": {
+      "typ": "cara",
+      "body": [
+       [
+        -1.516,
+        -0.134
+       ],
+       [
+        -1.494,
+        -0.457
+       ],
+       [
+        -1.082,
+        -0.689
+       ],
+       [
+        -0.438,
+        -0.874
+       ],
+       [
+        0.115,
+        -1.311
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.05,
+      "barva": "#2f7fd6",
+      "vrstva": 3,
+      "videt": 1
+     },
+     "ca": {
+      "typ": "proud",
+      "body": [
+       [
+        -1.236,
+        0.127
+       ],
+       [
+        -1.31,
+        0.003
+       ],
+       [
+        -1.516,
+        -0.134
+       ]
+      ],
+      "hladka": 1,
+      "tl": 0.055,
+      "barva": "#ff4a5f",
+      "vrstva": 4,
+      "videt": 1,
+      "tempo": 0.6
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "asi půl Česka",
+       "en": "twice the size of Wales"
+      },
+      "u": [
+       -0.83,
+       0.57
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Potok do dvou oceánů",
+   "en": "A creek to two oceans"
+  },
+  "p": [
+   {
+    "cs": "Malý potok ve Wyomingu v USA se rozdělí přímo na rozvodí. Jedno rameno skončí v Atlantiku, druhé v Pacifiku. Na stromě tam visí dřevěná cedule se vzdálenostmi.",
+    "en": "A small creek in Wyoming, USA, splits right on the divide. One branch ends in the Atlantic, the other in the Pacific. A wooden sign on a tree gives the distances."
+   }
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0,
+    6.6,
+    4.3
+   ],
+   "prvky": {
+    "pz": {
+     "typ": "pozadi",
+     "barva": "#e6f5e2",
+     "vrstva": 0
+    },
+    "sm": {
+     "typ": "smrk",
+     "pos": [
+      -2.5,
+      0.35
+     ],
+     "m": 0.95,
+     "kopie": [
+      [
+       0,
+       0
+      ],
+      [
+       0.75,
+       0.2,
+       0.85
+      ],
+      [
+       4.3,
+       0.15
+      ],
+      [
+       5.05,
+       -0.05,
+       1.15
+      ]
+     ],
+     "kolebani": 1,
+     "vrstva": 1
+    },
+    "r0": {
+     "typ": "cara",
+     "body": [
+      [
+       0,
+       2.4
+      ],
+      [
+       0.1,
+       1.2
+      ],
+      [
+       0,
+       0.1
+      ],
+      [
+       0,
+       -0.45
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.5,
+     "barva": "#8fd3ff",
+     "vrstva": 0.8,
+     "videt": 1
+    },
+    "r1": {
+     "typ": "cara",
+     "body": [
+      [
+       0,
+       -0.4
+      ],
+      [
+       -1.0,
+       -1.1
+      ],
+      [
+       -3.6,
+       -1.5
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.42,
+     "barva": "#8fd3ff",
+     "vrstva": 0.8,
+     "videt": 1
+    },
+    "r2": {
+     "typ": "cara",
+     "body": [
+      [
+       0,
+       -0.4
+      ],
+      [
+       1.0,
+       -1.1
+      ],
+      [
+       3.6,
+       -1.5
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.42,
+     "barva": "#8fd3ff",
+     "vrstva": 0.8,
+     "videt": 1
+    },
+    "q1": {
+     "typ": "proud",
+     "body": [
+      [
+       -0.3,
+       -0.62
+      ],
+      [
+       -1.1,
+       -1.13
+      ],
+      [
+       -3.3,
+       -1.47
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.09,
+     "barva": "#5ab8ff",
+     "vrstva": 4,
+     "videt": 1
+    },
+    "q2": {
+     "typ": "proud",
+     "body": [
+      [
+       0.3,
+       -0.62
+      ],
+      [
+       1.1,
+       -1.13
+      ],
+      [
+       3.3,
+       -1.47
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.09,
+     "barva": "#5ab8ff",
+     "vrstva": 4,
+     "videt": 1
+    },
+    "ce": {
+     "typ": "cedule",
+     "dily": [
+      [
+       "obdelnik",
+       "#a5713f",
+       -0.1,
+       -1.6,
+       0.2,
+       3.1,
+       0.03
+      ],
+      [
+       "tvar",
+       "#ffe6a8",
+       [
+        [
+         0.2,
+         0.65
+        ],
+        [
+         0.2,
+         1.2
+        ],
+        [
+         -1.3,
+         1.2
+        ],
+        [
+         -1.65,
+         0.92
+        ],
+        [
+         -1.3,
+         0.65
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#ffe6a8",
+       [
+        [
+         -0.2,
+         -0.05
+        ],
+        [
+         -0.2,
+         0.5
+        ],
+        [
+         1.3,
+         0.5
+        ],
+        [
+         1.65,
+         0.22
+        ],
+        [
+         1.3,
+         -0.05
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      0,
+      0.4
+     ],
+     "m": 1.2,
+     "vrstva": 3
+    }
+   },
+   "popisky": [
+    {
+     "text": {
+      "cs": "5 600 km",
+      "en": "5,600 km"
+     },
+     "u": [
+      -0.78,
+      1.5
+     ]
+    },
+    {
+     "text": {
+      "cs": "2 200 km",
+      "en": "2,200 km"
+     },
+     "u": [
+      0.78,
+      0.67
+     ]
+    },
+    {
+     "text": {
+      "cs": "k Atlantiku",
+      "en": "to the Atlantic"
+     },
+     "u": [
+      -2.35,
+      -1.9
+     ]
+    },
+    {
+     "text": {
+      "cs": "k Pacifiku",
+      "en": "to the Pacific"
+     },
+     "u": [
+      2.35,
+      -1.9
+     ]
+    }
+   ]
+  }
+ },
+ "pohled": [
+  {
+   "cs": "Čísla se liší podle toho, kdo a kdy měřil. Jiná práce uvádí 12 procent vody v suchu a 20 procent za povodní. Někteří geologové navíc nevidí hlavní příčinu v povodních, ale v pohybech zemské kůry.",
+   "en": "The numbers depend on who measured and when. Another work gives 12 percent of the water in dry times and 20 percent in floods. And some geologists see the main cause not in floods but in movements of the Earth’s crust."
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "Prší přesně na hřeben mezi dvěma řekami. Kam voda poteče?",
+    "en": "Rain falls right on the ridge between two rivers. Where will it go?"
+   },
+   "a": [
+    {
+     "cs": "Část k jedné, část ke druhé",
+     "en": "Some to one, some to the other"
+    },
+    {
+     "cs": "Všechna k té větší z obou řek",
+     "en": "All of it to the bigger river"
+    },
+    {
+     "cs": "Všechna k té, která teče rychleji",
+     "en": "All of it to the faster river"
+    }
+   ],
+   "proc": {
+    "cs": "Voda teče z kopce. Na každé straně hřebene vede dolů k jiné řece.",
+    "en": "Water flows downhill. Each side of the ridge leads down to a different river."
+   }
+  },
+  {
+   "q": {
+    "cs": "Dvě louže dělí nízký hrbolek. Kdy se spojí?",
+    "en": "A low bump separates two puddles. When will they join?"
+   },
+   "a": [
+    {
+     "cs": "Až voda vystoupí nad hrbolek",
+     "en": "When the water rises above the bump"
+    },
+    {
+     "cs": "Až bude jedna mnohem větší",
+     "en": "When one is much bigger"
+    },
+    {
+     "cs": "Až se voda v obou stejně ohřeje",
+     "en": "When the water in both is equally warm"
+    }
+   ],
+   "proc": {
+    "cs": "Stačí, aby hladina převýšila nejnižší místo mezi nimi. Tak nejspíš začala i Casiquiare.",
+    "en": "The surface only has to rise above the lowest point between them. That is probably how the Casiquiare began."
+   }
+  },
+  {
+   "q": {
+    "cs": "Proč Buache nakreslil mezi řeky hory?",
+    "en": "Why did Buache draw mountains between the rivers?"
+   },
+   "a": [
+    {
+     "cs": "Vyžadovala to jeho vlastní teorie",
+     "en": "His own theory required them"
+    },
+    {
+     "cs": "Viděl je při plavbě pralesem",
+     "en": "He saw them on a jungle voyage"
+    },
+    {
+     "cs": "Chtěl zatajit cestu ke zlatu",
+     "en": "He wanted to hide a route to gold"
+    }
+   ],
+   "proc": {
+    "cs": "Kreslil podle pravidla, ne podle měření. Krajina se ale pravidlem neřídila.",
+    "en": "He drew by a rule, not by measurement. The land did not follow the rule."
+   }
+  },
+  {
+   "q": {
+    "cs": "Čím si Amazonka vodu Orinoka postupně bere?",
+    "en": "What lets the Amazon slowly take the Orinoco’s water?"
+   },
+   "a": [
+    {
+     "cs": "Cesta k ní vede z většího kopce",
+     "en": "The way to it is steeper"
+    },
+    {
+     "cs": "Je větší, a tak vodu přitahuje",
+     "en": "It is bigger, so it pulls water in"
+    },
+    {
+     "cs": "V jejím povodí víc prší",
+     "en": "More rain falls in its basin"
+    }
+   ],
+   "proc": {
+    "cs": "Na strmější cestě teče voda rychleji a víc hloubí koryto. Tím si otevírá cestu pro další vodu.",
+    "en": "On a steeper path water runs faster and digs more. That opens the way for even more water."
+   }
+  },
+  {
+   "q": {
+    "cs": "Čaj zhnědne, když v něm leží lístky. Která část lekce je tomu podobná?",
+    "en": "Tea turns brown while leaves sit in it. Which part of the lesson is similar?"
+   },
+   "a": [
+    {
+     "cs": "Tmavnutí vody z pralesa",
+     "en": "Forest water turning dark"
+    },
+    {
+     "cs": "Zanášení dna bahnem a pískem",
+     "en": "The bed filling with mud and sand"
+    },
+    {
+     "cs": "Přetékání vody přes rovinu",
+     "en": "Water spilling across the plain"
+    }
+   ],
+   "proc": {
+    "cs": "Ze zbytků rostlin se do vody uvolňují tmavé látky. Voda v přítocích je proto hnědá jako čaj.",
+    "en": "Dark substances seep into the water from plant remains. That makes the side streams brown like tea."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "V pekáči udělej z mokrého písku dva důlky a mezi nimi nízkou hráz. Do jednoho pomalu lij vodu a sleduj, jak přeteče a prohloubí si cestu.",
+   "en": "In a baking tray, make two hollows in wet sand with a low ridge between them. Slowly pour water into one and watch it spill over and deepen its path."
+  },
+  "postup": [
+   {
+    "cs": "V pekáči vytvoř z mokrého písku dva důlky a mezi nimi nízkou hráz.",
+    "en": "In a baking tray, shape wet sand into two hollows with a low ridge between them."
+   },
+   {
+    "cs": "Do jednoho důlku pomalu lij vodu.",
+    "en": "Slowly pour water into one hollow."
+   },
+   {
+    "cs": "Sleduj, kde voda přeteče a jak si cestu prohloubí.",
+    "en": "Watch where the water spills over and how it deepens its path."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "pe": {
+     "typ": "pekac",
+     "dily": [
+      [
+       "obdelnik",
+       "#aab3c7",
+       -2.7,
+       -1.25,
+       5.4,
+       0.3,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#aab3c7",
+       -2.75,
+       -1.25,
+       0.24,
+       1.75,
+       0.06
+      ],
+      [
+       "obdelnik",
+       "#aab3c7",
+       2.51,
+       -1.25,
+       0.24,
+       1.75,
+       0.06
+      ]
+     ],
+     "pos": [
+      0,
+      -0.25
+     ],
+     "kopie": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "vrstva": 1
+    },
+    "p1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -2.5,
+       -0.1
+      ],
+      [
+       -2.1,
+       -0.2
+      ],
+      [
+       -1.7,
+       -0.85
+      ],
+      [
+       -0.8,
+       -0.85
+      ],
+      [
+       -0.35,
+       -0.25
+      ],
+      [
+       0.2,
+       -0.25
+      ],
+      [
+       0.7,
+       -0.35
+      ],
+      [
+       1.0,
+       -1.05
+      ],
+      [
+       1.9,
+       -1.05
+      ],
+      [
+       2.2,
+       -0.4
+      ],
+      [
+       2.5,
+       -0.3
+      ],
+      [
+       2.5,
+       -1.3
+      ],
+      [
+       -2.5,
+       -1.3
+      ]
+     ],
+     "barva": "#ecd08f",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 1
+    },
+    "p2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       17.5,
+       -0.1
+      ],
+      [
+       17.9,
+       -0.2
+      ],
+      [
+       18.3,
+       -0.85
+      ],
+      [
+       19.2,
+       -0.85
+      ],
+      [
+       19.65,
+       -0.25
+      ],
+      [
+       20.2,
+       -0.25
+      ],
+      [
+       20.7,
+       -0.35
+      ],
+      [
+       21.0,
+       -1.05
+      ],
+      [
+       21.9,
+       -1.05
+      ],
+      [
+       22.2,
+       -0.4
+      ],
+      [
+       22.5,
+       -0.3
+      ],
+      [
+       22.5,
+       -1.3
+      ],
+      [
+       17.5,
+       -1.3
+      ]
+     ],
+     "barva": "#ecd08f",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 1
+    },
+    "p3": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       37.5,
+       -0.1
+      ],
+      [
+       37.9,
+       -0.2
+      ],
+      [
+       38.3,
+       -0.85
+      ],
+      [
+       39.2,
+       -0.85
+      ],
+      [
+       39.65,
+       -0.25
+      ],
+      [
+       40.2,
+       -0.25
+      ],
+      [
+       40.7,
+       -0.35
+      ],
+      [
+       41.0,
+       -1.05
+      ],
+      [
+       41.9,
+       -1.05
+      ],
+      [
+       42.2,
+       -0.4
+      ],
+      [
+       42.5,
+       -0.3
+      ],
+      [
+       42.5,
+       -1.3
+      ],
+      [
+       37.5,
+       -1.3
+      ]
+     ],
+     "barva": "#ecd08f",
+     "rovne": 1,
+     "vrstva": 3,
+     "videt": 1
+    },
+    "lp": {
+     "typ": "lopatka",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         0,
+         0.3
+        ],
+        [
+         0,
+         1.0
+        ]
+       ],
+       0.16
+      ],
+      [
+       "hladky",
+       "#5ab8ff",
+       [
+        [
+         -0.25,
+         0.35
+        ],
+        [
+         0.25,
+         0.35
+        ],
+        [
+         0.2,
+         -0.3
+        ],
+        [
+         0,
+         -0.5
+        ],
+        [
+         -0.2,
+         -0.3
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      -1.25,
+      0.35
+     ],
+     "rot": 12,
+     "vznaseni": 0.1,
+     "kolebani": 5,
+     "vrstva": 4
+    },
+    "v2": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       17.6,
+       -0.75
+      ],
+      [
+       19.55,
+       -0.75
+      ],
+      [
+       19.55,
+       -1.2
+      ],
+      [
+       17.6,
+       -1.2
+      ]
+     ],
+     "barva": "#8fd3ff",
+     "rovne": 1,
+     "vrstva": 2,
+     "videt": 1
+    },
+    "dz": {
+     "typ": "dzban",
+     "dily": [
+      [
+       "hladky",
+       "#8fd3ff",
+       [
+        [
+         -0.5,
+         -0.6
+        ],
+        [
+         0.5,
+         -0.6
+        ],
+        [
+         0.55,
+         0.5
+        ],
+        [
+         -0.55,
+         0.5
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.52,
+         0.35
+        ],
+        [
+         0.9,
+         0.25
+        ],
+        [
+         0.85,
+         -0.3
+        ],
+        [
+         0.5,
+         -0.4
+        ]
+       ],
+       0.09
+      ],
+      [
+       "tvar",
+       "#8fd3ff",
+       [
+        [
+         -0.52,
+         0.5
+        ],
+        [
+         -0.85,
+         0.62
+        ],
+        [
+         -0.5,
+         0.25
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      19.65,
+      1.25
+     ],
+     "rot": 38,
+     "kolebani": 2,
+     "vrstva": 4
+    },
+    "pd": {
+     "typ": "proud",
+     "body": [
+      [
+       19.0,
+       1.05
+      ],
+      [
+       18.85,
+       0.4
+      ],
+      [
+       18.8,
+       -0.55
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.13,
+     "barva": "#5ab8ff",
+     "vrstva": 4,
+     "videt": 1
+    },
+    "v3": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       37.6,
+       -0.1
+      ],
+      [
+       39.75,
+       -0.1
+      ],
+      [
+       40.0,
+       -0.35
+      ],
+      [
+       40.0,
+       -1.2
+      ],
+      [
+       37.6,
+       -1.2
+      ]
+     ],
+     "barva": "#8fd3ff",
+     "rovne": 1,
+     "vrstva": 2,
+     "videt": 1
+    },
+    "n3": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       40.6,
+       -0.85
+      ],
+      [
+       42.3,
+       -0.85
+      ],
+      [
+       42.3,
+       -1.2
+      ],
+      [
+       40.6,
+       -1.2
+      ]
+     ],
+     "barva": "#8fd3ff",
+     "rovne": 1,
+     "vrstva": 2,
+     "videt": 1
+    },
+    "st": {
+     "typ": "proud",
+     "body": [
+      [
+       39.5,
+       -0.14
+      ],
+      [
+       40.2,
+       -0.17
+      ],
+      [
+       40.7,
+       -0.35
+      ],
+      [
+       41.1,
+       -0.8
+      ]
+     ],
+     "hladka": 1,
+     "tl": 0.12,
+     "barva": "#5ab8ff",
+     "vrstva": 5,
+     "videt": 1
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0,
+     5.9,
+     3.8
+    ]
+   },
+   "kroky": [
+    {
+     "kamera": [
+      0,
+      0,
+      5.9,
+      3.8
+     ]
+    },
+    {
+     "hybatko": {
+      "co": {
+       "cs": "Přilévej",
+       "en": "Pour"
+      },
+      "zmeny": {
+       "v2": {
+        "body": [
+         [
+          17.6,
+          -0.35
+         ],
+         [
+          19.8,
+          -0.35
+         ],
+         [
+          19.8,
+          -1.2
+         ],
+         [
+          17.6,
+          -1.2
+         ]
+        ]
+       }
+      },
+      "tempo": 2.4
+     },
+     "kamera": [
+      20,
+      0.2,
+      5.9,
+      3.8
+     ]
+    },
+    {
+     "hybatko": {
+      "co": {
+       "cs": "Počkej chvíli",
+       "en": "Wait a moment"
+      },
+      "zmeny": {
+       "p3": {
+        "body": [
+         [
+          37.5,
+          -0.1
+         ],
+         [
+          37.9,
+          -0.2
+         ],
+         [
+          38.3,
+          -0.85
+         ],
+         [
+          39.2,
+          -0.85
+         ],
+         [
+          39.65,
+          -0.6
+         ],
+         [
+          40.2,
+          -0.6
+         ],
+         [
+          40.7,
+          -0.75
+         ],
+         [
+          41.0,
+          -1.05
+         ],
+         [
+          41.9,
+          -1.05
+         ],
+         [
+          42.2,
+          -0.4
+         ],
+         [
+          42.5,
+          -0.3
+         ],
+         [
+          42.5,
+          -1.3
+         ],
+         [
+          37.5,
+          -1.3
+         ]
+        ]
+       },
+       "v3": {
+        "body": [
+         [
+          37.6,
+          -0.42
+         ],
+         [
+          39.95,
+          -0.42
+         ],
+         [
+          40.2,
+          -0.65
+         ],
+         [
+          40.2,
+          -1.2
+         ],
+         [
+          37.6,
+          -1.2
+         ]
+        ]
+       },
+       "st": {
+        "body": [
+         [
+          39.6,
+          -0.48
+         ],
+         [
+          40.2,
+          -0.53
+         ],
+         [
+          40.7,
+          -0.72
+         ],
+         [
+          41.1,
+          -0.95
+         ]
+        ],
+        "tl": 0.17
+       }
+      },
+      "tempo": 2.4
+     },
+     "kamera": [
+      40,
+      0,
+      5.9,
+      3.8
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "nízká hráz",
+      "en": "low ridge"
+     },
+     "u": [
+      -0.05,
+      0.45
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "mokrý písek",
+      "en": "wet sand"
+     },
+     "u": [
+      1.45,
+      0.45
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "lij pomalu",
+      "en": "pour slowly"
+     },
+     "u": [
+      21.3,
+      0.35
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "voda přetéká",
+      "en": "water spills over"
+     },
+     "u": [
+      40.3,
+      0.55
+     ],
+     "od": 2,
+     "do": 2
+    }
+   ]
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Dělí se nějaká řeka i v Evropě?",
+     "en": "Does any river split like this in Europe?"
+    },
+    "hledej": {
+     "cs": "bifurkace řeky Hase Německo Melle",
+     "en": "river Hase bifurcation Germany Melle"
+    }
+   },
+   {
+    "q": {
+     "cs": "Proč se černá a světlá voda u Manausu nemísí?",
+     "en": "Why do dark and pale water not mix near Manaus?"
+    },
+    "hledej": {
+     "cs": "soutok Rio Negro a Solimões Manaus proč se nemísí",
+     "en": "meeting of waters Manaus Rio Negro Solimões why not mix"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jak jedna řeka ukradne vodu druhé?",
+     "en": "How does one river steal another’s water?"
+    },
+    "hledej": {
+     "cs": "říční pirátství načepování řeky",
+     "en": "river capture stream piracy explained"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Klepáč",
+     "en": "Triple divide"
+    },
+    "proc": {
+     "cs": "Z kterého českého kopce teče voda do tří moří?",
+     "en": "Where does one mountain feed three seas?"
+    },
+    "hledej": {
+     "cs": "Klepáč Králický Sněžník rozvodí tří moří",
+     "en": "triple divide peak three oceans"
+    }
+   },
+   {
+    "t": {
+     "cs": "Alexander von Humboldt",
+     "en": "Alexander von Humboldt"
+    },
+    "proc": {
+     "cs": "Proč je po něm pojmenováno tolik míst?",
+     "en": "Why are so many places named after him?"
+    },
+    "hledej": {
+     "cs": "Alexander von Humboldt cesta do Jižní Ameriky",
+     "en": "Alexander von Humboldt journey South America"
+    }
+   },
+   {
+    "t": {
+     "cs": "Řeky přesměrované ledovcem",
+     "en": "Rivers rerouted by ice"
+    },
+    "proc": {
+     "cs": "Jak mohla řeka v Kanadě zmizet během pár dní?",
+     "en": "How could a river in Canada vanish within days?"
+    },
+    "hledej": {
+     "cs": "řeka Slims Yukon zmizela 2016 ledovec Kaskawulsh",
+     "en": "Slims River Yukon vanished 2016 Kaskawulsh glacier"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "The Rio Casiquiare, the river that flowed both ways",
+    "url": "https://www.youtube.com/watch?v=5yA1SSgzVCo",
+    "jazyk": "en",
+    "kanal": "América Latina Story",
+    "delka": "6:05",
+    "proc": {
+     "cs": "Příběh řeky v šesti minutách.",
+     "en": "The story of the river in six minutes."
+    }
+   },
+   {
+    "nazev": "The Strange River That Connects the Amazon and the Orinoco",
+    "url": "https://www.youtube.com/watch?v=eZ0Nguat5G4",
+    "jazyk": "en",
+    "kanal": "MapTold",
+    "delka": "8:01",
+    "proc": {
+     "cs": "Totéž na mapách.",
+     "en": "The same on maps."
+    }
+   }
+  ],
+  "cteni": [
+   {
+    "nazev": "Casiquiare Canal (Encyclopedia.com)",
+    "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/casiquiare-canal",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Krátké heslo o řece a mapách.",
+     "en": "A short entry on the river and its maps."
+    }
+   },
+   {
+    "nazev": "Amazon River pirating water from neighboring Rio Orinoco (Phys.org)",
+    "url": "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf",
+    "jazyk": "en",
+    "proc": {
+     "cs": "O studii z roku 2018.",
+     "en": "About the 2018 study."
+    }
+   },
+   {
+    "nazev": "Two Ocean Pass (USGS)",
+    "url": "https://www.usgs.gov/observatories/yvo/news/two-ocean-pass-place-where-fish-can-swim-over-continental-divide",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Potok ve Wyomingu, s mapou a fotkou.",
+     "en": "The creek in Wyoming, with a map and photo."
+    }
+   },
+   {
+    "nazev": "Casiquiare: měření z roku 2000 (Water, MDPI)",
+    "url": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+    "jazyk": "en",
+    "proc": {
+     "cs": "Celá studie se všemi čísly.",
+     "en": "The full study with all the numbers."
+    }
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Délka 356,4 km, spád asi 21 m",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": "the elevation difference is about 21 m"
+  },
+  {
+   "tvrzeni": "Odvádí 20 až 30 procent horního Orinoka, průměr 1970 až 1975 asi 25 procent, během roku se mění",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": "taking a significant proportion of flow (20% to 30%)"
+  },
+  {
+   "tvrzeni": "Průtok 720 m³/s na začátku (10. 9. 2000) a 5 438 m³/s u ústí (11. 9. 2000)",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Voda se mění ze světlé na tmavou a kyselou, přítoky přinášejí rozpuštěné organické látky",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Manuel Román spojení zaznamenal v roce 1744",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": "registered the existence of a connection between the Orinoco"
+  },
+  {
+   "tvrzeni": "Humboldt a Bonpland tu pluli v květnu 1800 a spor ukončili",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": "navigated the Casiquiare Channel on 10 May 1800"
+  },
+  {
+   "tvrzeni": "Humboldtova mapa toku byla vydána v roce 1812",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Buache odvodil pohoří mezi řekami ze své teorie a spojení nazval zeměpisnou zrůdností; Humboldt tu strávil deset dní",
+   "zdroj": "https://access.archive-ouverte.unige.ch/access/metadata/b733953d-82ae-427b-8547-a57912fd6414/download",
+   "citace": "a geographical monstrosity"
+  },
+  {
+   "tvrzeni": "Povodně nejspíš prolomily rozvodí a eroze z ramene udělala stálý tok",
+   "zdroj": "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf",
+   "citace": "the Casiquiare branch eventually became a perennial channel"
+  },
+  {
+   "tvrzeni": "Terén směrem ke Casiquiare je víc než dvakrát strmější",
+   "zdroj": "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf",
+   "citace": "is more than twice as steep as the flat valley"
+  },
+  {
+   "tvrzeni": "Orinoko se zanáší a teče pomaleji",
+   "zdroj": "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf",
+   "citace": "due to build-up of sediments in its streambed"
+  },
+  {
+   "tvrzeni": "Amazonka časem převezme 40 000 km² horního Orinoka (Česko má 78 871 km²); studie Stokes, Goldberg, Perron 2018",
+   "zdroj": "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf",
+   "citace": "40,000 square kilometers of the Orinoco's headwaters"
+  },
+  {
+   "tvrzeni": "Stálé přirozené spojení obou řek",
+   "zdroj": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/casiquiare-canal",
+   "citace": "permanent, natural link"
+  },
+  {
+   "tvrzeni": "Potok North Two Ocean Creek: 3 488 mil k Atlantiku (5 613 km), 1 353 mil k Pacifiku (2 177 km)",
+   "zdroj": "https://www.usgs.gov/observatories/yvo/news/two-ocean-pass-place-where-fish-can-swim-over-continental-divide",
+   "citace": "3,488 miles to the Atlantic Ocean and 1,353 miles to the Pacific Ocean"
+  },
+  {
+   "tvrzeni": "Jiný údaj: 12 procent za nízké vody, 20 procent za povodní",
+   "zdroj": "https://www.taylorfrancis.com/books/9781315425931/chapters/10.4324/9781315425931-11",
+   "citace": ""
+  },
+  {
+   "tvrzeni": "Grohmann a kol. přičítají odklonění řeky pohybům zemské kůry",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": ""
+  }
+ ]
+}
