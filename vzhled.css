@@ -215,5 +215,20 @@ details{box-shadow:0 1px 0 var(--li),0 -1px 0 var(--li)}summary{min-height:60px;
 /* konec lekce v jednom sloupci */
 .cla .bloky,.konec{display:block}.cla .bloky section{margin-bottom:46px}.konec section{margin:46px 0 0}.konec h2{margin-bottom:16px}.cla .tipb{margin-bottom:22px}
 .cla article .in{max-width:none;margin:0;padding-left:var(--kraj);padding-right:var(--kraj)}.cla h1{font-size:clamp(36px,9.6vw,58px);line-height:1.08}
-@media(min-width:1000px){.cla .pok{grid-template-columns:1fr;gap:30px}.cla .pok li{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:30px;align-items:center}.cla .pok li p{margin:0}}
 #mn .sty .seg button{flex:1 1 auto;padding:0 8px;white-space:nowrap}@media(max-width:359px){#mn .sty .seg button{font-size:15px;padding:0 6px}}
+
+/* počítač: lekce přes celou šířku. Kroky po dvou, další části jako široké karty, odpovědi vedle sebe */
+@media(min-width:1000px){
+.cla article,.cla #q,.cla #d{max-width:calc(1180px + 2*var(--kraj))}
+.cla header.in{padding-top:34px;padding-bottom:18px}.cla header .per{font-size:24px;max-width:900px}.cla .tipb{width:fit-content;max-width:100%}
+.cla [data-c="1"]{display:grid;grid-template-columns:1fr 1fr;gap:44px 48px;padding:22px var(--kraj) 40px}.cla article figure.in{padding:0}.cla figcaption{font-size:20px;margin-top:16px}
+.cla [data-c="2"],.cla [data-c="3"],.cla [data-c="4"]{display:grid;gap:28px;padding:0 var(--kraj) 28px}
+.cla .od,.cla .od:nth-child(even){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:auto 1fr;column-gap:48px;align-items:start;padding:36px 40px;border-radius:28px;background:#f5f7fc}
+.cla .od .fi{grid-column:1;grid-row:1/3;margin:0;align-self:center}.cla .od h2{grid-column:2;grid-row:1;margin:6px 0 14px}.cla .od .te1{grid-column:2;grid-row:2;font-size:20px}
+#nap.cla .od.bez{display:block;max-width:none;width:100%;margin:0;padding:36px 40px}.cla .od.bez .te1{max-width:920px}
+.cla .od .te1 p:last-child{margin-bottom:0}
+.cla #q{padding-top:36px}.cla #q .q{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}.cla #q .q>*{margin:0}.cla #q .q>:not(.opt){grid-column:1/-1}.cla #q .q>h3{margin:0 0 8px}.cla #q .q .kdl,.cla #q .q>.b{justify-self:start;width:auto;min-width:260px}.cla #q .q [aria-live] p{max-width:900px}.ksl{min-height:300px}.cla #q .vys{max-width:760px}
+.cla #d .pok{grid-template-columns:repeat(3,1fr);gap:32px}.cla #d .vid{gap:40px 48px}
+.konec{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}.konec #uc{grid-column:1/-1}.konec #uc .sou{display:grid;grid-template-columns:1fr 1fr;gap:14px 48px}
+}
+@media(min-width:1600px){.cla article,.cla #q,.cla #d{max-width:calc(1400px + 2*var(--kraj))}.cla figcaption,.cla .od .te1{font-size:22px}.cla header .per{font-size:26px;max-width:1040px}.cla .od.bez .te1,.cla #q .q [aria-live] p{max-width:1080px}.cla [data-c="1"]{gap:56px 64px}}
