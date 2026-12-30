@@ -29,7 +29,7 @@ Tohle si správce výslovně přál. Projdi to před nahráním bod po bodu.
 - [ ] **Hlavní text pochopí dvanáctileté dítě hned napoprvé.** Čte se jako jeden příběh, nic nepřeskakuje, každá věc je nejdřív představená (kdo, co, k čemu). Pravidla jsou v `autor.md`, vzor je lekce `n-paprsky`.
 - [ ] **Jiný pohled** začíná otázkou (`pohledH`) a odpovídá na ni ve 40 až 75 slovech. Dává smysl i sám o sobě.
 - [ ] **Jak to říct kamarádovi**: tři věty obyčejnou mluvou (`kratce`).
-- [ ] **Vědecky a do hloubky**: 4 až 7 částí se zdroji, vzorce, 4 klíčová čísla, slovníček, aspoň 3 kreslené náčrtky a poslední část o tom, co se neví.
+- [ ] **Podrobněji**: 4 až 7 částí se zdroji, vzorce, 4 klíčová čísla, slovníček, aspoň 3 kreslené náčrtky a poslední část o tom, co se neví.
 - [ ] **Zkus si to**: bezpečný pokus ve třech nakreslených krocích.
 - [ ] Dvě videa a 3 až 5 článků, které opravdu existují.
 - [ ] Česky i anglicky, nic není dvakrát, nikde vata.
@@ -121,4 +121,4 @@ Počítá je GoatCounter, jen souhrnně a bez cookies. `/` je každá návštěv
 
 ## Náčrtky ve vědecké verzi
 
-Část „Vědecky a do hloubky“ má u většiny odstavců ručně kreslený náčrtek, nejmíň u tří. Přidej ho i k nové lekci: dopiš data do `vyroba/pomucky/nacrty.py`, spusť `python3 vyroba/pomucky/nacrty.py` (až po skriptu lekce, ten náčrtky přepíše) a prohlédni `python3 vyroba/pomucky/hloubka_snimek.py 390 cs <id>` a `1300 cs <id>`. Obrázek je v `/tmp/hf4.png`.
+Část „Podrobněji“ má u většiny odstavců ručně kreslený náčrtek, nejmíň u tří. Přidej ho i k nové lekci: dopiš data do `vyroba/pomucky/nacrty.py`, spusť `python3 vyroba/pomucky/nacrty.py` (až po skriptu lekce, ten náčrtky přepíše) a prohlédni `python3 vyroba/pomucky/hloubka_snimek.py 390 cs <id>` a `1300 cs <id>`. Obrázek je v `/tmp/hf4.png`.

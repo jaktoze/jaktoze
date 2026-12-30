@@ -18,9 +18,9 @@
 "platno-2f0f406d.js"
 ],
 "spravce.js": [
-"spravce-e5cf3476.js",
 "spravce-b6a05ffb.js",
-"spravce-626487aa.js"
+"spravce-626487aa.js",
+"spravce-45bf9485.js"
 ],
 "stahni.js": [
 "stahni-b28621c0.js",
@@ -31,14 +31,14 @@
 "stavebnice-724c9f06.js"
 ],
 "styl.css": [
-"styl-af33da66.css",
 "styl-95c2dddd.css",
-"styl-8d1dc66d.css"
+"styl-8d1dc66d.css",
+"styl-34010706.css"
 ],
 "nahraj.js": [
-"nahraj-da5152df.js",
 "nahraj-de479051.js",
-"nahraj-d727e030.js"
+"nahraj-d727e030.js",
+"nahraj-6e56e155.js"
 ],
 "qr.js": [
 "qr-c0916b67.js"
