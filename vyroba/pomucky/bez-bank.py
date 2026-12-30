@@ -76,7 +76,7 @@ kru={'kamera':[0,-.1,6.4,4.2],'prvky':{'a':C(-2.3,-1.5,1.15,CE,videt=1),'b':C(-.
 aut={'kamera':[0,0,6.4,4.2],'prvky':{'a':{'typ':'automat','dily':[["obdelnik","#c9cfe0",-.95,-1.5,1.9,3.0,.1],["obdelnik",MO,-.68,.45,1.36,.72,.06],["obdelnik","#5b6483",-.68,-.05,1.36,.2,.04],["obdelnik","#ffffff",-.68,-.95,.72,.68,.05],["obdelnik","#5b6483",.25,-.5,.45,.12,.03]],'pos':[.9,0],'m':1.15,'vrstva':2},'p':{'typ':'bankovka','dily':[["obdelnik","#9fe0a8",-.42,-.24,.84,.48,.04],["kruh","#ffffff",0,0,.13]],'pos':[.62,-1.1],'m':.9,'vrstva':3,'vznaseni':.05},'c':C(-1.6,-1.75,1.35,CE,videt=1,kolebani=1.5)},'popisky':[]}
 L={'id':'bez-bank','datum':'2027-01-01','styl':'skicak','znak':{'typ':'jmeno','dily':[["obdelnik","#d9f0ff",-.55,-.3,1.1,.62,.05],["cara","#7f93b8",[[-.4,.12],[.1,.12]],.06],["krivka",IN,[[.0,-.14],[.12,-.04],[.24,-.16],[.4,-.08]],.06]]},'obor':t('peníze a společnost','money and society'),
 'barvy':{'pozadi':'#06231a','pozadi2':'#17694a','akcent':'#ffd98a'},
-'titul':t('Banky zavřely, obchody jely dál','The banks closed, the shops carried on'),
+'titul':t('Jak se platí, když zavřou banky','How do you pay when banks close'),
 'uvod':t('V květnu 1970 zavřely v Irsku hlavní banky a zůstaly zavřené přes půl roku. Lidé ale dál nakupovali a továrny vyráběly.','In May 1970 the main banks in Ireland closed and stayed shut for over half a year. Yet people went on shopping and factories went on working.'),
 'zahada':{'otazka':t('Čím Irové v roce 1970 většinou platili, když jim hlavní banky půl roku nevydaly ani libru?','How did the Irish mostly pay in 1970, when the main banks gave out no money for half a year?'),
 'moznosti':[{'t':t('Papírovými sliby, že zaplatí později','With paper promises to pay later')},

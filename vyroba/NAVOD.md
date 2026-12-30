@@ -24,7 +24,7 @@ Každý den vyjde jedna krátká kreslená lekce, česky a anglicky. Čtou ji hl
 
 Tohle si správce výslovně přál. Projdi to před nahráním bod po bodu.
 
-- [ ] **Název** platí doslova, neprozradí příčinu ani výsledek a je chytlavý. Pravidla a příklady jsou na konci `autor.md`. Totéž platí pro úvod.
+- [ ] **Název** platí doslova, neprozradí příčinu ani výsledek, chce se to číst a nezní jako titulek z novin. Pravidla a příklady jsou na konci `autor.md`. Totéž platí pro úvod.
 - [ ] **Aspoň dva štítky** nad názvem: obor dne a jeden nebo dva další.
 - [ ] **Hlavní text pochopí každý hned napoprvé**, od příčiny k následku, bez odborných slov.
 - [ ] **Jiný pohled** začíná otázkou (`pohledH`) a odpovídá na ni ve 40 až 75 slovech. Dává smysl i sám o sobě.

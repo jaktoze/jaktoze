@@ -82,18 +82,20 @@ Odpověz jen jedním JSON, bez textu okolo. Uvozovky uvnitř textu piš české 
 
 1. **Je to pravda.** Vezmi ho doslova, bez zbytku lekce. Kdyby ho četl nedůvěřivý odborník, nesmí mít co namítnout. Když něco platí jen někdy nebo se to jen zdá, dej to do názvu („možná“, „prý“, „jakoby“). Nepřeháněj počty, velikosti ani jistotu.
 2. **Neprozradí, čím to je.** Smí říct, co podivného se děje. Nesmí říct příčinu, viníka, řešení ani jak to dopadlo.
-3. **Je chytlavý.** Postav ho na nejpodivnějším faktu, na člověku nebo na rozporu, klidně oslov čtenáře. Běžná slova, žádný suchý popis a žádná lákadla typu „neuvěříš“.
+3. **Chce se to číst, ale není to novinový titulek.** Piš to jako zvědavou otázku nebo větu, kterou řekneš kamarádovi u stolu. Nejlíp fungují „Proč…“, „Jak…“, „Co má společného…“ nebo jedna podivná věc. Žádné senzace, velké příběhy, „šokující“ ani „X zavřelo, Y jelo dál“.
+4. **Je o tom, o čem je lekce.** Když je lekce o Slunci a kompostu, je v názvu Slunce a kompost, ne čtenář.
 
 | špatně | proč | dobře |
 |---|---|---|
-| Za Saharu může rovník | prozradí příčinu | Sahara není poušť náhodou |
-| Tři sta článků o ničem | prozradí, jak to dopadlo | Paprsky, které potvrdila stovka vědců |
-| Když se bankou stala hospoda | prozradí řešení | Banky zavřely, obchody jely dál |
-| Topíš víc než kousek Slunce | neplatí pro větší kus | Topíš víc než stejný kus Slunce |
+| Za Saharu může rovník | prozradí příčinu | Proč je Sahara zrovna tam |
+| Tři sta článků o ničem | prozradí, jak to dopadlo | Paprsky, které neviděl každý |
+| Když se bankou stala hospoda | prozradí řešení | Jak se platí, když zavřou banky |
+| Banky zavřely, obchody jely dál | zní jako z novin | Jak se platí, když zavřou banky |
+| Půl roku bez bank | suché | Jak se platí, když zavřou banky |
+| Topíš víc než kousek Slunce | neplatí pro větší kus a lekce není o tobě | Co má Slunce společného s kompostem |
 | Řeka, která neměla existovat | přehání | Řeka, která prý nemohla existovat |
-| Půl roku bez bank | suché | Banky zavřely, obchody jely dál |
 | Důlek v moři hluboký sto metrů | divné slovo | Proč je oceán u Indie níž |
 
 **`uvod`** jsou jedna až tři krátké věty. Hned řeknou, o co jde a co název znamená, ale název neopakují a **odpověď taky neprozradí**. Když téma někdo vymyslel, objevil nebo způsobil, řekne kdo a kdy. Jinak řekne, kde se s tím člověk potká.
 
-Než název odevzdáš, zeptej se: Platí to doslova? Pozná z toho čtenář odpověď? Klepl by na to? Když je druhá odpověď ano nebo jedna z ostatních ne, vymysli jiný.
+Než název odevzdáš, zeptej se: Platí to doslova? Pozná z toho čtenář odpověď? Zní to jako noviny? Řekl bych to takhle kamarádovi? První a poslední odpověď musí být ano, prostřední dvě ne.
