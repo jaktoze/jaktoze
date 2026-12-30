@@ -207,7 +207,7 @@ details{box-shadow:0 1px 0 var(--li),0 -1px 0 var(--li)}summary{min-height:60px;
 .cla article,.cla #q,.cla #d{max-width:760px;margin:0 auto}.stoji *{animation:none!important;transition:none!important}.cla header.in{padding-top:22px;padding-bottom:6px}.cla h1{margin:6px 0 14px}.cla .per{font-size:21px;line-height:1.5;margin:0}.cla figure{margin:0 auto;padding-top:22px;padding-bottom:14px}.cla figure .il{aspect-ratio:5/4;margin:0;border-radius:20px;overflow:hidden}.cla figcaption{font-size:19px;line-height:1.6;margin-top:12px}.cla .od,.cla .od:nth-child(even),.cla .od.bez{display:block;max-width:none;padding:26px var(--kraj) 8px}.cla .od .fi{margin:4px 0 18px}.cla .od .te1,.cla .od h2{max-width:none;padding:0;margin-left:0}.cla #q,.cla #d{padding-top:34px}
 .denS{display:flex;align-items:center;gap:10px}.denS .plam{width:24px;height:28px;flex:none}
 @media(min-width:1000px){#nap .od.bez{padding-top:22px;padding-bottom:22px}}
-.vyj{display:inline-block;margin:0 10px 0 0;padding:3px 12px;border-radius:12px;background:var(--pl);font-size:15px;font-weight:600}
+.vyj{display:block;width:fit-content;margin:0 0 10px;padding:3px 12px;border-radius:12px;background:var(--pl);font-size:15px;font-weight:600}
 .chybi{display:block;width:fit-content;margin:0 0 12px;padding:9px 16px;border:0;border-radius:14px;background:#ffe3e6;color:#a3122a;font:600 16px/1.3 Onest,system-ui,sans-serif;text-align:left;cursor:pointer}
 
 /* konec lekce v jednom sloupci */
