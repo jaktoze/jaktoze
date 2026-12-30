@@ -41,7 +41,7 @@ Připravuješ jednu lekci pro web, kde se lidé každý den naučí jednu věc. 
 
 ## Části lekce
 
-Na webu jdou za sebou takhle: štítky, název, úvod, nákres po krocích, text, příklad, Jiný pohled, Jak to říct kamarádovi, Podrobněji (sbalené, čtenář si ho může natrvalo zapnout vypínačem pod úvodem), Zkus si to (sbalené), Videa, Články, Odkud to víme, Na co se ptát dál, Blízká témata, Stáhnout do výuky.
+Na webu jdou za sebou takhle: štítky, název, úvod, nákres po krocích, text, příklad, Jiný pohled, Jak to říct kamarádovi, Podrobněji (sbalené, čtenář si ho může natrvalo zapnout vypínačem vpravo nahoře vedle štítků), Zkus si to (sbalené), Videa, Články, Odkud to víme, Na co se ptát dál, Blízká témata, Stáhnout do výuky.
 
 - **zahada:** otázka „Co myslíš?“ pro učitele. Je jen v PDF, v prezentaci a na stránce pro vyhledávače, v lekci na webu se neukazuje, takže na ni text neodkazuje. `otazka` má nejvýš 18 slov. Šest možností po nejvýš 8 slovech, první je správná, ostatní jsou omyly, kterým lidé opravdu věří, a mají `proc`. Správná nesmí být nápadně nejdelší. `odpoved` je jedna až tři věty, které řeknou proč.
 - **kratce:** tři věty, jak by to člověk řekl nahlas kamarádovi, každá nejvýš 18 slov. Na webu jsou na konci lekce v bublině „Jak to říct kamarádovi“ a čtou se jako jeden souvislý odstavec. Obyčejná mluva, žádná odborná slova, co se stalo nebo proč to tak je. Musí dávat smysl i někomu, kdo lekci nečetl.
