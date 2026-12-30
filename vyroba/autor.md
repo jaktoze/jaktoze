@@ -75,4 +75,4 @@ Odpověz jen jedním JSON, bez textu okolo. Uvozovky uvnitř textu piš české 
 }
 ```
 
-`titul` má nejvýš 6 slov a nesmí prozradit odpověď na záhadu. `uvod` je jedna věta bez odpovědi. Když téma někdo vymyslel, objevil nebo způsobil, řekne rovnou **kdo, kdy a proč** (jméno, rok, důvod). Jinak řekne, kde se s tím člověk potká.
+`titul` má nejvýš 6 slov, je **chytlavý a přitom pravdivý**. Postav ho na nejpodivnějším ověřeném faktu lekce, na člověku nebo na rozporu, klidně oslov čtenáře („Topíš víc než kousek Slunce“, „Doktor, který schválně vypil bakterie“, „Tři sta článků o ničem“, „Když se bankou stala hospoda“). Musí platit doslova, nebo mít v sobě „možná“. Nedávej suchý popis („Půl roku bez bank“), divná slova ani lákadla typu „neuvěříš“. `uvod` hned vysvětlí, co název znamená, a neopakuje ho. `uvod` je jedna věta bez odpovědi. Když téma někdo vymyslel, objevil nebo způsobil, řekne rovnou **kdo, kdy a proč** (jméno, rok, důvod). Jinak řekne, kde se s tím člověk potká.

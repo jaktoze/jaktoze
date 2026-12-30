@@ -79,7 +79,7 @@ vah={'kamera':[0,.45,6.4,4.2],'prvky':{'v':{'typ':'vaha','pos':[0,-1],'m':1.8,'k
 test={'kamera':[0,0,6.4,4.2],'prvky':{'z':{'typ':'zkumavka','dily':[["obdelnik",'#ffffff',-.42,-1.5,.84,3.0,.4],["obdelnik",CE,-.34,-1.42,.68,2.2,.33],["kruh",'#ffc37a',-.1,-.9,.09],["kruh",'#ffc37a',.13,-.2,.09],["kruh",'#ffc37a',-.08,.4,.09]],'pos':[-1.4,0],'rot':8,'m':1.1,'kolebani':1.5},'l':{'typ':'lupa','pos':[1.3,.25],'m':1.7},'b':{**Bd(1.3,.25,.95),'videt':1}},'popisky':[]}
 L={'id':'bunky-v-mame','datum':'2027-01-05','styl':'skicak','znak':{'typ':'jmeno','dily':DIT},'obor':t('tělo a mozek','body and brain'),
 'barvy':{'pozadi':'#2a0a22','pozadi2':'#8a2f6a','akcent':'#ffc37a'},
-'titul':t('Buňky dětí, které zůstanou v mámě','Children’s cells that stay in the mother'),
+'titul':t('Kousek tebe možná zůstal v mámě','A bit of you may remain in Mum'),
 'uvod':t('V roce 1996 našli vědci v krvi několika žen buňky, které nebyly jejich. Jedna z nich rodila naposledy před 27 lety.','In 1996 scientists found cells in the blood of several women that were not their own. One of them had last given birth 27 years earlier.'),
 'zahada':{'otazka':t('Jak vědci poznali, že buňka v mámině krvi pochází od dítěte?','How could scientists tell that a cell in a mother’s blood came from her child?'),
 'moznosti':[{'t':t('Měla v sobě mužský chromozom Y','It carried a male Y chromosome')},

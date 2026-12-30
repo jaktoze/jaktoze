@@ -72,7 +72,7 @@ dop={'kamera':[0,0,6.4,4.2],'prvky':{'d':{'typ':'dopis','pos':[-.9,0],'m':1.9,'k
 lek={'kamera':[0,0,6.4,4.2],'prvky':{'a':{'typ':'lahvicka','dily':[["obdelnik",'#ffffff',-.5,-.8,1.0,1.4,.12],["obdelnik",CE,-.42,.6,.84,.3,.06],["obdelnik",MO,-.5,-.35,1.0,.5,.02]],'pos':[-1.6,0],'m':1.25},'b':{'typ':'lahvicka','dily':[["obdelnik",'#ffffff',-.5,-.8,1.0,1.4,.12],["obdelnik",CE,-.42,.6,.84,.3,.06],["obdelnik",MO,-.5,-.35,1.0,.5,.02]],'pos':[1.6,0],'m':1.25}},'popisky':[PO([-1.6,-1.4],'lék','drug'),PO([1.6,-1.4],'nic v tom není','nothing in it'),PO([0,.1],'stejný obal','same bottle')]}
 L={'id':'n-paprsky','datum':'2027-01-03','styl':'skicak','znak':{'typ':'jmeno','dily':[["tvar","#dfe4f2",[[-.5,-.38],[.5,-.38],[0,.5]]],["cara",FI,[[-.55,.12],[-.2,.05]],.1],["cara",FI,[[.2,.05],[.58,.25]],.08],["cara",FI,[[.25,-.08],[.58,-.15]],.08]]},'obor':t('slavné omyly a objevy','famous mistakes and discoveries'),
 'barvy':{'pozadi':'#120a24','pozadi2':'#43307a','akcent':'#9ff0c0'},
-'titul':t('Paprsky, které viděli jen někteří','The rays only some could see'),
+'titul':t('Tři sta článků o ničem','Three hundred papers about nothing'),
 'uvod':t('V roce 1903 oznámil francouzský fyzik René Blondlot nové neviditelné paprsky. Potvrdily je desítky vědců a vyšlo o nich asi 300 článků.','In 1903 the French physicist René Blondlot announced a new kind of invisible ray. Dozens of scientists confirmed it and about 300 papers were published.'),
 'zahada':{'otazka':t('Robert Wood přijel do Blondlotovy laboratoře. Jak během pár hodin zjistil, že paprsky nejsou?','Robert Wood came to Blondlot’s laboratory. How did he find out within hours that the rays did not exist?'),
 'moznosti':[{'t':t('Potají vzal z přístroje důležitý díl','He secretly took a key part away')},

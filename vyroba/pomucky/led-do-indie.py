@@ -82,7 +82,7 @@ stroj={'kamera':[0,0,6.4,4.2],'prvky':{'to':{'typ':'tovarna','pos':[-1.2,-1.4],'
 konv={'kamera':[0,0,6.4,4.2],'prvky':{'ko':{'typ':'konvice','dily':[["hladky",ZE,[[-.75,-1.0],[.75,-1.0],[.6,.85],[-.6,.85]]],["tvar",ZE,[[-.62,.75],[-1.1,.62],[-.68,.2]]],["krivka",IN,[[.65,.65],[1.25,.5],[1.2,-.45],[.72,-.6]],.16],["obdelnik",IN,-.85,-1.2,1.7,.22,.05],["obdelnik",IN,-.2,.85,.4,.16,.05]],'pos':[-1.2,0],'vrstva':2},'p1':{'typ':'proud','body':[[-2.4,.95],[-2.6,1.35],[-2.35,1.75]],'hladka':1,'tl':.08,'barva':'#aab6d6'},'si':{'typ':'sipka','od':[.45,0],'do':[1.25,0],'tl':.14,'barva':CE},'k':KR(2.15,.0,1.1,1.0,vrstva=2)},'popisky':[PO([-1.2,-1.6],'2 600 wattů','2,600 watts'),PO([2.1,-1.0],'80 tun za 4 měsíce','80 tons in 4 months')]}
 L={'id':'led-do-indie','datum':'2027-01-06','styl':'skicak','znak':{'typ':'jmeno','dily':[["obdelnik",LE,-.55,-.5,1.1,1.0,.1],["cara","#ffffff",[[-.33,.25],[.1,.25]],.1]]},'obor':t('historie','history'),'stitky':ST('obchod','fyzika'),
 'barvy':{'pozadi':'#06283d','pozadi2':'#0f5a78','akcent':'#9fe0ff'},
-'titul':t('Led, který doplul z Bostonu do Indie','The ice that sailed from Boston to India'),
+'titul':t('Led, který přeplul tropy','The ice that crossed the tropics'),
 'uvod':t('V květnu 1833 vyplula z Bostonu loď se 180 tunami ledu. Mířila přes tropy do Kalkaty a chlazení neměla.','In May 1833 a ship left Boston with 180 tons of ice. It was bound for Calcutta through the tropics, with no refrigeration.'),
 'zahada':{'otazka':t('Led plul do Indie čtyři měsíce přes tropy. Proč víc než polovina neroztála?','The ice sailed through the tropics to India for four months. Why did more than half of it not melt?'),
 'moznosti':[{'t':t('Kry ležely těsně u sebe v pilinách','The blocks lay tightly packed in sawdust')},
