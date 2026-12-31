@@ -312,3 +312,6 @@ details{box-shadow:0 1px 0 var(--li),0 -1px 0 var(--li)}summary{min-height:60px;
 @media(max-width:999px){.kal .zsk{height:26px}.kal .zsk>i{border-radius:6px}.kal .zsk[aria-checked=false]{display:none}}
 .kal img{-webkit-user-drag:none}.kal>.ma{cursor:grab;user-select:none;-webkit-user-select:none}.kal>.duch{position:fixed;z-index:20;pointer-events:none;box-shadow:0 14px 40px #1b255940!important;margin:0}.kal>.zdr{opacity:.35}.kal>.nad{box-shadow:inset 0 0 0 3px var(--mo)!important;background:#eaf4fd}.tahne,.tahne *{cursor:grabbing!important}
 @media(min-width:1000px){.kal .ma img{width:78px;object-fit:cover;align-self:flex-start}}
+/* obor dne nad kalendářem ve správě: v mobilu krátce, na počítači celý */
+.kal>small{align-self:end}.kal .kob{display:grid;place-items:center;margin-top:4px;padding:3px 1px;border-radius:8px;font:600 11px/1.3 Onest,sans-serif;letter-spacing:-.01em;color:#1b2559;overflow:hidden}.kal .kob span{display:block}.kal .kob .kod{display:none}
+@media(min-width:1000px){.kal>small{align-self:stretch;display:flex;flex-direction:column;padding:0}.kal>small{text-align:center}.kal .kob{flex:1;min-height:30px;padding:5px 8px;border-radius:10px;font-size:14px;line-height:1.25;letter-spacing:0}.kal .kob span{display:none}.kal .kob .kod{display:block}}
