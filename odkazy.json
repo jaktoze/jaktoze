@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-31",
- "odkazu": 342,
+ "odkazu": 362,
  "nejde": [],
  "blok": [
   {
@@ -80,10 +80,32 @@
    ]
   },
   {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9017440",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: Podrobněji",
+    "trubka: zdroj"
+   ]
+  },
+  {
    "url": "https://indianapublicmedia.org/amomentofscience/flat-tires-and-diesel-engines.php",
    "proc": "HTTP 403",
    "kde": [
     "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://infoscience.epfl.ch/record/162492?ln=en",
+   "proc": "HTTP 405",
+   "kde": [
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://link.aps.org/doi/10.1103/PhysRevLett.109.054504",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: zdroj"
    ]
   },
   {
@@ -116,10 +138,32 @@
    ]
   },
   {
+   "url": "https://reference.org/news/Sun/7IXYRdhj",
+   "proc": "HTTP 403",
+   "kde": [
+    "slunce-kompost: zdroj"
+   ]
+  },
+  {
+   "url": "https://research.tue.nl/en/publications/00475ab9-30af-4aed-974e-20e0c22919da",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: zdroj"
+   ]
+  },
+  {
    "url": "https://sci.muni.cz/botany/rotreklova/pokusy/Zrak_slepa_skvrna.PDF",
    "proc": "HTTP 403",
    "kde": [
     "slepa-skvrna: článek"
+   ]
+  },
+  {
+   "url": "https://sciencedemonstrations.fas.harvard.edu/presentations/vortex-tube",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: zdroj",
+    "trubka: článek"
    ]
   },
   {
@@ -148,17 +192,19 @@
    ]
   },
   {
-   "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
-   "proc": "TimeoutError The read operation timed out",
+   "url": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+   "proc": "HTTP 403",
    "kde": [
-    "vasa: zdroj"
+    "n-paprsky: Podrobněji",
+    "n-paprsky: zdroj",
+    "n-paprsky: článek"
    ]
   },
   {
-   "url": "https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning",
+   "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
    "proc": "HTTP 403",
    "kde": [
-    "priliv: zdroj"
+    "vasa: zdroj"
    ]
   },
   {
@@ -168,6 +214,14 @@
     "kontejner: Podrobněji",
     "kontejner: zdroj",
     "kontejner: článek"
+   ]
+  },
+  {
+   "url": "https://www.manufacturing.net/home/whitepaper/13247260/vortex-tube-short-course",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: Podrobněji",
+    "trubka: zdroj"
    ]
   },
   {
@@ -196,8 +250,8 @@
   }
  ],
  "citace": {
-  "nalezeno": 571,
-  "nejde_overit": 96,
+  "nalezeno": 583,
+  "nejde_overit": 132,
   "nenalezeno": [
    {
     "lekce": "kontejner",
@@ -231,84 +285,6 @@
    },
    {
     "lekce": "letadlo",
-    "tvrzeni": "Balíčky vzduchu se u zadní hrany nepotkají",
-    "citace": "They do not meet up at the trailing edge.",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "Kouř nad křídlem je zřetelně napřed před kouřem pod křídlem",
-    "citace": "the particles moving along the upper surface are clearly ahead",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "Vzduch sleduje zakřivení povrchu nahoře i dole",
-    "citace": "the flow follows the local surface curvature on the upper and lower surfaces",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "Na vnější straně zakřiveného proudu je vyšší tlak",
-    "citace": "the pressure increasing in the direction away from the centre of curvature",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "U horního povrchu je tlak nižší než v okolí",
-    "citace": "at B the pressure is noticeably lower than that at A",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "Pod tenkým křídlem je zakřivení proudu podobné jako nad ním",
-    "citace": "the amount of flow curvature below the wing is comparable to that above it",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "Podél dráhy vzduchu s poklesem tlaku roste rychlost a naopak",
-    "citace": "if the pressure drops along a streamline, the velocity increases and vice versa",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "Zatočení proudu potřebuje rozdíl tlaku, protože zrychlení způsobuje síla",
-    "citace": "applying Newton's second law, which states that force causes acceleration",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "Při velkém úhlu se proud odtrhne, protože nestačí sledovat ohyb u přední hrany",
-    "citace": "the flow is no longer capable of following the sharp curvature near the nose",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "Let vzhůru nohama je otázka úhlu náběhu",
-    "citace": "is simply a question of the angle of attack at which the aircraft flies",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "Plachta je křídlo postavené na výšku",
-    "citace": "consider a sail that is nothing but a vertical wing",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "Po obou stranách plachty je cesta téměř stejně dlouhá",
-    "citace": "more or less the same on both sides",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
-    "tvrzeni": "Zvednutí papíru foukáním nezpůsobuje samotný rozdíl rychlostí",
-    "citace": "this is not because air is moving at different speeds on the two sides",
-    "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
-   },
-   {
-    "lekce": "letadlo",
     "tvrzeni": "Cessna 172F: vzletová hmotnost 1 043 kg",
     "citace": "1043kg (2300lb)",
     "zdroj": "https://www.gccports.com/aircraft-technical-data-details/cessna-172-skyhawk-early-models-175-skylark"
@@ -336,6 +312,24 @@
     "tvrzeni": "Fetální buňky v jizvách po císařském řezu, u myší putují k poraněnému srdci; u autoimunitních nemocí častější, výsledky smíšené; příčinná role není prokázaná; hypotéza spolupráce a konfliktu",
     "citace": "has not yet been definitively shown",
     "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
+   },
+   {
+    "lekce": "trubka",
+    "tvrzeni": "Princip není dosud plně objasněn (VUT v Brně)",
+    "citace": "který není dosud plně objasněn",
+    "zdroj": "https://dspace.vutbr.cz/handle/11012/40228"
+   },
+   {
+    "lekce": "trubka",
+    "tvrzeni": "Přehled 2020: úplná teorie chybí",
+    "citace": "there is still no clear theory to explain the phenomenon completely",
+    "zdroj": "https://uhra.herts.ac.uk/id/eprint/8487/1/Manuscript_for_Resubmission_Without_Mark.pdf"
+   },
+   {
+    "lekce": "trubka",
+    "tvrzeni": "Jeden proud horký, druhý studený, žádné pohyblivé díly",
+    "citace": "one hot and one cold, with no moving parts",
+    "zdroj": "https://www.exair.com/vt.html"
    }
   ]
  }
