@@ -1,7 +1,7 @@
-import json,sys;sys.path.insert(0,'/tmp')
+import json,sys;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from hl1 import h,NO,TY,FU,CD,NT,NP,UW,CA,CI,AR,MP,KR,BU,SC,TK,BO,MD,PH,pmc
 from spol import t
-V='/home/claude/vyvoj/lekce/'
+V=(__import__('os').environ.get('JAKTOZE') or __import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__)))))+'/lekce/'
 II='https://iisc.ac.in/unraveling-the-mystery-behind-the-earths-lowest-geoid-anomaly-in-the-indian-ocean/';PS='https://courses.ems.psu.edu/geog862/node/1820'
 SV='https://svs.gsfc.nasa.gov/4821';FA='https://farside.ph.utexas.edu/teaching/336L/Fluid/node173.html'
 n=lambda c,a,b,ce=None:{'c':t(c,ce or c),'t':t(a,b)}

@@ -1,4 +1,4 @@
-import sys,math;sys.path.insert(0,'/tmp')
+import sys,math;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
 AH='https://www.americanheritage.com/cold-mine?page=show';DE='https://www.downtoearth.org.in/coverage/americas-frozen-aid-1766';CS='https://www.csmonitor.com/1986/0303/hhis.html';NG='https://www.nationalgeographic.com/culture/article/frederic-tudor-king-ice';BU='https://www.bu.edu/articles/2022/tracing-the-history-of-new-england-ice-trade';SC='https://scroll.in/article/720912/scroll_in'
 LE,LT,PI,DR,ZEL='#aee0fb','#7cc4ea','#f0cf94','#b98a5a','#a9dca4'

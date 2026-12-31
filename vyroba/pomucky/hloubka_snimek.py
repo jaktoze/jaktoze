@@ -1,4 +1,4 @@
-import sys,io,json;sys.path.insert(0,'/home/claude/vyvoj')
+import sys,io,json;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__))))
 from spolecne import *;from playwright.sync_api import sync_playwright as P;from PIL import Image
 w=int(sys.argv[1]);l=sys.argv[2];ids=sys.argv[3].split(',') if len(sys.argv)>3 else [x['id'] for x in json.load(open(K/'tyden.json'))]
 with P() as p:

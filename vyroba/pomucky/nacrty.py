@@ -1,6 +1,6 @@
 # náčrtky do vědecké verze lekcí. Čísla jen z textu a vzorců té lekce.
 import json,math,random
-I='#1b2559';V=__import__('os').environ.get('JAKTOZE','/home/claude/vyvoj')+'/lekce/'
+I='#1b2559';V=(__import__('os').environ.get('JAKTOZE') or __import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__)))))+'/lekce/'
 Y,M,C,O,F,Z,S='#ffd21f','#5ab8ff','#ff6b78','#ff9d3c','#a98bf0','#5fcb6d','#dfe5f2'
 T=lambda s:{'cs':s.split('|')[0],'en':s.split('|')[1]} if isinstance(s,str) and '|' in s else s
 def P(*d,**k): return {'typ':'p','d':[[T(a),T(b),c,e] for a,b,c,e in d],**k}

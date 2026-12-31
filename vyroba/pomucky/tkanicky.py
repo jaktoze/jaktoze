@@ -1,4 +1,4 @@
-import sys,math;sys.path.insert(0,'/tmp')
+import sys,math;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
 PM='https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684';PB='https://www.pbs.org/newshour/science/science-behind-shoelace-knot-doomed-fail';BN='https://news.berkeley.edu/?p=61875';ME='https://me.berkeley.edu/news/me-graduate-students-team-oreilly-lab-test-their-shoe-string-theory/';SA='https://www.scientificamerican.com/article/unravelling-why-shoelace-knots-fail/';SN='https://www.sciencenews.org/article/physics-trips-efforts-keep-shoelaces-tied';TD='https://www.youtube.com/watch?v=zAFcV7zuUDA'
 def rt(p,a,cx=0,cy=0,m=1):

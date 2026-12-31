@@ -1,4 +1,4 @@
-import sys,math;sys.path.insert(0,'/tmp')
+import sys,math;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
 AP='https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays';WI='https://en.wikipedia.org/wiki/N-ray';MI='https://libraries.mit.edu/150books/2011/02/19/1904/';TE='https://tes.com/magazine/archive/historic-blunders-6';SK='https://www.skeptic.org.uk/?p=50127';CM='https://pmc.ncbi.nlm.nih.gov/articles/PMC3589328'
 TMA='#1c2350';SV='#b8ffd9'

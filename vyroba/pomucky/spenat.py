@@ -1,4 +1,4 @@
-import sys,math;sys.path.insert(0,'/home/claude/vyvoj/vyroba/pomucky')
+import sys,math;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
 from hl1 import h
 RK='https://pmc.ncbi.nlm.nih.gov/articles/PMC4232290';MM='https://www.researchgate.net/publication/331556841_Spinach_in_Blunderland_How_the_myth_that_spinach_is_rich_in_iron_became_an_urban_academic_legend';MG='https://www.mcgill.ca/oss/node/2040';HS='https://science.howstuffworks.com/innovation/edible-innovations/spinach-good-source-of-iron.htm';CC='https://www.compoundchem.com/2018/07/17/spinach/';HK='https://hekint.org/2022/07/18/spinach-the-great-myth/';NG='https://www.nationalgeographic.com/culture/article/spinach-a-vegetable-in-need-of-some-love';MA='https://www.themarginalian.org/2013/07/02/spinach-popeye-error-half-life-of-facts/';IH='https://www.insidehighered.com/index%2Ephp/node/61117';DE='https://www.denik.cz/komentare/potravinyomyl20080925/';VA='https://www.vareni.cz/magazin/spenat-jako-zdravy-spojenec';VE='https://webarchiv.lib.cas.cz/wayback/20110903003102/http:/fgu.biomed.cas.cz/cz/vesmir/zelezo.pdf'

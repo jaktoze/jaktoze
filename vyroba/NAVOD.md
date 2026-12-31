@@ -6,6 +6,18 @@ Tenhle soubor stačí přečíst jako první. Platí pro jakoukoli AI (Claude, C
 
 Každý den vyjde jedna krátká kreslená lekce, česky a anglicky. Čtou ji hlavně dospělí a středoškoláci, i lidé, kteří se ve vědě vyznají. **Mají užasnout i oni**, a přitom tomu má na první přečtení rozumět každý. Pravda je na prvním místě: co nejde doložit, do lekce nepatří. Lekce smí kdokoli použít, uvede jen zdroj jaktoze.cz.
 
+## V kostce
+
+1. Podívej se do `odkazy.json`, jestli nesvítí chyba ve starší lekci. Když ano, oprav nejdřív ji.
+2. Vezmi nejbližší volný den z `plan.json`.
+3. Hledej zdroje, i takové, které téma **vyvracejí**. Teprve pak piš.
+4. Zkopíruj `vyroba/pomucky/trubka.py` jako `<id>.py`, přepiš ho a spusť `bash vyroba/postav.sh <id>`.
+5. Prohlédni snímky na mobilu i na počítači, česky i anglicky.
+6. Nahraj, počkej, až GitHub web zveřejní, a otevři lekci na živém webu.
+7. Napiš správci krátce a česky, co je jisté, co ne a co se nepovedlo. Pak teprve další lekce.
+
+Podrobnosti ke každému bodu jsou níž.
+
 ## Dvě cesty
 
 - **Umíš zapisovat do tohoto projektu na GitHubu:** pokračuj postupem níž.
@@ -27,10 +39,22 @@ Tohle pravidlo má přednost před vším ostatním, i před zajímavostí. Spr�
 5. **Slova „vždy“, „nikdy“, „všechno“, „první na světě“, „dokázalo“ a „způsobuje“** smíš použít, jen když je zdroj opravdu říká. Že se dvě věci dějí spolu, ještě neznamená, že jedna způsobuje druhou.
 6. **Co jde spočítat, spočítej znovu sám.** Vlastní výpočet v textu přiznej.
 7. **Po každém přepsání textu zkontroluj fakta znovu.** Při zjednodušování se nejsnáz ztratí podmínka („u některých“, „asi“, „v pokusu na myších“).
-8. Ke každému faktu patří do `fakta` odkaz a doslovná věta ze zdroje (`citace`). Když ji nemáš, najdi ji, nebo si přiznej, že to nemáš ověřené.
-9. Na konci si lekci přečti jako někdo, kdo ji chce vyvrátit. Správci pak napiš, co je jisté a co ne.
+8. **Otevři zdroj a přečti si ho.** Úryvek z vyhledávání nestačí, často chybí podmínka nebo druhá půlka věty.
+9. **Pozor na výrobce, prodejce a Wikipedii.** Číslo od toho, kdo věc prodává, označ v textu jako jeho („výrobce uvádí“) a zkus ho přepočítat. Wikipedie je dobrá na hledání, hlavní tvrzení ale musí podepřít i někdo jiný.
+10. Ke každému faktu patří do `fakta` odkaz a doslovná věta ze zdroje (`citace`). Když ji nemáš, najdi ji, nebo si přiznej, že to nemáš ověřené.
+11. Na konci si lekci přečti jako někdo, kdo ji chce vyvrátit. Správci pak napiš, co je jisté a co ne.
 
-Odkazy a doslovné citace hlídá každý týden `vyroba/odkazy.py` (běží sám na GitHubu, výsledek je v `odkazy.json`). Když tam něco svítí, oprav to dřív, než začneš novou lekci.
+**Jak to dopadlo v praxi:**
+
+- *Trubka (11. ledna):* Wikipedie píše, že je jev plně vysvětlený. Vědecké přehledy píšou, že shoda není. Lekce proto říká „podle nejběžnějšího vysvětlení“ a v Jiném pohledu ukáže obě strany.
+- *Špenát (10. ledna):* známé vysvětlení s desetinnou čárkou všichni opisovali, ale nikdo ho nedoložil. Lekce je právě o tom.
+- *Vasa:* psali jsme, že plula dvacet minut. Muzeum své stránky přepsalo a uvádí „sotva půl hodiny“. Změnil se text i název. Zdroje se mění, proto se kontrolují pořád.
+
+Odkazy a doslovné citace hlídá každé pondělí `vyroba/odkazy.py` (běží sám na GitHubu, výsledek je v `odkazy.json`). Co s výsledkem:
+
+- `nejde`: stránka neexistuje. Najdi novou adresu nebo jiný zdroj.
+- `blok`: stránka roboty nepouští. Otevři ji v prohlížeči.
+- `nenalezeno`: věta ve zdroji není. Buď ji stránka přepsala (pak porovnej nové znění s lekcí), nebo se PDF špatně čte. Opravy zapiš do `vyroba/pomucky/opravy_zdroju.py`, ať je další spuštění skriptu lekce nesmaže.
 
 ## Co si přečíst, v tomhle pořadí
 
@@ -39,7 +63,7 @@ Odkazy a doslovné citace hlídá každý týden `vyroba/odkazy.py` (běží sá
 3. `vyroba/kreslir.md` jak kreslit
 4. `vyroba/overovatel.md` jak ověřit fakta
 5. `vyroba/ctenar.md` zkouška naslepo
-6. Vzor: `lekce/ledviny/lekce.json` a skript, kterým vznikla, `vyroba/pomucky/ledviny.py`. Má všechny části podle nejnovějších pravidel. Drž se jeho úrovně textu i kreseb.
+6. Vzor: `lekce/trubka/lekce.json` a skript, kterým vznikla, `vyroba/pomucky/trubka.py`. Má všechny části podle nejnovějších pravidel. Drž se jeho úrovně textu i kreseb. Druhý dobrý vzor je `spenat.py`.
 
 ## Co musí mít každá lekce
 
@@ -53,10 +77,10 @@ Tohle si správce výslovně přál. Projdi to před nahráním bod po bodu.
 - [ ] **Jak to říct kamarádovi**: tři věty obyčejnou mluvou (`kratce`).
 - [ ] **Podrobněji**: 4 až 7 částí se zdroji, vzorce, 4 klíčová čísla, slovníček, aspoň 3 kreslené náčrtky a poslední část o tom, co se neví.
 - [ ] **Zkus si to**: bezpečný pokus ve třech nakreslených krocích.
-- [ ] Videa v obou jazycích: 1 až 2 česká (ukážou se v české verzi) a 1 až 2 anglická (ukážou se v anglické). K tomu 3 až 5 článků. Všechno musí opravdu existovat.
+- [ ] Videa v obou jazycích: 1 až 2 česká (ukážou se v české verzi) a 1 až 2 anglická (ukážou se v anglické). Když české opravdu není, nech jen anglická a řekni to správci. K tomu 3 až 5 článků, aspoň jeden česky, pokud existuje. Všechno musí opravdu existovat.
 - [ ] `dal.blizke`: 2 až 3 naše lekce, které s tématem souvisejí. Přidej novou lekci i k těm starším. Zbytek do tří web doplní hledáním na Googlu z `badej.temata`.
 - [ ] Podrobněji neopakuje článek (`python3 vyroba/opakovani.py <id>`) a rozumí mu i dvanáctileté dítě.
-- [ ] Česky i anglicky, nic není dvakrát, nikde vata.
+- [ ] Česky i anglicky, nic není dvakrát, nikde vata. Angličtinu si celou přečti, název má anglicky nejvýš 8 slov.
 - [ ] Prohlédnuto na mobilu i na počítači, nahráno a ověřeno na živém webu.
 
 
@@ -89,20 +113,21 @@ Každý den v týdnu má svůj obor:
 5. **Kresby:** `nakres.kresba`, `badej.kresba` (3 kroky), `obr` nebo `graf` ke každému oddílu, `znak` a náčrtky k vědecké verzi (kapitola Náčrtky níž).
 6. **Podívej se na ně.** Bez prohlédnutí snímků lekce není hotová:
    ```
-   export JAKTOZE=$PWD; mkdir -p prace
-   python3 vyroba/kontrola.py <id>           # text, délky, zdroje
-   python3 vyroba/slova.py <id>              # odborná slova bez vysvětlení
-   python3 vyroba/kontrola_sceny.py <id>     # kresby
+   export JAKTOZE=$PWD
+   bash vyroba/postav.sh <id>                # postaví lekci a spustí kontroly textu, slov, opakování i kreseb
    python3 vyroba/snimky_kresby.py <id>      # prace/kresby.png, všechny kroky
    python3 vyroba/projdi.py <id> 390         # prace/projdi-390.png, celá lekce na mobilu
    python3 vyroba/projdi.py <id> 1440        # totéž na počítači
    python3 vyroba/pomucky/hloubka_snimek.py 390 cs <id>   # rozbalená vědecká verze, /tmp/hf4.png
-   python3 vyroba/pomucky/stahni_test.py <id> cs          # stáhne se PDF i prezentace?
+   python3 vyroba/pomucky/stahni_test.py <id> cs          # stáhne se PDF i prezentace? totéž s en
+   python3 vyroba/audit.py <id>                           # co přetéká nebo leží přes sebe, mobil i počítač
    ```
+   Kontrola nic nehlásí? I tak si snímky opravdu prohlédni. Nepozná špatně umístěný popisek, uříznutou věc ani obrázek, který neodpovídá větě.
    Potřebuješ `pip install playwright pillow numpy` a `playwright install chromium`.
-7. **Do seznamu:** přidej záznam do `tyden.json` stejně, jako ho mají ostatní lekce (`id, datum, titul, obor, uvod, hledat, styl, barvy`).
+7. **Do seznamu** `tyden.json` lekci zapíše její skript sám (`uloz(L)`). Když skript nepoužíváš, přidej záznam stejný, jako mají ostatní (`id, datum, titul, obor, stitky, uvod, hledat, styl, barvy`). Změníš-li název nebo úvod, změň je na obou místech.
+   Do `kam.py`, `nacrty.py` a `videa_a_blizka.py` (seznam `B`) dopiš řádek pro novou lekci a k příbuzným starším lekcím přidej odkaz na ni.
 8. **Obrázky:** `python3 vyroba/obaly.py --jen <id>` a `python3 vyroba/obrazky.py <id>`. Na obrázku pro sdílení je název, takže po každé změně názvu je udělej znovu.
-9. **Nahraj** do větve `main`. Stránky pro vyhledávače, náhled odkazu a mapu webu dodělá GitHub sám. Budoucí lekci čtenáři neuvidí, dokud nepřijde její den.
+9. **Nahraj** do větve `main`. Počkej, až na GitHubu doběhne „pages build and deployment“, teprve pak je lekce venku. Stránky pro vyhledávače, náhled odkazu a mapu webu dodělá GitHub sám. Budoucí lekci čtenáři neuvidí, dokud nepřijde její den.
 10. **Ověř živý web** a napiš správci, na který den lekce je, z čeho vychází a co zůstalo nejisté. Pak teprve začni další.
 
 Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, nezávislá AI.
@@ -139,7 +164,11 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 
 ## Hotové vzory
 
-Ve složce `vyroba/pomucky/` je `spol.py` (společné zkratky a uložení lekce) a skripty, kterými vznikly hotové lekce. Nejnovější a úplný je `ledviny.py`, ostatní nemají všechny dnešní části. Texty hotových lekcí jsou v `pribeh_1.py` až `pribeh_4.py`, části Podrobněji v `podrobne.py`, česká videa a blízké lekce ve `videa_a_blizka.py`. Když znovu spustíš skript starší lekce, spusť po něm i tyhle, jinak se vrátí staré znění. Zkopíruj ho, přepiš na nové téma a spusť. Pak projít kontroly podle postupu výše.
+Ve složce `vyroba/pomucky/` je `spol.py` (společné zkratky a uložení lekce) a skripty hotových lekcí.
+
+- **Kopíruj `trubka.py`** (nejnovější) nebo `spenat.py`. Mají všechno, co má dnešní lekce.
+- **Skripty ostatních lekcí nespouštěj.** Vrátily by staré znění, některé nemají ani dnešní části. Starší lekci oprav přímo v jejím `lekce.json`.
+- Opravy, které mají přežít další spuštění skriptu, patří do `opravy_zdroju.py`. Texty hotových lekcí jsou v `pribeh_1.py` až `pribeh_4.py`, části Podrobněji v `podrobne.py`, česká videa a blízké lekce ve `videa_a_blizka.py`.
 
 ## Statistiky
 

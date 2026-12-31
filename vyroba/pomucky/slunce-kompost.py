@@ -1,4 +1,4 @@
-import sys,math,random;sys.path.insert(0,'/tmp')
+import sys,math,random;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
 SC='https://en.wikipedia.org/wiki/Solar_core';AB='https://reference.org/news/Sun/7IXYRdhj';XK='https://what-if.xkcd.com/148';UB='https://c21.phas.ubc.ca/article/heat-balance-in-the-human-body-2';IT='https://www.iter.org/node/2277';IT2='https://iter.org/node/18506';SB='https://scienceblogs.com/builtonfacts/2009/01/26/star-light-star-bright';IE='https://interestingengineering.com/energy/hotter-than-the-sun-fusion-reactors'
 TM='#ff7a2f';HL='#7a4a2c'

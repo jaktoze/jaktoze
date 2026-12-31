@@ -1,4 +1,4 @@
-import sys,math,os;sys.path.insert(0,'/home/claude/vyvoj/vyroba/pomucky')
+import sys,math,os;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
 from hl1 import h
 SA='https://www.scientificamerican.com/article/how-warren-buffett-rigged-a-dice-game-with-bill-gates/';AX='https://arxiv.org/pdf/1311.6511';QU='https://www.quantamagazine.org/mathematicians-roll-dice-and-get-rock-paper-scissors-20230119/';MS='https://www.microsoft.com/en-us/research/project/non-transitive-dice/';UC='https://news.ucsc.edu/?p=37063';PO22='https://arxiv.org/abs/2211.16156v1';HR='https://arxiv.org/pdf/2011.10067';ZC='https://otik.uk.zcu.cz/bitstream/11025/50267/1/Bakalarska%20prace_Franc.pdf';SM='https://www.smithsonianmag.com/science-nature/the-lizards-that-live-rock-paper-scissors-118219795/'

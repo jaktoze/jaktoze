@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
 AR='https://artwaste.land/strata/the-error-was-the-message/';RE='https://www.retronews.fr/justice/echo-de-presse/2018/10/10/laffaire-des-telegraphes-ou-la-premiere-cyber-attaque-de-lhistoire';MU='https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf';WI='https://fr.wikipedia.org/wiki/Piratage_du_t%C3%A9l%C3%A9graphe_Chappe';GL='https://glthr.com/agentic-action-channel-steganography';SC='https://www.schneier.com/blog/archives/2018/05/1834_the_first_.html'
 vez={'typ':'vez','dily':[["obdelnik","#ecd3a0",-.42,0,.84,1.25,.04],["tvar","#c9655a",[[-.56,1.25],[.56,1.25],[.3,1.58],[-.3,1.58]]],["obdelnik","#5b6483",-.13,.5,.26,.36,.04],["cara","#5b4a3a",[[0,1.58],[0,2.55]],.09]]}

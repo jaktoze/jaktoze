@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
 import math
 II='https://iisc.ac.in/unraveling-the-mystery-behind-the-earths-lowest-geoid-anomaly-in-the-indian-ocean/';CN='https://www.accuweather.com/en/weather-news/there-is-a-gravity-hole-in-the-indian-ocean-and-scientists-now-think-they-know-why/1564099';DE='https://www.denik.cz/veda/gravitacni-dira-v-indickem-oceanu.html';PS='https://courses.ems.psu.edu/geog862/node/1820';SV='https://science.nasa.gov/svs/the-geoid/';NO='https://www.star.nesdis.noaa.gov/socd/lsa/AltBathy';TO='https://topex.ucsd.edu/marine_grav/explore_grav.html';EO='https://eos.org/articles/scientists-remap-earths-gravity';GF='https://gfzpublic.gfz-potsdam.de/pubman/item/item_5015790_2/component/file_5015844/5015790.pdf';WI='https://en.wikipedia.org/wiki/Indian_Ocean_Geoid_Low';SL='https://sealevel.nasa.gov/resources/78'

@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
 BU='https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/';KR='https://elibrary.duncker-humblot.com/article/10029/download';IT='https://www.irishtimes.com/opinion/2025/01/13/rachel-odwyer-of-course-i-remember-the-irish-bank-strikes-my-mother-says-your-dad-took-to-carrying-a-gun';RE='https://reason.com/2015/07/14/when-the-irish-improvised-a-diy-banking/';P2='https://wiki.p2pfoundation.net/Irish_Banking_Strike_of_the_1970%27s';BE='https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-in-the-modern-economy-an-introduction'
 HN='#8a5a34'

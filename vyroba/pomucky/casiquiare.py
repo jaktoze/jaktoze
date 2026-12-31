@@ -1,4 +1,4 @@
-import sys,math;sys.path.insert(0,'/tmp')
+import sys,math;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
 MD='https://www.mdpi.com/2073-4441/11/10/2068/htm';PH='https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf';GE='https://access.archive-ouverte.unige.ch/access/metadata/b733953d-82ae-427b-8547-a57912fd6414/download';EN='https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/casiquiare-canal';US='https://www.usgs.gov/observatories/yvo/news/two-ocean-pass-place-where-fish-can-swim-over-continental-divide';TF='https://www.taylorfrancis.com/books/9781315425931/chapters/10.4324/9781315425931-11'
 ZEM,TZ,VO,TV='#a9dca4','#5bbf74','#8fd3ff','#2f7fd6'

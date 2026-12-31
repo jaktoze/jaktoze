@@ -1,4 +1,4 @@
-import sys,math,random;sys.path.insert(0,'/tmp')
+import sys,math,random;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
 PN='https://pubmed.ncbi.nlm.nih.gov/8570620/';PL='https://dnascience.plos.org/2012/10/25/male-dna-in-female-brains-revisited/';RV='https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/';CB='https://www.cbsnews.com/news/sons-dna-found-in-moms-brain';SA='https://www.scientificamerican.com/article/scientists-discover-childrens-cells-living-in-mothers-brain/';S2='https://www.scientificamerican.com/article/fetal-cells-microchimerism/'
 RU='#ff9fc4';DB=OR

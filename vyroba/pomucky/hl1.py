@@ -1,6 +1,6 @@
-import json,sys;sys.path.insert(0,'/tmp')
+import json,sys;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from spol import *
-V='/home/claude/vyvoj/lekce/'
+V=(__import__('os').environ.get('JAKTOZE') or __import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__)))))+'/lekce/'
 def h(a,b,c,d,*z): return {'h':t(a,b),'p':[t(c,d)],**({'zdroj':list(z)} if z else {})}
 NO='https://www.tidesandcurrents.noaa.gov/restles3';TY='https://www.physics.muni.cz/~tomtyc/slapy-text.pdf';FU='https://journals.lib.unb.ca/index.php/ag/article/download/729/1081'
 CD='https://geo.libretexts.org/Bookshelves/Oceanography/Coastal_Dynamics_(Bosboom_and_Stive)/03%3A_Ocean_waves/3.08%3A_Propagation_of_the_tide/3.8.01%3A_Dynamic_theory_of_tides'
@@ -141,8 +141,8 @@ if __name__=='__main__':
         for k in P[:-1]:o=o[int(k)] if k.isdigit() else o[k]
         o[P[-1]]=[t(x,y) for x,y in zip(a,b)] if isinstance(a,list) else t(a,b)
     import re
-    W=json.load(open('/home/claude/vyvoj/tyden.json'))
+    W=json.load(open(V+'../tyden.json'))
     for id in D:
         L=json.loads(re.sub(r'(?<=\d) (?=\d{3}(?!\d))','\u00a0',json.dumps(D[id],ensure_ascii=False)));json.dump(L,open(V+id+'/lekce.json','w'),ensure_ascii=False,indent=1)
         w=next(x for x in W if x['id']==id);w['hledat']={j:' '.join([L['uvod'][j],L['zahada']['otazka'][j],*[o['h'][j] for o in L['text']],L['priklad']['h'][j]]) for j in('cs','en')}
-    json.dump(W,open('/home/claude/vyvoj/tyden.json','w'),ensure_ascii=False)
+    json.dump(W,open(V+'../tyden.json','w'),ensure_ascii=False)
