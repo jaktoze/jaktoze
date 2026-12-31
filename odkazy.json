@@ -1,7 +1,15 @@
 {
  "datum": "2026-12-31",
- "odkazu": 412,
- "nejde": [],
+ "odkazu": 436,
+ "nejde": [
+  {
+   "url": "https://lens.monash.edu/2019/07/12/1375683?amp=1",
+   "proc": "HTTP 404",
+   "kde": [
+    "dny: zdroj"
+   ]
+  }
+ ],
  "blok": [
   {
    "url": "https://academic.oup.com/book/2388/chapter/142576950",
@@ -34,11 +42,27 @@
    ]
   },
   {
+   "url": "https://buecher.de/artikel/buch/why-the-tax-year-begins-on-sixth-april/54595749",
+   "proc": "HTTP 403",
+   "kde": [
+    "dny: zdroj"
+   ]
+  },
+  {
    "url": "https://c21.phas.ubc.ca/article/heat-balance-in-the-human-body-2",
    "proc": "URLError timed out",
    "kde": [
     "slunce-kompost: Podrobněji",
     "slunce-kompost: zdroj"
+   ]
+  },
+  {
+   "url": "https://cogsci.nl/blog/can-you-see-while-your-eyes-move",
+   "proc": "URLError [Errno 101] Network is unreachable",
+   "kde": [
+    "vterinovka: Podrobněji",
+    "vterinovka: zdroj",
+    "vterinovka: článek"
    ]
   },
   {
@@ -53,6 +77,14 @@
    "proc": "HTTP 405",
    "kde": [
     "ledviny: zdroj"
+   ]
+  },
+  {
+   "url": "https://demonstrations.wolfram.com/RanqueHilschVortexTube/",
+   "proc": "HTTP 503",
+   "kde": [
+    "trubka: Podrobněji",
+    "trubka: zdroj"
    ]
   },
   {
@@ -139,6 +171,14 @@
    ]
   },
   {
+   "url": "https://newsinfo.inquirer.net/120555/samoans-hop-into-future-1st-to-greet-2012",
+   "proc": "HTTP 403",
+   "kde": [
+    "dny: Podrobněji",
+    "dny: zdroj"
+   ]
+  },
+  {
    "url": "https://onlinepubs.trb.org/onlinepubs/trnews/trnews246containerrevolution.pdf",
    "proc": "URLError [Errno 111] Connection refused",
    "kde": [
@@ -154,6 +194,13 @@
    ]
   },
   {
+   "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html",
+   "proc": "URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
+   "kde": [
+    "dny: zdroj"
+   ]
+  },
+  {
    "url": "https://perception.jhu.edu/files/PDFs/Misc/Phillips_Blindsight_PsychRev.pdf",
    "proc": "HTTP 403",
    "kde": [
@@ -166,6 +213,15 @@
    "proc": "HTTP 403",
    "kde": [
     "slepozrak: zdroj"
+   ]
+  },
+  {
+   "url": "https://psp.cz/eknih/snemy/v060/1583/t024400.htm",
+   "proc": "HTTP 408",
+   "kde": [
+    "dny: Podrobněji",
+    "dny: zdroj",
+    "dny: článek"
    ]
   },
   {
@@ -233,7 +289,7 @@
   },
   {
    "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
-   "proc": "TimeoutError The read operation timed out",
+   "proc": "HTTP 403",
    "kde": [
     "vasa: zdroj"
    ]
@@ -328,9 +384,51 @@
   }
  ],
  "citace": {
-  "nalezeno": 659,
-  "nejde_overit": 171,
+  "nalezeno": 681,
+  "nejde_overit": 180,
   "nenalezeno": [
+   {
+    "lekce": "hackeri",
+    "tvrzeni": "Slovník 1799 měl 8 464 položek, četli ho jen ředitelé linek; v noci a v mlze telegraf nefungoval",
+    "citace": "Seuls les directeurs de lignes sont capables de le déchiffrer",
+    "zdroj": "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf"
+   },
+   {
+    "lekce": "dira-v-oceanu",
+    "tvrzeni": "GPS ukazuje výšku nad elipsoidem, ne nad mořem (druhý zdroj)",
+    "citace": "the height above the reference ellipsoid and not the height above true sea level",
+    "zdroj": "https://unavco.org/education/resources/tutorials-and-handouts/tutorials/geoid-gps-receivers.html"
+   },
+   {
+    "lekce": "dny",
+    "tvrzeni": "Nepokoje jsou smyšlenka podle Hogartha (druhý zdroj)",
+    "citace": "shown to be an inspired fiction, set in motion by Hogarth",
+    "zdroj": "https://www.taylorfrancis.com/books/9781135362270/chapters/10.4324/9780203979938-17"
+   },
+   {
+    "lekce": "bunky-v-mame",
+    "tvrzeni": "Fetální buňky v jizvách po císařském řezu, u myší putují k poraněnému srdci; u autoimunitních nemocí častější, výsledky smíšené; příčinná role není prokázaná; hypotéza spolupráce a konfliktu",
+    "citace": "has not yet been definitively shown",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
+   },
+   {
+    "lekce": "trubka",
+    "tvrzeni": "Princip není dosud plně objasněn (VUT v Brně)",
+    "citace": "který není dosud plně objasněn",
+    "zdroj": "https://dspace.vutbr.cz/handle/11012/40228"
+   },
+   {
+    "lekce": "trubka",
+    "tvrzeni": "Přehled 2020: úplná teorie chybí",
+    "citace": "there is still no clear theory to explain the phenomenon completely",
+    "zdroj": "https://uhra.herts.ac.uk/id/eprint/8487/1/Manuscript_for_Resubmission_Without_Mark.pdf"
+   },
+   {
+    "lekce": "trubka",
+    "tvrzeni": "Jeden proud horký, druhý studený, žádné pohyblivé díly",
+    "citace": "one hot and one cold, with no moving parts",
+    "zdroj": "https://www.exair.com/vt.html"
+   },
    {
     "lekce": "kontejner",
     "tvrzeni": "Smlouvy 1960 a 1966 (fond 29 milionů, zrušená záruka), druhý zdroj; tabulka hodin obsahuje 26 701 377 a 14 837 569, roky v ní nejsou čitelné",
@@ -372,42 +470,6 @@
     "tvrzeni": "Cessna 172F: nejvyšší cestovní rychlost 211 km/h",
     "citace": "211 km/h (114 kt)",
     "zdroj": "https://www.gccports.com/aircraft-technical-data-details/cessna-172-skyhawk-early-models-175-skylark"
-   },
-   {
-    "lekce": "hackeri",
-    "tvrzeni": "Slovník 1799 měl 8 464 položek, četli ho jen ředitelé linek; v noci a v mlze telegraf nefungoval",
-    "citace": "Seuls les directeurs de lignes sont capables de le déchiffrer",
-    "zdroj": "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf"
-   },
-   {
-    "lekce": "dira-v-oceanu",
-    "tvrzeni": "GPS ukazuje výšku nad elipsoidem, ne nad mořem (druhý zdroj)",
-    "citace": "the height above the reference ellipsoid and not the height above true sea level",
-    "zdroj": "https://unavco.org/education/resources/tutorials-and-handouts/tutorials/geoid-gps-receivers.html"
-   },
-   {
-    "lekce": "bunky-v-mame",
-    "tvrzeni": "Fetální buňky v jizvách po císařském řezu, u myší putují k poraněnému srdci; u autoimunitních nemocí častější, výsledky smíšené; příčinná role není prokázaná; hypotéza spolupráce a konfliktu",
-    "citace": "has not yet been definitively shown",
-    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
-   },
-   {
-    "lekce": "trubka",
-    "tvrzeni": "Princip není dosud plně objasněn (VUT v Brně)",
-    "citace": "který není dosud plně objasněn",
-    "zdroj": "https://dspace.vutbr.cz/handle/11012/40228"
-   },
-   {
-    "lekce": "trubka",
-    "tvrzeni": "Přehled 2020: úplná teorie chybí",
-    "citace": "there is still no clear theory to explain the phenomenon completely",
-    "zdroj": "https://uhra.herts.ac.uk/id/eprint/8487/1/Manuscript_for_Resubmission_Without_Mark.pdf"
-   },
-   {
-    "lekce": "trubka",
-    "tvrzeni": "Jeden proud horký, druhý studený, žádné pohyblivé díly",
-    "citace": "one hot and one cold, with no moving parts",
-    "zdroj": "https://www.exair.com/vt.html"
    }
   ]
  }
