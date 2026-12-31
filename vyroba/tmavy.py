@@ -59,6 +59,8 @@ html.tm .sti small:not(.vyj){color:#1b2559}html.tm .hl .zn{color:var(--ink)}
 html.tm :is(.pod,.hlo) svg:not(.i) [stroke="#1b2559"]{stroke:#dfe4f7}html.tm .kic{stroke:#1b2559;color:#1b2559}
 html.tm .vn.nevi,html.tm .hka .nevi{background:#27305a!important}
 html.tm .pod span{background-image:linear-gradient(178deg,transparent 60%,#7a6a1e 62%,#7a6a1e 90%,transparent 92%)}
-html.tm :is(#mn .seg,.seg,.nova .seg) [aria-pressed=true]{background:#3a4676;color:#fff}html.tm :is(.obo [aria-pressed=true],.zal [aria-selected=true],#bub,#dny [aria-current] b,.pred [aria-pressed=true]){background:#e9ecf8;color:#1b2559}html.tm .obo [aria-pressed=true] small{color:#4b5583}'''
+html.tm :is(#mn .seg,.seg,.nova .seg) [aria-pressed=true]{background:#3a4676;color:#fff}html.tm :is(.obo [aria-pressed=true],.zal [aria-selected=true],#bub,#dny [aria-current] b,.pred [aria-pressed=true]){background:#e9ecf8;color:#1b2559}html.tm .obo [aria-pressed=true] small{color:#4b5583}
+html.tm .hci{--zv:#5c5222}html.tm .hci div:nth-child(2){--zv:#24476b}html.tm .hci div:nth-child(3){--zv:#66402c}html.tm .hci div:nth-child(4){--zv:#473c73}html.tm .hci dd{color:#eef0fa}
+html.tm .rd em{color:#ffc46b}html.tm .zskr[aria-checked=true]{background:#1c3a29;box-shadow:inset 0 0 0 1.5px #2f6b45}html.tm .pruh i,html.tm .kal u,html.tm :is(.zsk,.zskr)[aria-checked=true]>i{background:#2f9e56}'''
 (K / 'tmavy.css').write_text('/* Dělá vyroba/tmavy.py z vzhled.css, neupravovat ručně */\n' + blok(s) + '\n' + RUCNE + '\n', encoding='utf-8')
 if __name__ == '__main__': print('tmavý vzhled', (K / 'tmavy.css').stat().st_size, 'znaků')
