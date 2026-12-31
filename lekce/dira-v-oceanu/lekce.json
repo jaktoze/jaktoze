@@ -3995,8 +3995,8 @@
   },
   {
    "tvrzeni": "GPS měří výšku od elipsoidu, k převodu je potřeba model geoidu; v USA (souvislé území) minus 8 až minus 53 metrů",
-   "zdroj": "https://svs.gsfc.nasa.gov/5660",
-   "citace": "related directly at least to the ellipsoid"
+   "zdroj": "https://www.ngs.noaa.gov/PUBS_LIB/gislis96.html",
+   "citace": "the heights obtained from GPS are typically heights above an ellipsoidal model of the Earth"
   },
   {
    "tvrzeni": "Plocha asi 3 miliony km², objevil Vening Meinesz roku 1948 při měření z lodi; 19 simulací od doby před 140 miliony let, šest podobných, všechny se stoupající horkou horninou; vznik asi před 20 miliony let; může vydržet velmi dlouho",
