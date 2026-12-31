@@ -100,7 +100,7 @@ Odpověz jen jedním JSON, bez textu okolo. Uvozovky uvnitř textu piš české 
 | špatně | proč | dobře |
 |---|---|---|
 | Za Saharu může rovník | prozradí příčinu | Proč je Sahara zrovna tam |
-| Tři sta článků o ničem | prozradí, jak to dopadlo | Paprsky, které neviděl každý |
+| Tři sta článků o ničem | prozradí, jak to dopadlo | Paprsky, které si vědec vymyslel |
 | Když se bankou stala hospoda | prozradí řešení | Jak se platí, když zavřou banky |
 | Banky zavřely, obchody jely dál | zní jako z novin | Jak se platí, když zavřou banky |
 | Půl roku bez bank | suché | Jak se platí, když zavřou banky |
