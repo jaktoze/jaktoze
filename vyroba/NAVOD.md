@@ -93,7 +93,7 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 - Špatné možnosti mají být omyly, kterým lidé věří. Správná nesmí být nápadně nejdelší.
 - **O ukládání dat a soukromí piš jen na stránku O webu.** Nikde jinde („nikam se to neukládá“ a podobně), čtenáře to tam nezajímá.
 - **Žádné vysvětlovací texty na webu.** Pod nadpis ani tlačítko nepiš větu, bez které se to obejde.
-- **Srozumitelnost je víc než stručnost.** Celá lekce má kolem 500 českých slov. Nic v ní ale není dvakrát a není v ní vata. Co ukáže nákres, to už text, příklad ani obrázek nezopakuje. Čtenář si v menu volí styl: rychlá, s animacemi, nebo článek. Poslední dva jsou jeden sloupec, obrázek a pod ním text, v článku jen kresby stojí.
+- **Srozumitelnost je víc než stručnost.** Celá lekce má kolem 500 českých slov. Nic v ní ale není dvakrát a není v ní vata. Co ukáže nákres, to už text, příklad ani obrázek nezopakuje. Čtenář si v menu volí styl: rychlá, s animacemi, nebo článek. Poslední dva jsou jeden sloupec, obrázek a pod ním text, na mobilu i na počítači (tam asi 70 znaků na řádek). V článku jen kresby stojí.
 - Žádná vata, žádné pomlčky místo čárek, žádné „fascinující“. Krátké věty, odborné slovo hned vysvětlené v závorce.
 - U videí a článků ověř, že existují, a napiš jejich skutečný název. `jazyk` je cs, en, fr nebo de. Aspoň jedno video z YouTube. Česká videa hledej na YouTube, ČT edu a v archivu České televize. Když k tématu české není, nech jen anglická.
 - Citace ve `fakta` musí být doslova ze zdroje. Když ji nemáš, nech ji prázdnou, nic nevymýšlej.
@@ -110,7 +110,7 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 
 ## Když měníš samotný web
 
-- `index.html`, `vzhled.css` a soubory `.js` jsou zdroj. Po každé změně spusť `JAKTOZE=$PWD python3 vyroba/verze.py` a `JAKTOZE=$PWD python3 vyroba/stranky.py`. Tmavý vzhled (`tmavy.css`) se z `vzhled.css` počítá sám ve `vyroba/tmavy.py`, výjimky jsou tam dole v `RUCNE`. Kresby zůstávají na světlé kartě. Hledání v textech dělá `vyroba/hledani.py`. Čtení nahlas, týdenní kvíz, připomínka a stránka pro učitele jsou v `doplnky.js`, který se stáhne až po klepnutí. Soubory s otiskem v názvu (`platno-1a2b3c4d.js`, `styl-….css`) neupravuj, vznikají samy.
+- `index.html`, `vzhled.css` a soubory `.js` jsou zdroj. Po každé změně spusť `JAKTOZE=$PWD python3 vyroba/verze.py` a `JAKTOZE=$PWD python3 vyroba/stranky.py`. Tmavý vzhled (`tmavy.css`) se z `vzhled.css` počítá sám ve `vyroba/tmavy.py`, výjimky jsou tam dole v `RUCNE`. Kresby zůstávají na světlé kartě. Hledání v textech dělá `vyroba/hledani.py`. Týdenní kvíz, připomínka a stránka pro učitele jsou v `doplnky.js`, který se stáhne až po klepnutí. Soubory s otiskem v názvu (`platno-1a2b3c4d.js`, `styl-….css`) neupravuj, vznikají samy.
 - Vždycky vyzkoušej mobil (390 i 320 px) i počítač, světlý i tmavý vzhled, češtinu i angličtinu.
 - Klíče, hesla ani tokeny do projektu nikdy nepatří.
 

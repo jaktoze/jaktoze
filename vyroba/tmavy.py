@@ -3,7 +3,7 @@ Kresby a náčrtky zůstávají na světlé kartě. Po každé změně vzhled.cs
 import colorsys, os, pathlib, re
 K = pathlib.Path(os.environ.get('JAKTOZE') or pathlib.Path(__file__).resolve().parent.parent)
 s = re.sub(r'/\*.*?\*/', '', (K / 'vzhled.css').read_text(encoding='utf-8'), flags=re.S)
-SVETLE = re.compile(r'\.popisky|\.jev|\.nac\b|\.nosa|\.nret|\.nkru|\.plakat|\.sti small|\.plam|(?<!:not\()\.zn\b|#hlas|\.kic')
+SVETLE = re.compile(r'\.popisky|\.jev|\.nac\b|\.nosa|\.nret|\.nkru|\.plakat|\.sti small|\.plam|(?<!:not\()\.zn\b|\.kic')
 def rgb(h):
     h = h[1:]; h = ''.join(c * 2 for c in h) if len(h) < 5 else h
     return [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)], h[6:]
@@ -59,7 +59,6 @@ html.tm .sti small:not(.vyj){color:#1b2559}html.tm .hl .zn{color:var(--ink)}
 html.tm :is(.pod,.hlo) svg:not(.i) [stroke="#1b2559"]{stroke:#dfe4f7}html.tm .kic{stroke:#1b2559;color:#1b2559}
 html.tm .vn.nevi,html.tm .hka .nevi{background:#27305a!important}
 html.tm .pod span{background-image:linear-gradient(178deg,transparent 60%,#7a6a1e 62%,#7a6a1e 90%,transparent 92%)}
-html.tm .cten{background:#453c14;box-shadow:0 0 0 6px #453c14}html.tm #hlas{background:#e9ecf8;color:#1b2559;box-shadow:0 8px 28px #000a}html.tm #hlas button{color:#1b2559}html.tm #hlas button.hl1{background:#1b2559;color:#fff}
 html.tm :is(#mn .seg,.seg,.nova .seg) [aria-pressed=true]{background:#3a4676;color:#fff}html.tm :is(.obo [aria-pressed=true],.zal [aria-selected=true],#bub,#dny [aria-current] b,.pred [aria-pressed=true]){background:#e9ecf8;color:#1b2559}html.tm .obo [aria-pressed=true] small{color:#4b5583}'''
 (K / 'tmavy.css').write_text('/* Dělá vyroba/tmavy.py z vzhled.css, neupravovat ručně */\n' + blok(s) + '\n' + RUCNE + '\n', encoding='utf-8')
 if __name__ == '__main__': print('tmavý vzhled', (K / 'tmavy.css').stat().st_size, 'znaků')

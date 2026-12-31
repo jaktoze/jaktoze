@@ -1,37 +1,6 @@
-/* Věci navíc, stáhnou se, až když si o ně čtenář řekne: čtení nahlas, týdenní kvíz, připomínka v kalendáři, stránka pro učitele */
+/* Věci navíc, stáhnou se, až když si o ně čtenář řekne: týdenní kvíz, připomínka v kalendáři, stránka pro učitele */
 let K; export const start = k => { K = k };
 const cs = () => K.jazyk() === 'cs', T = (c, a) => cs() ? c : a;
-
-/* ---------- čtení nahlas: hlas je z telefonu nebo počítače, nikam se nic neposílá ---------- */
-let S = null; const RYCH = [1, 1.25, 0.8];
-const SEL = '#nap h1,#nap .per,#nap figcaption,#nap .od h2,#nap .otp,#nap .te1 p,#nap .vn h3,#nap .vn .ht>p:not(.hz),#nap .kam h2,#nap .bub>p';
-const prvky = () => K.$$(SEL).filter(x => x.offsetParent && x.textContent.trim());
-/* po větách, ať se dá pokračovat od místa, kde se skončilo. Tečka za číslem větu nekončí */
-const vety = x => { const V = [], c = x.textContent.replace(/\s+/g, ' ').trim(); let z = 0; const r = /[.!?…]+[“”"')]*\s+(?=[„“"'(]?\p{Lu})/gu; for (let m; (m = r.exec(c));) { if (/\d\.\s+$/.test(c.slice(z, r.lastIndex)) && c.slice(z, r.lastIndex).length < 25) continue; V.push(c.slice(z, r.lastIndex).trim()); z = r.lastIndex } if (z < c.length) V.push(c.slice(z).trim()); return V };
-const hlas = () => { const j = K.jazyk(), V = speechSynthesis.getVoices(), M = V.filter(v => v.lang.toLowerCase().replace('_', '-').startsWith(j)); return { je: M.length > 0 || !V.length, v: M.find(v => /natural|enhanced|premium|siri|google/i.test(v.name)) ?? M.find(v => v.default) ?? M[0] } };
-export function nahlas() { if (S) { ztis(); return } const P = prvky(); if (!P.length) return;
-  /* kdo má stránku posunutou, začne u toho, co má před očima */
-  const y = P.findIndex(x => x.getBoundingClientRect().bottom > 70); S = { P, i: scrollY < 300 ? 0 : Math.max(0, y), v: 0, hraje: true, r: +(cti('hlas-r') ?? 1) || 1, beh: 0, sahl: 0 };
-  const b = document.createElement('div'); b.id = 'hlas'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', K.T[K.jazyk()].nahlas); document.body.append(b); b.onclick = klik; ovladani(); K.$('[data-nahlas]')?.setAttribute('aria-pressed', true); K.pocitej('nahlas/' + K.D().id); addEventListener('wheel', sahl, { passive: true }); addEventListener('touchmove', sahl, { passive: true });
-  /* seznam hlasů se v některých prohlížečích načte až po chvíli */
-  if (!speechSynthesis.getVoices().length) { const s = S; let u = 0; const j = () => { if (u++ || S !== s) return; rekni() }; speechSynthesis.addEventListener('voiceschanged', j, { once: true }); setTimeout(j, 700) } else rekni() }
-const cti = k => { try { return localStorage.getItem(k) } catch { return null } }, sahl = () => { if (S) S.sahl = Date.now() };
-function ovladani() { const b = K.$('#hlas'); if (!b) return; b.innerHTML = S.chyba ? `<p role="alert">${S.chyba}</p><button data-h="x" aria-label="${T('Zavřít', 'Close')}">${K.ik('x')}</button>` : `<button data-h="z" aria-label="${T('O kousek zpět', 'Back a little')}">${K.ik('l')}</button><button data-h="p" class="hl1" aria-label="${S.hraje ? T('Pozastavit', 'Pause') : T('Pokračovat', 'Continue')}">${K.ik(S.hraje ? 'pa' : 'hr')}</button><button data-h="d" aria-label="${T('O kousek dál', 'Forward a little')}">${K.ik('r')}</button><button data-h="r" aria-label="${T('Rychlost', 'Speed')} ${S.r}">${String(S.r).replace('.', cs() ? ',' : '.')}×</button><button data-h="x" aria-label="${T('Vypnout čtení', 'Stop reading')}">${K.ik('x')}</button>` }
-function klik(ev) { const h = ev.target.closest('button')?.dataset.h; if (!h || !S) return; if (h === 'x') { ztis(); return }
-  if (h === 'p') { S.hraje = !S.hraje; if (S.hraje) rekni(); else { S.beh++; speechSynthesis.cancel() } }
-  if (h === 'z') { S.i = S.v ? S.i : Math.max(0, S.i - 1); S.v = 0; S.sahl = 0 } if (h === 'd') { S.i = Math.min(S.P.length - 1, S.i + 1); S.v = 0; S.sahl = 0 }
-  if (h === 'r') { S.r = RYCH[(RYCH.indexOf(S.r) + 1) % RYCH.length]; try { localStorage.setItem('hlas-r', S.r) } catch { } }
-  if (h !== 'p') { if (S.hraje) rekni(); else oznac() } ovladani(); K.$(`#hlas [data-h="${h}"]`)?.focus() }
-function oznac() { K.$$('.cten').forEach(x => x.classList.remove('cten')); const x = S?.P[S.i]; if (!x) return; x.classList.add('cten'); const r = x.getBoundingClientRect(); if (Date.now() - S.sahl > 6000 && (r.top < 60 || r.bottom > innerHeight - 110)) { const o = x.closest('figure') ?? x, q = o.getBoundingClientRect(); scrollTo({ top: scrollY + (q.height < innerHeight - 170 ? q.top - 50 : r.top - innerHeight * .3), behavior: K.klid() ? 'auto' : 'smooth' }) } }
-function rekni() { if (!S?.hraje) return; const beh = ++S.beh; speechSynthesis.cancel(); while (S.P[S.i] && !S.P[S.i].isConnected) S.i++; const x = S.P[S.i]; if (!x) { ztis(); return } const V = vety(x), u = new SpeechSynthesisUtterance(V[S.v] ?? ''), h = hlas(), s = S;
-  if (!h.je) { S.hraje = false; S.chyba = T('V tomhle zařízení chybí český hlas. Přidáš ho v nastavení, v části Převod textu na řeč.', 'This device has no English voice. You can add one in Settings, under text to speech.'); ovladani(); return }
-  oznac(); u.lang = cs() ? 'cs-CZ' : h.v?.lang ?? 'en-GB'; if (h.v) u.voice = h.v; u.rate = S.r;
-  const dal = () => { if (S !== s || s.beh !== beh) return; if (++s.v >= V.length) { s.v = 0; s.i++ } if (s.i >= s.P.length) { ztis(); return } rekni() };
-  u.onend = dal; u.onerror = q => { if (S !== s || s.beh !== beh || ['interrupted', 'canceled'].includes(q.error)) return; s.hraje = false; s.chyba = T('Čtení nahlas se tu nepovedlo spustit.', 'Reading aloud did not start here.'); ovladani() }; s.u = u; setTimeout(() => { if (S === s && s.beh === beh) speechSynthesis.speak(u) }, 30) }
-export function ztis() { if (!S) return; S = null; try { speechSynthesis.cancel() } catch { } K.$('#hlas')?.remove(); K.$$('.cten').forEach(x => x.classList.remove('cten')); K.$('[data-nahlas]')?.removeAttribute('aria-pressed'); removeEventListener('wheel', sahl); removeEventListener('touchmove', sahl) }
-/* když se při čtení zapne nebo vypne Podrobněji, čte se dál od stejného místa */
-export function prepocti() { if (!S) return; const x = S.P[S.i], N = prvky(); let i = N.indexOf(x); if (i < 0) { i = N.findIndex(q => x.compareDocumentPosition(q) & 4); S.v = 0; if (i < 0) { ztis(); return } S.P = N; S.i = i; if (S.hraje) rekni(); return } S.P = N; S.i = i }
-addEventListener('pagehide', () => ztis());
 
 /* ---------- týdenní kvíz: otázky z lekcí posledních sedmi dnů, nic se nikam neukládá ---------- */
 const nahoda = s => () => (s = s * 16807 % 2147483647) / 2147483647, michej = (P, r) => { const a = [...P]; for (let i = a.length - 1; i > 0; i--) { const j = r() * (i + 1) | 0;[a[i], a[j]] = [a[j], a[i]] } return a };
