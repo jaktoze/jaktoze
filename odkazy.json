@@ -1,7 +1,16 @@
 {
  "datum": "2026-12-31",
- "odkazu": 330,
+ "odkazu": 343,
  "nejde": [
+  {
+   "url": "https://repository.rothamsted.ac.uk/download/bf833d673a8661893b796c80a07f69888864c0a3a67b87624befeb19e3940842/5822233/Spinach%20AS7334977570078721551890901247_content_1.pdf",
+   "proc": "HTTP 404",
+   "kde": [
+    "spenat: Podrobněji",
+    "spenat: zdroj",
+    "spenat: článek"
+   ]
+  },
   {
    "url": "https://www.e-education.psu.edu/geog862/node/1820",
    "proc": "HTTP 404",
@@ -36,6 +45,15 @@
    ]
   },
   {
+   "url": "https://cogsci.nl/blog/can-you-see-while-your-eyes-move",
+   "proc": "URLError [Errno 101] Network is unreachable",
+   "kde": [
+    "vterinovka: Podrobněji",
+    "vterinovka: zdroj",
+    "vterinovka: článek"
+   ]
+  },
+  {
    "url": "https://core.ac.uk/download/72850951.pdf",
    "proc": "HTTP 403",
    "kde": [
@@ -66,18 +84,19 @@
    ]
   },
   {
-   "url": "https://eapoe.org/WORKS/essays/eureka7.htm",
-   "proc": "URLError timed out",
-   "kde": [
-    "tma: zdroj"
-   ]
-  },
-  {
    "url": "https://farside.ph.utexas.edu/teaching/336L/Fluid/node173.html",
    "proc": "URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
    "kde": [
     "priliv: Podrobněji",
     "priliv: zdroj"
+   ]
+  },
+  {
+   "url": "https://gfzpublic.gfz-potsdam.de/pubman/item/item_5015790_2/component/file_5015844/5015790.pdf",
+   "proc": "URLError timed out",
+   "kde": [
+    "dira-v-oceanu: Podrobněji",
+    "dira-v-oceanu: zdroj"
    ]
   },
   {
@@ -103,15 +122,6 @@
    ]
   },
   {
-   "url": "https://ned.ipac.caltech.edu/level5/March06/Overduin/Overduin3.html",
-   "proc": "URLError timed out",
-   "kde": [
-    "tma: Podrobněji",
-    "tma: zdroj",
-    "tma: článek"
-   ]
-  },
-  {
    "url": "https://news.artnet.com/art-world/vrak-museum-of-wrecks-applet-sweden-warship-wreck-2199959",
    "proc": "HTTP 403",
    "kde": [
@@ -133,6 +143,20 @@
    ]
   },
   {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4839707",
+   "proc": "HTTP 429",
+   "kde": [
+    "slepa-skvrna: zdroj"
+   ]
+  },
+  {
+   "url": "https://reference.org/news/Sun/7IXYRdhj",
+   "proc": "HTTP 403",
+   "kde": [
+    "slunce-kompost: zdroj"
+   ]
+  },
+  {
    "url": "https://sci.muni.cz/botany/rotreklova/pokusy/Zrak_slepa_skvrna.PDF",
    "proc": "HTTP 403",
    "kde": [
@@ -148,6 +172,14 @@
    ]
   },
   {
+   "url": "https://webarchiv.lib.cas.cz/wayback/20110903003102/http:/fgu.biomed.cas.cz/cz/vesmir/zelezo.pdf",
+   "proc": "HTTP 403",
+   "kde": [
+    "spenat: zdroj",
+    "spenat: článek"
+   ]
+  },
+  {
    "url": "https://www.accuweather.com/en/weather-news/there-is-a-gravity-hole-in-the-indian-ocean-and-scientists-now-think-they-know-why/1564099",
    "proc": "HTTP 403",
    "kde": [
@@ -157,17 +189,19 @@
    ]
   },
   {
+   "url": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+   "proc": "HTTP 403",
+   "kde": [
+    "n-paprsky: Podrobněji",
+    "n-paprsky: zdroj",
+    "n-paprsky: článek"
+   ]
+  },
+  {
    "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
    "proc": "HTTP 403",
    "kde": [
     "vasa: zdroj"
-   ]
-  },
-  {
-   "url": "https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning",
-   "proc": "HTTP 403",
-   "kde": [
-    "priliv: zdroj"
    ]
   },
   {
@@ -196,8 +230,8 @@
   }
  ],
  "citace": {
-  "nalezeno": 534,
-  "nejde_overit": 96,
+  "nalezeno": 542,
+  "nejde_overit": 109,
   "nenalezeno": [
    {
     "lekce": "vasa",
