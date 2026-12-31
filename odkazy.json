@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-31",
- "odkazu": 382,
+ "odkazu": 398,
  "nejde": [],
  "blok": [
   {
@@ -72,21 +72,6 @@
    ]
   },
   {
-   "url": "https://dspace.vutbr.cz/handle/11012/40228",
-   "proc": "HTTP 403",
-   "kde": [
-    "trubka: zdroj",
-    "trubka: článek"
-   ]
-  },
-  {
-   "url": "https://eapoe.org/WORKS/essays/eureka7.htm",
-   "proc": "URLError timed out",
-   "kde": [
-    "tma: zdroj"
-   ]
-  },
-  {
    "url": "https://farside.ph.utexas.edu/teaching/336L/Fluid/node173.html",
    "proc": "URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
    "kde": [
@@ -110,10 +95,25 @@
    ]
   },
   {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9017440",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: Podrobněji",
+    "trubka: zdroj"
+   ]
+  },
+  {
    "url": "https://indianapublicmedia.org/amomentofscience/flat-tires-and-diesel-engines.php",
    "proc": "HTTP 403",
    "kde": [
     "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://link.aps.org/doi/10.1103/PhysRevLett.109.054504",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: zdroj"
    ]
   },
   {
@@ -122,15 +122,6 @@
    "kde": [
     "pouste: Podrobněji",
     "pouste: zdroj"
-   ]
-  },
-  {
-   "url": "https://ned.ipac.caltech.edu/level5/March06/Overduin/Overduin3.html",
-   "proc": "URLError timed out",
-   "kde": [
-    "tma: Podrobněji",
-    "tma: zdroj",
-    "tma: článek"
    ]
   },
   {
@@ -155,6 +146,14 @@
    ]
   },
   {
+   "url": "https://ora.ox.ac.uk/objects/uuid:190cf345-f61c-4a90-b495-7160f99b8d07",
+   "proc": "HTTP 403",
+   "kde": [
+    "slepozrak: Podrobněji",
+    "slepozrak: zdroj"
+   ]
+  },
+  {
    "url": "https://perception.jhu.edu/files/PDFs/Misc/Phillips_Blindsight_PsychRev.pdf",
    "proc": "HTTP 403",
    "kde": [
@@ -170,10 +169,10 @@
    ]
   },
   {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4839707",
-   "proc": "HTTP 429",
+   "url": "https://reference.org/news/Sun/7IXYRdhj",
+   "proc": "HTTP 403",
    "kde": [
-    "slepa-skvrna: zdroj"
+    "slunce-kompost: zdroj"
    ]
   },
   {
@@ -196,13 +195,6 @@
    "kde": [
     "trubka: zdroj",
     "trubka: článek"
-   ]
-  },
-  {
-   "url": "https://stock.periscopefilm.com/57214-shipping-by-container-ships-intermodal-transportation-promotional-film/",
-   "proc": "URLError timed out",
-   "kde": [
-    "kontejner: zdroj"
    ]
   },
   {
@@ -231,31 +223,19 @@
    ]
   },
   {
+   "url": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+   "proc": "HTTP 403",
+   "kde": [
+    "n-paprsky: Podrobněji",
+    "n-paprsky: zdroj",
+    "n-paprsky: článek"
+   ]
+  },
+  {
    "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
    "proc": "HTTP 403",
    "kde": [
     "vasa: zdroj"
-   ]
-  },
-  {
-   "url": "https://www.compoundchem.com/2018/07/17/spinach/",
-   "proc": "HTTP 403",
-   "kde": [
-    "spenat: zdroj"
-   ]
-  },
-  {
-   "url": "https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning",
-   "proc": "HTTP 403",
-   "kde": [
-    "priliv: zdroj"
-   ]
-  },
-  {
-   "url": "https://www.exair.com/vt.html",
-   "proc": "HTTP 503",
-   "kde": [
-    "trubka: zdroj"
    ]
   },
   {
@@ -280,6 +260,22 @@
    "proc": "TimeoutError The read operation timed out",
    "kde": [
     "slepozrak: zdroj"
+   ]
+  },
+  {
+   "url": "https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/great-fire/",
+   "proc": "HTTP 403",
+   "kde": [
+    "hulky: zdroj",
+    "hulky: článek"
+   ]
+  },
+  {
+   "url": "https://www.parliament.uk/about/living-heritage/building/palace/estatehistory/reformation-1834/destruction-by-fire/",
+   "proc": "HTTP 403",
+   "kde": [
+    "hulky: Podrobněji",
+    "hulky: zdroj"
    ]
   },
   {
@@ -315,8 +311,8 @@
   }
  ],
  "citace": {
-  "nalezeno": 589,
-  "nejde_overit": 167,
+  "nalezeno": 638,
+  "nejde_overit": 158,
   "nenalezeno": [
    {
     "lekce": "kontejner",
@@ -380,9 +376,21 @@
    },
    {
     "lekce": "trubka",
+    "tvrzeni": "Princip není dosud plně objasněn (VUT v Brně)",
+    "citace": "který není dosud plně objasněn",
+    "zdroj": "https://dspace.vutbr.cz/handle/11012/40228"
+   },
+   {
+    "lekce": "trubka",
     "tvrzeni": "Přehled 2020: úplná teorie chybí",
     "citace": "there is still no clear theory to explain the phenomenon completely",
     "zdroj": "https://uhra.herts.ac.uk/id/eprint/8487/1/Manuscript_for_Resubmission_Without_Mark.pdf"
+   },
+   {
+    "lekce": "trubka",
+    "tvrzeni": "Jeden proud horký, druhý studený, žádné pohyblivé díly",
+    "citace": "one hot and one cold, with no moving parts",
+    "zdroj": "https://www.exair.com/vt.html"
    }
   ]
  }
