@@ -1,7 +1,7 @@
 from cislice import *
 from hl1 import h
 YA='https://sg.news.yahoo.com/why-babies-born-eve-become-134932359.html';RT='https://www.rte.ie/news/world/2023/0628/1391526-south-korea-age';WT='https://www.washingtontimes.com/news/2023/jun/29/south-koreans-grow-younger-overnight-as-country-ch/';LO='https://blogs.loc.gov/law/2023/01/koreans-becoming-younger-unification-of-age-counting-systems/'
-KS='https://kslnewsradio.com/?p=2015055';AJ='https://www.aljazeera.com/news/2023/6/28/s-koreans-become-younger-after-age-counting-method-changed';ID='https://ideas.repec.org/a/ctl/louvde/v87y2021i1p33-65.html';KE='https://keapaper.kea.ne.kr/RePEc/kea/keappr/KER-20200101-36-1-06.pdf'
+KS='https://kslnewsradio.com/?p=2015055';AJ='https://www.aljazeera.com/news/2023/6/28/s-koreans-become-younger-after-age-counting-method-changed';ID='https://ideas.repec.org/a/ctl/louvde/v87y2021i1p33-65.html';KE='https://econpapers.repec.org/RePEc:kea:keappr:ker-20200101-36-1-06'
 AS='https://www.asiae.co.kr/en/article/2022032807220937952';AZ='https://view.asiae.co.kr/en/article/2022012000593047250';NV='https://aa.usno.navy.mil/faq/millennium';TD='https://timeanddate.com/counters/mil2000.html';IQ='https://newsinfo.inquirer.net/?p=1787117';YS='https://news.yahoo.com/why-south-koreans-become-one-142132513.html';NI='https://www.nippon.com/en/guide-to-japan/cs00087/';KT='https://www.koreatimes.co.kr/pages/article.asp?newsIdx=327245';BB='https://japanese-wiki-corpus.github.io/culture/Traditional%20Japanese%20Age%20System.html'
 def mim(b): return [["hladky",b,[[-.42,.1],[-.36,-.75],[0,-1.0],[.36,-.75],[.42,.1],[0,.3]]],["cara","#ffffff",[[-.34,-.35],[.3,-.55]],.07],["kruh",'#ffe0c4',0,.38,.36],["cara",IN,EL(-.13,.4,.06,.05,180,360,5),.04],["cara",IN,EL(.13,.4,.06,.05,180,360,5),.04],["cara",CE,EL(0,.27,.09,.06,200,340,5),.04],["cara",'#7a4a2c',[[0,.72],[.06,.86],[-.04,.9]],.05]]
 def hod(h1): # ručičky: h1 = (konec hodinové, konec minutové)
@@ -98,9 +98,9 @@ L={'id':'vek','datum':'2027-01-02','styl':'skicak','znak':{'typ':'vekz','dily':k
  ('Totéž (druhý zdroj)',WT,'meaning a child born on Dec. 31 turns 2 the next day'),
  ('Totéž (Knihovna Kongresu)',LO,'then becomes 2 years old one day later on New Year’s Day'),
  ('Zákon od 28. června 2023',LO,'Starting June 28, 2023, South Koreans will be younger on paper in some situations'),
- ('Více než 51 milionů lidí',KS,'More than 51 million people in South Korea awoke on Wednesday'),
+ ('Více než 51 milionů lidí',KS,'More than 51 million people in South Korea'),
  ('Přesunuté porody kolem Nového roku',ID,'more births are moved from December to January'),
- ('Část prosincových dětí zapsaná až na leden',KE,'were falsely reported as having been born in January of the following year'),
+ ('Část prosincových dětí zapsaná až na leden',KE,'were falsely registered as having been home-born in January'),
  ('Oslovení podle věku',IQ,'how one addresses another is often determined by the age difference'),
  ('Soud: 56 let v dohodě znamená 55 běžného věku',AS,'should be interpreted as age 55 in international age'),
  ('21. století začalo 1. ledna 2001',NV,'the 21st century began on 1 January 2001'),

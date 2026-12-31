@@ -27,7 +27,8 @@ slepozrak: k5 k4 k2 t0 j j
 hulky: k1 k2 j k4 k0 t0 k5
 agloe: k2 k3 k4 t1 p j
 dny: k3 k4 k4 k5 k2
-vek: k2 k5 k1 k0'''.split('\n'))
+vek: k2 k5 k1 k0
+zima: k3 k0 k0 k5'''.split('\n'))
 if __name__ == '__main__':
     for id, x in N.items():
         c = f'lekce/{id}/lekce.json'
