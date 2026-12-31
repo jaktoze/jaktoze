@@ -2984,6 +2984,7 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3589328"
    ],
+   "kam": "p",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3018,8 +3019,7 @@
       ]
      ]
     ]
-   },
-   "kam": "p"
+   }
   },
   {
    "h": {
@@ -3033,6 +3033,7 @@
     }
    ],
    "pridano": 1,
+   "kam": "k5",
    "nacrt": {
     "typ": "v",
     "d": [
@@ -3108,8 +3109,7 @@
      "cs": "správných odpovědí z deseti při hádání",
      "en": "right answers out of ten when guessing"
     }
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -3160,6 +3160,7 @@
     "https://en.wikipedia.org/wiki/N-ray",
     "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays"
    ],
+   "kam": "t3",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -3191,8 +3192,7 @@
       }
      ]
     ]
-   },
-   "kam": "t3"
+   }
   },
   {
    "h": {
@@ -4110,6 +4110,7 @@
    }
   ],
   "blizke": [
+   "spenat",
    "slepa-skvrna",
    "vterinovka",
    "vredy"

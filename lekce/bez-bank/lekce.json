@@ -3613,6 +3613,7 @@
     "https://elibrary.duncker-humblot.com/article/10029/download",
     "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/"
    ],
+   "kam": "k4",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3638,8 +3639,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "k4"
+   }
   },
   {
    "h": {
@@ -3656,6 +3656,7 @@
     "https://elibrary.duncker-humblot.com/article/10029/download"
    ],
    "pridano": 1,
+   "kam": "k5",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3684,8 +3685,7 @@
       "#5fcb6d"
      ]
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -3703,6 +3703,7 @@
     "https://www.irishtimes.com/opinion/2025/01/13/rachel-odwyer-of-course-i-remember-the-irish-bank-strikes-my-mother-says-your-dad-took-to-carrying-a-gun"
    ],
    "pridano": 1,
+   "kam": "t1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3731,8 +3732,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "t1"
+   }
   },
   {
    "h": {
@@ -3749,6 +3749,7 @@
     "https://elibrary.duncker-humblot.com/article/10029/download",
     "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/"
    ],
+   "kam": "t2",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3777,8 +3778,7 @@
       "#5fcb6d"
      ]
     ]
-   },
-   "kam": "t2"
+   }
   },
   {
    "h": {

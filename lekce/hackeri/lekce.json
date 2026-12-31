@@ -3311,6 +3311,7 @@
     "https://artwaste.land/strata/the-error-was-the-message/"
    ],
    "pridano": 1,
+   "kam": "t1",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -3346,8 +3347,7 @@
       }
      ]
     ]
-   },
-   "kam": "t1"
+   }
   },
   {
    "h": {
@@ -3380,6 +3380,7 @@
     "https://artwaste.land/strata/the-error-was-the-message/",
     "https://www.retronews.fr/justice/echo-de-presse/2018/10/10/laffaire-des-telegraphes-ou-la-premiere-cyber-attaque-de-lhistoire"
    ],
+   "kam": "k5",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3408,8 +3409,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -3427,6 +3427,7 @@
     "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf"
    ],
    "pridano": 1,
+   "kam": "p",
    "nacrt": {
     "typ": "t",
     "d": [
@@ -3440,8 +3441,7 @@
       }
      ]
     ]
-   },
-   "kam": "p"
+   }
   },
   {
    "h": {

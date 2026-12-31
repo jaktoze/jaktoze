@@ -4854,6 +4854,7 @@
      "en": "n is the density of stars, L the output of one; the distance r cancels out"
     }
    },
+   "kam": "k1",
    "nacrt": {
     "typ": "b",
     "h": 216,
@@ -5236,8 +5237,7 @@
       1
      ]
     ]
-   },
-   "kam": "k1"
+   }
   },
   {
    "h": {
@@ -5288,6 +5288,7 @@
     "https://ned.ipac.caltech.edu/level5/March06/Overduin/Overduin3.html",
     "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_and_the_cosmic_microwave_background"
    ],
+   "kam": "k5",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -5312,8 +5313,7 @@
       }
      ]
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -5347,6 +5347,7 @@
     "https://www.uwa.edu.au/news/Article/2023/June/Why-is-the-sky-dark-at-night-The-200-year-history-of-a-question-that-transformed-our-understanding-of-the-Universe"
    ],
    "pridano": 1,
+   "kam": "t0",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -5382,8 +5383,7 @@
       }
      ]
     ]
-   },
-   "kam": "t0"
+   }
   },
   {
    "h": {

@@ -3924,6 +3924,7 @@
    "zdroj": [
     "https://pubmed.ncbi.nlm.nih.gov/8570620/"
    ],
+   "kam": "t1",
    "nacrt": {
     "typ": "t",
     "d": [
@@ -3937,8 +3938,7 @@
       }
      ]
     ]
-   },
-   "kam": "t1"
+   }
   },
   {
    "h": {
@@ -3974,6 +3974,7 @@
     "https://www.scientificamerican.com/article/scientists-discover-childrens-cells-living-in-mothers-brain/"
    ],
    "pridano": 1,
+   "kam": "t2",
    "nacrt": {
     "typ": "t",
     "d": [
@@ -3987,8 +3988,7 @@
       }
      ]
     ]
-   },
-   "kam": "t2"
+   }
   },
   {
    "h": {
@@ -4005,6 +4005,7 @@
     "https://www.scientificamerican.com/article/fetal-cells-microchimerism/",
     "https://dnascience.plos.org/2012/10/25/male-dna-in-female-brains-revisited/"
    ],
+   "kam": "p",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -4028,8 +4029,7 @@
      ]
     ],
     "max": 100
-   },
-   "kam": "p"
+   }
   },
   {
    "h": {
@@ -4046,6 +4046,7 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
    ],
    "pridano": 1,
+   "kam": "k5",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -4062,8 +4063,7 @@
       "en": "child"
      }
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {

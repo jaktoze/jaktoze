@@ -107,6 +107,10 @@ N={
  2:P(('2 dvojice|2 pairs','4 sály|4 rooms',4,M),('3 dvojice|3 pairs','6 sálů|6 rooms',6,M),('10 dvojic|10 pairs','20 sálů|20 rooms',20,C)),
  4:P(('Nalezené shody|Matches found','2 246|2,246',2246,S),('Transplantace|Transplants','172',172,Z))}}
 def vic(n,p=5/9): return sum(math.comb(n,k)*p**k*(1-p)**(n-k) for k in range(n//2+1,n+1))/(1 if n%2 else 1)
+N['spenat']={0:Re('Článek|Article','Odkaz na zdroj|Reference','Text, který to neříká|A text that does not say it'),
+ 1:Os(('kolem 1850|around 1850','Moleschott píše, že je špenát plný železa|Moleschott writes that spinach is full of iron'),('1872','Boussingault naměří mnohem méně|Boussingault finds far less'),('1892','Bunge: starší čísla jsou asi 16krát vyšší|Bunge: the older numbers are about 16 times too high'),('1932','Pepek mluví o vitaminu A|Popeye talks about vitamin A')),
+ 2:P(('100 g čerstvého|100 g of fresh','2,6 mg|2.6 mg',10,Z),('100 g sušeného|100 g of dried','asi 26 mg|about 26 mg',100,O)),
+ 4:Os(('1972','Bender: „možná“ posunutá čárka|Bender: “may” be a misplaced point'),('1981','Hamblin: bez zdroje a už bez „možná“|Hamblin: no source and no “may”'),('2010','Sutton hledá, Hamblin omyl přizná|Sutton searches, Hamblin admits it'))}
 N['kostky']={0:P(('Devítka porazí|The nine beats','3 ze 3|3 of 3',3,C),('Pětka porazí|The five beats','2 ze 3|2 of 3',2,C),('Jednička porazí|The one beats','0 ze 3|0 of 3',0,C)),
  2:Kr('4 4 4 4 0 0','3 3 3 3 3 3','6 6 2 2 2 2','5 5 5 1 1 1'),
  3:P(('Modré : červené|Blue : red','42 : 37',[42,2,37],[M,'#fff',C]),('Zelené : modré|Green : blue','44 : 33',[44,4,33],[Z,'#fff',M]),('Červené : zelené|Red : green','42 : 37',[42,2,37],[C,'#fff',Z])),

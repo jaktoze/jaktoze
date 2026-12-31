@@ -20,7 +20,8 @@ bunky-v-mame: t1 k1 t2 p k5 j
 led-do-indie: p k2 k3 t2 k4
 casiquiare: t2 k3 t1 t2 k4 j
 ledviny: k0 t0 k2 k5 k5 t2 j
-kostky: k1 k3 t2 t1 k5 j'''.split('\n'))
+kostky: k1 k3 t2 t1 k5 j
+spenat: k2 t0 j t1 k4 j'''.split('\n'))
 if __name__ == '__main__':
     for id, x in N.items():
         c = f'lekce/{id}/lekce.json'

@@ -4103,6 +4103,7 @@
      "en": "surface to volume ratio of a cube with side a; the bigger the piece, the smaller the ratio"
     }
    },
+   "kam": "k2",
    "nacrt": {
     "typ": "b",
     "h": 206,
@@ -4284,8 +4285,7 @@
       1
      ]
     ]
-   },
-   "kam": "k2"
+   }
   },
   {
    "h": {
@@ -4321,6 +4321,7 @@
     "https://www.americanheritage.com/cold-mine?page=show"
    ],
    "pridano": 1,
+   "kam": "t2",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -4346,8 +4347,7 @@
       "#5ab8ff"
      ]
     ]
-   },
-   "kam": "t2"
+   }
   },
   {
    "h": {
@@ -4365,6 +4365,7 @@
     "https://scroll.in/article/720912/scroll_in"
    ],
    "nevi": 1,
+   "kam": "k4",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -4384,8 +4385,7 @@
       "#5ab8ff"
      ]
     ]
-   },
-   "kam": "k4"
+   }
   }
  ],
  "hcisla": [

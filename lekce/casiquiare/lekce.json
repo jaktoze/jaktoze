@@ -3512,6 +3512,7 @@
     "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf"
    ],
    "pridano": 1,
+   "kam": "k3",
    "nacrt": {
     "typ": "b",
     "h": 190,
@@ -3644,8 +3645,7 @@
       "end"
      ]
     ]
-   },
-   "kam": "k3"
+   }
   },
   {
    "h": {
@@ -3671,6 +3671,7 @@
      "en": "a plain on which water barely flows"
     }
    },
+   "kam": "t1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3693,8 +3694,7 @@
       "#5ab8ff"
      ]
     ]
-   },
-   "kam": "t1"
+   }
   },
   {
    "h": {
@@ -3711,6 +3711,7 @@
     "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf"
    ],
    "pridano": 1,
+   "kam": "t2",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3739,8 +3740,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "t2"
+   }
   },
   {
    "h": {
@@ -3757,6 +3757,7 @@
     "https://www.mdpi.com/2073-4441/11/10/2068/htm"
    ],
    "pridano": 1,
+   "kam": "k4",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3779,8 +3780,7 @@
       "#5ab8ff"
      ]
     ]
-   },
-   "kam": "k4"
+   }
   },
   {
    "h": {

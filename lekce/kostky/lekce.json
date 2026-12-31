@@ -7819,6 +7819,7 @@
      "en": "the chance that red (1, 5, 9) rolls higher than blue (3, 4, 8)"
     }
    },
+   "kam": "k1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -7859,8 +7860,7 @@
       "#ff6b78"
      ]
     ]
-   },
-   "kam": "k1"
+   }
   },
   {
    "h": {
@@ -7902,6 +7902,7 @@
      "en": "Efron’s dice; each beats the next with probability 2/3, and the last beats the first"
     }
    },
+   "kam": "t2",
    "nacrt": {
     "typ": "r",
     "d": [
@@ -7910,8 +7911,7 @@
      "6 6 2 2 2 2",
      "5 5 5 1 1 1"
     ]
-   },
-   "kam": "t2"
+   }
   },
   {
    "h": {
@@ -7927,6 +7927,7 @@
    "zdroj": [
     "https://www.scientificamerican.com/article/how-warren-buffett-rigged-a-dice-game-with-bill-gates/"
    ],
+   "kam": "t1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -7982,8 +7983,7 @@
       ]
      ]
     ]
-   },
-   "kam": "t1"
+   }
   },
   {
    "h": {
@@ -8006,6 +8006,7 @@
      "en": "the sum over every k greater than n/2; n is the number of rounds, k the number of wins"
     }
    },
+   "kam": "k5",
    "nacrt": {
     "typ": "k",
     "x": [
@@ -8293,8 +8294,7 @@
      "cs": "počet kol",
      "en": "number of rounds"
     }
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {

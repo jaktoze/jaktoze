@@ -2466,6 +2466,7 @@
      "en": "four hydrogen nuclei join step by step into helium; 2 e⁺ are positrons, 2 ν neutrinos"
     }
    },
+   "kam": "k0",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -2494,8 +2495,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "k0"
+   }
   },
   {
    "h": {
@@ -2513,6 +2513,7 @@
     "https://en.wikipedia.org/wiki/Solar_core"
    ],
    "pridano": 1,
+   "kam": "k3",
    "nacrt": {
     "typ": "k",
     "x": [
@@ -2944,8 +2945,7 @@
      "cs": "poloměr",
      "en": "radius"
     }
-   },
-   "kam": "k3"
+   }
   },
   {
    "h": {
@@ -2962,6 +2962,7 @@
     "https://c21.phas.ubc.ca/article/heat-balance-in-the-human-body-2",
     "https://en.wikipedia.org/wiki/Solar_core"
    ],
+   "kam": "k1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -2990,8 +2991,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "k1"
+   }
   },
   {
    "h": {
@@ -3008,6 +3008,7 @@
     "https://en.wikipedia.org/wiki/Solar_core"
    ],
    "pridano": 1,
+   "kam": "k4",
    "nacrt": {
     "typ": "b",
     "h": 214,
@@ -3663,8 +3664,7 @@
       "#4b5583"
      ]
     ]
-   },
-   "kam": "k4"
+   }
   },
   {
    "h": {
@@ -3680,6 +3680,7 @@
    "zdroj": [
     "https://en.wikipedia.org/wiki/Solar_core"
    ],
+   "kam": "k5",
    "nacrt": {
     "typ": "r",
     "d": [
@@ -3700,8 +3701,7 @@
       "en": "fusion slows down"
      }
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -3717,6 +3717,7 @@
    "zdroj": [
     "https://iter.org/node/18506"
    ],
+   "kam": "p",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3745,8 +3746,7 @@
       "#ff6b78"
      ]
     ]
-   },
-   "kam": "p"
+   }
   },
   {
    "h": {

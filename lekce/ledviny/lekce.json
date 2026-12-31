@@ -5317,6 +5317,7 @@
      "en": "the chance of at least one match among n random donors; for PRA 98 and n = 100 it gives 87%, for n = 10 only 18%"
     }
    },
+   "kam": "k0",
    "nacrt": {
     "typ": "k",
     "x": [
@@ -5574,8 +5575,7 @@
      "cs": "náhodných dárců",
      "en": "random donors"
     }
-   },
-   "kam": "k0"
+   }
   },
   {
    "h": {
@@ -5592,6 +5592,7 @@
     "https://www.nber.org/reporter/2012number4/kidney-exchange",
     "https://www.mdc.e.u-tokyo.ac.jp/wp-content/uploads/2021/01/UTMD-005.pdf"
    ],
+   "kam": "t0",
    "nacrt": {
     "typ": "r",
     "d": [
@@ -5612,8 +5613,7 @@
       "en": "Ivo wants what Eva has"
      }
     ]
-   },
-   "kam": "t0"
+   }
   },
   {
    "h": {
@@ -5639,6 +5639,7 @@
      "en": "n is the number of pairs in the loop; two pairs need 4 rooms, three need 6 and ten need 20"
     }
    },
+   "kam": "k2",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -5679,8 +5680,7 @@
       "#ff6b78"
      ]
     ]
-   },
-   "kam": "k2"
+   }
   },
   {
    "h": {
@@ -5732,6 +5732,7 @@
      "en": "the share of matches that ended in a transplant"
     }
    },
+   "kam": "k5",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -5757,8 +5758,7 @@
       "#5fcb6d"
      ]
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {

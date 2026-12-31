@@ -2567,6 +2567,7 @@
      "en": "for a 22° jump: 72 + 50 = 122 ms, measured 1,000 − 880 = 120 ms"
     }
    },
+   "kam": "t0",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -2601,8 +2602,7 @@
       "#a98bf0"
      ]
     ]
-   },
-   "kam": "t0"
+   }
   },
   {
    "h": {
@@ -2619,6 +2619,7 @@
     "https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf"
    ],
    "pridano": 1,
+   "kam": "k5",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -2653,8 +2654,7 @@
       }
      ]
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -2722,6 +2722,7 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7547063"
    ],
    "nevi": 1,
+   "kam": "j",
    "nacrt": {
     "typ": "b",
     "h": 150,
@@ -2828,8 +2829,7 @@
       "#4b5583"
      ]
     ]
-   },
-   "kam": "j"
+   }
   }
  ],
  "hcisla": [

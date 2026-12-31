@@ -4089,6 +4089,7 @@
      "en": "geoid height N: T is the difference of the gravity potential from the smooth model, γ normal gravity (Bruns’ formula)"
     }
    },
+   "kam": "k2",
    "nacrt": {
     "typ": "v",
     "d": [
@@ -4112,8 +4113,7 @@
      ]
     ],
     "h": 140
-   },
-   "kam": "k2"
+   }
   },
   {
    "h": {
@@ -4131,6 +4131,7 @@
     "https://topex.ucsd.edu/marine_grav/explore_grav.html"
    ],
    "pridano": 1,
+   "kam": "k4",
    "nacrt": {
     "typ": "b",
     "h": 204,
@@ -4416,8 +4417,7 @@
       "#4b5583"
      ]
     ]
-   },
-   "kam": "k4"
+   }
   },
   {
    "h": {
@@ -4434,6 +4434,7 @@
     "https://www.star.nesdis.noaa.gov/socd/lsa/AltBathy"
    ],
    "pridano": 1,
+   "kam": "t3",
    "nacrt": {
     "typ": "b",
     "h": 170,
@@ -4842,8 +4843,7 @@
       1
      ]
     ]
-   },
-   "kam": "t3"
+   }
   },
   {
    "h": {
@@ -4859,6 +4859,7 @@
    "zdroj": [
     "https://iisc.ac.in/unraveling-the-mystery-behind-the-earths-lowest-geoid-anomaly-in-the-indian-ocean/"
    ],
+   "kam": "t2",
    "nacrt": {
     "typ": "t",
     "d": [
@@ -4872,8 +4873,7 @@
       }
      ]
     ]
-   },
-   "kam": "t2"
+   }
   },
   {
    "h": {
@@ -4907,6 +4907,7 @@
     "https://gfzpublic.gfz-potsdam.de/pubman/item/item_5015790_2/component/file_5015844/5015790.pdf"
    ],
    "nevi": 1,
+   "kam": "j",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -4930,8 +4931,7 @@
      ]
     ],
     "max": 100
-   },
-   "kam": "j"
+   }
   }
  ],
  "hcisla": [

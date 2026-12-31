@@ -2637,6 +2637,7 @@
      "en": "G is the gravitational constant, M the Moon’s mass, R the Earth’s radius, d the distance to the Moon"
     }
    },
+   "kam": "k2",
    "nacrt": {
     "typ": "k",
     "x": [
@@ -2900,8 +2901,7 @@
      "cs": "vzdálenost Měsíce",
      "en": "distance of the Moon"
     }
-   },
-   "kam": "k2"
+   }
   },
   {
    "h": {
@@ -2917,6 +2917,7 @@
    "zdroj": [
     "https://www.physics.muni.cz/~tomtyc/slapy-text.pdf"
    ],
+   "kam": "t0",
    "nacrt": {
     "typ": "v",
     "d": [
@@ -2949,8 +2950,7 @@
      ]
     ],
     "h": 110
-   },
-   "kam": "t0"
+   }
   },
   {
    "h": {
@@ -2976,6 +2976,7 @@
      "en": "speed of a long wave in a sea of depth h; for h = 4,000 m it gives 198 m/s"
     }
    },
+   "kam": "k5",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -2998,8 +2999,7 @@
       "#5ab8ff"
      ]
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -3016,6 +3016,7 @@
     "https://farside.ph.utexas.edu/teaching/336L/Fluid/node173.html"
    ],
    "pridano": 1,
+   "kam": "t1",
    "nacrt": {
     "typ": "k",
     "x": [
@@ -3561,8 +3562,7 @@
      ]
     ],
     "yt": []
-   },
-   "kam": "t1"
+   }
   },
   {
    "h": {
@@ -3578,6 +3578,7 @@
    "zdroj": [
     "https://journals.lib.unb.ca/index.php/ag/article/download/729/1081"
    ],
+   "kam": "p",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3606,8 +3607,7 @@
       "#5ab8ff"
      ]
     ]
-   },
-   "kam": "p"
+   }
   },
   {
    "h": {
@@ -3625,6 +3625,7 @@
     "https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html"
    ],
    "pridano": 1,
+   "kam": "t1",
    "nacrt": {
     "typ": "k",
     "x": [
@@ -4059,8 +4060,7 @@
      ]
     ],
     "yt": []
-   },
-   "kam": "t1"
+   }
   },
   {
    "h": {

@@ -3665,6 +3665,7 @@
      "en": "the size s that an angle α covers at distance d; for 5° and 60 cm it gives 5.2 cm"
     }
    },
+   "kam": "t0",
    "nacrt": {
     "typ": "b",
     "h": 218,
@@ -3784,8 +3785,7 @@
       "middle"
      ]
     ]
-   },
-   "kam": "t0"
+   }
   },
   {
    "h": {
@@ -3802,6 +3802,7 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578360",
     "https://www.ncbi.nlm.nih.gov/books/NBK11533/"
    ],
+   "kam": "k3",
    "nacrt": {
     "typ": "b",
     "h": 212,
@@ -3931,8 +3932,7 @@
       "#4b5583"
      ]
     ]
-   },
-   "kam": "k3"
+   }
   },
   {
    "h": {
@@ -3967,6 +3967,7 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773023",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3119792"
    ],
+   "kam": "k5",
    "nacrt": {
     "typ": "t",
     "d": [
@@ -3980,8 +3981,7 @@
       }
      ]
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -3998,6 +3998,7 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103407/"
    ],
    "pridano": 1,
+   "kam": "t1",
    "nacrt": {
     "typ": "b",
     "h": 150,
@@ -4094,8 +4095,7 @@
       1
      ]
     ]
-   },
-   "kam": "t1"
+   }
   },
   {
    "h": {

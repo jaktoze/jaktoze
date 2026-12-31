@@ -2292,6 +2292,7 @@
      "en": "how pressure p must grow outwards from a bend of radius r; ρ is the density of air, v its speed"
     }
    },
+   "kam": "k3",
    "nacrt": {
     "typ": "b",
     "h": 176,
@@ -2492,8 +2493,7 @@
       1
      ]
     ]
-   },
-   "kam": "k3"
+   }
   },
   {
    "h": {
@@ -2527,6 +2527,7 @@
    "zdroj": [
     "https://fermatslibrary.com/s/how-airplanes-fly-a-physical-description-of-lift"
    ],
+   "kam": "t0",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -2556,8 +2557,7 @@
      ]
     ],
     "max": 100
-   },
-   "kam": "t0"
+   }
   },
   {
    "h": {
@@ -2583,6 +2583,7 @@
      "en": "lift F: S is the wing area, c the lift coefficient, which grows with the angle of attack"
     }
    },
+   "kam": "k4",
    "nacrt": {
     "typ": "k",
     "x": [
@@ -2912,8 +2913,7 @@
      "cs": "úhel náběhu",
      "en": "angle of attack"
     }
-   },
-   "kam": "k4"
+   }
   },
   {
    "h": {
@@ -2944,6 +2944,7 @@
      "en": "The flows in the pictures are not made up, they are our own calculation. We used a simplified wing for which this can be done exactly (a Joukowski profile) and left out the friction of the air. A real wing will differ a little."
     }
    ],
+   "kam": "k1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -2966,8 +2967,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "k1"
+   }
   },
   {
    "h": {

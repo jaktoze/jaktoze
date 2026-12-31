@@ -4535,6 +4535,7 @@
      "en": "the moment M that rights the ship: m is its mass, GM the metacentric height, φ the angle of lean (valid for small angles)"
     }
    },
+   "kam": "k2",
    "nacrt": {
     "typ": "b",
     "h": 216,
@@ -4956,8 +4957,7 @@
       "#4b5583"
      ]
     ]
-   },
-   "kam": "k2"
+   }
   },
   {
    "h": {
@@ -4974,6 +4974,7 @@
     "https://en.wikipedia.org/wiki/Metacenter"
    ],
    "pridano": 1,
+   "kam": "k5",
    "nacrt": {
     "typ": "k",
     "x": [
@@ -5224,8 +5225,7 @@
      "cs": "šířka lodi",
      "en": "width of the ship"
     }
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -5259,6 +5259,7 @@
     "https://faq.vasamuseet.se/category/45/article/1262?lang=en",
     "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/1628-vasa"
    ],
+   "kam": "t1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -5293,8 +5294,7 @@
       "#ff6b78"
      ]
     ]
-   },
-   "kam": "t1"
+   }
   },
   {
    "h": {

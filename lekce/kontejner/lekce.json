@@ -8529,6 +8529,7 @@
      "en": "so that one leaves every week: 21 / 7 = 3 ordinary ships, 14 / 7 = 2 container ships"
     }
    },
+   "kam": "k3",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -8563,8 +8564,7 @@
       ]
      ]
     ]
-   },
-   "kam": "k3"
+   }
   },
   {
    "h": {
@@ -8581,6 +8581,7 @@
     "https://nap.nationalacademies.org/read/18522/chapter/6"
    ],
    "pridano": 1,
+   "kam": "k1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -8610,8 +8611,7 @@
      ]
     ],
     "max": 100
-   },
-   "kam": "k1"
+   }
   },
   {
    "h": {
@@ -8627,6 +8627,7 @@
    "zdroj": [
     "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"
    ],
+   "kam": "t1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -8646,8 +8647,7 @@
       "#5ab8ff"
      ]
     ]
-   },
-   "kam": "t1"
+   }
   },
   {
    "h": {
@@ -8664,6 +8664,7 @@
     "https://www.iso.org/news/ref2215.html",
     "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"
    ],
+   "kam": "t2",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -8686,8 +8687,7 @@
       "#5ab8ff"
      ]
     ]
-   },
-   "kam": "t2"
+   }
   },
   {
    "h": {
@@ -8721,6 +8721,7 @@
     "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"
    ],
    "nevi": 1,
+   "kam": "j",
    "nacrt": {
     "typ": "t",
     "d": [
@@ -8734,8 +8735,7 @@
       }
      ]
     ]
-   },
-   "kam": "j"
+   }
   }
  ],
  "hcisla": [

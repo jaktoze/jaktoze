@@ -3011,6 +3011,7 @@
    "zdroj": [
     "https://en.wikipedia.org/wiki/Hadley_cell"
    ],
+   "kam": "k2",
    "nacrt": {
     "typ": "b",
     "h": 212,
@@ -3107,8 +3108,7 @@
       "end"
      ]
     ]
-   },
-   "kam": "k2"
+   }
   },
   {
    "h": {
@@ -3135,6 +3135,7 @@
      "en": "g is the acceleration of gravity, cₚ the specific heat of air"
     }
    },
+   "kam": "k3",
    "nacrt": {
     "typ": "k",
     "x": [
@@ -3236,8 +3237,7 @@
      "cs": "příklad: nahoru a zase dolů",
      "en": "example: up and down again"
     }
-   },
-   "kam": "k3"
+   }
   },
   {
    "h": {
@@ -3255,6 +3255,17 @@
     "https://clarkevanswx.github.io/files/2023/02/TropMet-HadleyCell.pdf"
    ],
    "pridano": 1,
+   "kam": "t2",
+   "vzorec": {
+    "f": {
+     "cs": "u = Ω · a · sin²φ / cos φ",
+     "en": "u = Ω · a · sin²φ / cos φ"
+    },
+    "t": {
+     "cs": "rychlost u, jakou by vzduch od rovníku získal na šířce φ, kdyby neztrácel moment hybnosti; na 30° vyjde 134 m/s",
+     "en": "the speed u that air from the equator would gain at latitude φ if it lost no angular momentum; at 30° it gives 134 m/s"
+    }
+   },
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3277,17 +3288,6 @@
       "#5ab8ff"
      ]
     ]
-   },
-   "kam": "t2",
-   "vzorec": {
-    "f": {
-     "cs": "u = Ω · a · sin²φ / cos φ",
-     "en": "u = Ω · a · sin²φ / cos φ"
-    },
-    "t": {
-     "cs": "rychlost u, jakou by vzduch od rovníku získal na šířce φ, kdyby neztrácel moment hybnosti; na 30° vyjde 134 m/s",
-     "en": "the speed u that air from the equator would gain at latitude φ if it lost no angular momentum; at 30° it gives 134 m/s"
-    }
    }
   },
   {
@@ -3323,6 +3323,7 @@
     "https://angeo.copernicus.org/articles/27/3631/2009/angeo-27-3631-2009.pdf"
    ],
    "pridano": 1,
+   "kam": "k5",
    "nacrt": {
     "typ": "b",
     "h": 196,
@@ -3443,8 +3444,7 @@
       "middle"
      ]
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -3461,6 +3461,7 @@
     "https://gfd.whoi.edu/wp-content/uploads/sites/18/2018/03/Lecture_10a_Vallis_218264.pdf"
    ],
    "nevi": 1,
+   "kam": "j",
    "nacrt": {
     "typ": "k",
     "x": [
@@ -3706,8 +3707,7 @@
      "cs": "zeměpisná šířka",
      "en": "latitude"
     }
-   },
-   "kam": "j"
+   }
   }
  ],
  "hcisla": [
