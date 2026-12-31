@@ -21,12 +21,12 @@
   }
  ],
  "titul": {
-  "cs": "Loď, která plula dvacet minut",
-  "en": "The ship that sailed for twenty minutes"
+  "cs": "Loď, která neplula ani půl hodiny",
+  "en": "The ship that sailed for less than half an hour"
  },
  "uvod": {
-  "cs": "V srpnu 1628 vyplula ze Stockholmu Vasa, nová válečná loď švédského krále. Foukal jen slabý vítr. Asi za dvacet minut se převrátila a klesla ke dnu.",
-  "en": "In August 1628 the Vasa, a new warship of the Swedish king, set sail from Stockholm. There was only a light wind. After about twenty minutes she tipped over and sank."
+  "cs": "V srpnu 1628 vyplula ze Stockholmu Vasa, nová válečná loď švédského krále. Foukal jen slabý vítr. Ani ne za půl hodiny se převrátila a klesla ke dnu.",
+  "en": "In August 1628 the Vasa, a new warship of the Swedish king, set sail from Stockholm. There was only a light wind. In less than half an hour she tipped over and sank."
  },
  "zahada": {
   "otazka": {
@@ -116,8 +116,8 @@
  },
  "kratce": [
   {
-   "cs": "Švédský král si nechal postavit obří válečnou loď a ta se po dvaceti minutách potopila.",
-   "en": "The Swedish king had a giant warship built, and it sank after twenty minutes."
+   "cs": "Švédský král si nechal postavit obří válečnou loď a ta se ani ne za půl hodiny potopila.",
+   "en": "The Swedish king had a giant warship built, and it sank in less than half an hour."
   },
   {
    "cs": "Nahoře byla moc těžká, takže když ji vítr naklonil, skoro se nedokázala narovnat.",
@@ -3620,17 +3620,17 @@
  "text": [
   {
    "h": {
-    "cs": "Dvacet minut plavby",
-    "en": "Twenty minutes at sea"
+    "cs": "Plavba, která hned skončila",
+    "en": "A voyage that ended at once"
    },
    "p": [
     {
-     "cs": "Vasa vyplula 10. srpna 1628. Měla 64 děl a byla nejsilněji vyzbrojenou lodí na Baltském moři. Okna pro děla nechali otevřená, protože loď na rozloučenou zdravila výstřely. Urazila jen asi 1 300 metrů.",
-     "en": "The Vasa sailed on 10 August 1628 with 64 guns. No ship on the Baltic Sea was more heavily armed. The windows for the guns were left open because she was firing a salute. She covered only about 1,300 metres."
+     "cs": "Vasa vyplula 10. srpna 1628. Měla 64 děl a podle muzea by patřila k nejlépe vyzbrojeným lodím na světě. Okna pro děla nechali otevřená, protože loď na rozloučenou zdravila výstřely. Urazila jen asi 1 300 metrů.",
+     "en": "The Vasa sailed on 10 August 1628 with 64 guns. According to the museum she would have been one of the most heavily armed ships in the world. The windows for the guns were left open because she was firing a salute. She covered only about 1,300 metres."
     },
     {
-     "cs": "Na palubě bylo 150 až 200 lidí. Zahynulo jich 30 až 50.",
-     "en": "There were 150 to 200 people on board. Between 30 and 50 of them died."
+     "cs": "Na palubě bylo 150 až 200 lidí. Zahynulo jich asi 30, podle jiných údajů až 50.",
+     "en": "There were 150 to 200 people on board. About 30 of them died, by other accounts up to 50."
     }
    ],
    "obr": {
@@ -4054,19 +4054,14 @@
  },
  "fakta": [
   {
-   "tvrzeni": "neděle 10. 8. 1628",
+   "tvrzeni": "10. srpna 1628",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
-   "citace": "10 August 1628 was a Sunday"
+   "citace": "It was August 10, 1628, when what was supposed to be the most feared warship"
   },
   {
-   "tvrzeni": "vyplutí mezi 4. a 5. hodinou od paláce",
-   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
-   "citace": "Vasa cast off from the palace between four and five o'clock."
-  },
-  {
-   "tvrzeni": "nejsilněji vyzbrojená loď na Baltu",
+   "tvrzeni": "jedna z nejsilněji vyzbrojených lodí světa",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-war-machine",
-   "citace": "the most powerfully armed ship in the Baltic, if not the world"
+   "citace": "one of the most heavily armed ships in the world"
   },
   {
    "tvrzeni": "64 bronzových děl",
@@ -4091,22 +4086,22 @@
   {
    "tvrzeni": "čtyři z deseti plachet",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
-   "citace": "four of the ten sails were set, and a salute was fired."
+   "citace": "four of Vasa's ten sails were raised"
   },
   {
    "tvrzeni": "první poryv, pomalý návrat",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
-   "citace": "the ship heeled to port, but slowly, agonizingly recovered."
+   "citace": "Vasa began to tilt, but she righted herself again"
   },
   {
    "tvrzeni": "druhý poryv, voda",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
-   "citace": "a much stronger gust pushed the ship so far over on its port side"
+   "citace": "the ship leaned so far that water poured in"
   },
   {
    "tvrzeni": "hloubka 32 m za několik minut",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
-   "citace": "on the sea bed at a depth of 32 metres"
+   "citace": "resting on the seabed at a depth of 32 meters"
   },
   {
    "tvrzeni": "asi 1 300 m, dvacet minut",
@@ -4146,7 +4141,7 @@
   {
    "tvrzeni": "příliš vysoká a těžká horní část proti malé ponořené",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
-   "citace": "the upperworks of the hull are too tall and heavily built"
+   "citace": "was built too high and too heavy, with massive beams and knees"
   },
   {
    "tvrzeni": "podvodní část příliš malá (druhý zdroj)",
@@ -4176,7 +4171,7 @@
   {
    "tvrzeni": "48 čtyřiadvacetiliberních, koule 10 kg",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-war-machine",
-   "citace": "round shot weighing ten kilograms each"
+   "citace": "fired balls weighing just over ten kilos"
   },
   {
    "tvrzeni": "48 děl po 1,2 t",
@@ -4286,7 +4281,7 @@
   {
    "tvrzeni": "matematika stability o více než století později",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
-   "citace": "mathematics we now use to predict stability and speed were more than a century"
+   "citace": "there were no mathematical models to calculate how stable"
   },
   {
    "tvrzeni": "kapitán: střízliví, děla přivázaná",
@@ -4301,7 +4296,7 @@
   {
    "tvrzeni": "Jacobsson: podle návrhu schváleného králem",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
-   "citace": "the ship was built according to Master Henrik's design, which the king had approved."
+   "citace": "the king had approved the ship's dimensions and appearance"
   },
   {
    "tvrzeni": "Hybertsson zemřel na jaře 1627",
@@ -4311,12 +4306,12 @@
   {
    "tvrzeni": "Fleming nevyslechnut",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
-   "citace": "Klas Fleming was not even questioned"
+   "citace": "was never questioned by the commission"
   },
   {
    "tvrzeni": "nikdo potrestán",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
-   "citace": "In the end, no one was officially blamed or punished"
+   "citace": "no one was punished for the sinking of Vasa"
   },
   {
    "tvrzeni": "Hocker: chyba v původním návrhu, žádný doklad o změně rozměrů králem",
@@ -4341,7 +4336,7 @@
   {
    "tvrzeni": "komise 17 členů",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
-   "citace": "A special commission of 17 councillors and naval officers was formed"
+   "citace": "A special commission of inquiry of 17 people was formed"
   },
   {
    "tvrzeni": "málo „břicha“ pod těžkým vrškem",
@@ -4366,7 +4361,7 @@
   {
    "tvrzeni": "Jacobsson rozšířil Vasu asi o 40 cm",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
-   "citace": "he had widened the ship slightly (around 40 centimetres)"
+   "citace": "he had widened the ship slightly (about 42 centimeters)"
   },
   {
    "tvrzeni": "totéž, 1 stopa 5 palců",
@@ -4456,7 +4451,7 @@
   {
    "tvrzeni": "zavřené střílny (druhá stránka muzea)",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
-   "citace": "water could not have poured in, and the ship might have survived long enough"
+   "citace": "maybe the ship could have made it to shore"
   },
   {
    "tvrzeni": "zkouška na jaře 1628 (jiné datování)",
@@ -4489,14 +4484,14 @@
    "citace": "the king demanded that the number be doubled up to 72 cannons"
   },
   {
-   "tvrzeni": "video 2: název, délka 12:13, první díl o zádi",
-   "zdroj": "https://www.youtube.com/watch?v=yknLUNgMqOI",
-   "citace": "In the first episode, we take you to the Stern Castle."
+   "tvrzeni": "Vasa plula sotva půl hodiny",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
+   "citace": "Vasa sailed for barely half an hour"
   },
   {
-   "tvrzeni": "Vasu vyzvedli 24. dubna 1961 po 333 letech",
-   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-raising",
-   "citace": "when Vasa finally rose from the deep after 333 years in darkness"
+   "tvrzeni": "Zahynulo asi třicet lidí",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
+   "citace": "around thirty died"
   }
  ],
  "pohledH": {

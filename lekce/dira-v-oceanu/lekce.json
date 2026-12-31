@@ -3989,13 +3989,13 @@
    "citace": "by more than 100 meters"
   },
   {
-   "tvrzeni": "Proudy, vítr, teplota a slanost odchýlí hladinu od geoidu nejvýš o 1 až 2 metry",
-   "zdroj": "https://www.e-education.psu.edu/geog862/node/1820",
-   "citace": "deviate up to 1, even 2, meters from the geoid"
+   "tvrzeni": "Rozdíl mezi geoidem a průměrnou hladinou bývá do 1 metru",
+   "zdroj": "https://geodesy.noaa.gov/research/geopotential-datums/geopotential-surface.shtml",
+   "citace": "which is typically within 1 m difference"
   },
   {
    "tvrzeni": "GPS měří výšku od elipsoidu, k převodu je potřeba model geoidu; v USA (souvislé území) minus 8 až minus 53 metrů",
-   "zdroj": "https://www.e-education.psu.edu/geog862/node/1820",
+   "zdroj": "https://svs.gsfc.nasa.gov/5660",
    "citace": "related directly at least to the ellipsoid"
   },
   {
@@ -4072,12 +4072,12 @@
    },
    "p": [
     {
-     "cs": "Tvaru klidného moře se říká geoid. Porovnává se s hladkým, trochu zploštělým míčem, kterému se říká elipsoid. Nejvýš je moře 85 metrů nad ním, nejníž 106 metrů pod ním, a to právě u Indie. Vítr, proudy a teplota k tomu přidají nejvýš metr nebo dva.",
-     "en": "The shape of a calm sea is called the geoid. It is compared with a smooth, slightly flattened ball called an ellipsoid. At its highest the sea is 85 metres above it, at its lowest 106 metres below, and that is right by India. Wind, currents and temperature add a metre or two at most."
+     "cs": "Tvaru klidného moře se říká geoid. Porovnává se s hladkým, trochu zploštělým míčem, kterému se říká elipsoid. Nejvýš je moře 85 metrů nad ním, nejníž 106 metrů pod ním, a to právě u Indie. Vítr, proudy a teplota k tomu přidají obvykle méně než metr.",
+     "en": "The shape of a calm sea is called the geoid. It is compared with a smooth, slightly flattened ball called an ellipsoid. At its highest the sea is 85 metres above it, at its lowest 106 metres below, and that is right by India. Wind, currents and temperature usually add less than a metre."
     }
    ],
    "zdroj": [
-    "https://www.e-education.psu.edu/geog862/node/1820"
+    "https://svs.gsfc.nasa.gov/5660"
    ],
    "vzorec": {
     "f": {
