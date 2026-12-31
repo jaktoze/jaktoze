@@ -1,0 +1,4981 @@
+{
+ "id": "slepozrak",
+ "datum": "2027-01-12",
+ "styl": "skicak",
+ "znak": {
+  "typ": "hlavab",
+  "dily": [
+   [
+    "hladky",
+    "#ffe2bf",
+    [
+     [
+      -1.3,
+      0.95
+     ],
+     [
+      -0.95,
+      1.6
+     ],
+     [
+      0,
+      1.98
+     ],
+     [
+      1.1,
+      1.75
+     ],
+     [
+      1.72,
+      0.95
+     ],
+     [
+      1.75,
+      0
+     ],
+     [
+      1.4,
+      -0.75
+     ],
+     [
+      1.25,
+      -1.9
+     ],
+     [
+      -0.2,
+      -1.9
+     ],
+     [
+      -0.32,
+      -1.25
+     ],
+     [
+      -1.05,
+      -1.28
+     ],
+     [
+      -1.35,
+      -1.05
+     ],
+     [
+      -1.27,
+      -0.75
+     ],
+     [
+      -1.45,
+      -0.52
+     ],
+     [
+      -1.35,
+      -0.3
+     ],
+     [
+      -1.82,
+      -0.18
+     ],
+     [
+      -1.5,
+      0.4
+     ]
+    ]
+   ],
+   [
+    "hladky",
+    "#ffb3c0",
+    [
+     [
+      -1.0,
+      0.62
+     ],
+     [
+      -0.8,
+      1.2
+     ],
+     [
+      -0.1,
+      1.62
+     ],
+     [
+      0.75,
+      1.5
+     ],
+     [
+      1.4,
+      1.0
+     ],
+     [
+      1.5,
+      0.4
+     ],
+     [
+      1.1,
+      0.0
+     ],
+     [
+      0.35,
+      -0.12
+     ],
+     [
+      -0.45,
+      0.12
+     ]
+    ]
+   ],
+   [
+    "cara",
+    "#dc7f92",
+    [
+     [
+      -0.55,
+      0.75
+     ],
+     [
+      -0.3,
+      1.05
+     ],
+     [
+      -0.45,
+      1.3
+     ]
+    ],
+    0.05
+   ],
+   [
+    "cara",
+    "#dc7f92",
+    [
+     [
+      -0.05,
+      0.55
+     ],
+     [
+      0.15,
+      0.95
+     ],
+     [
+      -0.02,
+      1.35
+     ]
+    ],
+    0.05
+   ],
+   [
+    "cara",
+    "#dc7f92",
+    [
+     [
+      0.45,
+      0.6
+     ],
+     [
+      0.6,
+      0.95
+     ],
+     [
+      0.45,
+      1.35
+     ]
+    ],
+    0.05
+   ],
+   [
+    "kruh",
+    "#ffffff",
+    -1.17,
+    0.22,
+    0.2
+   ],
+   [
+    "kruh",
+    "#1b2559",
+    -1.24,
+    0.22,
+    0.09
+   ]
+  ]
+ },
+ "obor": {
+  "cs": "tělo a mozek",
+  "en": "body and brain"
+ },
+ "stitky": [
+  {
+   "cs": "biologie",
+   "en": "biology"
+  },
+  {
+   "cs": "psychologie",
+   "en": "psychology"
+  }
+ ],
+ "barvy": {
+  "pozadi": "#241447",
+  "pozadi2": "#45277f",
+  "akcent": "#ffd21f"
+ },
+ "titul": {
+  "cs": "Jak se vyhnout něčemu, co nevidíš",
+  "en": "How to dodge what you cannot see"
+ },
+ "uvod": {
+  "cs": "Pacient, kterému vědci říkají TN, po dvou mrtvicích oslepl. V roce 2008 o něm vyšla zpráva: prošel chodbou plnou krabic a židlí, bez hole a bez pomoci. O nic nezavadil.",
+  "en": "A patient known to scientists as TN went blind after two strokes. In 2008 a report on him came out: he had walked down a corridor full of boxes and chairs, without a stick and without help. He did not touch a thing."
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Jak se slepý TN vyhnul věcem na chodbě?",
+   "en": "How did TN, who is blind, avoid the things in the corridor?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Oči mu dál posílaly zprávy do mozku",
+     "en": "His eyes were still sending messages to the brain"
+    }
+   },
+   {
+    "t": {
+     "cs": "Poznal překážky podle ozvěny kroků",
+     "en": "He heard them from the echo of his steps"
+    },
+    "proc": {
+     "cs": "Vědci to pokládají za velmi nepravděpodobné, chodba byla tichá.",
+     "en": "The scientists think that very unlikely, the corridor was quiet."
+    }
+   },
+   {
+    "t": {
+     "cs": "Slepotu jen předstíral",
+     "en": "He was only pretending to be blind"
+    },
+    "proc": {
+     "cs": "Snímky mozku ukázaly, že mu zraková část mozku nefunguje.",
+     "en": "Brain scans showed that the visual part of his brain does not work."
+    }
+   },
+   {
+    "t": {
+     "cs": "Naučil se chodbu předem nazpaměť",
+     "en": "He had learned the corridor by heart"
+    },
+    "proc": {
+     "cs": "O překážkách mu předem nikdo neřekl.",
+     "en": "Nobody told him about the obstacles beforehand."
+    }
+   },
+   {
+    "t": {
+     "cs": "Vodil ho člověk, který šel za ním",
+     "en": "The person behind him was guiding him"
+    },
+    "proc": {
+     "cs": "Ten šel za ním jen pro případ, že by upadl.",
+     "en": "That person only walked behind him in case he fell."
+    }
+   },
+   {
+    "t": {
+     "cs": "Oči se mu mezitím uzdravily",
+     "en": "His eyes had healed in the meantime"
+    },
+    "proc": {
+     "cs": "Oči měl v pořádku celou dobu. Poškozený byl mozek.",
+     "en": "His eyes were fine all along. It was the brain that was damaged."
+    }
+   }
+  ],
+  "odpoved": {
+   "cs": "Oči TN fungují. Zničená je jen část mozku, díky které máme pocit, že vidíme. Část zpráv z očí jde jinudy a nejspíš stačila k tomu, aby se věcem vyhnul.",
+   "en": "TN’s eyes work. Only the part of the brain that gives us the feeling of seeing is destroyed. Some messages from the eyes take another route, and those were most likely enough for him to avoid things."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Jeden slepý člověk prošel chodbou plnou krabic a do ničeho nenarazil.",
+   "en": "A blind man walked down a corridor full of boxes and did not bump into anything."
+  },
+  {
+   "cs": "Oči má zdravé, jen mu v mozku chybí část, díky které víme, že něco vidíme.",
+   "en": "His eyes are healthy, but the part of his brain that lets us know we see something is gone."
+  },
+  {
+   "cs": "Část zpráv z očí jde ale v mozku jinudy, a ta nejspíš řídila jeho kroky.",
+   "en": "But some messages from the eyes take another route through the brain, and that most likely guided his steps."
+  }
+ ],
+ "nakres": {
+  "kresba": {
+   "prvky": {
+    "t0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -5,
+       -4.05
+      ],
+      [
+       -5,
+       -1.55
+      ],
+      [
+       5,
+       -1.55
+      ],
+      [
+       5,
+       -4.05
+      ]
+     ],
+     "barva": "#e8c79a",
+     "rovne": 1,
+     "videt": 1,
+     "vrstva": 0.5
+    },
+    "t1": {
+     "typ": "clovek",
+     "pos": [
+      -1.45,
+      -1.55
+     ],
+     "m": 1.75,
+     "barva": "#5ab8ff",
+     "videt": 1,
+     "vrstva": 3,
+     "kolebani": 1.2
+    },
+    "t2": {
+     "typ": "cara",
+     "body": [
+      [
+       -0.92,
+       -0.55
+      ],
+      [
+       -0.15,
+       -1.5
+      ]
+     ],
+     "barva": "#ffffff",
+     "tl": 0.1,
+     "hladka": 0,
+     "videt": 1,
+     "vrstva": 4
+    },
+    "t3": {
+     "typ": "mozek",
+     "pos": [
+      1.45,
+      0.55
+     ],
+     "m": 1.15,
+     "zrcadlo": 0,
+     "vznaseni": 0.05,
+     "vrstva": 3,
+     "videt": 1
+    },
+    "t4": {
+     "typ": "poskoz",
+     "dily": [
+      [
+       "hladky",
+       "#8b93ad",
+       [
+        [
+         -0.3,
+         0.05
+        ],
+        [
+         -0.12,
+         0.38
+        ],
+        [
+         0.2,
+         0.36
+        ],
+        [
+         0.34,
+         0
+        ],
+        [
+         0.12,
+         -0.3
+        ],
+        [
+         -0.2,
+         -0.22
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      2.17,
+      0.72
+     ],
+     "vznaseni": 0.05,
+     "vrstva": 4,
+     "videt": 1
+    },
+    "t5": {
+     "typ": "cara",
+     "body": [
+      [
+       -0.94,
+       -0.53
+      ],
+      [
+       -0.17,
+       -1.48
+      ]
+     ],
+     "barva": "#1b2559",
+     "tl": 0.03,
+     "hladka": 0,
+     "videt": 1,
+     "vrstva": 4.5
+    },
+    "hl": {
+     "typ": "hlavab",
+     "dily": [
+      [
+       "hladky",
+       "#ffe2bf",
+       [
+        [
+         -1.3,
+         0.95
+        ],
+        [
+         -0.95,
+         1.6
+        ],
+        [
+         0,
+         1.98
+        ],
+        [
+         1.1,
+         1.75
+        ],
+        [
+         1.72,
+         0.95
+        ],
+        [
+         1.75,
+         0
+        ],
+        [
+         1.4,
+         -0.75
+        ],
+        [
+         1.25,
+         -1.9
+        ],
+        [
+         -0.2,
+         -1.9
+        ],
+        [
+         -0.32,
+         -1.25
+        ],
+        [
+         -1.05,
+         -1.28
+        ],
+        [
+         -1.35,
+         -1.05
+        ],
+        [
+         -1.27,
+         -0.75
+        ],
+        [
+         -1.45,
+         -0.52
+        ],
+        [
+         -1.35,
+         -0.3
+        ],
+        [
+         -1.82,
+         -0.18
+        ],
+        [
+         -1.5,
+         0.4
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#ffb3c0",
+       [
+        [
+         -1.0,
+         0.62
+        ],
+        [
+         -0.8,
+         1.2
+        ],
+        [
+         -0.1,
+         1.62
+        ],
+        [
+         0.75,
+         1.5
+        ],
+        [
+         1.4,
+         1.0
+        ],
+        [
+         1.5,
+         0.4
+        ],
+        [
+         1.1,
+         0.0
+        ],
+        [
+         0.35,
+         -0.12
+        ],
+        [
+         -0.45,
+         0.12
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#dc7f92",
+       [
+        [
+         -0.55,
+         0.75
+        ],
+        [
+         -0.3,
+         1.05
+        ],
+        [
+         -0.45,
+         1.3
+        ]
+       ],
+       0.05
+      ],
+      [
+       "cara",
+       "#dc7f92",
+       [
+        [
+         -0.05,
+         0.55
+        ],
+        [
+         0.15,
+         0.95
+        ],
+        [
+         -0.02,
+         1.35
+        ]
+       ],
+       0.05
+      ],
+      [
+       "cara",
+       "#dc7f92",
+       [
+        [
+         0.45,
+         0.6
+        ],
+        [
+         0.6,
+         0.95
+        ],
+        [
+         0.45,
+         1.35
+        ]
+       ],
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -1.17,
+       0.22,
+       0.2
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       -1.24,
+       0.22,
+       0.09
+      ]
+     ],
+     "pos": [
+      20,
+      0
+     ],
+     "m": 1.15,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "k1": {
+     "typ": "skv30ffd",
+     "dily": [
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       0,
+       0.3
+      ]
+     ],
+     "pos": [
+      21.45,
+      0.72
+     ],
+     "videt": 0,
+     "vrstva": 3
+    },
+    "k2": {
+     "typ": "proud",
+     "body": [
+      [
+       18.65,
+       0.25
+      ],
+      [
+       19.3,
+       0.45
+      ],
+      [
+       20.2,
+       0.62
+      ],
+      [
+       21.2,
+       0.7
+      ]
+     ],
+     "tl": 0.1,
+     "barva": "#5ab8ff",
+     "rychlost": 0.9,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "d1": {
+     "typ": "krizek",
+     "pos": [
+      21.45,
+      0.72
+     ],
+     "m": 0.75,
+     "videt": 0,
+     "vrstva": 6
+    },
+    "cz": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       37,
+       -1.55
+      ],
+      [
+       37,
+       1.55
+      ],
+      [
+       43,
+       1.55
+      ],
+      [
+       43,
+       -1.55
+      ]
+     ],
+     "barva": "#eef2fb",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "cs1": {
+     "typ": "cara",
+     "body": [
+      [
+       37,
+       1.55
+      ],
+      [
+       43,
+       1.55
+      ]
+     ],
+     "barva": "#1b2559",
+     "tl": 0.12,
+     "hladka": 0,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "cs2": {
+     "typ": "cara",
+     "body": [
+      [
+       37,
+       -1.55
+      ],
+      [
+       43,
+       -1.55
+      ]
+     ],
+     "barva": "#1b2559",
+     "tl": 0.12,
+     "hladka": 0,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "cx1": {
+     "typ": "krabs",
+     "dily": [
+      [
+       "obdelnik",
+       "#e0ab6c",
+       -0.38,
+       -0.32,
+       0.76,
+       0.64,
+       0.03
+      ],
+      [
+       "cara",
+       "#b67c40",
+       [
+        [
+         -0.38,
+         0
+        ],
+        [
+         0.38,
+         0
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      38.35,
+      -0.42
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "cx2": {
+     "typ": "koss",
+     "dily": [
+      [
+       "kruh",
+       "#9aa4bd",
+       0,
+       0,
+       0.3
+      ],
+      [
+       "kruh",
+       "#5b6687",
+       0,
+       0,
+       0.2
+      ]
+     ],
+     "pos": [
+      39.7,
+      0.55
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "cx3": {
+     "typ": "zids",
+     "dily": [
+      [
+       "obdelnik",
+       "#ff9d3c",
+       -0.32,
+       -0.3,
+       0.64,
+       0.56,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#c96f1e",
+       -0.36,
+       0.24,
+       0.72,
+       0.14,
+       0.05
+      ]
+     ],
+     "pos": [
+      40.28,
+      -1.2
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "cx4": {
+     "typ": "stohs",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.28,
+       -0.36,
+       0.56,
+       0.72,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.24,
+       -0.32,
+       0.56,
+       0.72,
+       0.02
+      ],
+      [
+       "cara",
+       "#b9c2da",
+       [
+        [
+         -0.12,
+         0.2
+        ],
+        [
+         0.2,
+         0.2
+        ]
+       ],
+       0.04
+      ],
+      [
+       "cara",
+       "#b9c2da",
+       [
+        [
+         -0.12,
+         0.05
+        ],
+        [
+         0.2,
+         0.05
+        ]
+       ],
+       0.04
+      ]
+     ],
+     "pos": [
+      41.35,
+      -0.35
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "cx5": {
+     "typ": "stas",
+     "dily": [
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0.36
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         -0.32,
+         -0.2
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0.32,
+         -0.2
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0,
+       0,
+       0.12
+      ]
+     ],
+     "pos": [
+      39.25,
+      -0.95
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "cx6": {
+     "typ": "krabs",
+     "dily": [
+      [
+       "obdelnik",
+       "#e0ab6c",
+       -0.38,
+       -0.32,
+       0.76,
+       0.64,
+       0.03
+      ],
+      [
+       "cara",
+       "#b67c40",
+       [
+        [
+         -0.38,
+         0
+        ],
+        [
+         0.38,
+         0
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      42.05,
+      1.0
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "ce": {
+     "typ": "proud",
+     "body": [
+      [
+       37.25,
+       0.1
+      ],
+      [
+       37.7,
+       0.1
+      ],
+      [
+       38.25,
+       0.5
+      ],
+      [
+       38.8,
+       0.62
+      ],
+      [
+       39.35,
+       0.1
+      ],
+      [
+       39.65,
+       -0.45
+      ],
+      [
+       40.1,
+       -0.62
+      ],
+      [
+       40.6,
+       -0.3
+      ],
+      [
+       40.85,
+       0.3
+      ],
+      [
+       41.25,
+       0.62
+      ],
+      [
+       41.8,
+       0.35
+      ],
+      [
+       42.3,
+       0
+      ],
+      [
+       42.75,
+       0
+      ]
+     ],
+     "tl": 0.05,
+     "barva": "#ff4a5f",
+     "rychlost": 0.5,
+     "videt": 0,
+     "vrstva": 5,
+     "hlava": 0.24,
+     "postup": 0.03
+    },
+    "r0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       55,
+       -4.45
+      ],
+      [
+       55,
+       -1.95
+      ],
+      [
+       65,
+       -1.95
+      ],
+      [
+       65,
+       -4.45
+      ]
+     ],
+     "barva": "#e8c79a",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "r1": {
+     "typ": "clovek",
+     "pos": [
+      58.55,
+      -1.95
+     ],
+     "m": 1.5,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.2
+    },
+    "r2": {
+     "typ": "bublina",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -0.95,
+         0.1
+        ],
+        [
+         -0.8,
+         0.5
+        ],
+        [
+         0,
+         0.62
+        ],
+        [
+         0.8,
+         0.5
+        ],
+        [
+         0.95,
+         0.1
+        ],
+        [
+         0.8,
+         -0.3
+        ],
+        [
+         0,
+         -0.42
+        ],
+        [
+         -0.8,
+         -0.3
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.45,
+       -0.62,
+       0.12
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.58,
+       -0.85,
+       0.07
+      ]
+     ],
+     "pos": [
+      59.55,
+      0.98
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.04
+    },
+    "r3": {
+     "typ": "sipka",
+     "od": [
+      58.75,
+      1.1
+     ],
+     "do": [
+      60.35,
+      1.1
+     ],
+     "tl": 0.1,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 5
+    },
+    "dz": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       59.94,
+       -1.371
+      ],
+      [
+       59.94,
+       -0.069
+      ],
+      [
+       62.46,
+       -0.069
+      ],
+      [
+       62.46,
+       -1.371
+      ]
+     ],
+     "barva": "#eef2fb",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "ds1": {
+     "typ": "cara",
+     "body": [
+      [
+       59.94,
+       -0.069
+      ],
+      [
+       62.46,
+       -0.069
+      ]
+     ],
+     "barva": "#1b2559",
+     "tl": 0.05039999999999999,
+     "hladka": 0,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "ds2": {
+     "typ": "cara",
+     "body": [
+      [
+       59.94,
+       -1.371
+      ],
+      [
+       62.46,
+       -1.371
+      ]
+     ],
+     "barva": "#1b2559",
+     "tl": 0.05039999999999999,
+     "hladka": 0,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "dx1": {
+     "typ": "krabs",
+     "dily": [
+      [
+       "obdelnik",
+       "#e0ab6c",
+       -0.38,
+       -0.32,
+       0.76,
+       0.64,
+       0.03
+      ],
+      [
+       "cara",
+       "#b67c40",
+       [
+        [
+         -0.38,
+         0
+        ],
+        [
+         0.38,
+         0
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      60.507,
+      -0.896
+     ],
+     "m": 0.42,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "dx2": {
+     "typ": "koss",
+     "dily": [
+      [
+       "kruh",
+       "#9aa4bd",
+       0,
+       0,
+       0.3
+      ],
+      [
+       "kruh",
+       "#5b6687",
+       0,
+       0,
+       0.2
+      ]
+     ],
+     "pos": [
+      61.074,
+      -0.489
+     ],
+     "m": 0.42,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "dx3": {
+     "typ": "zids",
+     "dily": [
+      [
+       "obdelnik",
+       "#ff9d3c",
+       -0.32,
+       -0.3,
+       0.64,
+       0.56,
+       0.08
+      ],
+      [
+       "obdelnik",
+       "#c96f1e",
+       -0.36,
+       0.24,
+       0.72,
+       0.14,
+       0.05
+      ]
+     ],
+     "pos": [
+      61.318,
+      -1.224
+     ],
+     "m": 0.42,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "dx4": {
+     "typ": "stohs",
+     "dily": [
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.28,
+       -0.36,
+       0.56,
+       0.72,
+       0.02
+      ],
+      [
+       "obdelnik",
+       "#ffffff",
+       -0.24,
+       -0.32,
+       0.56,
+       0.72,
+       0.02
+      ],
+      [
+       "cara",
+       "#b9c2da",
+       [
+        [
+         -0.12,
+         0.2
+        ],
+        [
+         0.2,
+         0.2
+        ]
+       ],
+       0.04
+      ],
+      [
+       "cara",
+       "#b9c2da",
+       [
+        [
+         -0.12,
+         0.05
+        ],
+        [
+         0.2,
+         0.05
+        ]
+       ],
+       0.04
+      ]
+     ],
+     "pos": [
+      61.767,
+      -0.867
+     ],
+     "m": 0.42,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "dx5": {
+     "typ": "stas",
+     "dily": [
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0.36
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         -0.32,
+         -0.2
+        ]
+       ],
+       0.07
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0.32,
+         -0.2
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0,
+       0,
+       0.12
+      ]
+     ],
+     "pos": [
+      60.885,
+      -1.119
+     ],
+     "m": 0.42,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "dx6": {
+     "typ": "krabs",
+     "dily": [
+      [
+       "obdelnik",
+       "#e0ab6c",
+       -0.38,
+       -0.32,
+       0.76,
+       0.64,
+       0.03
+      ],
+      [
+       "cara",
+       "#b67c40",
+       [
+        [
+         -0.38,
+         0
+        ],
+        [
+         0.38,
+         0
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      62.061,
+      -0.3
+     ],
+     "m": 0.42,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "r4": {
+     "typ": "proud",
+     "body": [
+      [
+       60.045,
+       -0.678
+      ],
+      [
+       60.234,
+       -0.678
+      ],
+      [
+       60.465,
+       -0.51
+      ],
+      [
+       60.696,
+       -0.46
+      ],
+      [
+       60.927,
+       -0.678
+      ],
+      [
+       61.053,
+       -0.909
+      ],
+      [
+       61.242,
+       -0.98
+      ],
+      [
+       61.452,
+       -0.846
+      ],
+      [
+       61.557,
+       -0.594
+      ],
+      [
+       61.725,
+       -0.46
+      ],
+      [
+       61.956,
+       -0.573
+      ],
+      [
+       62.166,
+       -0.72
+      ],
+      [
+       62.355,
+       -0.72
+      ]
+     ],
+     "tl": 0.045,
+     "barva": "#ff4a5f",
+     "rychlost": 0.4,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "hm": {
+     "typ": "hlavab",
+     "dily": [
+      [
+       "hladky",
+       "#ffe2bf",
+       [
+        [
+         -1.3,
+         0.95
+        ],
+        [
+         -0.95,
+         1.6
+        ],
+        [
+         0,
+         1.98
+        ],
+        [
+         1.1,
+         1.75
+        ],
+        [
+         1.72,
+         0.95
+        ],
+        [
+         1.75,
+         0
+        ],
+        [
+         1.4,
+         -0.75
+        ],
+        [
+         1.25,
+         -1.9
+        ],
+        [
+         -0.2,
+         -1.9
+        ],
+        [
+         -0.32,
+         -1.25
+        ],
+        [
+         -1.05,
+         -1.28
+        ],
+        [
+         -1.35,
+         -1.05
+        ],
+        [
+         -1.27,
+         -0.75
+        ],
+        [
+         -1.45,
+         -0.52
+        ],
+        [
+         -1.35,
+         -0.3
+        ],
+        [
+         -1.82,
+         -0.18
+        ],
+        [
+         -1.5,
+         0.4
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#ffb3c0",
+       [
+        [
+         -1.0,
+         0.62
+        ],
+        [
+         -0.8,
+         1.2
+        ],
+        [
+         -0.1,
+         1.62
+        ],
+        [
+         0.75,
+         1.5
+        ],
+        [
+         1.4,
+         1.0
+        ],
+        [
+         1.5,
+         0.4
+        ],
+        [
+         1.1,
+         0.0
+        ],
+        [
+         0.35,
+         -0.12
+        ],
+        [
+         -0.45,
+         0.12
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#dc7f92",
+       [
+        [
+         -0.55,
+         0.75
+        ],
+        [
+         -0.3,
+         1.05
+        ],
+        [
+         -0.45,
+         1.3
+        ]
+       ],
+       0.05
+      ],
+      [
+       "cara",
+       "#dc7f92",
+       [
+        [
+         -0.05,
+         0.55
+        ],
+        [
+         0.15,
+         0.95
+        ],
+        [
+         -0.02,
+         1.35
+        ]
+       ],
+       0.05
+      ],
+      [
+       "cara",
+       "#dc7f92",
+       [
+        [
+         0.45,
+         0.6
+        ],
+        [
+         0.6,
+         0.95
+        ],
+        [
+         0.45,
+         1.35
+        ]
+       ],
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -1.17,
+       0.22,
+       0.2
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       -1.24,
+       0.22,
+       0.09
+      ]
+     ],
+     "pos": [
+      80,
+      0
+     ],
+     "m": 1.15,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "m1": {
+     "typ": "skv308b9",
+     "dily": [
+      [
+       "kruh",
+       "#8b93ad",
+       0,
+       0,
+       0.3
+      ]
+     ],
+     "pos": [
+      81.45,
+      0.72
+     ],
+     "videt": 0,
+     "vrstva": 3
+    },
+    "m2": {
+     "typ": "skv205fc",
+     "dily": [
+      [
+       "kruh",
+       "#5fcb6d",
+       0,
+       0,
+       0.2
+      ]
+     ],
+     "pos": [
+      80.35,
+      0.12
+     ],
+     "videt": 0,
+     "vrstva": 5
+    },
+    "m3": {
+     "typ": "proud",
+     "body": [
+      [
+       78.65,
+       0.25
+      ],
+      [
+       79.3,
+       0.22
+      ],
+      [
+       80.2,
+       0.12
+      ]
+     ],
+     "tl": 0.055,
+     "barva": "#5ab8ff",
+     "rychlost": 0.9,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "m4": {
+     "typ": "proud",
+     "body": [
+      [
+       80.45,
+       0.2
+      ],
+      [
+       80.65,
+       0.75
+      ],
+      [
+       80.8,
+       1.25
+      ]
+     ],
+     "tl": 0.055,
+     "barva": "#5ab8ff",
+     "rychlost": 0.9,
+     "videt": 0,
+     "vrstva": 4,
+     "postup": 0.02
+    },
+    "m5": {
+     "typ": "skv225fc",
+     "dily": [
+      [
+       "kruh",
+       "#5fcb6d",
+       0,
+       0,
+       0.22
+      ]
+     ],
+     "pos": [
+      80.85,
+      1.4
+     ],
+     "videt": 0,
+     "vrstva": 5
+    },
+    "q0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       95,
+       -4.05
+      ],
+      [
+       95,
+       -1.55
+      ],
+      [
+       105,
+       -1.55
+      ],
+      [
+       105,
+       -4.05
+      ]
+     ],
+     "barva": "#e8c79a",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "q1": {
+     "typ": "clovek",
+     "pos": [
+      98.45,
+      -1.55
+     ],
+     "m": 1.6,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.2
+    },
+    "q2": {
+     "typ": "obrazovka",
+     "pos": [
+      101.25,
+      -0.85
+     ],
+     "m": 1.5,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "q3": {
+     "typ": "cara",
+     "body": [
+      [
+       100.85,
+       -0.35
+      ],
+      [
+       101.65,
+       0.35
+      ]
+     ],
+     "barva": "#ff4a5f",
+     "tl": 0.13,
+     "hladka": 0,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "q4": {
+     "typ": "bublina",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -0.95,
+         0.1
+        ],
+        [
+         -0.8,
+         0.5
+        ],
+        [
+         0,
+         0.62
+        ],
+        [
+         0.8,
+         0.5
+        ],
+        [
+         0.95,
+         0.1
+        ],
+        [
+         0.8,
+         -0.3
+        ],
+        [
+         0,
+         -0.42
+        ],
+        [
+         -0.8,
+         -0.3
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.45,
+       -0.62,
+       0.12
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.58,
+       -0.85,
+       0.07
+      ]
+     ],
+     "pos": [
+      99.3,
+      1.75
+     ],
+     "m": 1.05,
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.04
+    },
+    "q5": {
+     "typ": "otaz",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.24,
+         0.25
+        ],
+        [
+         -0.12,
+         0.45
+        ],
+        [
+         0.12,
+         0.46
+        ],
+        [
+         0.25,
+         0.28
+        ],
+        [
+         0.18,
+         0.08
+        ],
+        [
+         0.02,
+         -0.05
+        ],
+        [
+         0,
+         -0.2
+        ]
+       ],
+       0.13
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0,
+       -0.42,
+       0.09
+      ]
+     ],
+     "pos": [
+      99.3,
+      1.88
+     ],
+     "m": 0.72,
+     "videt": 0,
+     "vrstva": 5,
+     "kolebani": 5
+    },
+    "q6": {
+     "typ": "fajfka",
+     "pos": [
+      0,
+      0
+     ],
+     "m": 0.36,
+     "kopie": [
+      [
+       279.86111111111114,
+       5.555555555555555,
+       1
+      ],
+      [
+       281.3888888888889,
+       5.555555555555555,
+       1
+      ],
+      [
+       282.9166666666667,
+       5.555555555555555,
+       1
+      ],
+      [
+       284.44444444444446,
+       5.555555555555555,
+       1
+      ],
+      [
+       279.86111111111114,
+       4.027777777777778,
+       1
+      ],
+      [
+       281.3888888888889,
+       4.027777777777778,
+       1
+      ],
+      [
+       282.9166666666667,
+       4.027777777777778,
+       1
+      ]
+     ],
+     "postup": 0.15,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "q7": {
+     "typ": "krizek",
+     "pos": [
+      102.4,
+      1.45
+     ],
+     "m": 0.36,
+     "videt": 0,
+     "vrstva": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0.0,
+     6.2,
+     4.6
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "t3": {
+       "vznaseni": 0.07
+      }
+     },
+     "kamera": [
+      0.1,
+      -0.1,
+      6.0,
+      4.5
+     ]
+    },
+    {
+     "zmeny": {
+      "t0": {
+       "videt": 0
+      },
+      "t1": {
+       "videt": 0
+      },
+      "t2": {
+       "videt": 0
+      },
+      "t3": {
+       "videt": 0
+      },
+      "t4": {
+       "videt": 0
+      },
+      "t5": {
+       "videt": 0
+      },
+      "hl": {
+       "videt": 1
+      },
+      "k1": {
+       "videt": 1
+      },
+      "k2": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Poškoď mozek",
+       "en": "Damage the brain"
+      },
+      "zmeny": {
+       "k1": {
+        "barva": "#8b93ad"
+       },
+       "d1": {
+        "videt": 1
+       },
+       "k2": {
+        "barva": "#c9cfe0"
+       }
+      },
+      "tempo": 2.4
+     },
+     "kamera": [
+      20,
+      0,
+      5.4,
+      4.9
+     ]
+    },
+    {
+     "zmeny": {
+      "hl": {
+       "videt": 0
+      },
+      "k1": {
+       "videt": 0
+      },
+      "d1": {
+       "videt": 0
+      },
+      "k2": {
+       "videt": 0
+      },
+      "cz": {
+       "videt": 1
+      },
+      "cs1": {
+       "videt": 1
+      },
+      "cs2": {
+       "videt": 1
+      },
+      "cx1": {
+       "videt": 1
+      },
+      "cx2": {
+       "videt": 1
+      },
+      "cx3": {
+       "videt": 1
+      },
+      "cx4": {
+       "videt": 1
+      },
+      "cx5": {
+       "videt": 1
+      },
+      "cx6": {
+       "videt": 1
+      },
+      "ce": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Projdi chodbou",
+       "en": "Walk the corridor"
+      },
+      "zmeny": {
+       "ce": {
+        "postup": 1
+       }
+      },
+      "tempo": 4.5
+     },
+     "kamera": [
+      40,
+      0,
+      6.0,
+      4.4
+     ]
+    },
+    {
+     "zmeny": {
+      "cz": {
+       "videt": 0
+      },
+      "cs1": {
+       "videt": 0
+      },
+      "cs2": {
+       "videt": 0
+      },
+      "cx1": {
+       "videt": 0
+      },
+      "cx2": {
+       "videt": 0
+      },
+      "cx3": {
+       "videt": 0
+      },
+      "cx4": {
+       "videt": 0
+      },
+      "cx5": {
+       "videt": 0
+      },
+      "cx6": {
+       "videt": 0
+      },
+      "ce": {
+       "videt": 0
+      },
+      "r0": {
+       "videt": 1
+      },
+      "r1": {
+       "videt": 1
+      },
+      "r2": {
+       "videt": 1
+      },
+      "r3": {
+       "videt": 1
+      },
+      "dz": {
+       "videt": 1
+      },
+      "ds1": {
+       "videt": 1
+      },
+      "ds2": {
+       "videt": 1
+      },
+      "dx1": {
+       "videt": 1
+      },
+      "dx2": {
+       "videt": 1
+      },
+      "dx3": {
+       "videt": 1
+      },
+      "dx4": {
+       "videt": 1
+      },
+      "dx5": {
+       "videt": 1
+      },
+      "dx6": {
+       "videt": 1
+      },
+      "r4": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      60,
+      -0.25,
+      6.0,
+      4.7
+     ]
+    },
+    {
+     "zmeny": {
+      "r0": {
+       "videt": 0
+      },
+      "r1": {
+       "videt": 0
+      },
+      "r2": {
+       "videt": 0
+      },
+      "r3": {
+       "videt": 0
+      },
+      "dz": {
+       "videt": 0
+      },
+      "ds1": {
+       "videt": 0
+      },
+      "ds2": {
+       "videt": 0
+      },
+      "dx1": {
+       "videt": 0
+      },
+      "dx2": {
+       "videt": 0
+      },
+      "dx3": {
+       "videt": 0
+      },
+      "dx4": {
+       "videt": 0
+      },
+      "dx5": {
+       "videt": 0
+      },
+      "dx6": {
+       "videt": 0
+      },
+      "r4": {
+       "videt": 0
+      },
+      "hm": {
+       "videt": 1
+      },
+      "m1": {
+       "videt": 1
+      },
+      "m2": {
+       "videt": 1
+      },
+      "m3": {
+       "videt": 1
+      },
+      "m4": {
+       "videt": 1
+      },
+      "m5": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Pusť vedlejší cestu",
+       "en": "Open the side route"
+      },
+      "zmeny": {
+       "m4": {
+        "postup": 1
+       }
+      },
+      "tempo": 2
+     },
+     "kamera": [
+      80,
+      0,
+      5.4,
+      4.9
+     ]
+    },
+    {
+     "zmeny": {
+      "hm": {
+       "videt": 0
+      },
+      "m1": {
+       "videt": 0
+      },
+      "m2": {
+       "videt": 0
+      },
+      "m3": {
+       "videt": 0
+      },
+      "m4": {
+       "videt": 0
+      },
+      "m5": {
+       "videt": 0
+      },
+      "q0": {
+       "videt": 1
+      },
+      "q1": {
+       "videt": 1
+      },
+      "q2": {
+       "videt": 1
+      },
+      "q3": {
+       "videt": 1
+      },
+      "q4": {
+       "videt": 1
+      },
+      "q5": {
+       "videt": 1
+      },
+      "q6": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Hádej dál",
+       "en": "Keep guessing"
+      },
+      "zmeny": {
+       "q6": {
+        "postup": 1
+       },
+       "q7": {
+        "videt": 1
+       }
+      },
+      "tempo": 3
+     },
+     "kamera": [
+      100.2,
+      0.2,
+      5.9,
+      4.9
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "mozek ze strany",
+      "en": "brain from the side"
+     },
+     "u": [
+      1.45,
+      -0.5
+     ],
+     "od": -1,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "poškozené místo",
+      "en": "damaged part"
+     },
+     "u": [
+      1.75,
+      1.95
+     ],
+     "od": -1,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "TN",
+      "en": "TN"
+     },
+     "u": [
+      -1.45,
+      1.32
+     ],
+     "od": -1,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "tady vzniká obraz",
+      "en": "the picture forms here"
+     },
+     "u": [
+      20.6,
+      2.62
+     ],
+     "od": 1,
+     "do": 1,
+     "jen": 0
+    },
+    {
+     "text": {
+      "cs": "tady je to zničené",
+      "en": "destroyed here"
+     },
+     "u": [
+      20.6,
+      2.62
+     ],
+     "od": 1,
+     "do": 1,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "oko",
+      "en": "eye"
+     },
+     "u": [
+      18.1,
+      0.85
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "chodba shora",
+      "en": "the corridor from above"
+     },
+     "u": [
+      40,
+      1.95
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "jak to vnímal TN",
+      "en": "how it seemed to TN"
+     },
+     "u": [
+      59.6,
+      2.02
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "jak doopravdy šel",
+      "en": "how he really walked"
+     },
+     "u": [
+      61.2,
+      0.22
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "odhad polohy a pohybu",
+      "en": "sensing place and motion"
+     },
+     "u": [
+      80.6,
+      2.62
+     ],
+     "od": 4,
+     "do": 4,
+     "jen": 1
+    },
+    {
+     "text": {
+      "cs": "vedlejší cesta",
+      "en": "side route"
+     },
+     "u": [
+      80.35,
+      -0.45
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "„jen hádám“",
+      "en": "“just guessing”"
+     },
+     "u": [
+      99.3,
+      2.62
+     ],
+     "od": 5,
+     "do": 5
+    },
+    {
+     "text": {
+      "cs": "příklad: 8 pokusů",
+      "en": "example: 8 tries"
+     },
+     "u": [
+      101.55,
+      2.55
+     ],
+     "od": 5,
+     "do": 5
+    }
+   ]
+  },
+  "kroky": [
+   {
+    "popis": {
+     "cs": "TN býval lékař. Potom ho dvakrát po sobě postihla mrtvice (náhlé poškození mozku). Obě zničily stejné místo, vzadu v hlavě, jedna vlevo a druhá vpravo. Od té doby říká, že nevidí nic, a chodí s holí. Jeho oči jsou přitom v pořádku.",
+     "en": "TN used to be a doctor. Then he had two strokes (sudden damage to the brain), one after the other. Both destroyed the same place at the back of the head, one on the left and one on the right. Since then he says he sees nothing and walks with a stick. Yet his eyes are fine."
+    },
+    "lenoch": {
+     "cs": "TN má zdravé oči, ale kus mozku má zničený. Říká, že nevidí.",
+     "en": "TN has healthy eyes, but part of his brain is destroyed."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Proč zdravé oči nestačí? Oko jen posílá zprávy. Většina jich letí až dozadu do hlavy, do zrakové kůry (části mozku, která z nich skládá obraz). Teprve díky ní máš pocit, že něco vidíš. Když je zničená, zprávy tam doletí, ale nemá je kdo přečíst.",
+     "en": "Why are healthy eyes not enough? The eye only sends messages. Most of them travel to the back of the head, to the visual cortex (the part of the brain that builds a picture out of them). Only thanks to it do you feel that you see something. When it is destroyed, the messages arrive but there is nobody to read them."
+    },
+    "lenoch": {
+     "cs": "Oko posílá zprávy dozadu do mozku. Tam z nich vzniká obraz.",
+     "en": "The eye sends messages to the brain, which makes a picture."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Vědci proto zkusili něco nezvyklého. Na dlouhou chodbu rozestavili krabice, židle, koš a stoh papírů. TN o nich neřekli a vzali mu hůl. Jeden člověk šel tiše za ním, kdyby upadl. TN šel, uhýbal doleva i doprava a nenarazil ani jednou.",
+     "en": "So the scientists tried something unusual. In a long corridor they set out boxes, chairs, a wastebasket and a stack of papers. They did not tell TN about them and took away his stick. One person walked quietly behind him in case he fell. TN walked, stepped left and right, and did not bump into anything even once."
+    },
+    "lenoch": {
+     "cs": "Prošel chodbou plnou věcí a do žádné nenarazil.",
+     "en": "He walked down a corridor full of things and hit none of them."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Pak se ho ptali, proč nešel rovně. Nevěděl o tom. Podle sebe prostě prošel chodbou. Jeho nohy se tedy věcem vyhnuly, ale on sám o nich nic nevěděl.",
+     "en": "Then they asked him why he had not walked in a straight line. He had not been aware of it. As far as he knew, he had simply walked down the corridor. So his feet had avoided the things, but he himself knew nothing about them."
+    },
+    "lenoch": {
+     "cs": "Sám si myslel, že šel rovně.",
+     "en": "He himself thought he had walked straight."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Jak je to možné? Do zrakové kůry nevedou všechny zprávy z oka. Menší část jde jinudy, přes stará místa uprostřed mozku. Ta pomáhají rychle poznat, kde něco je a jestli se to hýbe. Obraz ale nevytvoří. Kterou z těch vedlejších cest TN použil, se přesně neví.",
+     "en": "How is that possible? Not all messages from the eye go to the visual cortex. A smaller part goes another way, through old areas in the middle of the brain. They help to tell quickly where something is and whether it moves. But they do not make a picture. Which of these side routes TN used is not exactly known."
+    },
+    "lenoch": {
+     "cs": "Část zpráv z oka jde v mozku jinudy. Obraz z nich ale nevznikne.",
+     "en": "Some messages take another route, but they do not become a picture."
+    }
+   },
+   {
+    "popis": {
+     "cs": "TN není jediný. Už v 70. letech vědci ukazovali podobnému pacientovi čáry na straně, kde nic neviděl. Ptali se ho: je čára svislá, nebo šikmá? Tvrdil, že jen hádá. Trefoval se ale mnohem častěji, než by to vyšlo náhodou. Téhle schopnosti se říká slepozrakost (anglicky blindsight).",
+     "en": "TN is not the only one. Back in the 1970s scientists showed lines to a similar patient on the side where he saw nothing. They asked him: is the line upright or slanted? He said he was only guessing. But he was right far more often than chance would allow. This ability is called blindsight."
+    },
+    "lenoch": {
+     "cs": "Jiný pacient tvrdil, že jen hádá, a skoro pořád se trefil.",
+     "en": "Another patient said he was only guessing, and he was almost always right."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Začalo to u opice Helen",
+    "en": "It began with a monkey called Helen"
+   },
+   "p": [
+    {
+     "cs": "Jak někoho napadlo nechat slepého hádat? Helen byla opice, které při pokusu odebrali zrakovou kůru. Nicholas Humphrey ji podrobně sledoval a ukázal, že dokáže obcházet překážky. Opice se ale nedá zeptat, jestli něco vidí. Lidí ano. Proto Lawrence Weiskrantz začal podobně zkoušet pacienty.",
+     "en": "What gave anyone the idea of letting a blind person guess? Helen was a monkey whose visual cortex had been removed in an experiment. Nicholas Humphrey studied her closely and showed that she could walk around obstacles. But you cannot ask a monkey whether it sees something. You can ask people. So Lawrence Weiskrantz began to test patients in a similar way."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0.05,
+     6.8,
+     3.8
+    ],
+    "prvky": {
+     "z": {
+      "typ": "mnohouhelnik",
+      "body": [
+       [
+        -5,
+        -3.75
+       ],
+       [
+        -5,
+        -1.25
+       ],
+       [
+        5,
+        -1.25
+       ],
+       [
+        5,
+        -3.75
+       ]
+      ],
+      "barva": "#cfeac6",
+      "rovne": 1,
+      "videt": 1,
+      "vrstva": 0.5
+     },
+     "o": {
+      "typ": "opice",
+      "dily": [
+       [
+        "cara",
+        "#a8703f",
+        [
+         [
+          0.55,
+          -0.35
+         ],
+         [
+          1.05,
+          -0.2
+         ],
+         [
+          1.1,
+          0.35
+         ],
+         [
+          0.85,
+          0.5
+         ]
+        ],
+        0.13
+       ],
+       [
+        "hladky",
+        "#a8703f",
+        [
+         [
+          -0.45,
+          -0.75
+         ],
+         [
+          -0.5,
+          0.0
+         ],
+         [
+          -0.1,
+          0.35
+         ],
+         [
+          0.4,
+          0.1
+         ],
+         [
+          0.6,
+          -0.4
+         ],
+         [
+          0.45,
+          -0.78
+         ]
+        ]
+       ],
+       [
+        "kruh",
+        "#a8703f",
+        -0.62,
+        0.72,
+        0.17
+       ],
+       [
+        "kruh",
+        "#a8703f",
+        0.32,
+        0.72,
+        0.17
+       ],
+       [
+        "kruh",
+        "#a8703f",
+        -0.15,
+        0.66,
+        0.46
+       ],
+       [
+        "hladky",
+        "#f2cfa2",
+        [
+         [
+          -0.45,
+          0.72
+         ],
+         [
+          -0.3,
+          0.92
+         ],
+         [
+          -0.15,
+          0.82
+         ],
+         [
+          0,
+          0.92
+         ],
+         [
+          0.15,
+          0.72
+         ],
+         [
+          0.05,
+          0.4
+         ],
+         [
+          -0.15,
+          0.32
+         ],
+         [
+          -0.35,
+          0.4
+         ]
+        ]
+       ],
+       [
+        "kruh",
+        "#1b2559",
+        -0.29,
+        0.7,
+        0.05
+       ],
+       [
+        "kruh",
+        "#1b2559",
+        -0.01,
+        0.7,
+        0.05
+       ],
+       [
+        "cara",
+        "#1b2559",
+        [
+         [
+          -0.26,
+          0.5
+         ],
+         [
+          -0.15,
+          0.46
+         ],
+         [
+          -0.04,
+          0.5
+         ]
+        ],
+        0.04
+       ]
+      ],
+      "pos": [
+       -1.95,
+       -0.55
+      ],
+      "m": 1.05,
+      "vrstva": 3,
+      "kolebani": 1.5,
+      "videt": 1
+     },
+     "k1": {
+      "typ": "kamen",
+      "pos": [
+       0.15,
+       -1.2
+      ],
+      "m": 1.0,
+      "vrstva": 3,
+      "videt": 1
+     },
+     "k2": {
+      "typ": "krabice",
+      "pos": [
+       1.85,
+       -1.25
+      ],
+      "m": 1.0,
+      "vrstva": 3,
+      "videt": 1
+     },
+     "d": {
+      "typ": "cara",
+      "body": [
+       [
+        -1.0,
+        -0.1
+       ],
+       [
+        -0.35,
+        0.45
+       ],
+       [
+        0.3,
+        0.55
+       ],
+       [
+        0.95,
+        0.0
+       ],
+       [
+        1.5,
+        0.35
+       ],
+       [
+        2.1,
+        0.45
+       ],
+       [
+        2.85,
+        -0.4
+       ]
+      ],
+      "tl": 0.07,
+      "barva": "#ff4a5f",
+      "carkovana": 1,
+      "vrstva": 4,
+      "videt": 1
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "Helen",
+       "en": "Helen"
+      },
+      "u": [
+       -1.95,
+       1.35
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Co poznají a co ne",
+    "en": "What they can tell and what they cannot"
+   },
+   "p": [
+    {
+     "cs": "Takoví lidé dokážou uhodnout, kde něco je, kam se to hýbe nebo jak je to natočené. TN bezchybně poznal, jestli metrová tyč na zdi visí vodorovně, svisle, nebo šikmo. Drobnosti ale nerozeznají. Číst by takhle nejspíš nemohli. TN proto i dál chodí po světě s holí.",
+     "en": "Such people can guess where something is, which way it moves or how it is turned. TN could tell without a mistake whether a metre-long rod on the wall hung level, upright or slanted. But they cannot make out small details. They most likely could not read this way. So TN still goes about the world with a stick."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.8,
+     3.4
+    ],
+    "prvky": {
+     "a": {
+      "typ": "cara",
+      "body": [
+       [
+        -2.95,
+        0.15
+       ],
+       [
+        -1.4500000000000002,
+        0.15
+       ]
+      ],
+      "hladka": 0,
+      "tl": 0.17,
+      "barva": "#c98f5a",
+      "videt": 1,
+      "vrstva": 3
+     },
+     "b": {
+      "typ": "cara",
+      "body": [
+       [
+        0,
+        0.95
+       ],
+       [
+        0,
+        -0.6
+       ]
+      ],
+      "hladka": 0,
+      "tl": 0.17,
+      "barva": "#c98f5a",
+      "videt": 1,
+      "vrstva": 3
+     },
+     "c": {
+      "typ": "cara",
+      "body": [
+       [
+        1.6500000000000001,
+        -0.4
+       ],
+       [
+        2.75,
+        0.75
+       ]
+      ],
+      "hladka": 0,
+      "tl": 0.17,
+      "barva": "#c98f5a",
+      "videt": 1,
+      "vrstva": 3
+     },
+     "f0": {
+      "typ": "fajfka",
+      "pos": [
+       -2.2,
+       -1.15
+      ],
+      "m": 0.45,
+      "vrstva": 3,
+      "vznaseni": 0.03,
+      "faze": 0,
+      "videt": 1
+     },
+     "f1": {
+      "typ": "fajfka",
+      "pos": [
+       0,
+       -1.15
+      ],
+      "m": 0.45,
+      "vrstva": 3,
+      "vznaseni": 0.03,
+      "faze": 1,
+      "videt": 1
+     },
+     "f2": {
+      "typ": "fajfka",
+      "pos": [
+       2.2,
+       -1.15
+      ],
+      "m": 0.45,
+      "vrstva": 3,
+      "vznaseni": 0.03,
+      "faze": 2,
+      "videt": 1
+     }
+    },
+    "popisky": []
+   }
+  },
+  {
+   "h": {
+    "cs": "Neumí to každý",
+    "en": "Not everyone can do it"
+   },
+   "p": [
+    {
+     "cs": "Poškozená zraková kůra ještě neznamená, že člověk slepozrakost má. V jedné studii vědci zkoušeli 17 pacientů, kterým se poškodila až v dospělosti. Schopnost našli u dvanácti. Záleží nejspíš na tom, které vedlejší cesty zůstaly celé.",
+     "en": "A damaged visual cortex does not mean a person has blindsight. In one study scientists tested 17 patients whose cortex was damaged only in adulthood. They found the ability in twelve. It most likely depends on which side routes stayed whole."
+    }
+   ],
+   "graf": {
+    "typ": "podil",
+    "nadpis": {
+     "cs": "17 pacientů s poškozenou zrakovou kůrou",
+     "en": "17 patients with a damaged visual cortex"
+    },
+    "casti": [
+     {
+      "t": {
+       "cs": "slepozrakost mají",
+       "en": "have blindsight"
+      },
+      "p": {
+       "cs": "12",
+       "en": "12"
+      },
+      "k": 12,
+      "barva": "#5fcb6d"
+     },
+     {
+      "t": {
+       "cs": "nemají",
+       "en": "do not"
+      },
+      "p": {
+       "cs": "5",
+       "en": "5"
+      },
+      "k": 5,
+      "barva": "#c9cfe0"
+     }
+    ]
+   }
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Tváře, které GY neviděl",
+   "en": "Faces that GY did not see"
+  },
+  "p": [
+   {
+    "cs": "Pacient, kterému se říká GY, přišel jako dítě o zrakovou kůru na levé straně. Vpravo před sebou proto nic nevidí. Beatrice de Gelderová mu tam ukazovala tváře s různými výrazy. GY je vědomě neviděl. Když měl ale hádat, jak se tváří, trefoval se spolehlivě. Mozek tedy zachytil náladu někoho, o kom člověk ani nevěděl.",
+    "en": "A patient known as GY lost the visual cortex on his left side as a child. So he sees nothing to the right in front of him. Beatrice de Gelder showed him faces with different expressions there. GY was not aware of seeing them. Yet when he had to guess the expression, he was reliably right. So the brain picked up the mood of someone the person did not even know was there."
+   }
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0.05,
+    6.8,
+    3.8
+   ],
+   "prvky": {
+    "z": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -5,
+       -3.95
+      ],
+      [
+       -5,
+       -1.45
+      ],
+      [
+       5,
+       -1.45
+      ],
+      [
+       5,
+       -3.95
+      ]
+     ],
+     "barva": "#e8c79a",
+     "rovne": 1,
+     "videt": 1,
+     "vrstva": 0.5
+    },
+    "a": {
+     "typ": "clovek",
+     "pos": [
+      -2.4,
+      -1.45
+     ],
+     "m": 1.45,
+     "barva": "#5fcb6d",
+     "videt": 1,
+     "vrstva": 3,
+     "kolebani": 1.2
+    },
+    "t1": {
+     "typ": "tvarv",
+     "dily": [
+      [
+       "kruh",
+       "#ffd21f",
+       0,
+       0,
+       0.72
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       -0.25,
+       0.17,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.25,
+       0.17,
+       0.08
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.33,
+         -0.2
+        ],
+        [
+         -0.18,
+         -0.33
+        ],
+        [
+         0,
+         -0.39
+        ],
+        [
+         0.18,
+         -0.33
+        ],
+        [
+         0.33,
+         -0.2
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      0.65,
+      0.15
+     ],
+     "m": 1.15,
+     "vrstva": 3,
+     "vznaseni": 0.03,
+     "videt": 1
+    },
+    "t2": {
+     "typ": "tvars",
+     "dily": [
+      [
+       "kruh",
+       "#5ab8ff",
+       0,
+       0,
+       0.72
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       -0.25,
+       0.17,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.25,
+       0.17,
+       0.08
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.33,
+         -0.42
+        ],
+        [
+         -0.18,
+         -0.3
+        ],
+        [
+         0,
+         -0.25
+        ],
+        [
+         0.18,
+         -0.3
+        ],
+        [
+         0.33,
+         -0.42
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      2.45,
+      0.15
+     ],
+     "m": 1.15,
+     "vrstva": 3,
+     "vznaseni": 0.03,
+     "faze": 2,
+     "videt": 1
+    },
+    "o": {
+     "typ": "otaz",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.24,
+         0.25
+        ],
+        [
+         -0.12,
+         0.45
+        ],
+        [
+         0.12,
+         0.46
+        ],
+        [
+         0.25,
+         0.28
+        ],
+        [
+         0.18,
+         0.08
+        ],
+        [
+         0.02,
+         -0.05
+        ],
+        [
+         0,
+         -0.2
+        ]
+       ],
+       0.13
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0,
+       -0.42,
+       0.09
+      ]
+     ],
+     "pos": [
+      -1.1,
+      0.75
+     ],
+     "m": 0.9,
+     "vrstva": 3,
+     "kolebani": 4,
+     "videt": 1
+    }
+   },
+   "popisky": []
+  }
+ },
+ "pohledH": {
+  "cs": "Opravdu nevidí vůbec nic?",
+  "en": "Do they really see nothing at all?"
+ },
+ "pohled": [
+  {
+   "cs": "O tom se vědci přou. Filozof Ian Phillips v roce 2021 napsal, že možná něco vidí, jen strašně slabě a jinak než dřív. Když se jich někdo zeptá, řeknou proto raději „nic“. Matthias Michel a Hakwan Lau odpověděli, že u některých pacientů to tak být může, ale všechny pokusy to nevysvětlí. Do cizí hlavy se podívat nejde, a tak spor trvá.",
+   "en": "Scientists argue about it. In 2021 the philosopher Ian Phillips wrote that perhaps they do see something, only terribly faintly and differently from before. So when someone asks, they prefer to say “nothing”. Matthias Michel and Hakwan Lau replied that this may be true of some patients, but that it does not explain all the experiments. Nobody can look inside another person’s head, so the argument goes on."
+  }
+ ],
+ "pohledObr": {
+  "kamera": [
+   0,
+   0.05,
+   6.8,
+   3.8
+  ],
+  "prvky": {
+   "z": {
+    "typ": "mnohouhelnik",
+    "body": [
+     [
+      -5,
+      -3.95
+     ],
+     [
+      -5,
+      -1.45
+     ],
+     [
+      5,
+      -1.45
+     ],
+     [
+      5,
+      -3.95
+     ]
+    ],
+    "barva": "#dfe5f2",
+    "rovne": 1,
+    "videt": 1,
+    "vrstva": 0.5
+   },
+   "a": {
+    "typ": "clovek",
+    "pos": [
+     -2.55,
+     -1.45
+    ],
+    "m": 1.3,
+    "barva": "#ff4a5f",
+    "videt": 1,
+    "vrstva": 3,
+    "kolebani": 1.2
+   },
+   "b": {
+    "typ": "clovek",
+    "pos": [
+     2.55,
+     -1.45
+    ],
+    "m": 1.3,
+    "barva": "#5fcb6d",
+    "videt": 1,
+    "vrstva": 3
+   },
+   "b1": {
+    "typ": "bublina",
+    "dily": [
+     [
+      "hladky",
+      "#ffffff",
+      [
+       [
+        -0.95,
+        0.1
+       ],
+       [
+        -0.8,
+        0.5
+       ],
+       [
+        0,
+        0.62
+       ],
+       [
+        0.8,
+        0.5
+       ],
+       [
+        0.95,
+        0.1
+       ],
+       [
+        0.8,
+        -0.3
+       ],
+       [
+        0,
+        -0.42
+       ],
+       [
+        -0.8,
+        -0.3
+       ]
+      ]
+     ],
+     [
+      "kruh",
+      "#ffffff",
+      -0.45,
+      -0.62,
+      0.12
+     ],
+     [
+      "kruh",
+      "#ffffff",
+      -0.58,
+      -0.85,
+      0.07
+     ]
+    ],
+    "pos": [
+     -1.55,
+     1.05
+    ],
+    "m": 1.25,
+    "vrstva": 3,
+    "vznaseni": 0.04,
+    "videt": 1
+   },
+   "b2": {
+    "typ": "bublinap",
+    "dily": [
+     [
+      "hladky",
+      "#ffffff",
+      [
+       [
+        0.95,
+        0.1
+       ],
+       [
+        0.8,
+        0.5
+       ],
+       [
+        0,
+        0.62
+       ],
+       [
+        -0.8,
+        0.5
+       ],
+       [
+        -0.95,
+        0.1
+       ],
+       [
+        -0.8,
+        -0.3
+       ],
+       [
+        0,
+        -0.42
+       ],
+       [
+        0.8,
+        -0.3
+       ]
+      ]
+     ],
+     [
+      "kruh",
+      "#ffffff",
+      0.45,
+      -0.62,
+      0.12
+     ],
+     [
+      "kruh",
+      "#ffffff",
+      0.58,
+      -0.85,
+      0.07
+     ]
+    ],
+    "pos": [
+     1.55,
+     1.05
+    ],
+    "m": 1.25,
+    "vrstva": 3,
+    "vznaseni": 0.04,
+    "faze": 2,
+    "videt": 1
+   },
+   "k1": {
+    "typ": "bledy",
+    "dily": [
+     [
+      "obdelnik",
+      "#dcd6ea",
+      -0.35,
+      -0.28,
+      0.7,
+      0.56,
+      0.04
+     ],
+     [
+      "cara",
+      "#c9c1de",
+      [
+       [
+        -0.35,
+        0
+       ],
+       [
+        0.35,
+        0
+       ]
+      ],
+      0.05
+     ]
+    ],
+    "pos": [
+     -1.55,
+     1.15
+    ],
+    "vrstva": 5,
+    "videt": 1
+   },
+   "k2": {
+    "typ": "krizek",
+    "pos": [
+     1.55,
+     1.15
+    ],
+    "m": 0.55,
+    "vrstva": 5,
+    "videt": 1
+   }
+  },
+  "popisky": [
+   {
+    "text": {
+     "cs": "něco mlhavého",
+     "en": "something faint"
+    },
+    "u": [
+     -1.0,
+     -0.35
+    ]
+   },
+   {
+    "text": {
+     "cs": "opravdu nic",
+     "en": "really nothing"
+    },
+    "u": [
+     1.05,
+     -0.35
+    ]
+   }
+  ]
+ },
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Proč nestačí jedna trefa",
+    "en": "Why one hit is not enough"
+   },
+   "p": [
+    {
+     "cs": "Když má pacient vybrat ze dvou možností, trefí se náhodou v polovině případů. Jeden zásah proto nic neznamená. Vědci mu dají desítky úloh za sebou. Trefit se náhodou desetkrát po sobě se povede asi jednou z tisíce pokusů. Je to náš výpočet.",
+     "en": "When a patient has to choose between two options, chance alone makes them right half of the time. So one hit means nothing. Scientists give them dozens of tasks in a row. Being right ten times in a row by chance happens about once in a thousand tries. This is our own calculation."
+    }
+   ],
+   "zdroj": [
+    "https://www.scientificamerican.com/article/subconscious-sight/"
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "(1/2)^10 = 1/1 024",
+     "en": "(1/2)^10 = 1/1,024"
+    },
+    "t": {
+     "cs": "šance trefit se náhodou desetkrát za sebou, když jsou dvě možnosti",
+     "en": "the chance of being right ten times in a row by luck with two options"
+    }
+   },
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Trefa náhodou",
+       "en": "Right by chance"
+      },
+      {
+       "cs": "50 %",
+       "en": "50%"
+      },
+      50,
+      "#dfe5f2"
+     ],
+     [
+      {
+       "cs": "DB na slepé straně",
+       "en": "DB on his blind side"
+      },
+      {
+       "cs": "87 %",
+       "en": "87%"
+      },
+      87,
+      "#5fcb6d"
+     ]
+    ]
+   },
+   "kam": "k5"
+  },
+  {
+   "h": {
+    "cs": "Kudy vedou vedlejší cesty",
+    "en": "Where the side routes lead"
+   },
+   "p": [
+    {
+     "cs": "Do středního mozku, k místu jménem horní hrbolky, vede přímo z oka méně než desetina vláken. Další cesta jde z mezistanice uvnitř mozku rovnou do oblasti, která rozpoznává pohyb, a zrakovou kůru vynechá. U lidí, kteří slepozrakost mají, bývá tahle druhá cesta zachovaná. Přehled z roku 2016 ji pokládá za nejdůležitější.",
+     "en": "Less than a tenth of the fibres run straight from the eye to the midbrain, to a place called the superior colliculus. Another route goes from a relay station inside the brain straight to the area that recognises motion and skips the visual cortex. In people who have blindsight this second route tends to be intact. A review from 2016 considers it the most important one."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493986"
+   ],
+   "nacrt": {
+    "typ": "s",
+    "d": [
+     {
+      "cs": "Oko",
+      "en": "Eye"
+     },
+     {
+      "cs": "Mezistanice uvnitř mozku",
+      "en": "Relay station inside the brain"
+     },
+     {
+      "cs": "Oblast, která pozná pohyb",
+      "en": "Area that recognises motion"
+     }
+    ]
+   },
+   "kam": "k4"
+  },
+  {
+   "h": {
+    "cs": "Nepomohla mu ozvěna?",
+    "en": "Did an echo help him?"
+   },
+   "p": [
+    {
+     "cs": "Někteří nevidomí se umějí řídit ozvěnou, třeba když mlasknou jazykem. Vědci to u TN posuzovali. Chodba byla tichá a žádný zvláštní zvuk při chůzi nezachytili. Napsali, že taková možnost je krajně nepravděpodobná. Že je úplně vyloučená, ale nenapsali.",
+     "en": "Some blind people can find their way by echo, for example by clicking their tongue. The scientists considered this for TN. The corridor was quiet and they noticed no special sound as he walked. They wrote that the possibility was extremely remote. But they did not write that it was ruled out completely."
+    }
+   ],
+   "zdroj": [
+    "https://www.slideshare.net/slideshow/current-biology-vol-18-no-24r1128farms-these-farms-are-docx/254115166",
+    "https://www.nationalgeographic.com/science/article/blind-man-navigates-obstacle-course-perfectly-with-no-visual-awareness"
+   ],
+   "kam": "k2"
+  },
+  {
+   "h": {
+    "cs": "Slovo, které vzniklo kvůli přednášce",
+    "en": "A word made up for a lecture"
+   },
+   "p": [
+    {
+     "cs": "Lawrence Weiskrantz potřeboval v roce 1973 název přednášky a vymyslel slovní hříčku „Blindsight and Hindsight“. Tiskem slovo vyšlo o rok později. Jeho pacient DB přišel o kus zrakové kůry při operaci. Jestli šlo o nádor, nebo o klubko cév, v tom se i dobré zdroje liší.",
+     "en": "In 1973 Lawrence Weiskrantz needed a title for a talk and made up a play on words, “Blindsight and Hindsight”. The word appeared in print a year later. His patient DB lost part of his visual cortex in an operation. Whether it was for a tumour or a tangle of blood vessels, even good sources disagree."
+    }
+   ],
+   "zdroj": [
+    "https://bps.org.uk/psychologist/looking-back-blindsight-hindsight",
+    "https://academic.oup.com/book/2388/chapter/142576950",
+    "https://www.scientificamerican.com/article/subconscious-sight/"
+   ],
+   "nacrt": {
+    "typ": "o",
+    "d": [
+     [
+      "1973",
+      {
+       "cs": "Weiskrantz vymyslí slovo pro přednášku",
+       "en": "Weiskrantz makes up the word for a talk"
+      }
+     ],
+     [
+      "1974",
+      {
+       "cs": "Slovo vyjde tiskem",
+       "en": "The word appears in print"
+      }
+     ],
+     [
+      "2008",
+      {
+       "cs": "Zpráva o pacientovi TN",
+       "en": "The report on patient TN"
+      }
+     ]
+    ]
+   },
+   "kam": "t0"
+  },
+  {
+   "h": {
+    "cs": "Prst, který ukazuje skrz obrazovku",
+    "en": "A finger pointing through the screen"
+   },
+   "p": [
+    {
+     "cs": "DB časem popsal, že při některých pokusech něco cítil. Bylo to prý, jako by skrz obrazovku ukazoval prst. Obraz to nebyl. Právě o takové výroky se spor vede: je to slabé vidění, nebo jen tušení? V jednom pokusu z roku 2007 přitom na slepé straně správně určil slabý obrazec v 87 procentech případů.",
+     "en": "In time DB described that he felt something in some experiments. He said it was as if a finger were pointing through the screen. It was not a picture. Such statements are what the argument is about: is it faint seeing or just a hunch? In one experiment in 2007 he was right about a faint pattern on his blind side 87 per cent of the time."
+    }
+   ],
+   "zdroj": [
+    "https://www.scientificamerican.com/article/subconscious-sight/"
+   ],
+   "kam": "j"
+  },
+  {
+   "h": {
+    "cs": "Co se neví",
+    "en": "What is not known"
+   },
+   "p": [
+    {
+     "cs": "Hlavní otázka zůstává: proč zprávy ze zrakové kůry vnímáme jako obraz, a ty z vedlejších cest ne? To zatím nikdo nevysvětlil. U některých pacientů navíc nejde vyloučit, že jim malý kousek kůry přece jen zůstal. U TN snímky žádnou činnost neukázaly.",
+     "en": "The main question remains: why do we experience the messages from the visual cortex as a picture, but not those from the side routes? Nobody has explained that yet. In some patients it also cannot be ruled out that a small piece of the cortex survived after all. In TN the scans showed no activity."
+    }
+   ],
+   "zdroj": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493986",
+    "https://www.scientificamerican.com/article/subconscious-sight/",
+    "https://ora.ox.ac.uk/objects/uuid:190cf345-f61c-4a90-b495-7160f99b8d07"
+   ],
+   "nevi": 1,
+   "kam": "j"
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "36 dní",
+    "en": "36 days"
+   },
+   "t": {
+    "cs": "uplynulo mezi první a druhou mrtvicí TN",
+    "en": "passed between TN’s first and second stroke"
+   }
+  },
+  {
+   "c": {
+    "cs": "méně než 10 %",
+    "en": "less than 10%"
+   },
+   "t": {
+    "cs": "vláken z oka vede přímo do středního mozku",
+    "en": "of the fibres from the eye go straight to the midbrain"
+   }
+  },
+  {
+   "c": {
+    "cs": "12 ze 17",
+    "en": "12 of 17"
+   },
+   "t": {
+    "cs": "pacientů v jedné studii slepozrakost mělo",
+    "en": "patients in one study had blindsight"
+   }
+  },
+  {
+   "c": {
+    "cs": "87 %",
+    "en": "87%"
+   },
+   "t": {
+    "cs": "zásahů měl DB v jednom pokusu na slepé straně",
+    "en": "of the time DB was right in one test on his blind side"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Zraková kůra",
+    "en": "Visual cortex"
+   },
+   "p": {
+    "cs": "část mozku vzadu v hlavě, která ze zpráv z očí skládá obraz",
+    "en": "the part at the back of the brain that builds a picture from the messages of the eyes"
+   }
+  },
+  {
+   "t": {
+    "cs": "Slepozrakost",
+    "en": "Blindsight"
+   },
+   "p": {
+    "cs": "schopnost správně reagovat na věci, o kterých člověk tvrdí, že je nevidí",
+    "en": "the ability to react correctly to things a person says they do not see"
+   }
+  },
+  {
+   "t": {
+    "cs": "Korová slepota",
+    "en": "Cortical blindness"
+   },
+   "p": {
+    "cs": "slepota způsobená poškozením mozku, ne očí",
+    "en": "blindness caused by damage to the brain, not the eyes"
+   }
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "Pacient TN má zdravé oči, a přesto říká, že nic nevidí. Proč?",
+    "en": "The patient TN has healthy eyes and yet says he sees nothing. Why?"
+   },
+   "a": [
+    {
+     "cs": "Má zničenou část mozku, která tvoří obraz",
+     "en": "The brain part that makes the picture is destroyed"
+    },
+    {
+     "cs": "Má přerušené všechny nervy, které vedou z očí",
+     "en": "All the nerves leading from his eyes are cut through"
+    },
+    {
+     "cs": "Zapomněl, jak se věci kolem něj jmenují",
+     "en": "He has forgotten what the things around him are called"
+    }
+   ],
+   "proc": {
+    "cs": "Oko jen posílá zprávy. Obraz z nich skládá až zraková kůra vzadu v hlavě.",
+    "en": "The eye only sends messages. The picture is put together by the visual cortex at the back of the head."
+   }
+  },
+  {
+   "q": {
+    "cs": "Co TN řekl, když prošel chodbou plnou překážek?",
+    "en": "What did TN say after walking down the corridor full of obstacles?"
+   },
+   "a": [
+    {
+     "cs": "Že o žádném uhýbání neví",
+     "en": "That he was not aware of stepping aside"
+    },
+    {
+     "cs": "Že viděl krabice jen rozmazaně",
+     "en": "That he had seen the boxes only as a blur"
+    },
+    {
+     "cs": "Že si cestu předem zapamatoval",
+     "en": "That he had memorised the way beforehand"
+    }
+   ],
+   "proc": {
+    "cs": "Věcem se vyhnul, ale sám si myslel, že prostě prošel chodbou.",
+    "en": "He avoided the things, but thought he had simply walked down the corridor."
+   }
+  },
+  {
+   "q": {
+    "cs": "Jak vědci poznali, že pacient jen náhodně nehádá?",
+    "en": "How did scientists know that a patient was not just guessing at random?"
+   },
+   "a": [
+    {
+     "cs": "Trefoval se mnohem častěji než v polovině případů",
+     "en": "He was right far more often than half of the time"
+    },
+    {
+     "cs": "Řekl jim, že si je svou odpovědí úplně jistý",
+     "en": "He told them he was completely sure of his answer"
+    },
+    {
+     "cs": "Hádal rychleji než zdraví lidé",
+     "en": "He guessed faster than healthy people"
+    }
+   ],
+   "proc": {
+    "cs": "Ze dvou možností se náhodou trefíš asi v polovině případů. Kdo se trefuje skoro pořád, musí mít nějakou zprávu.",
+    "en": "With two options you are right by chance about half of the time. Whoever is right almost always must have some message."
+   }
+  },
+  {
+   "q": {
+    "cs": "Zorničky se na světle stáhnou i člověku, který má zničenou zrakovou kůru. Co to ukazuje?",
+    "en": "Pupils shrink in the light even in a person whose visual cortex is destroyed. What does it show?"
+   },
+   "a": [
+    {
+     "cs": "Některé zprávy z očí jdou v mozku jinudy",
+     "en": "Some messages from the eyes take another route"
+    },
+    {
+     "cs": "Člověk slepotu jen předstírá, protože oči fungují",
+     "en": "The person only pretends to be blind, as the eyes work"
+    },
+    {
+     "cs": "Zraková kůra se mu sama uzdravila",
+     "en": "The visual cortex has healed by itself"
+    }
+   ],
+   "proc": {
+    "cs": "Zorničky řídí místo uprostřed mozku. Zraková kůra k tomu není potřeba.",
+    "en": "Pupils are controlled from the middle of the brain. The visual cortex is not needed for that."
+   }
+  },
+  {
+   "q": {
+    "cs": "Mohl by člověk se slepozrakostí číst knihu na své slepé straně?",
+    "en": "Could a person with blindsight read a book on their blind side?"
+   },
+   "a": [
+    {
+     "cs": "Ne, drobnosti takhle nerozezná",
+     "en": "No, they cannot make out small details that way"
+    },
+    {
+     "cs": "Ano, jen by nevěděl, že čte nějakou knihu",
+     "en": "Yes, they just would not know they were reading a book"
+    },
+    {
+     "cs": "Ano, kdyby si písmena hodně osvítil lampou",
+     "en": "Yes, if they lit up the letters with a strong lamp"
+    }
+   ],
+   "proc": {
+    "cs": "Uhodne třeba polohu, pohyb nebo natočení. Na drobná písmena to nestačí.",
+    "en": "They can guess things like place, motion or tilt. That is not enough for small letters."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Stoupni si v osvětlené koupelně k zrcadlu. Zavři oči a na dvacet vteřin si je zakryj dlaněmi. Pak ruce rychle sundej a dívej se na zorničky (černé tečky v očích). Budou velké a hned se stáhnou. Nerozhodl jsi o tom ty. Zařídila to jedna z vedlejších cest v mozku.",
+   "en": "Stand at a mirror in a well-lit bathroom. Close your eyes and cover them with your palms for twenty seconds. Then quickly take your hands away and watch your pupils (the black dots in your eyes). They will be big and shrink at once. You did not decide that. One of the side routes in the brain did it."
+  },
+  "postup": [
+   {
+    "cs": "Stoupni si k zrcadlu a rozsviť v místnosti.",
+    "en": "Stand at a mirror and switch on the light in the room."
+   },
+   {
+    "cs": "Zavři oči a zakryj si je na dvacet vteřin dlaněmi.",
+    "en": "Close your eyes and cover them with your palms for twenty seconds."
+   },
+   {
+    "cs": "Sundej ruce a hned se podívej na černé zorničky. Zmenší se.",
+    "en": "Take your hands away and look at your black pupils at once. They shrink."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "a1": {
+     "typ": "zrcadlo",
+     "dily": [
+      [
+       "hladky",
+       "#c98f5a",
+       [
+        [
+         -1.35,
+         0
+        ],
+        [
+         -1.1,
+         1.15
+        ],
+        [
+         0,
+         1.6
+        ],
+        [
+         1.1,
+         1.15
+        ],
+        [
+         1.35,
+         0
+        ],
+        [
+         1.1,
+         -1.15
+        ],
+        [
+         0,
+         -1.6
+        ],
+        [
+         -1.1,
+         -1.15
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#dff0ff",
+       [
+        [
+         -1.12,
+         0
+        ],
+        [
+         -0.92,
+         0.95
+        ],
+        [
+         0,
+         1.34
+        ],
+        [
+         0.92,
+         0.95
+        ],
+        [
+         1.12,
+         0
+        ],
+        [
+         0.92,
+         -0.95
+        ],
+        [
+         0,
+         -1.34
+        ],
+        [
+         -0.92,
+         -0.95
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#ffffff",
+       [
+        [
+         -0.6,
+         0.5
+        ],
+        [
+         -0.2,
+         0.95
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      1.1,
+      0
+     ],
+     "videt": 0,
+     "vrstva": 1
+    },
+    "a2": {
+     "typ": "clovek",
+     "pos": [
+      1.1,
+      -1.35
+     ],
+     "m": 1.45,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 2
+    },
+    "a3": {
+     "typ": "zarovka",
+     "pos": [
+      -1.6,
+      0.55
+     ],
+     "m": 1.0,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 3
+    },
+    "a4": {
+     "typ": "paprsky",
+     "pos": [
+      -1.6,
+      0.6
+     ],
+     "r": 1.15,
+     "r0": 0.8,
+     "n": 10,
+     "barva": "#ffe88a",
+     "videt": 0,
+     "vrstva": 1
+    },
+    "b0": {
+     "typ": "oblicej",
+     "dily": [
+      [
+       "kruh",
+       "#ffe2bf",
+       0,
+       0,
+       1.45
+      ],
+      [
+       "hladky",
+       "#7a4a2c",
+       [
+        [
+         -1.48,
+         0.35
+        ],
+        [
+         -1.2,
+         1.25
+        ],
+        [
+         0,
+         1.7
+        ],
+        [
+         1.2,
+         1.25
+        ],
+        [
+         1.48,
+         0.35
+        ],
+        [
+         0.9,
+         0.95
+        ],
+        [
+         -0.9,
+         0.95
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.35,
+         -0.85
+        ],
+        [
+         0,
+         -0.95
+        ],
+        [
+         0.35,
+         -0.85
+        ]
+       ],
+       0.07
+      ]
+     ],
+     "pos": [
+      20,
+      -0.1
+     ],
+     "videt": 0,
+     "vrstva": 1
+    },
+    "b1": {
+     "typ": "dlan",
+     "dily": [
+      [
+       "hladky",
+       "#ffe2bf",
+       [
+        [
+         -0.5,
+         -0.7
+        ],
+        [
+         -0.55,
+         0.1
+        ],
+        [
+         -0.42,
+         0.75
+        ],
+        [
+         0,
+         0.95
+        ],
+        [
+         0.42,
+         0.75
+        ],
+        [
+         0.55,
+         0.1
+        ],
+        [
+         0.5,
+         -0.7
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#d9a878",
+       [
+        [
+         -0.18,
+         0.2
+        ],
+        [
+         -0.2,
+         0.8
+        ]
+       ],
+       0.05
+      ],
+      [
+       "cara",
+       "#d9a878",
+       [
+        [
+         0.0,
+         0.2
+        ],
+        [
+         0,
+         0.88
+        ]
+       ],
+       0.05
+      ],
+      [
+       "cara",
+       "#d9a878",
+       [
+        [
+         0.18,
+         0.2
+        ],
+        [
+         0.2,
+         0.8
+        ]
+       ],
+       0.05
+      ]
+     ],
+     "pos": [
+      19.4,
+      0.0
+     ],
+     "m": 0.95,
+     "rot": -8,
+     "videt": 0,
+     "vrstva": 4,
+     "vznaseni": 0.03
+    },
+    "b2": {
+     "typ": "dlan",
+     "dily": [
+      [
+       "hladky",
+       "#ffe2bf",
+       [
+        [
+         -0.5,
+         -0.7
+        ],
+        [
+         -0.55,
+         0.1
+        ],
+        [
+         -0.42,
+         0.75
+        ],
+        [
+         0,
+         0.95
+        ],
+        [
+         0.42,
+         0.75
+        ],
+        [
+         0.55,
+         0.1
+        ],
+        [
+         0.5,
+         -0.7
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#d9a878",
+       [
+        [
+         -0.18,
+         0.2
+        ],
+        [
+         -0.2,
+         0.8
+        ]
+       ],
+       0.05
+      ],
+      [
+       "cara",
+       "#d9a878",
+       [
+        [
+         0.0,
+         0.2
+        ],
+        [
+         0,
+         0.88
+        ]
+       ],
+       0.05
+      ],
+      [
+       "cara",
+       "#d9a878",
+       [
+        [
+         0.18,
+         0.2
+        ],
+        [
+         0.2,
+         0.8
+        ]
+       ],
+       0.05
+      ]
+     ],
+     "pos": [
+      20.6,
+      0.0
+     ],
+     "m": 0.95,
+     "rot": 8,
+     "videt": 0,
+     "vrstva": 4,
+     "vznaseni": 0.03
+    },
+    "b3": {
+     "typ": "hodiny",
+     "pos": [
+      22.1,
+      0.75
+     ],
+     "m": 0.6,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "c1": {
+     "typ": "okov",
+     "dily": [
+      [
+       "hladky",
+       "#ffffff",
+       [
+        [
+         -1.5,
+         0
+        ],
+        [
+         -0.8,
+         0.72
+        ],
+        [
+         0,
+         0.95
+        ],
+        [
+         0.8,
+         0.72
+        ],
+        [
+         1.5,
+         0
+        ],
+        [
+         0.8,
+         -0.68
+        ],
+        [
+         0,
+         -0.85
+        ],
+        [
+         -0.8,
+         -0.68
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#6fae7a",
+       0,
+       0.03,
+       0.68
+      ]
+     ],
+     "pos": [
+      40,
+      0
+     ],
+     "m": 1.45,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "c2": {
+     "typ": "zornice",
+     "dily": [
+      [
+       "kruh",
+       "#1b2559",
+       0,
+       0,
+       0.5
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.14,
+       0.16,
+       0.09
+      ]
+     ],
+     "pos": [
+      40,
+      0.05
+     ],
+     "m": 1.7,
+     "videt": 0,
+     "vrstva": 4
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0,
+     5.6,
+     3.7
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "a1": {
+       "videt": 1
+      },
+      "a2": {
+       "videt": 1
+      },
+      "a3": {
+       "videt": 1
+      },
+      "a4": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0,
+      0,
+      5.6,
+      3.7
+     ]
+    },
+    {
+     "zmeny": {
+      "a1": {
+       "videt": 0
+      },
+      "a2": {
+       "videt": 0
+      },
+      "a3": {
+       "videt": 0
+      },
+      "a4": {
+       "videt": 0
+      },
+      "b0": {
+       "videt": 1
+      },
+      "b1": {
+       "videt": 1
+      },
+      "b2": {
+       "videt": 1
+      },
+      "b3": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20.3,
+      0.05,
+      5.6,
+      3.7
+     ]
+    },
+    {
+     "zmeny": {
+      "b0": {
+       "videt": 0
+      },
+      "b1": {
+       "videt": 0
+      },
+      "b2": {
+       "videt": 0
+      },
+      "b3": {
+       "videt": 0
+      },
+      "c1": {
+       "videt": 1
+      },
+      "c2": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Otevři oči",
+       "en": "Open your eyes"
+      },
+      "zmeny": {
+       "c2": {
+        "m": 0.75
+       }
+      },
+      "tempo": 1.4
+     },
+     "kamera": [
+      40,
+      0,
+      5.6,
+      3.7
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "20 vteřin",
+      "en": "20 seconds"
+     },
+     "u": [
+      22.1,
+      -0.15
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "zornička se stáhne",
+      "en": "the pupil shrinks"
+     },
+     "u": [
+      40,
+      -1.6
+     ],
+     "od": 2,
+     "do": 2
+    }
+   ]
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Jak se někteří nevidomí řídí ozvěnou?",
+     "en": "How do some blind people find their way by echo?"
+    },
+    "hledej": {
+     "cs": "echolokace nevidomí lidé mlaskání",
+     "en": "human echolocation blind people clicking"
+    }
+   },
+   {
+    "q": {
+     "cs": "Může člověk oslepnout, a nevědět o tom?",
+     "en": "Can a person go blind and not know it?"
+    },
+    "hledej": {
+     "cs": "Antonův syndrom nevidomý tvrdí že vidí",
+     "en": "Anton syndrome blind denies blindness"
+    }
+   },
+   {
+    "q": {
+     "cs": "Dá se část ztraceného zraku natrénovat?",
+     "en": "Can part of lost sight be trained back?"
+    },
+    "hledej": {
+     "cs": "trénink zraku po mrtvici výpadek zorného pole",
+     "en": "vision training after stroke hemianopia"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Slepota k obličejům",
+     "en": "Face blindness"
+    },
+    "proc": {
+     "cs": "Proč někdo nepozná ani vlastní mámu?",
+     "en": "Why can some people not recognise even their own mum?"
+    },
+    "hledej": {
+     "cs": "prosopagnozie slepota k obličejům",
+     "en": "prosopagnosia face blindness"
+    }
+   },
+   {
+    "t": {
+     "cs": "Rozdělený mozek",
+     "en": "The split brain"
+    },
+    "proc": {
+     "cs": "Co se stane, když spolu půlky mozku nemluví?",
+     "en": "What happens when the halves of the brain do not talk to each other?"
+    },
+    "hledej": {
+     "cs": "rozdělený mozek pokusy Sperry Gazzaniga",
+     "en": "split brain experiments Sperry Gazzaniga"
+    }
+   },
+   {
+    "t": {
+     "cs": "Vidění u zvířat",
+     "en": "How animals see"
+    },
+    "proc": {
+     "cs": "Jak vidí žába, která zrakovou kůru vůbec nemá?",
+     "en": "How does a frog see when it has no visual cortex at all?"
+    },
+    "hledej": {
+     "cs": "jak vidí žába mozek tektum",
+     "en": "frog vision tectum bug detector"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "What is blindsight?",
+    "url": "https://www.youtube.com/watch?v=pZBwLNYzgO4",
+    "jazyk": "en",
+    "kanal": "Rijksuniversiteit Groningen",
+    "delka": "4:51"
+   },
+   {
+    "nazev": "Seeing Beyond the Visual Cortex | Science Nation",
+    "url": "https://www.youtube.com/watch?v=_Y4KsUqmuUw",
+    "jazyk": "en",
+    "kanal": "National Science Foundation News",
+    "delka": "2:36"
+   }
+  ],
+  "blizke": [
+   "slepa-skvrna",
+   "vterinovka"
+  ],
+  "cteni": [
+   {
+    "nazev": "Blind man navigates obstacle course perfectly (CORDIS)",
+    "url": "https://cordis.europa.eu/article/id/30281-blind-man-navigates-obstacle-course-perfectly/en",
+    "jazyk": "en"
+   },
+   {
+    "nazev": "Blind man navigates obstacle course perfectly with no visual awareness (National Geographic)",
+    "url": "https://www.nationalgeographic.com/science/article/blind-man-navigates-obstacle-course-perfectly-with-no-visual-awareness",
+    "jazyk": "en"
+   },
+   {
+    "nazev": "Blindsight (Petra Navrátilová, Masarykova univerzita)",
+    "url": "https://is.muni.cz/el/phil/jaro2007/PSB_885/Blindsight.pdf?lang=cs",
+    "jazyk": "cs"
+   },
+   {
+    "nazev": "Uncanny Sight in the Blind (Beatrice de Gelder, Scientific American)",
+    "url": "https://www.scientificamerican.com/article/uncanny-sight-in-the-blind/",
+    "jazyk": "en"
+   },
+   {
+    "nazev": "Blindsight Is Qualitatively Degraded Conscious Vision (Ian Phillips)",
+    "url": "https://perception.jhu.edu/files/PDFs/Misc/Phillips_Blindsight_PsychRev.pdf",
+    "jazyk": "en"
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "TN: dvě mrtvice, klinická slepota v celém zorném poli",
+   "zdroj": "https://ora.ox.ac.uk/objects/uuid:190cf345-f61c-4a90-b495-7160f99b8d07",
+   "citace": "causing clinical blindness over his whole visual field"
+  },
+  {
+   "tvrzeni": "TN nemá žádnou funkční zrakovou kůru",
+   "zdroj": "https://ora.ox.ac.uk/objects/uuid:190cf345-f61c-4a90-b495-7160f99b8d07",
+   "citace": "TN completely lacks any functional visual cortex"
+  },
+  {
+   "tvrzeni": "TN prošel chodbou s překážkami",
+   "zdroj": "https://ora.ox.ac.uk/objects/uuid:190cf345-f61c-4a90-b495-7160f99b8d07",
+   "citace": "successfully navigate down the extent of a long corridor"
+  },
+  {
+   "tvrzeni": "Krabice a židle, bez hole a bez vedení, žádný dotyk (druhý zdroj)",
+   "zdroj": "https://cordis.europa.eu/article/id/30281-blind-man-navigates-obstacle-course-perfectly/en",
+   "citace": "never once colliding with an obstacle"
+  },
+  {
+   "tvrzeni": "Bez hole a vedení",
+   "zdroj": "https://cordis.europa.eu/article/id/30281-blind-man-navigates-obstacle-course-perfectly/en",
+   "citace": "without the use of his cane or guidance from another person"
+  },
+  {
+   "tvrzeni": "Člověk za ním kvůli bezpečí, ticho",
+   "zdroj": "https://cordis.europa.eu/article/id/30281-blind-man-navigates-obstacle-course-perfectly/en",
+   "citace": "the person following him for safety"
+  },
+  {
+   "tvrzeni": "TN byl lékař",
+   "zdroj": "https://www.nationalgeographic.com/science/article/blind-man-navigates-obstacle-course-perfectly-with-no-visual-awareness",
+   "citace": "TN was a doctor before two successive strokes"
+  },
+  {
+   "tvrzeni": "Druhá mrtvice asi za měsíc, stejné místo na druhé straně",
+   "zdroj": "https://www.nationalgeographic.com/science/article/blind-man-navigates-obstacle-course-perfectly-with-no-visual-awareness",
+   "citace": "a second stroke took out the equivalent area on the right hemisphere"
+  },
+  {
+   "tvrzeni": "Mezi mrtvicemi asi 36 dní",
+   "zdroj": "https://www.slideshare.net/slideshow/current-biology-vol-18-no-24r1128farms-these-farms-are-docx/254115166",
+   "citace": "some 36 days later a second stroke occurred"
+  },
+  {
+   "tvrzeni": "Oči TN jsou v pořádku",
+   "zdroj": "https://www.npr.org/transcripts/98590831",
+   "citace": "TN's eyes work just fine"
+  },
+  {
+   "tvrzeni": "TN o překážkách nevěděl",
+   "zdroj": "https://www.npr.org/transcripts/98590831",
+   "citace": "he was not aware that there were obstacles"
+  },
+  {
+   "tvrzeni": "Koš a stoh papírů",
+   "zdroj": "https://www.npr.org/transcripts/98590831",
+   "citace": "a wastebasket and a stack of papers"
+  },
+  {
+   "tvrzeni": "TN nevěděl, že nešel rovně",
+   "zdroj": "https://www.npr.org/transcripts/98590831",
+   "citace": "He was not aware of not walking in a straight line"
+  },
+  {
+   "tvrzeni": "TN tvrdil, že prostě prošel chodbou (druhý zdroj)",
+   "zdroj": "https://www.scientificamerican.com/article/uncanny-sight-in-the-blind/",
+   "citace": "he insisted he had simply walked along the hallway"
+  },
+  {
+   "tvrzeni": "TN chodí s holí",
+   "zdroj": "https://www.nationalgeographic.com/science/article/blind-man-navigates-obstacle-course-perfectly-with-no-visual-awareness",
+   "citace": "he behaves like a blind person, using a stick"
+  },
+  {
+   "tvrzeni": "Tyč na zdi: vodorovně, svisle, šikmo bez chyby",
+   "zdroj": "https://www.nationalgeographic.com/science/article/blind-man-navigates-obstacle-course-perfectly-with-no-visual-awareness",
+   "citace": "horizontal, vertical or diagonal with 100% accuracy"
+  },
+  {
+   "tvrzeni": "Není jasné, která vedlejší cesta to u TN byla",
+   "zdroj": "https://ora.ox.ac.uk/objects/uuid:190cf345-f61c-4a90-b495-7160f99b8d07",
+   "citace": "which of the several extra-striate pathways account for"
+  },
+  {
+   "tvrzeni": "Ozvěna krajně nepravděpodobná",
+   "zdroj": "https://www.slideshare.net/slideshow/current-biology-vol-18-no-24r1128farms-these-farms-are-docx/254115166",
+   "citace": "an extremely remote possibility in the present case"
+  },
+  {
+   "tvrzeni": "Méně než 10 % vláken vede do horních hrbolků",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493986",
+   "citace": "less than 10% of ganglion cells project directly to the superior colliculus"
+  },
+  {
+   "tvrzeni": "Spojení mezistanice a oblasti pohybu je u slepozrakosti rozhodující",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493986",
+   "citace": "connection between LGN and hMT+ is critical"
+  },
+  {
+   "tvrzeni": "17 pacientů, 12 mělo slepozrakost",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493986",
+   "citace": "blindsight-positive"
+  },
+  {
+   "tvrzeni": "Některé ostrůvky kůry nejde vyloučit",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493986",
+   "citace": "remain a challenge for the field"
+  },
+  {
+   "tvrzeni": "DB: jen hádám",
+   "zdroj": "https://www.scientificamerican.com/article/subconscious-sight/",
+   "citace": "I'm just guessing"
+  },
+  {
+   "tvrzeni": "DB: jako by prst ukazoval skrz obrazovku",
+   "zdroj": "https://www.scientificamerican.com/article/subconscious-sight/",
+   "citace": "a finger is pointing through the screen"
+  },
+  {
+   "tvrzeni": "DB rozlišoval natočení čar",
+   "zdroj": "https://academic.oup.com/book/53657",
+   "citace": "Discrimination of Orientation"
+  },
+  {
+   "tvrzeni": "DB: 87 % v roce 2007",
+   "zdroj": "https://www.scientificamerican.com/article/subconscious-sight/",
+   "citace": "87 percent of the time"
+  },
+  {
+   "tvrzeni": "DB si myslel, že je na úrovni náhody (druhý zdroj)",
+   "zdroj": "https://academic.oup.com/book/2388/chapter/142576950",
+   "citace": "he characteristically said he was just guessing"
+  },
+  {
+   "tvrzeni": "DB: operace kvůli nádoru",
+   "zdroj": "https://academic.oup.com/book/2388/chapter/142576950",
+   "citace": "removed surgically to excise an invasive tumour"
+  },
+  {
+   "tvrzeni": "Helen se vyhýbala překážkám",
+   "zdroj": "https://bps.org.uk/psychologist/looking-back-blindsight-hindsight",
+   "citace": "she could navigate herself through an obstacle course"
+  },
+  {
+   "tvrzeni": "Weiskrantz vymyslel slovo blindsight",
+   "zdroj": "https://www.scientificamerican.com/article/subconscious-sight/",
+   "citace": "Weiskrantz coined the term"
+  },
+  {
+   "tvrzeni": "Název přednášky Blindsight and Hindsight",
+   "zdroj": "https://bps.org.uk/psychologist/looking-back-blindsight-hindsight",
+   "citace": "Blindsight and Hindsight"
+  },
+  {
+   "tvrzeni": "GY přišel v dětství o levou zrakovou kůru",
+   "zdroj": "https://www.scientificamerican.com/article/uncanny-sight-in-the-blind/",
+   "citace": "had lost all of his primary visual cortex on the left side in childhood"
+  },
+  {
+   "tvrzeni": "GY hádal výrazy tváří",
+   "zdroj": "https://www.scientificamerican.com/article/uncanny-sight-in-the-blind/",
+   "citace": "reliably guess the expression appearing on faces he did not consciously perceive"
+  },
+  {
+   "tvrzeni": "Phillips: slabé, ale vědomé vidění",
+   "zdroj": "https://perception.jhu.edu/files/PDFs/Misc/Phillips_Blindsight_PsychRev.pdf",
+   "citace": "severely and qualitatively degraded but nonetheless conscious vision"
+  },
+  {
+   "tvrzeni": "Michel a Lau: u některých pacientů vědomí nastává",
+   "zdroj": "https://philarchive.org/archive/MICIBP",
+   "citace": "We do not doubt that awareness occurs for some stimuli"
+  },
+  {
+   "tvrzeni": "Michel a Lau: slepozrakost se tak vysvětlit nedá",
+   "zdroj": "https://philarchive.org/archive/MICIBP",
+   "citace": "may not work well when one"
+  },
+  {
+   "tvrzeni": "Zorničky reagují i při poškozené zrakové kůře",
+   "zdroj": "https://neuro-ophthalmology.stanford.edu/2018/02/neuro-ophthalmology-questions-of-the-week-pupils-examination-anatomy-physiology",
+   "citace": "the visual cortex do not affect pupillary size or pupillary reactivity"
+  },
+  {
+   "tvrzeni": "Vlákna pro zorničky jdou mimo, do středního mozku (druhý zdroj)",
+   "zdroj": "https://www.statpearls.com/point-of-care/890",
+   "citace": "projects to the pretectal nucleus of the midbrain"
+  },
+  {
+   "tvrzeni": "Desetkrát po sobě náhodou",
+   "zdroj": "vypocet: (1/2)^10 = 1/1024",
+   "citace": ""
+  }
+ ]
+}

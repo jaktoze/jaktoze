@@ -22,7 +22,8 @@ casiquiare: t2 k3 t1 t2 k4 j
 ledviny: k0 t0 k2 k5 k5 t2 j
 kostky: k1 k3 t2 t1 k5 j
 spenat: k2 t0 j t1 k4 j
-trubka: k4 t1 p k1 t0 j'''.split('\n'))
+trubka: k4 t1 p k1 t0 j
+slepozrak: k5 k4 k2 t0 j j'''.split('\n'))
 if __name__ == '__main__':
     for id, x in N.items():
         c = f'lekce/{id}/lekce.json'

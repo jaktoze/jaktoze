@@ -22,14 +22,14 @@ V = {
 'kostky': [('Pravděpodobnost nezávislých jevů: hod kostkou', 'KhanAcademyCzech', YT + 'JmOpJ8J9hd8')],
 }
 B = dict(l.split(': ') for l in '''priliv: dira-v-oceanu casiquiare
-slepa-skvrna: vterinovka n-paprsky
+slepa-skvrna: vterinovka slepozrak n-paprsky
 vasa: led-do-indie kontejner
 pouste: casiquiare dira-v-oceanu
 kontejner: led-do-indie vasa
 tma: slunce-kompost n-paprsky
 vredy: bunky-v-mame spenat n-paprsky
 letadlo: tkanicky vasa trubka
-vterinovka: slepa-skvrna n-paprsky
+vterinovka: slepa-skvrna slepozrak n-paprsky
 hackeri: bez-bank kontejner
 dira-v-oceanu: priliv casiquiare
 bez-bank: ledviny hackeri
@@ -42,7 +42,8 @@ casiquiare: pouste dira-v-oceanu
 ledviny: bez-bank bunky-v-mame
 kostky: ledviny
 spenat: n-paprsky vredy
-trubka: letadlo n-paprsky'''.split('\n'))
+trubka: letadlo n-paprsky
+slepozrak: slepa-skvrna vterinovka'''.split('\n'))
 if __name__ == '__main__':
     W = [w['id'] for w in json.load(open('tyden.json'))]
     for id in W:

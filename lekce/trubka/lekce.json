@@ -5129,6 +5129,7 @@
     "https://blog.exair.com/2010/06/23/about-vortex-tubes/",
     "https://www.manufacturing.net/home/whitepaper/13247260/vortex-tube-short-course"
    ],
+   "kam": "k4",
    "nacrt": {
     "typ": "k",
     "x": [
@@ -5239,8 +5240,7 @@
      "cs": "kde vzduch krouží",
      "en": "where the air circles"
     }
-   },
-   "kam": "k4"
+   }
   },
   {
    "h": {
@@ -5257,6 +5257,7 @@
     "https://blog.exair.com/tag/mist-free-cooling/",
     "https://blog.exair.com/tag/cooling-tube/"
    ],
+   "kam": "t1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -5285,8 +5286,7 @@
       "#ff6b78"
      ]
     ]
-   },
-   "kam": "t1"
+   }
   },
   {
    "h": {
@@ -5302,6 +5302,7 @@
    "zdroj": [
     "https://demonstrations.wolfram.com/RanqueHilschVortexTube/"
    ],
+   "kam": "p",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -5330,8 +5331,7 @@
       "#ff6b78"
      ]
     ]
-   },
-   "kam": "p"
+   }
   },
   {
    "h": {
@@ -5365,6 +5365,7 @@
     "https://en.wikipedia.org/wiki/Vortex_tube",
     "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9017440"
    ],
+   "kam": "t0",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -5393,8 +5394,7 @@
       }
      ]
     ]
-   },
-   "kam": "t0"
+   }
   },
   {
    "h": {

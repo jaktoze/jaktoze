@@ -111,6 +111,9 @@ N['spenat']={0:Re('Článek|Article','Odkaz na zdroj|Reference','Text, který to
  1:Os(('kolem 1850|around 1850','Moleschott píše, že je špenát plný železa|Moleschott writes that spinach is full of iron'),('1872','Boussingault naměří mnohem méně|Boussingault finds far less'),('1892','Bunge: starší čísla jsou asi 16krát vyšší|Bunge: the older numbers are about 16 times too high'),('1932','Pepek mluví o vitaminu A|Popeye talks about vitamin A')),
  2:P(('100 g čerstvého|100 g of fresh','2,6 mg|2.6 mg',10,Z),('100 g sušeného|100 g of dried','asi 26 mg|about 26 mg',100,O)),
  4:Os(('1972','Bender: „možná“ posunutá čárka|Bender: “may” be a misplaced point'),('1981','Hamblin: bez zdroje a už bez „možná“|Hamblin: no source and no “may”'),('2010','Sutton hledá, Hamblin omyl přizná|Sutton searches, Hamblin admits it'))}
+N['slepozrak']={0:P(('Trefa náhodou|Right by chance','50 %|50%',50,S),('DB na slepé straně|DB on his blind side','87 %|87%',87,Z)),
+ 1:Re('Oko|Eye','Mezistanice uvnitř mozku|Relay station inside the brain','Oblast, která pozná pohyb|Area that recognises motion'),
+ 3:Os(('1973','Weiskrantz vymyslí slovo pro přednášku|Weiskrantz makes up the word for a talk'),('1974','Slovo vyjde tiskem|The word appears in print'),('2008','Zpráva o pacientovi TN|The report on patient TN'))}
 N['trubka']={0:K([0,1],[0,2.1],[([[.5,2],[.6,1.67],[.7,1.43],[.8,1.25],[.9,1.11],[1,1]],M),([[0,0],[1,1]],C)],[(.5,2,'bez tření|no rubbing',M,12,4,'start'),(.5,.5,'stejné otáčky|same turns',C,12,16,'start')],[(0,'střed|middle'),(1,'stěna|wall')],[(1,'1×'),(2,'2×')],ox='kde vzduch krouží|where the air circles'),
  1:P(('Studený ztratil|Cold air lost','13,6|13.6',13.6,M),('Horký získal|Hot air gained','11,2|11.2',11.2,C)),
  2:P(('Co rozepnutí dovoluje|What expanding allows','40 dílů|40 parts',40,S),('Co stojí rozdělení|What splitting costs','1 díl|1 part',1,C)),
