@@ -5415,6 +5415,13 @@
      "cs": "Vypráví Marshallův pokus, správně říká, že skončil zánětem a ne vředem, a přidává souvislost bakterie s rakovinou žaludku.",
      "en": "Tells the story of Marshall's experiment, correctly says it ended in inflammation and not an ulcer, and adds the bacterium's link to stomach cancer."
     }
+   },
+   {
+    "nazev": "Byl jednou jeden život: Trávení",
+    "url": "https://edu.ceskatelevize.cz/video/17828-byl-jednou-jeden-zivot-traveni",
+    "jazyk": "cs",
+    "kanal": "ČT edu",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -5463,6 +5470,10 @@
      "en": "A 2017 overview in Czech by Michal Konečný, written for doctors: causes, development and complications of ulcers, and why it is not only the bacterium."
     }
    }
+  ],
+  "blizke": [
+   "bunky-v-mame",
+   "n-paprsky"
   ]
  },
  "fakta": [
@@ -5950,8 +5961,8 @@
    },
    "p": [
     {
-     "cs": "Bakterie štěpí močovinu enzymem ureázou na amoniak. Žaludeční hlen je v kyselém prostředí gel, v neutrálním teče. V pokusu s hlenem z prasat v něm bakterie nejdřív uvázla a po poklesu kyselosti plavala rychlostí 27 mikrometrů za sekundu. Neprovrtává se tedy jako vývrtka.",
-     "en": "The bacterium splits urea into ammonia with the enzyme urease. Stomach mucus is a gel in acid but flows when neutral. In an experiment with pig mucus the bacterium was stuck at first, and once the acidity dropped it swam at 27 micrometres per second. So it does not bore through like a corkscrew."
+     "cs": "Bakterie se jmenuje Helicobacter pylori. V pokusu s hlenem z prasečích žaludků v něm nejdřív uvázla. Jakmile kyselost klesla, plavala rychlostí 27 mikrometrů za sekundu (mikrometr je tisícina milimetru). Neprovrtává se tedy jako vývrtka. Udělá si z hustého hlenu řídký.",
+     "en": "The bacterium is called Helicobacter pylori. In an experiment with mucus from pig stomachs it got stuck at first. Once the acidity dropped, it swam at 27 micrometres a second (a micrometre is a thousandth of a millimetre). So it does not bore its way through like a corkscrew. It turns the thick mucus thin."
     }
    ],
    "zdroj": [
@@ -5997,8 +6008,8 @@
    },
    "p": [
     {
-     "cs": "V roce 1982 mělo bakterii 58 ze 100 vyšetřených a všech 13 lidí s vředem na dvanáctníku. Náhodou by taková shoda vyšla asi ve 4 případech z 10 000. Vylučuje to náhodu, ne opačný směr: vřed mohl bakterii teprve připravit místo. Ve Fremantlu ji navíc mělo 43 procent zdravých dárců krve.",
-     "en": "In 1982, 58 of 100 people examined had the bacterium, including all 13 with a duodenal ulcer. By chance such a match would come up about 4 times in 10,000. That rules out chance, not the reverse direction: an ulcer might have made room for the bacterium. And in Fremantle 43 percent of healthy blood donors had it."
+     "cs": "Mohla to být náhoda? Taková shoda by náhodou vyšla asi ve 4 případech z 10 000. Náhoda to tedy nebyla. Pořád ale zbývala druhá možnost, že vřed bakterii teprve připravil místo. Ve městě Fremantle ji navíc mělo i 43 procent zdravých dárců krve.",
+     "en": "Could it have been chance? By chance such a match would come up in about 4 cases out of 10,000. So it was not chance. But a second possibility remained: that the ulcer had merely made room for the bacterium. And in the town of Fremantle 43 per cent of healthy blood donors had it too."
     }
    ],
    "zdroj": [
@@ -6037,8 +6048,8 @@
    },
    "p": [
     {
-     "cs": "U vředu na dvanáctníku shrnul přehled Cochrane 27 pokusů s 2 509 lidmi. Po léčbě se vřed vrátil u 12,9 procenta, bez ní u 64,4. U vředu v žaludku to bylo 16,3 a 52,4 procenta. Kvalitu důkazů hodnotí autoři jako nízkou.",
-     "en": "For duodenal ulcers the Cochrane review pooled 27 trials with 2,509 people. After treatment the ulcer returned in 12.9 percent, without it in 64.4. For stomach ulcers it was 16.3 and 52.4 percent. The authors rate the quality of the evidence as low."
+     "cs": "Čísla v obrázku pocházejí z přehledu Cochrane, který spojil 27 pokusů s 2 509 lidmi. Týkají se vředu na začátku střeva. U vředu v žaludku byl rozdíl menší: vrátil se asi 52 lidem ze sta bez léčby a 16 po ní. Autoři připomínají, že kvalita důkazů je nízká.",
+     "en": "The numbers in the picture come from a Cochrane review that combined 27 trials with 2,509 people. They concern ulcers at the start of the gut. For stomach ulcers the gap was smaller: they came back in about 52 people out of a hundred without the treatment and 16 after it. The authors note that the quality of the evidence is low."
     }
    ],
    "zdroj": [
@@ -6154,8 +6165,8 @@
    },
    "p": [
     {
-     "cs": "Splnil třetí a čtvrtý Kochův postulát, tedy že bakterie u zdravého hostitele vyvolá nemoc a dá se z něj znovu získat. Platí to ale jen pro zánět žaludku, ne pro vřed.",
-     "en": "It met the third and fourth of Koch’s postulates: the microbe causes disease in a healthy host and can be recovered from it. But that holds only for inflammation of the stomach, not for an ulcer."
+     "cs": "Jak se pozná, že nemoc opravdu dělá určitý mikrob? Lékaři k tomu mají pravidla, kterým se říká Kochovy postuláty. Marshall splnil dvě: bakterie vyvolala nemoc u zdravého člověka a šla z něj znovu získat. Platí to ale jen pro zánět, ne pro vřed.",
+     "en": "How can you tell that a particular microbe really causes a disease? Doctors have rules for that, called Koch’s postulates. Marshall met two of them: the bacterium made a healthy person ill, and it could be recovered from him again. But this holds only for the inflammation, not for the ulcer."
     }
    ],
    "zdroj": [

@@ -7799,8 +7799,8 @@
    },
    "p": [
     {
-     "cs": "Každé ze tří čísel padne s pravděpodobností jedna třetina. Devítka porazí všechna modrá čísla, pětka dvě ze tří a jednička žádné. Součet dá pět devítin, tedy asi 56 procent. U zbylých dvou dvojic vyjde stejně, protože čísla kostek tvoří řádky magického čtverce 3 krát 3.",
-     "en": "Each of the three numbers comes up with probability one third. The nine beats every blue number, the five two out of three and the one none. The sum gives five ninths, about 56 percent. The other two pairs give the same, because the dice are the rows of a 3 by 3 magic square."
+     "cs": "Devítka porazí všechna tři modrá čísla, pětka dvě a jednička žádné. To je pět výher z devíti dvojic, tedy asi 56 procent. U zbylých dvou zápasů vyjde totéž. Čísla kostek jsou totiž řádky magického čtverce (tabulky, kde má každý řádek, sloupec i úhlopříčka stejný součet).",
+     "en": "The nine beats all three blue numbers, the five beats two and the one beats none. That makes five wins out of nine pairs, about 56 per cent. The other two contests come out the same. The numbers on the dice are the rows of a magic square (a table in which every row, column and diagonal has the same sum)."
     }
    ],
    "zdroj": [
@@ -7866,8 +7866,8 @@
    },
    "p": [
     {
-     "cs": "Vztah „je větší než“ se přenáší: když je a větší než b a b větší než c, je a větší než c. Matematici tomu říkají tranzitivita. Vztah „častěji hodí víc“ ji mít nemusí. Porovnává totiž pokaždé jinou dvojici kostek a z každé bere jen to, kdo vyhrál, ne o kolik.",
-     "en": "The relation “is greater than” carries over: if a is greater than b and b greater than c, then a is greater than c. Mathematicians call this transitivity. The relation “rolls higher more often” need not have it. It compares a different pair of dice each time and keeps only who won, not by how much."
+     "cs": "Tomu, že se „vyšší než“ přenáší dál, říkají matematici tranzitivita. U výšky lidí platí vždycky. U „častěji vyhrává“ platit nemusí, protože každý zápas porovnává jinou dvojici kostek.",
+     "en": "Mathematicians call it transitivity when “taller than” carries over. For people’s heights it always holds. For “wins more often” it need not, because each contest compares a different pair of dice."
     }
    ],
    "zdroj": [
@@ -10173,6 +10173,13 @@
      "cs": "Hra pro dva, ve které můžeš mít vždycky výhodu.",
      "en": "A game for two in which you can always have the edge."
     }
+   },
+   {
+    "nazev": "Pravděpodobnost nezávislých jevů: hod kostkou",
+    "url": "https://www.youtube.com/watch?v=JmOpJ8J9hd8",
+    "jazyk": "cs",
+    "kanal": "KhanAcademyCzech",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -10221,6 +10228,9 @@
      "en": "The original study of sets of three dice."
     }
    }
+  ],
+  "blizke": [
+   "ledviny"
   ]
  },
  "fakta": [

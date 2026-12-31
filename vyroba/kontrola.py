@@ -92,7 +92,10 @@ for x in B.get("postup", []):
         if slov(x[j]) > 18: err(f"bádej dál: krok pokusu {j} přes 18 slov: {x[j][:50]}")
 if len(B.get("ptej", [])) != 3 or any(not {"q", "hledej"} <= set(x) for x in B["ptej"]): err("bádej dál: 3 otázky s dotazem do vyhledávače")
 if len(B.get("temata", [])) != 3 or any(not {"t", "proc", "hledej"} <= set(x) for x in B["temata"]): err("bádej dál: 3 blízká témata")
-if len(L["dal"]["videa"]) != 2: err("dal: mají být 2 videa")
+Vj = [v.get("jazyk") for v in L["dal"]["videa"]]
+if not 1 <= sum(j != "cs" for j in Vj) <= 2: err("dal: mají být 1 až 2 videa pro anglickou verzi")
+if Vj.count("cs") > 2: err("dal: nejvýš 2 česká videa")
+if not Vj.count("cs"): print("pozor: chybí české video (jazyk cs), česká verze ukáže anglická")
 if not 3 <= len(L["dal"]["cteni"]) <= 5: err("dal: 3 až 5 článků")
 for d in L["dal"]["videa"] + L["dal"]["cteni"]:
     if not d["url"].startswith("https://"): err(f"dal: adresa bez https {d['url']}")

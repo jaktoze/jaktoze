@@ -3979,7 +3979,7 @@
     }
    },
    {
-    "nazev": "On board the Vasa - Episode 1",
+    "nazev": "Ombord på Vasa - avsnitt 1",
     "url": "https://www.youtube.com/watch?v=yknLUNgMqOI",
     "jazyk": "en",
     "kanal": "Vasamuseet",
@@ -3988,6 +3988,13 @@
      "cs": "Vedoucí výzkumu muzea Fred Hocker provádí přímo po lodi. První díl ukazuje záďovou nástavbu.",
      "en": "The museum's director of research, Fred Hocker, takes you on board the ship itself. This first episode covers the stern castle."
     }
+   },
+   {
+    "nazev": "Švédsko: vrak válečné lodi Vasa",
+    "url": "https://www.ceskatelevize.cz/porady/1096911352-objektiv/205411030401211/cast/96335/",
+    "jazyk": "cs",
+    "kanal": "Česká televize, Objektiv",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -4036,6 +4043,10 @@
      "en": "In Czech: why the preserved ship is slowly deforming and how the museum plans to support it."
     }
    }
+  ],
+  "blizke": [
+   "led-do-indie",
+   "kontejner"
   ]
  },
  "fakta": [
@@ -4528,8 +4539,8 @@
    },
    "p": [
     {
-     "cs": "Vztlak působí ve středu vytlačené vody, který se při náklonu posouvá k nižšímu boku. Bod, nad kterým se vztlak při malém náklonu protíná s osou lodi, je metacentrum. Loď se narovná, jen když leží nad těžištěm. Jejich vzdálenost (metacentrická výška) měří počáteční stabilitu.",
-     "en": "Buoyancy acts at the centre of the displaced water, which shifts towards the lower side as the ship leans. The point where its line crosses the ship’s centreline at small angles is the metacentre. The ship rights itself only if this lies above the centre of gravity. The distance between them, the metacentric height, measures initial stability."
+     "cs": "Stavitelé lodí dnes počítají takzvanou metacentrickou výšku. Zní to složitě, ale říká jen jedno: jak vysoko nad těžištěm lodi leží bod, kolem kterého se loď kýve. Když je nad těžištěm, loď se narovná. Čím výš je, tím ochotněji.",
+     "en": "Shipbuilders today calculate what is called the metacentric height. It sounds complicated but says just one thing: how far above the ship’s centre of gravity lies the point around which she rocks. If it is above the centre of gravity, the ship rights herself. The higher it is, the more readily."
     }
    ],
    "zdroj": [
@@ -4977,8 +4988,8 @@
    },
    "p": [
     {
-     "cs": "Vzdálenost metacentra od středu vytlačené vody se rovná momentu setrvačnosti plochy v čáře ponoru dělenému objemem vytlačené vody. Ten moment roste s třetí mocninou šířky. Z 12 metrů na 13 stoupne asi o čtvrtinu. I malé rozšíření tak stabilitu výrazně zvýší.",
-     "en": "The distance from the centre of displaced water to the metacentre equals the second moment of the waterline area divided by the displaced volume. That moment grows with the cube of the width. From 12 metres to 13 it rises by about a quarter. So even a small widening raises stability markedly."
+     "cs": "Na šířce záleží víc, než bys čekal. Účinek roste s její třetí mocninou (šířka krát šířka krát šířka). Když loď rozšíříš z 12 metrů na 13, stoupne asi o čtvrtinu. Proto stačil jediný metr.",
+     "en": "Width matters more than you would expect. The effect grows with its cube (width times width times width). Widen a ship from 12 metres to 13 and it goes up by about a quarter. That is why a single metre was enough."
     }
    ],
    "zdroj": [
@@ -5245,8 +5256,8 @@
    },
    "p": [
     {
-     "cs": "Třicet mužů po 70 kilogramech váží asi 2,1 tuny, tedy zhruba 0,2 procenta lodi. Že ji rozhoupali tak, že zkoušku museli po třetím přeběhnutí zastavit, svědčí o velmi malé stabilitě. Podobně se dnes stabilita měří, jen s přesně posunutou zátěží.",
-     "en": "Thirty men of 70 kilograms weigh about 2.1 tonnes, roughly 0.2 percent of the ship. That they rocked it so hard the test was stopped after the third run shows how little stability it had. Stability is measured in a similar way today, only with a precisely shifted weight."
+     "cs": "Třicet mužů váží asi 2,1 tuny, tedy jen zhruba 0,2 procenta lodi. Že ji tak malá váha rozhoupala, ukazuje, jak málo byla stabilní. Podobně se lodě zkoušejí i dnes, jen se místo lidí posouvá přesně zvážená zátěž.",
+     "en": "Thirty men weigh about 2.1 tons, only some 0.2 per cent of the ship. That such a small weight set her rocking shows how unstable she was. Ships are still tested in a similar way, only with a precisely weighed load instead of people."
     }
    ],
    "zdroj": [
@@ -5262,8 +5273,8 @@
    },
    "p": [
     {
-     "cs": "Výtlak při vyplutí byl 1 200 až 1 250 tun. Loď nesla 48 čtyřiadvacetiliberních děl po asi 1,2 tuny. Všechna děla dohromady měla něco přes 60 tun, tedy kolem pěti procent.",
-     "en": "The displacement at departure was 1,200 to 1,250 tonnes. The ship carried 48 twenty-four-pounders of about 1.2 tonnes each. All the guns together weighed a little over 60 tonnes, around five percent."
+     "cs": "Celá loď vážila při vyplutí 1 200 až 1 250 tun. Hlavních děl bylo 48 a každé vážilo asi 1,2 tuny. Všech 64 děl dohromady mělo něco přes 60 tun.",
+     "en": "The whole ship weighed 1,200 to 1,250 tons when she sailed. There were 48 main guns, each weighing about 1.2 tons. All 64 guns together came to a little over 60 tons."
     }
    ],
    "zdroj": [

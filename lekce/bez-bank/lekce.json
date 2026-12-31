@@ -3602,8 +3602,8 @@
    },
    "p": [
     {
-     "cs": "Centrální banka odhadla neproplacené šeky na 5 miliard liber, skoro na trojnásobek ročního HDP. Jiný zdroj uvádí asi 10 milionů šeků za víc než 3 miliardy. Číslo je tak velké proto, že se platby jindy vyrovnají během pár dní.",
-     "en": "The central bank estimated the uncleared cheques at 5 billion pounds, almost three times yearly GDP. Another source gives about 10 million cheques worth over 3 billion. The figure is so large because payments normally settle within a few days."
+     "cs": "Centrální banka odhadla, že neproplacené šeky mají hodnotu 5 miliard liber. To je skoro trojnásobek toho, co Irsko za celý rok vydělalo. Jiný zdroj píše o víc než 3 miliardách. Přesně to nikdo neví.",
+     "en": "The central bank estimated that the unpaid cheques were worth 5 billion pounds. That is almost three times what Ireland earned in a whole year. Another source speaks of more than 3 billion. Nobody knows exactly."
     }
    ],
    "zdroj": [
@@ -3645,8 +3645,8 @@
    },
    "p": [
     {
-     "cs": "Banky si běžně navzájem dlužené částky denně vyrovnávají (clearing) a převádí se jen rozdíl. Když clearing půl roku stál, zůstala každá platba viset zvlášť. Součet proto vyšel skoro na trojnásobek ročního výkonu ekonomiky, i když lidé neutráceli víc.",
-     "en": "Banks normally settle what they owe one another every day (clearing) and move only the difference. With clearing stopped for half a year, every payment was left hanging separately. So the total came to almost three times the yearly output of the economy, although people did not spend more."
+     "cs": "Proč jich bylo tolik? Za běžných časů si banky každý den započítají, kolik si navzájem dluží, a převedou jen rozdíl. Říká se tomu clearing. Půl roku se to nedělo, a tak zůstala viset každá platba zvlášť. Neznamená to, že by lidé utráceli víc.",
+     "en": "Why were there so many? In normal times banks set off each day what they owe one another and transfer only the difference. This is called clearing. For half a year it did not happen, so every payment was left hanging separately. It does not mean that people spent more."
     }
    ],
    "zdroj": [
@@ -3691,8 +3691,8 @@
    },
    "p": [
     {
-     "cs": "Neproplacený šek je půjčka: kdo ho přijme, dává výstavci úvěr. Hospod bylo 11 000 a obchodů 12 000. Hostinští a prodavači tak převzali práci bankéře, tedy odhadnout, kdo splatí. Šlo to jen tam, kde se lidé znali.",
-     "en": "An uncleared cheque is a loan: whoever accepts it gives credit to the person who wrote it. There were 11,000 pubs and 12,000 shops. Landlords and shopkeepers took over a banker’s job of judging who would repay. It worked only where people knew each other."
+     "cs": "Kdo vezme neproplacený šek, vlastně půjčuje. Zboží dá hned a peníze uvidí až někdy. Jedenáct tisíc hospod a dvanáct tisíc obchodů tak půjčovalo svým zákazníkům, i když tomu tak nikdo neříkal.",
+     "en": "Whoever accepts an unpaid cheque is really lending. They hand over the goods now and see the money some day. So eleven thousand pubs and twelve thousand shops were lending to their customers, even if nobody called it that."
     }
    ],
    "zdroj": [
@@ -3738,8 +3738,8 @@
    },
    "p": [
     {
-     "cs": "Hlavní banky držely asi 60 procent vkladů, menší banky zhruba 20 a ty zůstaly otevřené. Britských liber v oběhu přibylo z 5 na asi 40 milionů. Platby za dovoz a vývoz řešily zahraniční banky.",
-     "en": "The main banks held about 60 percent of deposits, smaller banks roughly 20, and those stayed open. British pounds in circulation grew from 5 to about 40 million. Foreign banks handled payments for imports and exports."
+     "cs": "Úplně bez bank Irsko nebylo. V zavřených bankách leželo asi 60 procent všech vkladů. Menší banky měly zhruba 20 procent a zůstaly otevřené. Lidé taky víc platili britskými librami. V oběhu jich přibylo z 5 na asi 40 milionů.",
+     "en": "Ireland was not entirely without banks. The closed ones held about 60 per cent of all deposits. Smaller banks had roughly 20 per cent and stayed open. People also paid more with British pounds. The amount in use grew from 5 to about 40 million."
     }
    ],
    "zdroj": [
@@ -3784,8 +3784,8 @@
    },
    "p": [
     {
-     "cs": "Většinu dnešních peněz netvoří bankovky, ale vklady na účtech, tedy závazky komerčních bank. Bank of England je popisuje jako zvláštní druh dluhu, kterému všichni věří. Irské šeky ukázaly, že tuhle roli může na čas převzít i závazek obyčejných lidí.",
-     "en": "Most money today is not banknotes but deposits in accounts, which are liabilities of commercial banks. The Bank of England describes it as a special kind of debt that everyone trusts. The Irish cheques showed that for a while the promises of ordinary people can play this role too."
+     "cs": "Většina dnešních peněz jsou čísla na účtech, ne bankovky. Ekonomové jim říkají závazky bank, protože ti je banka dluží. Irsko ukázalo, že na čas může jako peníze fungovat i dluh obyčejného člověka.",
+     "en": "Most money today is numbers in accounts, not banknotes. Economists call them the liabilities of banks, because the bank owes them to you. Ireland showed that for a time an ordinary person’s debt can work as money too."
     }
    ],
    "zdroj": [
@@ -3802,8 +3802,8 @@
    },
    "p": [
     {
-     "cs": "Antoin Murphy klade důraz na to, že lidé své dlužníky osobně znali. Malte Krueger na očekávání, že banky šeky nakonec zúčtují. Upozorňuje, že většině firem přibylo nedobytných dluhů a dlouho by to nevydrželo.",
-     "en": "Antoin Murphy stresses that people knew their debtors personally. Malte Krueger stresses the expectation that the banks would clear the cheques in the end. He points out that most firms had more bad debts and that it could not have lasted long."
+     "cs": "Antoin Murphy zdůrazňuje, že se lidé navzájem znali. Malte Krueger spíš to, že čekali, až banky šeky zúčtují. A připomíná i horší stránku: většině firem přibylo dluhů, které jim už nikdo nezaplatil.",
+     "en": "Antoin Murphy stresses that people knew one another. Malte Krueger stresses instead that they expected the banks to settle the cheques. He also points to the darker side: most firms ended up with more debts that nobody ever paid."
     }
    ],
    "zdroj": [
@@ -4753,6 +4753,20 @@
      "cs": "Anglická centrální banka krátce vysvětluje, co jsou dnes peníze.",
      "en": "The Bank of England briefly explains what money is today."
     }
+   },
+   {
+    "nazev": "Jak vznikají peníze v ekonomice",
+    "url": "https://www.youtube.com/watch?v=S-dqaxSTZKQ",
+    "jazyk": "cs",
+    "kanal": "Česká národní banka",
+    "delka": ""
+   },
+   {
+    "nazev": "Svět peněz a ekonomiky: Vznik a zánik bezhotovostních peněz",
+    "url": "https://www.youtube.com/watch?v=eLIis7dJGVI",
+    "jazyk": "cs",
+    "kanal": "Česká národní banka",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -4792,6 +4806,10 @@
      "en": "What money is and why it rests on trust. No prior knowledge needed."
     }
    }
+  ],
+  "blizke": [
+   "ledviny",
+   "hackeri"
   ]
  },
  "fakta": [

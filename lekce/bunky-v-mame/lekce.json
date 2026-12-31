@@ -3914,8 +3914,8 @@
    },
    "p": [
     {
-     "cs": "Tak se odborně říká tomu, že v mámě přežívá malý počet buněk plodu. Studie z roku 1996 našla mužskou DNA u šesti z osmi žen, nejdéle 27 let po porodu. Vysvětluje to progenitorovými buňkami, které se umějí dál dělit.",
-     "en": "That is the scientific name for a small number of fetal cells surviving in the mother. The 1996 study found male DNA in six of eight women, up to 27 years after birth. It explains this by progenitor cells, which can keep dividing."
+     "cs": "Odborně se tomu říká fetální mikrochimerismus. „Fetální“ znamená od plodu, „mikro“, že je buněk málo, a chiméra bylo v bájích zvíře složené z několika jiných. Buňkám, které se umějí dál dělit, se říká progenitorové.",
+     "en": "The scientific name is fetal microchimerism. “Fetal” means from the unborn child, “micro” that there are few cells, and a chimera was a mythical animal made up of several others. Cells that can go on dividing are called progenitor cells."
     }
    ],
    "zdroj": [
@@ -3944,8 +3944,8 @@
    },
    "p": [
     {
-     "cs": "Několik cizích buněk mezi miliony vlastních je těžké najít. Úsek chromozomu Y ženy nemají, a tak stačí hledat ten. Má to ale háky: metoda nevidí buňky dcer, buňky mohou pocházet i z jiného zdroje a u tak malého množství hrozí znečištění vzorku.",
-     "en": "A few foreign cells among millions of one’s own are hard to find. Women have no stretch of the Y chromosome, so it is enough to look for that. But it has catches: the method misses the cells of daughters, the cells may come from another source, and with such tiny amounts the sample may be contaminated."
+     "cs": "Najít pár cizích buněk mezi miliony vlastních je těžké. Proto pomáhá hledat něco, co žena vůbec nemá. Má to ale háky: buňky dcer takhle nenajdeš a u tak malého množství stačí trocha nečistoty a výsledek neplatí.",
+     "en": "Finding a few foreign cells among millions of your own is hard. So it helps to look for something a woman does not have at all. But there are catches: you will not find daughters’ cells this way, and with such tiny amounts a little contamination is enough to spoil the result."
     }
    ],
    "zdroj": [
@@ -3962,8 +3962,8 @@
    },
    "p": [
     {
-     "cs": "Ve studii z roku 2012 měla mužskou DNA v mozku většina žen, nejstarší bylo 94 let. U žen s Alzheimerovou nemocí byla vzácnější. Studie je ale malá a ukazuje jen souvislost. Neříká, jestli buňky chrání, ani jestli nemoc jejich počet nesníží.",
-     "en": "In the 2012 study most of the women had male DNA in the brain, the oldest being 94. It was rarer in women with Alzheimer’s disease. But the study is small and shows only a link. It does not say whether the cells protect, or whether the disease reduces their number."
+     "cs": "Nejstarší ženě ve studii bylo 94 let. Zkoumaných mozků ale nebylo mnoho. A studie neříká ani to, jestli to není naopak: jestli počet cizích buněk nesnižuje sama nemoc.",
+     "en": "The oldest woman in the study was 94. But not many brains were examined. And the study does not say whether it might be the other way round: whether the disease itself lowers the number of foreign cells."
     }
    ],
    "zdroj": [
@@ -3994,8 +3994,8 @@
    },
    "p": [
     {
-     "cs": "Z plodu může pocházet až šest procent volné DNA v krevní plazmě těhotné ženy. Vyšetření z krve tak může zčásti nahradit odběr plodové vody, který je rizikovější.",
-     "en": "Up to six percent of the free DNA in a pregnant woman’s blood plasma can come from the fetus. A blood test can therefore partly replace sampling the amniotic fluid, which is riskier."
+     "cs": "Z dítěte může pocházet až šest procent volné DNA, která plave v krevní plazmě (tekuté části krve) těhotné ženy. Na vyšetření to stačí. Zčásti tak může nahradit odběr plodové vody.",
+     "en": "Up to six per cent of the free DNA floating in a pregnant woman’s blood plasma (the liquid part of blood) may come from the baby. That is enough for a test. So it can partly replace taking a sample of the fluid around the baby."
     }
    ],
    "zdroj": [
@@ -4035,8 +4035,8 @@
    },
    "p": [
     {
-     "cs": "Buňky mámy přecházejí i do plodu a mohou v dítěti vydržet desítky let. Říká se tomu mateřský mikrochimerismus. Teoreticky by se takhle do dítěte mohly dostat i buňky staršího sourozence nebo babičky, které už v mámě byly. Potvrzené to zatím není.",
-     "en": "The mother’s cells also pass to the fetus and can last in the child for decades. This is called maternal microchimerism. In theory, cells of an older sibling or a grandmother already present in the mother might reach the child this way too. That has not been confirmed."
+     "cs": "Říká se tomu mateřský mikrochimerismus. Teoreticky by se takhle mohly do dítěte dostat i buňky staršího sourozence nebo babičky, které už v mámě byly. Potvrzené to zatím není.",
+     "en": "This is called maternal microchimerism. In theory, cells of an older sibling or a grandmother that were already in the mother could reach the child this way too. It has not been confirmed yet."
     }
    ],
    "zdroj": [
@@ -7045,6 +7045,13 @@
      "cs": "Animované video o buňkách, které po těhotenství zůstanou.",
      "en": "An animated video on the cells that remain after pregnancy."
     }
+   },
+   {
+    "nazev": "Vývoj plodu týden po týdnu",
+    "url": "https://www.youtube.com/watch?v=FGeAscdP_u8",
+    "jazyk": "cs",
+    "kanal": "Babyweb CZ/SK",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -7084,6 +7091,10 @@
      "en": "The abstract of the original 1996 study."
     }
    }
+  ],
+  "blizke": [
+   "vredy",
+   "ledviny"
   ]
  },
  "fakta": [

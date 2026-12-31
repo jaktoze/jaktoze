@@ -2198,6 +2198,20 @@
     },
     "kanal": "NASA",
     "delka": ""
+   },
+   {
+    "nazev": "Kosmix: Příliv a odliv",
+    "url": "https://edu.ceskatelevize.cz/video/12692-kosmix-priliv-a-odliv",
+    "jazyk": "cs",
+    "kanal": "ČT edu",
+    "delka": ""
+   },
+   {
+    "nazev": "Jak funguje Příliv a Odliv?",
+    "url": "https://www.youtube.com/watch?v=LtDi3gVUf3w",
+    "jazyk": "cs",
+    "kanal": "Farky",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -2237,6 +2251,10 @@
      "en": "An extensive study of the Bay of Fundy, with measured heights and the tide's effect on landscape and history."
     }
    }
+  ],
+  "blizke": [
+   "dira-v-oceanu",
+   "casiquiare"
   ]
  },
  "fakta": [
@@ -2599,8 +2617,8 @@
    },
    "p": [
     {
-     "cs": "Rozdíl tahu na přivrácené a odvrácené straně je přibližně 2GMR/d³. M je hmotnost Měsíce, R poloměr Země a d jejich vzdálenost. Kolmo na směr k Měsíci míří dovnitř a je poloviční. Vodu posouvá vodorovná složka, která je přímo pod Měsícem nulová.",
-     "en": "The difference in pull on the near and far sides is roughly 2GMR/d³. M is the mass of the Moon, R the radius of the Earth and d the distance between them. At right angles to the Moon it points inwards and is half as strong. The horizontal part moves the water, and it is zero directly under the Moon."
+     "cs": "Rozdílu tahu se odborně říká slapové zrychlení. Čím těžší je Měsíc (M) a čím větší Země (R), tím je rozdíl větší. Se vzdáleností (d) ale rychle slábne. Když ji zdvojnásobíš, klesne osmkrát. Písmeno G je stálé číslo, které říká, jak silná je gravitace.",
+     "en": "Scientists call this difference in pull tidal acceleration. The heavier the Moon (M) and the larger the Earth (R), the bigger the difference. But it fades fast with distance (d). Double the distance and it drops eight times. The letter G is a fixed number that says how strong gravity is."
     }
    ],
    "zdroj": [
@@ -2889,8 +2907,8 @@
    },
    "p": [
     {
-     "cs": "Na Zemi celé pokryté klidnou vodou by hladina stoupla asi o 36 centimetrů a klesla o 18. Účinek ubývá s třetí mocninou vzdálenosti. Slunce proto působí asi 2,2krát slaběji, i když Zemi přitahuje zhruba 180krát silněji.",
-     "en": "On an Earth covered with still water the surface would rise by about 36 centimetres and fall by 18. The effect fades with the cube of distance. So the Sun acts about 2.2 times more weakly, although it pulls the Earth about 180 times harder."
+     "cs": "Kdyby Zemi pokrývala klidná voda, pod Měsícem by stoupla asi o 36 centimetrů a mezi kopci by klesla o 18. Slunce přitahuje Zemi zhruba 180krát silněji než Měsíc. Příliv ale dělá jen rozdíl tahu, a ten je u Slunce asi 2,2krát menší. Je totiž moc daleko.",
+     "en": "If still water covered the Earth, it would rise by about 36 centimetres under the Moon and fall by 18 between the hills. The Sun pulls the Earth roughly 180 times harder than the Moon does. But only the difference in pull makes tides, and for the Sun that is about 2.2 times smaller. It is too far away."
     }
    ],
    "zdroj": [
@@ -2938,8 +2956,8 @@
    },
    "p": [
     {
-     "cs": "Aby vlna na rovníku stačila Měsíci, potřebovala by asi 450 metrů za sekundu. V hloubce 4 kilometry zvládne √(gh), tedy asi 200. Skutečný příliv je proto vynucené kmitání oceánských pánví. Otáčení Země je stáčí kolem míst s nulovým přílivem, kterým se říká amfidromické body.",
-     "en": "To keep up with the Moon at the equator, the wave would need about 450 metres per second. In water 4 kilometres deep it manages √(gh), about 200. The real tide is therefore a forced oscillation of ocean basins. The Earth’s rotation swings it around points with no tide, called amphidromic points."
+     "cs": "Vlna Měsíc nikdy nedohoní. Na rovníku by musela letět asi 450 metrů za sekundu. V oceánu hlubokém 4 kilometry zvládne jen asi 200. Voda se proto v oceánech houpe a otáčení Země ji stáčí dokola. Uprostřed takového kruhu je místo, kde se hladina skoro nehýbe.",
+     "en": "The wave never catches the Moon. At the equator it would have to travel about 450 metres a second. In an ocean 4 kilometres deep it manages only about 200. So the water sways in the oceans, and the Earth’s rotation swings it round. In the middle of such a circle there is a place where the surface hardly moves."
     }
    ],
    "zdroj": [
@@ -2987,8 +3005,8 @@
    },
    "p": [
     {
-     "cs": "Když je vlna pomalejší než Měsíc, nestačí mu a její odezva se opozdí o půl kmitu. Výpočet pro Zemi celou pokrytou oceánem hlubokým asi 3,8 kilometru dává u rovníku odliv přímo pod Měsícem. Obrázek dvou kopců mířících k Měsíci je tedy jen první přiblížení.",
-     "en": "When the wave is slower than the Moon it cannot keep up, and its response lags by half a cycle. A calculation for an Earth covered by an ocean about 3.8 kilometres deep gives low tide at the equator directly under the Moon. The picture of two humps pointing at the Moon is only a first approximation."
+     "cs": "Když je vlna pomalejší než Měsíc, její pohyb se zpozdí. Výpočet pro Zemi celou pokrytou oceánem hlubokým asi 3,8 kilometru dává zvláštní výsledek: u rovníku by byl přímo pod Měsícem odliv. Obrázek dvou kopců mířících k Měsíci je tedy jen první přiblížení.",
+     "en": "When the wave is slower than the Moon, its movement lags behind. A calculation for an Earth covered by an ocean about 3.8 kilometres deep gives a strange result: near the equator it would be low tide right under the Moon. So the picture of two hills pointing at the Moon is only a first approximation."
     }
    ],
    "zdroj": [
@@ -3550,8 +3568,8 @@
    },
    "p": [
     {
-     "cs": "Záliv spolu s Mainským zálivem kývá zhruba po 13,3 hodiny, příliv přichází po 12,4. Oba rytmy jsou si blízké, a tak se kmity zesilují: z 0,9 metru na kraji oceánu až na 13,6 metru v ústích řek.",
-     "en": "Together with the Gulf of Maine the bay swings with a period of about 13.3 hours, while the tide arrives every 12.4. The two rhythms are close, so the swings grow from 0.9 metres at the ocean edge to as much as 13.6 metres in the river mouths."
+     "cs": "Postrkování ve správném rytmu se odborně říká rezonance. Záliv se spolu se sousedním Mainským zálivem kýve po 13,3 hodiny a příliv přichází po 12,4. Rytmy nejsou úplně stejné, ale jsou si dost blízké, aby se voda rozhoupala.",
+     "en": "Pushing in the right rhythm is called resonance. Together with the neighbouring Gulf of Maine, the bay rocks once every 13.3 hours, and the tide comes every 12.4. The rhythms are not quite the same, but close enough to set the water swinging."
     }
    ],
    "zdroj": [
@@ -3595,8 +3613,8 @@
    },
    "p": [
     {
-     "cs": "Měsíc většinou nestojí nad rovníkem, a tak nejsou dva po sobě jdoucí přílivy stejně vysoké. Některé pánve navíc zesilují denní složku a jiné půldenní. Proto má Mexický záliv na mnoha místech jen jeden příliv za den.",
-     "en": "The Moon is usually not above the equator, so two tides in a row are not equally high. Some basins also amplify the daily component and others the half-daily one. That is why much of the Gulf of Mexico has only one tide a day."
+     "cs": "Dva přílivy po sobě nebývají stejně vysoké. Měsíc totiž většinou nestojí přímo nad rovníkem. Jeden kopec vody pak leží víc na severu a druhý víc na jihu, takže stejné místo projede každým jinudy. Podle tvaru moře se navíc někde zesílí jen jeden z nich.",
+     "en": "Two high tides in a row are seldom equally high. The Moon is usually not right above the equator. So one hill of water lies further north and the other further south, and the same place passes through each in a different spot. Depending on the shape of the sea, only one of them may be strengthened."
     }
    ],
    "zdroj": [
@@ -4048,8 +4066,8 @@
    },
    "p": [
     {
-     "cs": "Článek Masarykovy univerzity vysvětluje druhou vyvýšeninu odstředivou silou. Americký úřad NOAA píše, že je tato síla při oběhu všude stejná, a rozdíl tedy neudělá. Obojí jde sečíst správně, jen záleží, odkud se na pohyb díváš. Liší se i údaj o zálivu Fundy: kývá buď po 13,3 hodiny, nebo jen přibližně po 13.",
-     "en": "An article from Masaryk University explains the second bulge by centrifugal force. The US agency NOAA writes that during the orbit this force is the same everywhere, so it makes no difference. Both can be added up correctly, it only depends on where you watch the motion from. Figures for the Bay of Fundy differ too: it swings every 13.3 hours, or only roughly every 13."
+     "cs": "Zdroje se liší v tom, jak druhý kopec vody vysvětlit. Článek Masarykovy univerzity používá odstředivou sílu, americký úřad NOAA ne. Výpočet vyjde v obou případech stejně, jen záleží, odkud se na pohyb Země díváš.",
+     "en": "Sources differ on how to explain the second hill of water. An article from Masaryk University uses centrifugal force, the American agency NOAA does not. The calculation comes out the same either way. It only depends on where you are looking from when you describe the Earth’s motion."
     }
    ],
    "zdroj": [

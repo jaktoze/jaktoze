@@ -4086,8 +4086,8 @@
    },
    "p": [
     {
-     "cs": "Teplo vstupuje povrchem. Krychle s dvakrát delší hranou má osmkrát větší objem, ale jen čtyřikrát větší povrch. Na stejné množství ledu tak připadne poloviční přítok tepla. Proto se vyplatilo vozit velký náklad pohromadě.",
-     "en": "Heat enters through the surface. A cube with sides twice as long has eight times the volume but only four times the surface. The same amount of ice then receives half the heat. That is why it paid to ship a large load packed together."
+     "cs": "Proč se vyplatilo vézt hodně ledu pohromadě? Krychle s dvakrát delší hranou má osmkrát víc ledu, ale jen čtyřikrát větší povrch, kterým se teplo dostává dovnitř. Na každý kilogram ledu tak připadne jen polovina tepla.",
+     "en": "Why did it pay to carry a lot of ice together? A cube with edges twice as long holds eight times more ice but has only four times more surface for heat to get in. So each kilogram of ice receives only half the heat."
     }
    ],
    "vzorec": {
@@ -4291,8 +4291,8 @@
    },
    "p": [
     {
-     "cs": "Teplo se vzduchem šíří hlavně prouděním. Piliny ho rozdělí na malé kapsy, kde se vzduch skoro nehýbe, a zbude jen pomalé vedení. Trup byl navíc obložený prkny a mezi nimi a ledem byla sláma a seno. Tudor předtím zkoušel i rýži, plevy, uhelný prach a kůru.",
-     "en": "Heat spreads through air mainly by flow. Sawdust splits it into small pockets where the air hardly moves, leaving only slow conduction. The hull was also lined with boards, with straw and hay between them and the ice. Tudor had earlier tried rice, chaff, coal dust and bark."
+     "cs": "Teplo se vzduchem šíří hlavně tím, že vzduch proudí. Piliny ho rozdělí na malé kapsy, kde proudit nemůže. Mezi prkny a ledem byla navíc ještě sláma a seno.",
+     "en": "Heat travels through air mainly because the air moves around. Sawdust divides it into small pockets where it cannot flow. Between the boards and the ice there was straw and hay as well."
     }
    ],
    "zdroj": [
@@ -4309,8 +4309,8 @@
    },
    "p": [
     {
-     "cs": "V Kalkatě stál místní led 4 pence za libru, americký 1,5 pence. Dovoz vyrostl ze 100 tun v roce 1833 skoro na 3 000 v roce 1847. V roce 1862 tam začaly led vyrábět stroje a roku 1878 vznikla společnost Bengal Ice Company.",
-     "en": "In Calcutta local ice cost 4 pence a pound, American 1.5 pence. Imports grew from 100 tons in 1833 to almost 3,000 in 1847. In 1862 machines began to make ice there, and in 1878 the Bengal Ice Company was founded."
+     "cs": "Obchod rychle rostl. V roce 1833 dorazilo 100 tun a o čtrnáct let později skoro třicetkrát víc. Pak ho porazily stroje. Továrnu v roce 1878 založila společnost Bengal Ice Company.",
+     "en": "The trade grew fast. In 1833, 100 tons arrived, and fourteen years later almost thirty times more. Then machines beat it. The factory was set up in 1878 by the Bengal Ice Company."
     }
    ],
    "zdroj": [
@@ -4353,8 +4353,8 @@
    },
    "p": [
     {
-     "cs": "Kapitán Littlefield uvedl 100 tun, Tudorův deník dvě třetiny nákladu. Loď Tuscany připlula podle různých zdrojů 6. nebo 10. září 1833. Skoro 3 000 tun ročně vozily lodě do Kalkaty v roce 1847.",
-     "en": "Captain Littlefield gave 100 tons, Tudor’s diary two thirds of the cargo. The ship Tuscany arrived on 6 or 10 September 1833, depending on the source. In 1847 ships carried almost 3,000 tons to Calcutta."
+     "cs": "Loď Tuscany připlula podle různých zdrojů 6. nebo 10. září 1833. Ani množství ledu není jisté. Kapitán Littlefield napsal 100 tun, v Tudorově deníku stojí dvě třetiny nákladu.",
+     "en": "Depending on the source, the ship Tuscany arrived on 6 or 10 September 1833. The amount of ice is not certain either. Captain Littlefield wrote 100 tons, while Tudor’s diary says two thirds of the cargo."
     }
    ],
    "zdroj": [
@@ -5256,6 +5256,13 @@
      "cs": "Delší film o ledu a chlazení, jedna část je o obchodu s ledem.",
      "en": "A longer film on ice and cooling, with a part on the ice trade."
     }
+   },
+   {
+    "nazev": "Co naše babičky uměly a na co my jsme zapomněli: Led",
+    "url": "https://www.ceskatelevize.cz/ivysilani/12059685760-co-nase-babicky-umely-a-na-co-my-jsme-zapomneli/219562220460011-led",
+    "jazyk": "cs",
+    "kanal": "Česká televize",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -5295,6 +5302,10 @@
      "en": "A short piece on Tudor and the first refrigerators."
     }
    }
+  ],
+  "blizke": [
+   "kontejner",
+   "vasa"
   ]
  },
  "fakta": [

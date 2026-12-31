@@ -3273,8 +3273,8 @@
    },
    "p": [
     {
-     "cs": "Dnes by se tomu řeklo skrytý kanál. Zprávu nesla chyba, kterou pravidla přikazovala poslat dál i se značkou „erreur“, jež ji ruší. Úředník zrušený znak vynechal. Kdo se ale díval na ramena věže, viděl oba.",
-     "en": "Today it would be called a covert channel. The message travelled in an error that the rules required to be passed on along with the “erreur” sign cancelling it. The clerk left the cancelled sign out. Anyone watching the arms of the tower saw both."
+     "cs": "Počítačoví odborníci tomu říkají skrytý kanál. Zpráva se neschová do tajného písma, ale do něčeho, čeho si nikdo nevšímá. Tady to byla chyba. Pravidla dokonce přikazovala poslat ji dál i se značkou „erreur“ (francouzsky chyba).",
+     "en": "Computer experts call it a covert channel. The message is not hidden in secret writing but in something nobody pays attention to. Here it was a mistake. The rules even ordered it to be passed on together with the mark “erreur” (French for mistake)."
     }
    ],
    "zdroj": [
@@ -3300,8 +3300,8 @@
    },
    "p": [
     {
-     "cs": "Mezilehlé stanice musely předat všechno, co viděly, i chyby. V Tours seděl ředitel, který zprávy četl a chyby mazal. V Poitiers a Angoulême byli jen inspektoři bez slovníku. Falešný znak se proto vkládal až za Tours a došel celou cestu do Bordeaux.",
-     "en": "Stations along the way had to pass on everything they saw, mistakes included. In Tours there was a director who read the messages and removed errors. Poitiers and Angoulême had only inspectors without the codebook. So the false sign was added after Tours and travelled all the way to Bordeaux."
+     "cs": "Ve městech Poitiers a Angoulême, kudy zpráva šla dál, byli jen inspektoři bez slovníku. Viděli, že je znak označený za chybu, ale co znamenal, nevěděli. A mezilehlé věže musely předat všechno, co viděly.",
+     "en": "In the cities of Poitiers and Angoulême, further along the line, there were only inspectors without a codebook. They could see that the sign was marked as a mistake, but not what it meant. And the towers in between had to pass on everything they saw."
     }
    ],
    "zdroj": [
@@ -3447,8 +3447,8 @@
    },
    "p": [
     {
-     "cs": "Tak to v roce 2017 nazval novinář Tom Standage. Jde o přirovnání: nikdo se nevlámal do stroje, selhal podplacený člověk a pravidlo, že se posílají i chyby. Kolik falešných znaků telegrafem opravdu prošlo, z pramenů nejde zjistit.",
-     "en": "The journalist Tom Standage called it that in 2017. It is a comparison: nobody broke into a machine. What failed was a bribed man and the rule that errors are passed on too. How many false signs really went through cannot be found in the sources."
+     "cs": "Tak to v roce 2017 nazval novinář Tom Standage. Je to přirovnání, do žádného stroje se nikdo nevlámal. Selhal podplacený člověk a pravidlo, že se posílají i chyby. Jestli tomu říkat kyberútok, je věc názoru.",
+     "en": "That is what the journalist Tom Standage called it in 2017. It is a comparison, nobody broke into a machine. What failed was a bribed man and the rule that mistakes are passed on too. Whether to call it a cyberattack is a matter of opinion."
     }
    ],
    "zdroj": [
@@ -4573,6 +4573,13 @@
      "cs": "Delší výklad o tom, jak na přelomu 18. a 19. století fungovaly telegrafy s rameny.",
      "en": "A longer talk on how signalling systems with arms worked around 1800."
     }
+   },
+   {
+    "nazev": "Celé dny koukali na kopec… a zbohatli",
+    "url": "https://www.youtube.com/watch?v=p-QsyPi5NZg",
+    "jazyk": "cs",
+    "kanal": "Tak nějak česky",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -4612,6 +4619,10 @@
      "en": "An overview from the French postal museum of how the telegraph worked."
     }
    }
+  ],
+  "blizke": [
+   "bez-bank",
+   "kontejner"
   ]
  },
  "fakta": [

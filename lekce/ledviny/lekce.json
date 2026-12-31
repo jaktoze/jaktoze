@@ -5297,8 +5297,8 @@
    },
    "p": [
     {
-     "cs": "Dárce se skupinou 0 může dát ledvinu komukoli, příjemce se skupinou 0 ji ale může dostat jen od nuly. Rozhodují i protilátky proti cizím tkáním. Hodnota PRA odhaduje, s jakou částí náhodných dárců by se člověk neshodl. Nad 95 nebo 98 se hledá velmi těžko. Skupiny jde dnes někdy obejít léčbou před operací.",
-     "en": "A type O donor can give to anyone, but a type O patient can receive only from another O. Antibodies against foreign tissue matter too. The PRA value estimates what share of random donors a person would not match. Above 95 or 98 finding one is very hard. Blood types can now sometimes be got around by treatment before surgery."
+     "cs": "Nejde jen o krevní skupinu. Člověk může mít v krvi i protilátky (obranné látky), které cizí orgán napadnou. Ledvina od dárce se skupinou 0 se hodí lidem se všemi skupinami. Nemocný s nulou má ale smůlu, tomu pomůže zase jen nula. Krevní skupiny jde dnes někdy obejít léčbou před operací.",
+     "en": "It is not only about blood type. A person may also have antibodies (defence substances) in the blood that attack a foreign organ. A kidney from a type O donor suits people of every blood type. But a type O patient is out of luck, since only type O will help. Today blood types can sometimes be overcome by treatment before the operation."
     }
    ],
    "zdroj": [
@@ -5581,8 +5581,8 @@
    },
    "p": [
     {
-     "cs": "Lloyd Shapley a Herbert Scarf v roce 1974 popsali výměnu věcí bez peněz. Každý ukáže na to, co chce nejvíc. Lidí je konečně mnoho, takže šipky někde musí uzavřít kruh. Ten si věci vymění a odejde, zbytek ukazuje znovu. Roth dokázal, že se v takovém systému nikomu nevyplatí lhát o tom, co chce.",
-     "en": "In 1974 Lloyd Shapley and Herbert Scarf described trading things without money. Everyone points to what they want most. There are finitely many people, so somewhere the arrows must close a loop. Those in it trade and leave, and the rest point again. Roth proved that in such a system nobody gains by lying about what they want."
+     "cs": "Nápad je starší než výměny ledvin. V roce 1974 popsali Lloyd Shapley a Herbert Scarf, jak si vyměnit věci bez peněz. Každý ukáže na to, co chce nejvíc. Šipky někde vždycky uzavřou kruh, ten si věci vymění a odejde. Zbytek ukazuje znovu. Roth dokázal, že se při tom nikomu nevyplatí lhát.",
+     "en": "The idea is older than kidney swaps. In 1974 Lloyd Shapley and Herbert Scarf described how to swap things without money. Everyone points at what they want most. Somewhere the arrows always close a circle, and those people swap and leave. The rest point again. Roth proved that nobody gains by lying."
     }
    ],
    "zdroj": [
@@ -5619,8 +5619,8 @@
    },
    "p": [
     {
-     "cs": "Teorie dovoluje kruh libovolně dlouhý, nemocnice ne. Každá dvojice potřebuje dva sály a dva týmy ve stejnou chvíli. Programy proto kruhy obvykle omezují na tři dvojice. Řetězce mohou jít postupně, a tak je některé programy, třeba český, délkou neomezují.",
-     "en": "Theory allows a loop of any length, hospitals do not. Each pair needs two operating rooms and two teams at the same moment. So programmes usually limit loops to three pairs. Chains can go step by step, and some programmes, the Czech one among them, set no limit on their length."
+     "cs": "Kruh by mohl být libovolně dlouhý, jenže každá dvojice potřebuje dva sály a dva týmy ve stejnou chvíli. Většinou se proto spojují nejvýš tři dvojice. Řetězce mohou jít postupně, a tak je některé programy, třeba český, délkou neomezují.",
+     "en": "A circle could be any length, but every pair needs two operating rooms and two teams at the same moment. So usually three pairs at most are joined. Chains can go step by step, so some programmes, such as the Czech one, do not limit their length."
     }
    ],
    "zdroj": [
@@ -5686,8 +5686,8 @@
    },
    "p": [
     {
-     "cs": "Vybrat nejlepší sadu výměn, když smějí mít nejvýš tři dvojice, je NP-úplné: není znám postup, který by velké seznamy řešil vždycky rychle. Snadná je jen se samými dvojvýměnami, nebo naopak s kruhy bez omezení. Programy proto používají celočíselné programování. Každé výměně dají váhu a hledají nejvyšší součet.",
-     "en": "Choosing the best set of swaps, when each may have at most three pairs, is NP-complete: no method is known that is always fast for long lists. It is easy only with two-pair swaps alone or, at the other end, with no limit on length. So programmes use integer programming. They give each swap a weight and look for the highest total."
+     "cs": "Vybrat nejlepší výměny je pro počítač těžší, než to vypadá. Není znám postup, který by velký seznam vyřešil vždycky rychle. Takovým úlohám se říká NP-úplné. Programy proto každé výměně přidělí body a hledají, jak jich nasbírat co nejvíc.",
+     "en": "Choosing the best swaps is harder for a computer than it looks. No method is known that always solves a big list quickly. Such problems are called NP-complete. So the programs give each swap points and look for a way to collect as many as possible."
     }
    ],
    "zdroj": [
@@ -5712,8 +5712,8 @@
    },
    "p": [
     {
-     "cs": "V americkém programu UNOS se do roku 2015 z 2 246 nalezených shod uskutečnilo jen 172. Zhruba čtvrtina až třetina nabídek se odmítne. U lidí s PRA nad 90 navíc přes 35 procent zkoušek krve ukáže protilátky, o kterých počítač nevěděl.",
-     "en": "In the US programme UNOS only 172 of 2,246 matches found before 2015 went ahead. Roughly a quarter to a third of offers are turned down. And for people with a PRA above 90, over 35 percent of blood tests reveal antibodies the computer did not know about."
+     "cs": "Když počítač najde shodu, ještě není vyhráno. V americkém programu UNOS se do roku 2015 z 2 246 nalezených shod uskutečnilo jen 172. Část nabídek se odmítne a jindy zkouška krve ukáže protilátky, o kterých počítač nevěděl.",
+     "en": "When the computer finds a match, the battle is not yet won. In the American UNOS programme, only 172 of 2,246 matches found by 2015 went ahead. Some offers are turned down, and at other times a blood test reveals antibodies the computer did not know about."
     }
    ],
    "zdroj": [
@@ -6928,6 +6928,13 @@
      "cs": "Jeden dárce a řetězec, který spustil.",
      "en": "One donor and the chain he set off."
     }
+   },
+   {
+    "nazev": "Párová výměna ledvin",
+    "url": "https://www.ceskatelevize.cz/porady/11412378947-90-ct24/219411058131218/cast/740073/",
+    "jazyk": "cs",
+    "kanal": "Česká televize, 90’ ČT24",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -6976,6 +6983,10 @@
      "en": "A detailed review for experts."
     }
    }
+  ],
+  "blizke": [
+   "bez-bank",
+   "bunky-v-mame"
   ]
  },
  "fakta": [

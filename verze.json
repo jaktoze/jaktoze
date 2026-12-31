@@ -15,12 +15,13 @@
 "obraz-b1ff7c62.js"
 ],
 "platno.js": [
-"platno-2f0f406d.js"
+"platno-2f0f406d.js",
+"platno-e19882b0.js"
 ],
 "spravce.js": [
-"spravce-626487aa.js",
 "spravce-45bf9485.js",
-"spravce-446db0cb.js"
+"spravce-446db0cb.js",
+"spravce-3555897a.js"
 ],
 "stahni.js": [
 "stahni-b28621c0.js",
@@ -31,14 +32,14 @@
 "stavebnice-724c9f06.js"
 ],
 "styl.css": [
-"styl-34010706.css",
 "styl-180d1635.css",
-"styl-c4b45c90.css"
+"styl-c4b45c90.css",
+"styl-87d03649.css"
 ],
 "nahraj.js": [
-"nahraj-de479051.js",
 "nahraj-d727e030.js",
-"nahraj-6e56e155.js"
+"nahraj-6e56e155.js",
+"nahraj-986181ef.js"
 ],
 "qr.js": [
 "qr-c0916b67.js"
@@ -48,5 +49,8 @@
 ],
 "klicenka.js": [
 "klicenka-1e1d59cd.js"
+],
+"doplnky.js": [
+"doplnky-0d6c36fd.js"
 ]
 }

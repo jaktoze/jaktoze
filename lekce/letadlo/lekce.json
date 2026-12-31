@@ -1837,6 +1837,20 @@
      "cs": "Autor probírá běžná vysvětlení včetně foukání přes papír, přetažení a letu na zádech. Tlak i Newtona označuje za neúplné a spojuje je ve stáčení vzduchu.",
      "en": "The host works through common explanations, blowing over paper, stalls and inverted flight. He calls pressure and Newton each incomplete and brings them together as wings turning the air."
     }
+   },
+   {
+    "nazev": "Jak fungují křídla letadel? Jak opravdu vzniká vztlak?",
+    "url": "https://www.youtube.com/watch?v=6Lw0OsTmhL8",
+    "jazyk": "cs",
+    "kanal": "Almost Fiction CZ",
+    "delka": ""
+   },
+   {
+    "nazev": "Rosa & Dara: Jak létá letadlo?",
+    "url": "https://www.youtube.com/watch?v=ZMcnKa1G2QA",
+    "jazyk": "cs",
+    "kanal": "Rosa & Dara",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -1876,6 +1890,10 @@
      "en": "In Czech. The same idea with a spinning cylinder: the flow is turned one way and the cylinder pushed the other. Includes experiments and a warning about careless use of Bernoulli's equation."
     }
    }
+  ],
+  "blizke": [
+   "tkanicky",
+   "vasa"
   ]
  },
  "fakta": [
@@ -2254,8 +2272,8 @@
    },
    "p": [
     {
-     "cs": "Aby proud zatáčel, musí být na vnější straně oblouku vyšší tlak než na vnitřní. U horního povrchu křídla proto tlak klesne pod tlak okolí. Kde tlak podél dráhy klesá, tam rychlost roste (Bernoulliho rovnice). Rychlost a tlak se ovlivňují navzájem.",
-     "en": "For a flow to curve, the pressure must be higher on the outside of the bend than on the inside. So at the top surface of the wing the pressure falls below that of the surroundings. Where pressure drops along the path, speed rises (Bernoulli’s equation). Speed and pressure affect each other."
+     "cs": "Vzduch nad křídlem zatáčí dolů. A aby něco zatočilo, musí to něco přitlačit. Tady to dělá tlak: dál od křídla je vyšší než těsně u něj. Nad křídlem je tedy tlak nižší než v okolí. A když vzduch letí tam, kde je tlak nižší, zrychlí. Popisuje to Bernoulliho rovnice.",
+     "en": "The air above the wing curves downwards. For anything to turn, something has to push it. Here pressure does it: further from the wing it is higher than right next to it. So above the wing the pressure is lower than around. And when air flows to where the pressure is lower, it speeds up. Bernoulli’s equation describes this."
     }
    ],
    "zdroj": [
@@ -2481,8 +2499,8 @@
    },
    "p": [
     {
-     "cs": "Vztlak se rovná hybnosti, kterou křídlo předá vzduchu za sekundu. Cessna s 1 043 kilogramy při 204 kilometrech za hodinu odkloní dolů asi 2,2 tuny vzduchu za sekundu, v průměru rychlostí 17 kilometrů za hodinu. Odhad zanedbává vzduch, který před křídlem stoupá. Skutečné množství může být až dvojnásobné.",
-     "en": "Lift equals the momentum the wing gives the air each second. A Cessna of 1,043 kilograms at 204 kilometres per hour turns down about 2.2 tonnes of air a second, at 17 kilometres per hour on average. The estimate ignores the air rising ahead of the wing. The true amount may be up to twice as much."
+     "cs": "Stačí vědět, kolik vzduchu křídlo za sekundu ohne dolů a jak rychle. U malého letadla Cessna 172, které váží 1 043 kilogramů a letí 204 kilometrů za hodinu, to vychází na 2,2 tuny rychlostí 17 kilometrů za hodinu. Je to hrubý odhad, vzduchu může být až dvakrát tolik.",
+     "en": "You only need to know how much air the wing bends down each second, and how fast. For a small Cessna 172, which weighs 1,043 kilograms and flies at 204 kilometres an hour, it comes to 2.2 tons at 17 kilometres an hour. It is a rough estimate, and there may be up to twice as much air."
     }
    ],
    "zdroj": [
@@ -2499,8 +2517,8 @@
    },
    "p": [
     {
-     "cs": "Horní strana křídla malého letadla bývá delší o 1,5 až 2,5 procenta. Kdyby se vzduch musel vzadu potkat, dalo by to Cessně podle našeho výpočtu jen 9 až 16 procent potřebné síly.",
-     "en": "The top side of a small plane’s wing is usually 1.5 to 2.5 percent longer. If the air had to meet up at the back, by our calculation that would give a Cessna only 9 to 16 percent of the force it needs."
+     "cs": "O kolik je cesta horem delší? U malého letadla jen o 1,5 až 2,5 procenta. Kdyby se oba kousky vzduchu opravdu musely potkat, dalo by to podle našeho výpočtu jen 9 až 16 procent síly, kterou letadlo potřebuje. Nevzlétlo by.",
+     "en": "How much longer is the way over the top? On a small plane only 1.5 to 2.5 per cent. If the two bits of air really had to meet, our calculation gives only 9 to 16 per cent of the force the plane needs. It would never take off."
     }
    ],
    "zdroj": [
@@ -2545,8 +2563,8 @@
    },
    "p": [
     {
-     "cs": "Vztlak roste s úhlem náběhu téměř rovnoměrně zhruba do 10 stupňů. Při větším úhlu proud u přední hrany nestačí sledovat povrch a odtrhne se (přetažení). Vztlak pak prudce klesne.",
-     "en": "Lift grows almost evenly with the angle of attack up to about 10 degrees. At a larger angle the flow near the front edge cannot follow the surface and separates (a stall). Lift then drops sharply."
+     "cs": "Sklonu, pod kterým křídlo naráží do vzduchu, se říká úhel náběhu. Zhruba do 10 stupňů roste síla rovnoměrně s ním. Když se vzduch od křídla odtrhne, říkají tomu piloti přetažení.",
+     "en": "The tilt at which the wing meets the air is called the angle of attack. Up to about 10 degrees the force grows evenly with it. When the air breaks away from the wing, pilots call it a stall."
     }
    ],
    "zdroj": [
@@ -2919,8 +2937,8 @@
    },
    "p": [
     {
-     "cs": "Spočítali jsme potenciální proudění kolem Žukovského profilu s Kuttovou podmínkou. Úhel nulového vztlaku vyšel minus 4,16 stupně. Proto stejná síla potřebuje normálně 5 stupňů a na zádech asi 13. Je to vlastní výpočet bez tření.",
-     "en": "We computed the potential flow around a Joukowsky airfoil with the Kutta condition. The zero-lift angle came out at minus 4.16 degrees. That is why the same force needs 5 degrees normally and about 13 upside down. It is our own calculation, without friction."
+     "cs": "Proudy v obrázcích nejsou vymyšlené, je to vlastní výpočet. Použili jsme zjednodušené křídlo, u kterého to jde přesně (Žukovského profil), a vynechali jsme tření vzduchu. Skutečné křídlo se bude trochu lišit.",
+     "en": "The flows in the pictures are not made up, they are our own calculation. We used a simplified wing for which this can be done exactly (a Joukowski profile) and left out the friction of the air. A real wing will differ a little."
     }
    ],
    "nacrt": {

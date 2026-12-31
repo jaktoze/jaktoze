@@ -2446,8 +2446,8 @@
    },
    "p": [
     {
-     "cs": "Modely dávají ve středu Slunce 276,5 wattu na metr krychlový při hustotě 150 gramů na centimetr krychlový. U okraje jádra je to už jen 6,9 wattu. V jádru vzniká 99 procent výkonu, celkem asi 3,86 × 10²⁶ wattů.",
-     "en": "Models give 276.5 watts per cubic metre at the centre of the Sun, at a density of 150 grams per cubic centimetre. At the edge of the core it is only 6.9 watts. The core makes 99 percent of the output, about 3.86 × 10²⁶ watts in all."
+     "cs": "Přesně z výpočtu vychází 276,5 wattu na metr krychlový. Čím dál od středu, tím je to méně. U okraje jádra (žhavého středu Slunce) už jen 6,9. Jádro přesto vyrobí 99 procent všeho slunečního tepla, protože je obrovské.",
+     "en": "The exact figure from the calculation is 276.5 watts per cubic metre. The further from the centre, the less it is. At the edge of the core (the hot middle of the Sun) it is only 6.9. The core still makes 99 per cent of all the Sun’s heat, because it is enormous."
     }
    ],
    "zdroj": [
@@ -2501,8 +2501,8 @@
    },
    "p": [
     {
-     "cs": "Teplo vzniká v objemu, který roste s třetí mocninou poloměru, a uniká povrchem, který roste s druhou. Na každý metr čtvereční povrchu tak připadne výkon úměrný poloměru. Slunce s poloměrem 700 000 kilometrů proto musí svítit žhavým povrchem, i když jeho hmota topí slabě.",
-     "en": "Heat is made in the volume, which grows with the cube of the radius, and escapes through the surface, which grows with the square. So the power through each square metre grows in proportion to the radius. With a radius of 700,000 kilometres the Sun must have a glowing surface, even though its matter heats only weakly."
+     "cs": "Na každý kousek povrchu velké koule tak připadne víc tepla. U dvakrát větší dvakrát tolik. Slunce má poloměr 700 000 kilometrů, a proto musí jeho povrch žhnout, i když každý kousek uvnitř topí slabě.",
+     "en": "So every bit of the surface of a big ball has more heat to pass on. For a ball twice as big, twice as much. The Sun has a radius of 700,000 kilometres, and that is why its surface must glow, even though every piece inside heats weakly."
     }
    ],
    "zdroj": [
@@ -2951,8 +2951,8 @@
    },
    "p": [
     {
-     "cs": "Člověk se 100 watty a objemem 0,07 metru krychlového vychází na 1 430 wattů na metr krychlový, tedy pětkrát víc než střed Slunce. Na kilogram je to asi 1,4 wattu proti 0,0018, rozdíl je zhruba osmisetnásobný.",
-     "en": "A person giving 100 watts from 0.07 cubic metres comes to 1,430 watts per cubic metre, five times the centre of the Sun. Per kilogram it is about 1.4 watts against 0.0018, roughly an eight-hundredfold difference."
+     "cs": "Člověk vychází na 1 430 wattů na metr krychlový. Kdybys místo stejně velkých kusů vzal stejně těžké, byl by rozdíl ještě větší, zhruba osmisetnásobný. Střed Slunce je totiž hodně hustý, a tak kus o váze člověka je maličký.",
+     "en": "A person comes out at 1,430 watts per cubic metre. If you took pieces of equal weight instead of equal size, the gap would be even bigger, roughly eight hundredfold. The centre of the Sun is very dense, so a piece as heavy as a person is tiny."
     }
    ],
    "zdroj": [
@@ -2997,8 +2997,8 @@
    },
    "p": [
     {
-     "cs": "Světlo v jádru urazí jen kousek, než ho hmota pohltí nebo rozptýlí, a pokračuje náhodným směrem. Při náhodné chůzi roste vzdálenost jen s odmocninou počtu kroků. Proto odhad vychází na 170 000 let, i když přímo by cesta trvala pár sekund.",
-     "en": "In the core light travels only a tiny way before matter absorbs or scatters it, and it goes on in a random direction. In a random walk the distance grows only with the square root of the number of steps. That is why the estimate is 170,000 years, though the direct trip would take a couple of seconds."
+     "cs": "Představ si člověka se zavázanýma očima, který po každém kroku zamíří náhodně jinam. Aby se dostal dvakrát dál, potřebuje čtyřikrát víc kroků. Stejně bloudí světlo ve Slunci. Kdyby letělo rovně, bylo by venku za pár sekund.",
+     "en": "Imagine a blindfolded person who turns in a random direction after every step. To get twice as far, they need four times as many steps. Light wanders through the Sun in the same way. If it flew straight, it would be out in a few seconds."
     }
    ],
    "zdroj": [
@@ -3670,8 +3670,8 @@
    },
    "p": [
     {
-     "cs": "Kdyby fúze zesílila, jádro se ohřeje a roztáhne. Hustota i teplota klesnou a fúze zase zeslábne. Při slabší fúzi je to naopak. Proto Slunce svítí tak rovnoměrně.",
-     "en": "If fusion grew stronger, the core would heat up and expand. Density and temperature would fall and fusion would weaken again. With weaker fusion it is the other way round. That is why the Sun shines so steadily."
+     "cs": "Funguje to jako termostat doma. Když je moc teplo, topení zeslábne, když je zima, přidá. Fyzici tomu říkají záporná zpětná vazba. Díky ní Slunce svítí tak rovnoměrně.",
+     "en": "It works like the thermostat at home. When it gets too warm, the heating eases off, and when it is cold, it turns up. Physicists call this negative feedback. Thanks to it the Sun shines so steadily."
     }
    ],
    "zdroj": [
@@ -3707,8 +3707,8 @@
    },
    "p": [
     {
-     "cs": "Tlak ze středu Slunce na Zemi napodobit nejde. Reaktory proto spojují deuterium s tritiem, které reagují snáz než obyčejný vodík, a míří na 150 milionů stupňů.",
-     "en": "The pressure at the Sun’s centre cannot be copied on Earth. Reactors therefore fuse deuterium with tritium, which react more easily than ordinary hydrogen, and aim for 150 million degrees."
+     "cs": "Tlak ze středu Slunce na Zemi napodobit neumíme. Reaktor si proto pomáhá i jinak. Místo obyčejného vodíku používá jeho dva těžší druhy, deuterium a tritium, které se spojují snáz.",
+     "en": "We cannot imitate the pressure at the centre of the Sun on Earth. So the reactor helps itself in another way too. Instead of ordinary hydrogen it uses two heavier kinds, deuterium and tritium, which join more easily."
     }
    ],
    "zdroj": [
@@ -4707,6 +4707,20 @@
      "cs": "Animované video o fúzních elektrárnách na Zemi.",
      "en": "An animated video on fusion power plants on Earth."
     }
+   },
+   {
+    "nazev": "Slunce a děje v něm",
+    "url": "https://edu.ceskatelevize.cz/video/1432-slunce-a-deje-v-nem",
+    "jazyk": "cs",
+    "kanal": "ČT edu",
+    "delka": ""
+   },
+   {
+    "nazev": "Proč Hvězdy svítí? Jaderná fúze",
+    "url": "https://www.youtube.com/watch?v=ZRWKzHx-wIg",
+    "jazyk": "cs",
+    "kanal": "WebMaxi CZ",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -4737,6 +4751,10 @@
      "en": "How fusion works in the Sun and how people want to repeat it on Earth."
     }
    }
+  ],
+  "blizke": [
+   "tma",
+   "led-do-indie"
   ]
  },
  "fakta": [

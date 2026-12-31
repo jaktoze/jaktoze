@@ -8051,6 +8051,20 @@
      "cs": "Reklamní film amerického ocelářského svazu ze 60. let, původně nazvaný Containerization Today. Ukazuje kontejnery na kamionech, člunech i vlacích a výhody popisuje z pohledu výrobců oceli.",
      "en": "A 1960s promotional film from the American Iron and Steel Institute, originally titled Containerization Today. It shows containers on trucks, barges and trains and presents the benefits as steelmakers saw them."
     }
+   },
+   {
+    "nazev": "Jak Funguje Přístav? Kontejnerový Terminál, Lodě, Jeřáby",
+    "url": "https://www.youtube.com/watch?v=XZN5REpH3Os",
+    "jazyk": "cs",
+    "kanal": "WebMaxi CZ",
+    "delka": ""
+   },
+   {
+    "nazev": "Kolik kontejnerů uveze jedna kontejnerová loď?",
+    "url": "https://www.youtube.com/watch?v=B1Ffp_GG1WU",
+    "jazyk": "cs",
+    "kanal": "Almost Fiction CZ",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -8099,6 +8113,10 @@
      "en": "A 1978 report that describes the first container lines in detail, failures included. It also contains the Seattle log."
     }
    }
+  ],
+  "blizke": [
+   "led-do-indie",
+   "vasa"
   ]
  },
  "fakta": [
@@ -8506,8 +8524,8 @@
    },
    "p": [
     {
-     "cs": "Americká studie počítala trasu 3 000 mil a 10 000 tun týdně. Běžná loď by byla 12,5 dne na moři a 8,5 v přístavu, kontejnerová 12 a 2. Přeprava tuny vyšla asi o 45 procent levněji.",
-     "en": "An American study modelled a 3,000-mile route with 10,000 tons a week. An ordinary ship would spend 12.5 days at sea and 8.5 in port, a container ship 12 and 2. Moving a ton came out about 45 percent cheaper."
+     "cs": "Americká studie z roku 1959 porovnala obě lodě na trase dlouhé 3 000 mil. Na moři by byly skoro stejně dlouho: 12,5 dne a 12. Celý rozdíl dělaly přístavy. Převézt tunu nákladu vyšlo s kontejnery asi o 45 procent levněji.",
+     "en": "An American study from 1959 compared the two ships on a route of 3,000 miles. At sea they would spend almost the same time: 12.5 days and 12. The ports made all the difference. Moving a ton of cargo came out about 45 per cent cheaper with containers."
     }
    ],
    "zdroj": [
@@ -8567,8 +8585,8 @@
    },
    "p": [
     {
-     "cs": "V téže studii tvořila manipulace s nákladem 69 procent nákladů běžné lodi. Kontejnerová loď byla asi o milion dolarů dražší a potřebovala 2 100 beden za 4,2 milionu. I tak se vyplatila, protože většinu času plula. Studie počítala s loděmi plnými na 85 procent jedním směrem a na 50 zpátky.",
-     "en": "In the same study cargo handling made up 69 percent of an ordinary ship’s costs. The container ship was about a million dollars dearer and needed 2,100 boxes for 4.2 million. It still paid off, because it spent most of its time sailing. The study assumed ships 85 percent full one way and 50 percent on the way back."
+     "cs": "Kontejnerová loď byla asi o milion dolarů dražší a muselo se k ní koupit 2 100 beden za 4,2 milionu. Přesto se vyplatila. U běžné lodi totiž 69 procent nákladů spolklo nakládání a vykládání.",
+     "en": "A container ship cost about a million dollars more, and 2,100 boxes for 4.2 million had to be bought to go with it. It still paid off. On an ordinary ship, loading and unloading swallowed 69 per cent of the costs."
     }
    ],
    "zdroj": [
@@ -8614,8 +8632,8 @@
    },
    "p": [
     {
-     "cs": "V Británii a v Evropě vzrostl výkon mezi lety 1965 a 1970/71 z 1,7 na 30 tun za hodinu práce. Pojištění mezi Austrálií a Evropou kleslo z 24 na 4 pence za tunu.",
-     "en": "In Britain and Europe output rose between 1965 and 1970/71 from 1.7 to 30 tons per hour of work. Insurance between Australia and Europe fell from 24 to 4 pence per ton."
+     "cs": "Rychlejší práce nebyla jediná úspora. Mezi Austrálií a Evropou kleslo pojištění nákladu z 24 na 4 pence za tunu, tedy na šestinu.",
+     "en": "Faster work was not the only saving. Between Australia and Europe, insurance for cargo fell from 24 to 4 pence a ton, to one sixth."
     }
    ],
    "zdroj": [
@@ -8650,8 +8668,8 @@
    },
    "p": [
     {
-     "cs": "McLean používal bedny dlouhé 33 stop, firma Matson 24. Mezinárodní organizace pro normy (ISO) přijala společné rozměry v roce 1964. O rohových dílech, za které se bedna chytá, se jednalo ještě v roce 1967.",
-     "en": "McLean used 33-foot boxes, the Matson company 24-foot ones. The International Organization for Standardization (ISO) adopted common sizes in 1964. The corner fittings by which a box is gripped were still being negotiated in 1967."
+     "cs": "McLean měl bedny dlouhé 33 stop (asi 10 metrů), firma Matson 24 stop (asi 7 metrů). Společné rozměry přijala Mezinárodní organizace pro normy (ISO). Tím ale spor neskončil. O rozích, za které jeřáb bednu chytá, se jednalo ještě v roce 1967.",
+     "en": "McLean’s boxes were 33 feet long (about 10 metres), those of the Matson company 24 feet (about 7 metres). The common sizes were adopted by the International Organization for Standardization (ISO). That did not end the argument. The corners by which a crane grabs the box were still being discussed in 1967."
     }
    ],
    "zdroj": [
@@ -8690,8 +8708,8 @@
    },
    "p": [
     {
-     "cs": "V 70. letech ceny lodní dopravy rostly spolu s cenou paliva a s přístavními poplatky. David Hummels proto odděluje, co způsobily kontejnery, a soudí, že náklady snižovaly, jen je přebilo zdražení. Úspora času se navíc v ceně za tunu vůbec neukáže.",
-     "en": "In the 1970s shipping prices rose along with fuel prices and port charges. David Hummels therefore separates out what containers did and concludes that they cut costs, but were outweighed by the rises. Time saved does not show up in the price per ton at all."
+     "cs": "Hummels proto odděluje dvě věci, které se děly zároveň: kolik ušetřily bedny a kolik přidalo dražší palivo. A připomíná výhodu, kterou v ceně za tunu neuvidíš. Zboží v kontejneru dorazí dřív.",
+     "en": "So Hummels separates two things that happened at the same time: how much the boxes saved and how much dearer fuel added. And he points out an advantage you will not see in the price per ton. Goods in a container arrive sooner."
     }
    ],
    "zdroj": [

@@ -19,6 +19,7 @@ except Exception: MAIL = False
 GC = GC if re.fullmatch(r'[a-z0-9-]{2,50}', GC or '') else ''
 POCET = f'''<script>(()=>{{const n=navigator;if(n.webdriver||n.globalPrivacyControl||n.doNotTrack==='1')return;try{{if(localStorage.getItem('spravce'))return}}catch{{}}let r='';try{{const u=new URL(document.referrer);if(u.host!==location.host)r=u.origin}}catch{{}}fetch('https://{GC}.goatcounter.com/count?p='+encodeURIComponent(location.pathname)+(r?'&r='+encodeURIComponent(r):'')+'&rnd='+Math.random().toString(36).slice(2),{{mode:'no-cors',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer'}}).catch(()=>{{}})}})()</script>''' if GC else ''
 OBB = dict(re.findall(r"'([^']+)':'(#[0-9a-f]{6})'", re.search(r'const OBB=\{(.*?)\}', open(K / 'index.html', encoding='utf-8').read())[1])) # barvy oborů jako v knihovně
+TM = re.search(r'<script>/\* vzhled podle.*?</script>', open(K / 'index.html', encoding='utf-8').read(), re.S)[0]
 STYL = re.search(r'href="((?:styl|vzhled)[^"]*\.css)"', open(K / 'index.html', encoding='utf-8').read())[1]
 PISMO = re.search(r'<style>(@font-face.*?)</style>', open(K / 'index.html', encoding='utf-8').read(), re.S)[1].replace('url(pisma/', 'url(/pisma/')
 def stranka(l, titul, popis, cesta, telo, obr='/og.jpg', druha=None, ld=None, typ='article'):
@@ -27,9 +28,9 @@ def stranka(l, titul, popis, cesta, telo, obr='/og.jpg', druha=None, ld=None, ty
 <title>{e(titul)}</title><meta name="description" content="{e(kratky(popis))}"><link rel="canonical" href="{WEB}{cesta}">
 {''.join(f'<link rel="alternate" hreflang="{h}" href="{WEB}{a}">' for h, a in (druha or []))}
 <meta property="og:site_name" content="Jaktože…?"><meta property="og:type" content="{typ}"><meta property="og:url" content="{WEB}{cesta}"><meta property="og:title" content="{e(titul)}"><meta property="og:description" content="{e(kratky(popis))}"><meta property="og:image" content="{WEB}{obr}"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/ikona-180.png" type="image/png"><link rel="apple-touch-icon" href="/ikona-180.png"><meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/ikona-180.png" type="image/png"><link rel="apple-touch-icon" href="/ikona-180.png"><meta name="theme-color" content="#fdfdfb">
 {f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}</script>' if ld else ''}
-<style>{PISMO}</style><link rel="stylesheet" href="/{STYL}"></head><body class="ctu">
+<style>{PISMO}</style>{TM}<link rel="stylesheet" href="/{STYL}"></head><body class="ctu">
 <header class="hl"><a class="zn" href="/" aria-label="Jaktože…?"><i>jak</i><i>to</i><i>že</i><b>…?</b></a><nav><a href="/lekce/{'en/' if l == 'en' else ''}">{T[l]['cely']}</a>{f'<a href="{druha[1 if l == "cs" else 0][1]}" hreflang="{"en" if l == "cs" else "cs"}">{T[l]["jiny"]}</a>' if druha else ''}</nav>
 <details class="smn"><summary aria-label="Menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14M5 12h14M5 16h14"/></svg></summary><div><a href="/">{T[l]['dnl']}</a><a href="/#temata">{T[l]['cely']}</a><a href="/#postup">{T[l]['vysl']}</a>{f'<a href="{druha[1 if l == "cs" else 0][1]}">{T[l]["jiny"]}</a>' if druha else ''}<a href="/#o">{T[l]['oweb']}</a></div></details></header>
 {telo}{POCET}
@@ -77,3 +78,4 @@ if VEN:
     for jm, h in (('title', f"Jaktože…? {w['titul']['cs']}"), ('description', kratky(w['uvod']['cs'])), ('image', f"{WEB}/lekce/{w['id']}/og.jpg" if (K / f"lekce/{w['id']}/og.jpg").exists() else f'{WEB}/og.jpg')):
         n = re.sub(rf'(<meta property="og:{jm}" content=")[^"]*', lambda m, h=h: m[1] + e(h), n, count=1)
     if n != i: (K / 'index.html').write_text(n, encoding='utf-8'); print('náhled hlavní stránky:', w['id'])
+import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import hledani; hledani.main() # hledání v celých textech

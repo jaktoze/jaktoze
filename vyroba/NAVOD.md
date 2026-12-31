@@ -31,7 +31,9 @@ Tohle si správce výslovně přál. Projdi to před nahráním bod po bodu.
 - [ ] **Jak to říct kamarádovi**: tři věty obyčejnou mluvou (`kratce`).
 - [ ] **Podrobněji**: 4 až 7 částí se zdroji, vzorce, 4 klíčová čísla, slovníček, aspoň 3 kreslené náčrtky a poslední část o tom, co se neví.
 - [ ] **Zkus si to**: bezpečný pokus ve třech nakreslených krocích.
-- [ ] Dvě videa a 3 až 5 článků, které opravdu existují.
+- [ ] Videa v obou jazycích: 1 až 2 česká (ukážou se v české verzi) a 1 až 2 anglická (ukážou se v anglické). K tomu 3 až 5 článků. Všechno musí opravdu existovat.
+- [ ] `dal.blizke`: 2 až 3 naše lekce, které s tématem souvisejí. Přidej novou lekci i k těm starším. Zbytek do tří web doplní hledáním na Googlu z `badej.temata`.
+- [ ] Podrobněji neopakuje článek (`python3 vyroba/opakovani.py <id>`) a rozumí mu i dvanáctileté dítě.
 - [ ] Česky i anglicky, nic není dvakrát, nikde vata.
 - [ ] Prohlédnuto na mobilu i na počítači, nahráno a ověřeno na živém webu.
 
@@ -59,8 +61,8 @@ Každý den v týdnu má svůj obor:
 
 1. Stáhni nejnovější stav projektu. Správce mění věci i přes web.
 2. **Zdroje.** Přednost mají studie, muzea, univerzity a původní dokumenty. Hledej i zdroj, který s hlavním výkladem nesouhlasí nebo ho omezuje, ten patří do Jiného pohledu (`pohledH`, `pohled`). Populární verze příběhů bývají nepřesné, ověř je v původním zdroji.
-3. **Text** do `lekce/<id>/lekce.json`, se `"styl":"skicak"`. Hlavní text musí pochopit každý napoprvé. Na konci jsou tři věty pro kamaráda (`kratce`) a sbalená vědecká verze (`hloubka`). Otázky (`otazky`, přesně pět, první možnost správná) jsou jen do PDF a prezentace.
-   Do řady dní se počítá dočtená lekce, kvíz na webu není.
+3. **Text** do `lekce/<id>/lekce.json`, se `"styl":"skicak"`. Hlavní text musí pochopit každý napoprvé. Na konci jsou tři věty pro kamaráda (`kratce`) a sbalená vědecká verze (`hloubka`). Otázky (`otazky`, přesně pět, první možnost správná) jsou v PDF, v prezentaci a v dobrovolném týdenním kvízu. Tam stojí bez článku, takže každá musí dávat smysl sama a odpověď na ni v lekci opravdu být.
+   Do řady dní se počítá dočtená lekce, kvíz ne.
 4. **Fakta znovu**, jako bys lekci nepsal. Co nejde doložit, oprav nebo vyhoď.
 5. **Kresby:** `nakres.kresba`, `badej.kresba` (3 kroky), `obr` nebo `graf` ke každému oddílu, `znak` a náčrtky k vědecké verzi (kapitola Náčrtky níž).
 6. **Podívej se na ně.** Bez prohlédnutí snímků lekce není hotová:
@@ -92,7 +94,7 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 - **Žádné vysvětlovací texty na webu.** Pod nadpis ani tlačítko nepiš větu, bez které se to obejde.
 - **Srozumitelnost je víc než stručnost.** Celá lekce má kolem 500 českých slov. Nic v ní ale není dvakrát a není v ní vata. Co ukáže nákres, to už text, příklad ani obrázek nezopakuje. Čtenář si v menu volí styl: rychlá, s animacemi, nebo článek. Poslední dva jsou jeden sloupec, obrázek a pod ním text, v článku jen kresby stojí.
 - Žádná vata, žádné pomlčky místo čárek, žádné „fascinující“. Krátké věty, odborné slovo hned vysvětlené v závorce.
-- U videí a článků ověř, že existují, a napiš jejich skutečný název. `jazyk` je cs, en, fr nebo de. Aspoň jedno video z YouTube.
+- U videí a článků ověř, že existují, a napiš jejich skutečný název. `jazyk` je cs, en, fr nebo de. Aspoň jedno video z YouTube. Česká videa hledej na YouTube, ČT edu a v archivu České televize. Když k tématu české není, nech jen anglická.
 - Citace ve `fakta` musí být doslova ze zdroje. Když ji nemáš, nech ji prázdnou, nic nevymýšlej.
 - Domácí pokus musí vyjít, být bezpečný a jít zvládnout sám do pěti minut.
 
@@ -107,13 +109,13 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 
 ## Když měníš samotný web
 
-- `index.html`, `vzhled.css` a soubory `.js` jsou zdroj. Po každé změně spusť `JAKTOZE=$PWD python3 vyroba/verze.py` a `JAKTOZE=$PWD python3 vyroba/stranky.py`. Soubory s otiskem v názvu (`platno-1a2b3c4d.js`, `styl-….css`) neupravuj, vznikají samy.
-- Vždycky vyzkoušej mobil (390 i 320 px) i počítač.
+- `index.html`, `vzhled.css` a soubory `.js` jsou zdroj. Po každé změně spusť `JAKTOZE=$PWD python3 vyroba/verze.py` a `JAKTOZE=$PWD python3 vyroba/stranky.py`. Tmavý vzhled (`tmavy.css`) se z `vzhled.css` počítá sám ve `vyroba/tmavy.py`, výjimky jsou tam dole v `RUCNE`. Kresby zůstávají na světlé kartě. Hledání v textech dělá `vyroba/hledani.py`. Čtení nahlas, týdenní kvíz, připomínka a stránka pro učitele jsou v `doplnky.js`, který se stáhne až po klepnutí. Soubory s otiskem v názvu (`platno-1a2b3c4d.js`, `styl-….css`) neupravuj, vznikají samy.
+- Vždycky vyzkoušej mobil (390 i 320 px) i počítač, světlý i tmavý vzhled, češtinu i angličtinu.
 - Klíče, hesla ani tokeny do projektu nikdy nepatří.
 
 ## Hotové vzory
 
-Ve složce `vyroba/pomucky/` je `spol.py` (společné zkratky a uložení lekce) a skripty, kterými vznikly hotové lekce. Nejnovější a úplný je `ledviny.py`, ostatní nemají všechny dnešní části. Zkopíruj ho, přepiš na nové téma a spusť. Pak projít kontroly podle postupu výše.
+Ve složce `vyroba/pomucky/` je `spol.py` (společné zkratky a uložení lekce) a skripty, kterými vznikly hotové lekce. Nejnovější a úplný je `ledviny.py`, ostatní nemají všechny dnešní části. Texty hotových lekcí jsou v `pribeh_1.py` až `pribeh_4.py`, části Podrobněji v `podrobne.py`, česká videa a blízké lekce ve `videa_a_blizka.py`. Když znovu spustíš skript starší lekce, spusť po něm i tyhle, jinak se vrátí staré znění. Zkopíruj ho, přepiš na nové téma a spusť. Pak projít kontroly podle postupu výše.
 
 ## Statistiky
 

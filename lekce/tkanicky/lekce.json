@@ -3605,8 +3605,8 @@
    },
    "p": [
     {
-     "cs": "Dopady uzel opakovaně stlačují a uvolňují, a tím v něm klesá tření. Setrvačnost konců a smyček přitom táhne proti sobě. Jakmile konce převáží, prodlouží se, jejich tah vzroste a děj se sám zrychluje.",
-     "en": "The impacts squeeze and release the knot again and again, which lowers the friction in it. Meanwhile the inertia of the ends and of the loops pull against each other. Once the ends win, they get longer, pull harder, and the process feeds itself."
+     "cs": "Na začátku vyhrává tření a nic nevidíš. Každý dopad ho ale o kousek oslabí. V jednu chvíli začne převažovat tah konců. Konec se prodlouží, táhne víc, zase se prodlouží, a už se to samo nezastaví.",
+     "en": "At first friction wins and you see nothing. But every landing weakens it a little. At some point the pull of the ends takes over. The end gets longer, pulls harder, gets longer again, and it no longer stops by itself."
     }
    ],
    "zdroj": [
@@ -3652,8 +3652,8 @@
    },
    "p": [
     {
-     "cs": "Samotné kývání nohou uzel nerozvázalo a samotné dupání také ne. Na kyvadle s nárazem a se závažím 3 gramy na každém konci povolil slabý uzel vždycky, pevný v 8 případech z 15. Náraz i tah konců tedy musí působit zároveň.",
-     "en": "Swinging the leg alone did not untie the knot, nor did stamping alone. On a pendulum with an impact and a 3-gram weight on each end, the weak knot failed every time and the strong one in 8 cases out of 15. So the impact and the pull of the ends must act together."
+     "cs": "Vědci to ověřili i na kyvadle, které umělo nohu jen napodobit. Když se kývalo a zároveň naráželo, uzly povolovaly. Náraz i tah konců tedy musí přijít spolu.",
+     "en": "The scientists also checked it on a pendulum that only imitated a leg. When it swung and struck at the same time, the knots gave way. So the impact and the pull of the ends have to come together."
     }
    ],
    "zdroj": [
@@ -3684,8 +3684,8 @@
    },
    "p": [
     {
-     "cs": "Pevná mašle je v základu ambulantní spojka: druhý uzlík je stočený opačně než první. Slabá odpovídá babskému uzlu, kde jsou oba stočené stejně. Ten se pod zatížením kroutí.",
-     "en": "A strong bow is basically a reef knot: the second half-knot is twisted the opposite way to the first. A weak one matches a granny knot, where both are twisted the same way. That one turns under load."
+     "cs": "Uzly mají i jména. Pevná mašle je v základu ambulantní uzel, který možná znáš z kurzu první pomoci. Ta slabá odpovídá babskému uzlu.",
+     "en": "The knots have names. The strong bow is basically a reef knot, which you may know from a first-aid course. The weak one corresponds to a granny knot."
     }
    ],
    "zdroj": [
@@ -3816,8 +3816,8 @@
    },
    "p": [
     {
-     "cs": "Nemá model, který by předpověděl, kdy uzel povolí, a nezkoumala vliv materiálu. Autoři ji berou jako první krok i k dalším zauzleným věcem, třeba k vláknům DNA.",
-     "en": "It has no model to predict when a knot will fail, and it did not examine the material. The authors see it as a first step towards other knotted things too, such as strands of DNA."
+     "cs": "Autoři doufají, že jim tkaničky pomohou porozumět i jiným zauzleným věcem, třeba vláknům DNA (molekuly, ve které je zapsaná dědičná informace). Zatím ale nemají vzorec, který by řekl, kdy uzel povolí.",
+     "en": "The authors hope that shoelaces will help them understand other knotted things, such as strands of DNA (the molecule that stores inherited information). But they have no formula yet that says when a knot will give way."
     }
    ],
    "zdroj": [
@@ -5285,6 +5285,13 @@
      "cs": "Tři minuty o tom, jak změnit jeden pohyb a zavázat si boty líp.",
      "en": "Three minutes on changing one move to tie your shoes better."
     }
+   },
+   {
+    "nazev": "Jak zavázat tkaničky, které se nerozvážou",
+    "url": "https://www.youtube.com/watch?v=VL0rxRRFubg",
+    "jazyk": "cs",
+    "kanal": "StyleMate",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -5315,6 +5322,10 @@
      "en": "A shorter article that includes the view of another scientist."
     }
    }
+  ],
+  "blizke": [
+   "letadlo",
+   "vterinovka"
   ]
  },
  "fakta": [

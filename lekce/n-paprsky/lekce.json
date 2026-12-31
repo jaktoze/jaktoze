@@ -2974,8 +2974,8 @@
    },
    "p": [
     {
-     "cs": "Souhrn 16 studií s 2 854 pacienty porovnal hodnotitele, kteří věděli, kdo dostal léčbu, s těmi, kteří to nevěděli. Ti první nadhodnotili účinek v průměru o 68 procent. Proto se pokusy dělají zaslepené.",
-     "en": "A review of 16 trials with 2,854 patients compared assessors who knew who had been treated with those who did not. The former overstated the effect by 68 percent on average. That is why trials are blinded."
+     "cs": "Jak velký je rozdíl 68 procent? Když ten, kdo nic neví, vidí zlepšení o 10 bodů, ten druhý jich v průměru vidí skoro 17. Studie zahrnovaly 2 854 pacientů. Pokusům, kde se hodnotitel nesmí nic dozvědět, se říká zaslepené.",
+     "en": "How big is a difference of 68 per cent? If the person who knows nothing sees an improvement of 10 points, the other sees almost 17 on average. The studies covered 2,854 patients. Trials in which the assessor must not know anything are called blinded."
     }
    ],
    "zdroj": [
@@ -3115,8 +3115,8 @@
    },
    "p": [
     {
-     "cs": "V zatemněné laboratoři strávil přes tři hodiny. Nejdřív vyndal hliníkový hranol, který měl paprsky rozdělit do několika svazků, a polohy proužků se podle pozorovatelů nezměnily. Pak vyměnil kovový pilník za kus dřeva stejného tvaru. Jas prý kolísal dál.",
-     "en": "He spent over three hours in the darkened laboratory. First he removed the aluminium prism that was meant to split the rays into several beams, and according to the observers the lines stayed put. Then he swapped a metal file for a piece of wood of the same shape. The brightness supposedly kept changing."
+     "cs": "Wood strávil v zatemněné laboratoři přes tři hodiny. I bez hranolu hlásili pozorovatelé proužky na stejných místech jako předtím. A když měli před sebou místo pilníku kus dřeva stejného tvaru, jas prý kolísal dál.",
+     "en": "Wood spent over three hours in the darkened laboratory. Even without the prism the observers reported the strips in the same places as before. And when they had a piece of wood of the same shape instead of the file, the brightness supposedly kept changing."
     }
    ],
    "zdroj": [
@@ -3149,8 +3149,8 @@
    },
    "p": [
     {
-     "cs": "Neviděli je Kelvin, Crookes, Lummer ani Rubens. Robert Wood napsal svůj dopis 22. září 1904 a Nature ho vydal o týden později. Blondlot paprskům věřil ještě v roce 1926.",
-     "en": "Kelvin, Crookes, Lummer and Rubens did not see them. Robert Wood wrote his letter on 22 September 1904 and Nature printed it a week later. Blondlot still believed in the rays in 1926."
+     "cs": "Kromě Kelvina paprsky neviděli ani Crookes, Lummer a Rubens, a to byli uznávaní fyzici. Wood napsal svůj dopis 22. září 1904 a Nature ho vydal o pouhý týden později.",
+     "en": "Besides Kelvin, the rays were not seen by Crookes, Lummer or Rubens, all respected physicists. Wood wrote his letter on 22 September 1904, and Nature published it just a week later."
     }
    ],
    "zdroj": [
@@ -3198,8 +3198,8 @@
    },
    "p": [
     {
-     "cs": "Podvod se neprokázal. Podle jednoho výkladu Blondlota mátl asistent, který mu všechno potvrzoval. Vypráví se i to, že asistent hlásil zmizení paprsků, když si jen myslel, že Wood hranol bere. Jak moc se na omylu podepsala národní hrdost, měřit nejde.",
-     "en": "No fraud was proven. One account says Blondlot was misled by an assistant who confirmed everything. It is also told that the assistant reported the rays gone when he merely thought Wood was taking the prism. How much national pride added to the error cannot be measured."
+     "cs": "Vypráví se, že asistent jednou hlásil zmizení paprsků, když si jen myslel, že Wood hranol bere. Často se zmiňuje i národní hrdost. Jak moc se na omylu podepsala, ale změřit nejde.",
+     "en": "The story goes that the assistant once reported the rays gone when he merely thought Wood was taking the prism. National pride is often mentioned too. But how much it had to do with the mistake cannot be measured."
     }
    ],
    "zdroj": [
@@ -4105,6 +4105,11 @@
      "en": "The study on how expectations change drug ratings."
     }
    }
+  ],
+  "blizke": [
+   "slepa-skvrna",
+   "vterinovka",
+   "vredy"
   ]
  },
  "fakta": [

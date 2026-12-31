@@ -2547,8 +2547,8 @@
    },
    "p": [
     {
-     "cs": "Klamu se říká chronostáze. Číslice připadala lidem jako sekunda při 880 milisekundách po skoku o 22 stupňů a při 811 po skoku o 55. Skoky trvaly asi 72 a 139 milisekund. Začátek pohledu kladli lidé asi 50 milisekund před pohyb očí.",
-     "en": "The illusion is called chronostasis. The digit felt like one second at 880 milliseconds after a 22-degree jump and at 811 after a 55-degree one. The jumps took about 72 and 139 milliseconds. People placed the start of the gaze about 50 milliseconds before the eyes moved."
+     "cs": "Klamu se odborně říká chronostáze, tedy zastavení času. Menší skok očí měřil 22 stupňů a trval asi 72 tisícin sekundy, velký 55 stupňů a 139 tisícin. Lidé měli pocit, že se na číslici dívali už asi 50 tisícin sekundy předtím, než oči vůbec vyrazily.",
+     "en": "The illusion is called chronostasis, the standing still of time. The smaller eye jump covered 22 degrees and took about 72 thousandths of a second, the big one 55 degrees and 139 thousandths. People felt they had been looking at the digit since about 50 thousandths of a second before their eyes even set off."
     }
    ],
    "zdroj": [
@@ -2608,8 +2608,8 @@
    },
    "p": [
     {
-     "cs": "V pokusu s 22 lidmi se počítadlo během skoku očí někdy posunulo. Když si toho lidé všimli, klam zmizel. Nevznikl ani tehdy, když oči stály a počítadlo přijelo k nim. Mozek tedy obraz natáhne jen při vlastním pohybu a jen u věci, kterou považuje za nehybnou.",
-     "en": "In an experiment with 22 people the counter sometimes shifted during the eye jump. When people noticed, the illusion disappeared. Nor did it arise when the eyes stayed still and the counter moved to them. So the brain stretches the image only for its own movement and only for a thing it takes to be still."
+     "cs": "Pokus dělalo 22 lidí. Počítadlo se posunulo přesně ve chvíli, kdy oči letěly, takže ten pohyb nikdo přímo neviděl. Kdo si pak všiml, že je počítadlo jinde, tomu klam zmizel. Mozek nejspíš přestal věřit, že tam ta věc byla celou dobu.",
+     "en": "Twenty-two people took part. The counter moved exactly while their eyes were in flight, so nobody saw the movement itself. For those who then noticed that the counter was somewhere else, the illusion vanished. The brain probably stopped believing that the thing had been there all along."
     }
    ],
    "zdroj": [
@@ -2660,8 +2660,8 @@
    },
    "p": [
     {
-     "cs": "Při rychlém pohybu očí (sakádě) je vnímání oslabené. Část oslabení začíná už v sítnici, přesný mechanismus je ale sporný. Úplně se vidění nevypne.",
-     "en": "During a fast eye movement (a saccade) perception is weakened. Part of this starts in the retina already, though the exact mechanism is disputed. Vision does not switch off completely."
+     "cs": "Rychlému skoku očí se říká sakáda. Vidění při něm zeslábne, zčásti už v samotném oku. Jak přesně se to děje, se vědci přou. Úplně se ale nevypne.",
+     "en": "A quick jump of the eyes is called a saccade. Sight weakens during it, partly in the eye itself. Exactly how this happens is disputed. But it does not switch off completely."
     }
    ],
    "zdroj": [
@@ -2677,8 +2677,8 @@
    },
    "p": [
     {
-     "cs": "Klam nezměnilo, když lidé přesunuli pozornost předem. Nevysvětlí ho ani zrychlené vnitřní hodiny: je stejně velký bez ohledu na to, jak dlouho číslice svítí.",
-     "en": "Moving attention in advance did not change the illusion. A faster internal clock does not explain it either: the effect is the same size no matter how long the digit is shown."
+     "cs": "Vědci zkusili i jiná vysvětlení. Není to tím, že bys na hodiny předem soustředil pozornost. A není to ani tím, že by se ti na chvíli zrychlily vnitřní hodiny. Klam je totiž stejně velký, ať číslice svítí krátce, nebo dlouho.",
+     "en": "The scientists tried other explanations too. It is not because you focus your attention on the clock in advance. And it is not because your inner clock speeds up for a moment. The illusion is the same size whether the digit is lit briefly or for long."
     }
    ],
    "zdroj": [
@@ -2694,8 +2694,8 @@
    },
    "p": [
     {
-     "cs": "Podobné natažení času vědci popsali i u sluchu a u doteku ruky. To mluví pro obecnější pravidlo: když se smysl přesune na nový cíl, mozek si čas přesunu přičte k tomu, co našel na konci.",
-     "en": "A similar stretching of time has been described in hearing and in touch. That points to a more general rule: when a sense moves to a new target, the brain adds the time of the move to whatever it found at the end."
+     "cs": "Proč by se to dělo i u sluchu? Mozek se možná řídí stejným pravidlem pokaždé, když se přesune k něčemu novému. Čas, který mu přesun zabral, připočte k tomu, co našel na konci.",
+     "en": "Why would it happen in hearing too? Perhaps the brain follows the same rule whenever it moves on to something new. It adds the time the move took to whatever it found at the end."
     }
    ],
    "zdroj": [
@@ -2711,8 +2711,8 @@
    },
    "p": [
     {
-     "cs": "David Melcher s kolegy pouštěl lidem po skoku očí tón. Skok kladli o něco dřív, tón zase později, než opravdu zazněl. Pouhý posun začátku to nevysvětlí. Měření mělo 14 lidí.",
-     "en": "David Melcher and colleagues played people a tone after the eye jump. People placed the jump a little earlier and the tone later than it really came. A shifted start alone does not explain that. The study had 14 people."
+     "cs": "Proč ten tón vadí? Kdyby se jen posunul začátek pohledu, museli by lidé tón slyšet ve správnou chvíli. Oni ho ale slyšeli později. Původní vysvětlení tedy možná není úplné.",
+     "en": "Why does the tone matter? If only the start of the look were shifted, people should hear the tone at the right moment. But they heard it later. So the original explanation may not be complete."
     }
    ],
    "zdroj": [
@@ -4056,6 +4056,13 @@
      "cs": "Ani ne dvouminutové video bostonského muzea vědy o stejném klamu.",
      "en": "A video under two minutes from the science museum in Boston about the same illusion."
     }
+   },
+   {
+    "nazev": "Jak mozek zpracovává zrakové podněty",
+    "url": "https://www.youtube.com/watch?v=qlq7aRdfpck",
+    "jazyk": "cs",
+    "kanal": "Akademie věd České republiky",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -4104,6 +4111,10 @@
      "en": "A newer study that offers a different explanation."
     }
    }
+  ],
+  "blizke": [
+   "slepa-skvrna",
+   "n-paprsky"
   ]
  },
  "fakta": [

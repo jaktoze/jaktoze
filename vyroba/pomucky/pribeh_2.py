@@ -27,8 +27,8 @@ p=[("V březnu 1837 stálo před soudem pět lidí. Bratři se ke všemu přizna
    ("Nový zákon vznikl hned 2. května 1837. Za posílání signálů bez povolení od té doby hrozil měsíc až rok vězení.",
     "A new law was passed as early as 2 May 1837. From then on, sending signals without permission could bring a month to a year in prison.")])
 N['dira-v-oceanu'] = dict(
-k=[("Představ si moře úplně klidné, bez vln a bez přílivu. Čekal bys, že hladina bude všude stejně vysoko. Není. Jižně od Indie leží asi o sto metrů níž, než by odpovídalo hladkému tvaru Země. To místo je skoro tak velké jako celá Indie.",
-    "Imagine the sea perfectly calm, with no waves and no tides. You would expect the surface to be equally high everywhere. It is not. South of India it lies about a hundred metres lower than the smooth shape of the Earth would suggest. The place is almost as big as India itself."),
+k=[("Představ si moře úplně klidné, bez vln a bez přílivu. Čekal bys, že hladina bude všude stejně vysoko. Není. Jižně od Indie je v něm obrovská prohlubeň, skoro tak velká jako celá Indie. Tmavý kruh na mapě ukazuje, kde ji hledat.",
+    "Imagine the sea perfectly calm, with no waves and no tides. You would expect the surface to be equally high everywhere. It is not. South of India there is a huge dip in it, almost as big as India itself. The dark circle on the map shows where to look."),
    ("Proč by voda někde ležela níž? Nejdřív se podívej, co ji drží na místě. Země ji přitahuje, stejně jako přitahuje tebe. Kde je pod mořem všude stejně těžká hornina, tam táhne všude stejně. Voda nemá proč někam téct a hladina je rovná.",
     "Why would water lie lower somewhere? First look at what holds it in place. The Earth pulls on it, just as it pulls on you. Where the rock under the sea is equally heavy everywhere, it pulls equally everywhere. The water has no reason to flow anywhere, and the surface is level."),
    ("Jenže Země není uvnitř všude stejná. Pod tímhle místem je hornina lehčí a lehčí věci přitahují slaběji. Okolí, které táhne silněji, si proto část vody stáhlo k sobě. Uprostřed jí ubylo, a hladina je tam níž. Na obrázku je to hodně přehnané.",

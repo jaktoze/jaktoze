@@ -4501,6 +4501,10 @@
      "en": "The original study behind the measurement beyond Pluto, with a table of every light source subtracted."
     }
    }
+  ],
+  "blizke": [
+   "slunce-kompost",
+   "n-paprsky"
   ]
  },
  "fakta": [
@@ -4829,8 +4833,8 @@
    },
    "p": [
     {
-     "cs": "Ve slupce ve vzdálenosti r je hvězd úměrně r² a každá svítí úměrně 1/r². Příspěvek slupky proto na vzdálenosti nezávisí. Součet neroste do nekonečna, protože se hvězdy zakrývají. Obloha by skončila s jasem povrchu hvězdy.",
-     "en": "A shell at distance r holds stars in proportion to r², and each shines in proportion to 1/r². So the contribution of a shell does not depend on distance. The sum does not grow to infinity, because stars hide one another. The sky would end up as bright as the surface of a star."
+     "cs": "Astronomové si vesmír v duchu rozdělí na tenké slupky jako cibuli. Ve slupce dvakrát dál je hvězd čtyřikrát víc a každá svítí čtyřikrát slaběji. Vzdálenost r se proto ve vzorci vykrátí. Obloha by ale nesvítila nekonečně, protože se hvězdy navzájem zakrývají. Byla by jasná jako povrch hvězdy.",
+     "en": "In their minds astronomers split the universe into thin shells, like an onion. A shell twice as far away has four times as many stars, each four times fainter. So the distance r cancels out in the formula. But the sky would not be infinitely bright, because stars hide one another. It would be as bright as the surface of a star."
     }
    ],
    "zdroj": [
@@ -5239,8 +5243,8 @@
    },
    "p": [
     {
-     "cs": "Je to stejné jako v lese: průměrná vzdálenost, než pohled narazí na překážku, je převrácená hodnota počtu překážek na objem krát jejich plochy. Hvězdy jsou malé a řídké. Podle hrubého odhadu by pohled musel dosáhnout přes bilionkrát dál, než kam vidíme.",
-     "en": "It is the same as in a forest: the average distance before a line of sight hits something is one over the number of obstacles per volume times their area. Stars are small and sparse. By a rough estimate the view would have to reach over a trillion times further than we can see."
+     "cs": "Jak daleko bys musel vidět, aby každý pohled skončil na nějaké hvězdě? Hvězdy jsou malé a daleko od sebe. Podle hrubého odhadu bys musel dohlédnout přes bilionkrát dál, než kam vidíme.",
+     "en": "How far would you have to see for every glance to end on a star? Stars are small and far apart. By a rough estimate you would have to see more than a trillion times further than we can."
     }
    ],
    "zdroj": [
@@ -5257,8 +5261,8 @@
    },
    "p": [
     {
-     "cs": "Vesmír je starý asi 13,8 miliardy let a hvězdy svítí jen omezenou dobu. Lord Kelvin se k tomuhle vysvětlení dostal v roce 1901, Edward Harrison ho v roce 1964 dotáhl: rozhoduje konečné stáří hvězd.",
-     "en": "The universe is about 13.8 billion years old and stars shine only for a limited time. Lord Kelvin reached this explanation in 1901, and Edward Harrison completed it in 1964: what decides is the finite age of the stars."
+     "cs": "K tomuhle vysvětlení se v roce 1901 dostal lord Kelvin. V roce 1964 ho dotáhl Edward Harrison: i kdyby byl vesmír nekonečný, hvězdy nesvítí dost dlouho, aby oblohu zaplnily.",
+     "en": "Lord Kelvin arrived at this explanation in 1901. In 1964 Edward Harrison completed it: even if the universe were infinite, the stars have not been shining long enough to fill the sky."
     }
    ],
    "zdroj": [
@@ -5273,8 +5277,8 @@
    },
    "p": [
     {
-     "cs": "Světlo galaxií zeslabí rozpínání jen dvakrát až třikrát. Podstatné je u reliktního záření. To vzniklo asi 380 000 let po počátku při teplotě kolem 3 000 kelvinů a dnes má 2,7 kelvinu.",
-     "en": "Expansion dims the light of galaxies only two to three times. It matters for the cosmic microwave background. That arose about 380,000 years after the beginning at around 3,000 kelvins and today is at 2.7 kelvins."
+     "cs": "Vesmír se rozpíná a světlo se cestou natahuje a slábne. U galaxií je to jen dvakrát až třikrát. U té nejstarší záře (říká se jí reliktní záření) je to mnohem víc. Na začátku měla teplotu kolem 3 000 kelvinů, tedy asi 2 700 °C. Dnes má jen 2,7 kelvinu, skoro nejnižší možnou.",
+     "en": "The universe is expanding, and light is stretched and weakened on the way. For galaxies this is only by a factor of two or three. For the oldest glow (called relic radiation) it is far more. At first its temperature was around 3,000 kelvin, about 2,700 °C. Today it is just 2.7 kelvin, almost the lowest possible."
     }
    ],
    "zdroj": [
@@ -5315,8 +5319,8 @@
    },
    "p": [
     {
-     "cs": "Sonda New Horizons fotila 15 míst na obloze ze vzdálenosti 57 astronomických jednotek od Slunce. Astronomové zakryli známé zdroje. Zbylé světlo zhruba odpovídá tomu, co mají vyzařovat vzdálené galaxie.",
-     "en": "The New Horizons probe photographed 15 patches of sky from 57 astronomical units from the Sun. Astronomers masked the known sources. The light left over roughly matches what distant galaxies should give off."
+     "cs": "New Horizons fotila 15 míst na obloze a byla přitom od Slunce 57krát dál než Země. Astronomové z fotek odečetli všechny známé zdroje světla. To, co zbylo, zhruba odpovídá světlu dalekých galaxií.",
+     "en": "New Horizons photographed 15 patches of sky while it was 57 times further from the Sun than the Earth is. Astronomers subtracted all the known sources of light. What was left roughly matches the light of distant galaxies."
     }
    ],
    "zdroj": [
@@ -5331,8 +5335,8 @@
    },
    "p": [
     {
-     "cs": "Johannes Kepler o tmavé obloze psal už v roce 1610 a bral ji jako důkaz, že vesmír není nekonečný. Vrstvy hvězd použil začátkem 18. století Edmond Halley. Že prach nepomůže, protože by se sám rozzářil, namítl John Herschel.",
-     "en": "Johannes Kepler wrote about the dark sky as early as 1610 and took it as a sign that the universe is not infinite. Edmond Halley used shells of stars in the early 18th century. John Herschel objected that dust would not help, because it would start to glow itself."
+     "cs": "Kepler bral tmavou oblohu jako důkaz, že vesmír není nekonečný. Vrstvy hvězd použil začátkem 18. století Edmond Halley, po kterém se jmenuje kometa. A že prach nepomůže, namítl John Herschel.",
+     "en": "Kepler took the dark sky as proof that the universe is not infinite. Edmond Halley, after whom the comet is named, used layers of stars in the early 18th century. And it was John Herschel who objected that dust does not help."
     }
    ],
    "zdroj": [

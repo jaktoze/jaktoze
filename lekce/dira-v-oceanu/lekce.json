@@ -2224,8 +2224,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Představ si moře úplně klidné, bez vln a bez přílivu. Čekal bys, že hladina bude všude stejně vysoko. Není. Jižně od Indie leží asi o sto metrů níž, než by odpovídalo hladkému tvaru Země. To místo je skoro tak velké jako celá Indie.",
-     "en": "Imagine the sea perfectly calm, with no waves and no tides. You would expect the surface to be equally high everywhere. It is not. South of India it lies about a hundred metres lower than the smooth shape of the Earth would suggest. The place is almost as big as India itself."
+     "cs": "Představ si moře úplně klidné, bez vln a bez přílivu. Čekal bys, že hladina bude všude stejně vysoko. Není. Jižně od Indie je v něm obrovská prohlubeň, skoro tak velká jako celá Indie. Tmavý kruh na mapě ukazuje, kde ji hledat.",
+     "en": "Imagine the sea perfectly calm, with no waves and no tides. You would expect the surface to be equally high everywhere. It is not. South of India there is a huge dip in it, almost as big as India itself. The dark circle on the map shows where to look."
     },
     "lenoch": {
      "cs": "Jižně od Indie je hladina asi o sto metrů níž.",
@@ -3927,6 +3927,13 @@
      "cs": "Krátké kreslené video o tom, co vlastně znamená hladina moře.",
      "en": "A short drawn video on what sea level really means."
     }
+   },
+   {
+    "nazev": "Tvar a rozměry Země",
+    "url": "https://www.youtube.com/watch?v=YzUqgGulWCA",
+    "jazyk": "cs",
+    "kanal": "Olga Gardašová",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -3966,6 +3973,10 @@
      "en": "Why the dip near Antarctica wins in another comparison."
     }
    }
+  ],
+  "blizke": [
+   "priliv",
+   "casiquiare"
   ]
  },
  "fakta": [
@@ -4058,8 +4069,8 @@
    },
    "p": [
     {
-     "cs": "Tvaru klidného moře se říká geoid. Je to plocha, na které má gravitační potenciál (včetně odstředivého) všude stejnou hodnotu, a tíže je na ni kolmá. Porovnává se s hladkým elipsoidem. Odchylky jdou od plus 85 do minus 106 metrů. Proudy, vítr, teplota a slanost přidají nejvýš metr nebo dva.",
-     "en": "The shape of a calm sea is called the geoid. On this surface the gravity potential, including the centrifugal part, is the same everywhere and gravity is perpendicular to it. It is compared with a smooth ellipsoid. Differences run from plus 85 to minus 106 metres. Currents, wind, temperature and salinity add a metre or two at most."
+     "cs": "Tvaru klidného moře se říká geoid. Porovnává se s hladkým, trochu zploštělým míčem, kterému se říká elipsoid. Nejvýš je moře 85 metrů nad ním, nejníž 106 metrů pod ním, a to právě u Indie. Vítr, proudy a teplota k tomu přidají nejvýš metr nebo dva.",
+     "en": "The shape of a calm sea is called the geoid. It is compared with a smooth, slightly flattened ball called an ellipsoid. At its highest the sea is 85 metres above it, at its lowest 106 metres below, and that is right by India. Wind, currents and temperature add a metre or two at most."
     }
    ],
    "zdroj": "https://courses.ems.psu.edu/geog862/node/1820",
@@ -4106,8 +4117,8 @@
    },
    "p": [
     {
-     "cs": "Družicový výškoměr pošle radarový puls a změří čas do návratu. O 106 metrů nižší hladina prodlouží cestu tam a zpět asi o 0,7 mikrosekundy. Mapa geoidu od NASA vznikla z víc než miliardy měření, která za 15 let nasbíralo 19 družic.",
-     "en": "A satellite altimeter sends a radar pulse and times its return. A surface 106 metres lower makes the round trip about 0.7 microseconds longer. NASA’s map of the geoid was built from over a billion measurements gathered by 19 satellites in 15 years."
+     "cs": "O 106 metrů nižší hladina prodlouží cestu signálu tam a zpátky jen asi o 0,7 mikrosekundy (miliontiny sekundy). Družice to přesto pozná. Mapu hladiny pro NASA nasbíralo 19 družic za 15 let a měřily víc než miliardkrát.",
+     "en": "A surface 106 metres lower lengthens the signal’s trip there and back by only about 0.7 microseconds (millionths of a second). The satellite can still tell. For NASA’s map of the sea surface, 19 satellites took more than a billion measurements over 15 years."
     }
    ],
    "zdroj": [
@@ -4410,8 +4421,8 @@
    },
    "p": [
     {
-     "cs": "Nad podmořskou horou vysokou několik kilometrů je hladina o pár metrů výš. Z drobných hrbolů proto jde odhadnout tvar dna. Lodě se sonarem ho v době vzniku těchto map proměřily jen z několika procent.",
-     "en": "Over an undersea mountain several kilometres high the surface is a few metres higher. So the shape of the sea floor can be estimated from small bumps. When these maps were made, ships with sonar had surveyed only a few percent of it."
+     "cs": "Proč se dno nezměří rovnou z lodí? Loď naráz projede jen úzký pruh a oceán je obrovský. Když tyhle mapy vznikaly, měly lodě proměřených jen několik procent dna. Zbytek se odhaduje podle drobných hrbolků na hladině.",
+     "en": "Why not measure the seabed straight from ships? A ship covers only a narrow strip at a time, and the ocean is huge. When these maps were made, ships had surveyed only a few per cent of the seabed. The rest is estimated from small bumps on the surface."
     }
    ],
    "zdroj": [
@@ -4836,8 +4847,8 @@
    },
    "p": [
     {
-     "cs": "Pal a Ghoshová spustili 19 simulací proudění v plášti od doby před 140 miliony let. Šest z nich dalo prohlubeň podobnou skutečné. Ve všech šesti stoupala horká hornina od okraje obří horké oblasti pod Afrikou. Tu narušily desky dna zaniklého oceánu Tethys, které klesly až na dno pláště. Dnešní tvar vychází asi 20 milionů let starý.",
-     "en": "Pal and Ghosh ran 19 simulations of mantle flow starting 140 million years ago. Six produced a low similar to the real one. In all six, hot rock rose from the edge of a giant hot region under Africa. It had been disturbed by slabs of the vanished Tethys Ocean that sank to the bottom of the mantle. The present shape comes out about 20 million years old."
+     "cs": "Z devatenácti pokusů v počítači vyšla podobně nízká hladina šestkrát. Pokaždé stoupala horká hornina od okraje obří horké oblasti pod Afrikou. Narušily ji zbytky dna zaniklého oceánu Tethys, které klesly hluboko do Země. Dnešní tvar je podle výpočtu starý asi 20 milionů let.",
+     "en": "Out of nineteen computer runs a similarly low sea came out six times. Each time hot rock rose from the edge of a giant hot region under Africa. It had been disturbed by remains of the floor of a vanished ocean, the Tethys, which sank deep into the Earth. By this calculation today’s shape is about 20 million years old."
     }
    ],
    "zdroj": "https://iisc.ac.in/unraveling-the-mystery-behind-the-earths-lowest-geoid-anomaly-in-the-indian-ocean/",
@@ -4864,8 +4875,8 @@
    },
    "p": [
     {
-     "cs": "Geofyzik Petar Glišović a jeho tým srovnali geoid s jiným modelem Země a nejhlubší prohlubeň jim vyšla u Antarktidy. Gravitace je přitom pořád stejná, změnila se jen plocha, od které se měří.",
-     "en": "The geophysicist Petar Glišović and his team compared the geoid with a different model of the Earth, and the deepest low came out near Antarctica. Gravity is the same, only the reference surface changed."
+     "cs": "Je to u Indie opravdu nejhlubší místo na světě? Záleží, s čím moře porovnáš. Petar Glišović a jeho tým vzali jiný model Země a nejhlubší místo jim vyšlo u Antarktidy. Moře se nezměnilo, jen se začalo měřit od něčeho jiného.",
+     "en": "Is the place by India really the deepest in the world? It depends what you compare the sea with. Petar Glišović and his team used a different model of the Earth, and for them the deepest place was near Antarctica. The sea did not change, they just measured from something else."
     }
    ],
    "zdroj": "https://eos.org/articles/scientists-remap-earths-gravity",
@@ -4878,8 +4889,8 @@
    },
    "p": [
     {
-     "cs": "Vypočtený geoid se se skutečným shoduje asi z 80 procent. Starší práce vysvětlují prohlubeň lehčí hmotou ve svrchním plášti spolu s těžší ve spodním.",
-     "en": "The computed geoid matches the real one at about 80 percent. Earlier work explains the low by lighter material in the upper mantle together with denser material in the lower mantle."
+     "cs": "Vypočítaný tvar moře se se skutečným shoduje asi z 80 procent, takže něco pořád chybí. Starší práce to vysvětlují jinak: lehčí hornina má být výš a těžší hlouběji pod ní.",
+     "en": "The calculated shape of the sea matches the real one to about 80 per cent, so something is still missing. Older studies explain it differently: lighter rock higher up, with heavier rock deeper below."
     }
    ],
    "zdroj": [

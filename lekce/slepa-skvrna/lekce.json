@@ -3205,6 +3205,20 @@
      "cs": "Animace ukazuje vývoj oka od skvrny citlivé na světlo u jednobuněčných tvorů po oko s čočkou. Zmíní i slepou skvrnu a oči hlavonožců.",
      "en": "The animation follows the eye from the light-sensitive spot of single-celled organisms to an eye with a lens. It also mentions the blind spot and cephalopod eyes."
     }
+   },
+   {
+    "nazev": "Zrak (i s pokusem na slepou skvrnu)",
+    "url": "https://edu.ceskatelevize.cz/video/3151-zrak",
+    "jazyk": "cs",
+    "kanal": "ČT edu",
+    "delka": ""
+   },
+   {
+    "nazev": "ZRAK - Anatomie oka",
+    "url": "https://www.youtube.com/watch?v=_NoahJke1LI",
+    "jazyk": "cs",
+    "kanal": "Učím se s Týnuš",
+    "delka": ""
    }
   ],
   "cteni": [
@@ -3253,6 +3267,10 @@
      "en": "Why a reversed retina need not be a mistake. The page has a free abstract and a link to the manuscript as a PDF."
     }
    }
+  ],
+  "blizke": [
+   "vterinovka",
+   "n-paprsky"
   ]
  },
  "fakta": [
@@ -3626,8 +3644,8 @@
    },
    "p": [
     {
-     "cs": "Střed slepé skvrny leží asi 15 až 16 stupňů na vnější straně zorného pole. Měří zhruba 5 krát 7 stupňů, studie se v průměrech liší. Odpovídá místu, kudy odchází zrakový nerv. Ten má v průměru 1,02 milionu vláken.",
-     "en": "The centre of the blind spot lies about 15 to 16 degrees out in the visual field. It measures roughly 5 by 7 degrees, though studies differ. It matches the place where the optic nerve leaves the eye. The nerve has 1.02 million fibres on average."
+     "cs": "Lékaři měří, co vidíš, ve stupních. Střed slepé skvrny leží asi 15 až 16 stupňů od místa, na které se díváš, směrem ke spánku. Velká je zhruba 5 krát 7 stupňů. U každého člověka je to trochu jinak.",
+     "en": "Doctors measure what you see in degrees. The centre of the blind spot lies about 15 to 16 degrees from where you are looking, towards your temple. It is roughly 5 by 7 degrees across. It differs a little from person to person."
     }
    ],
    "zdroj": [
@@ -3773,8 +3791,8 @@
    },
    "p": [
     {
-     "cs": "V lidské sítnici leží tyčinky a čípky vzadu a gangliové buňky vpředu. Oko obratlovců totiž vzniká z výběžku mozku. U hlavonožců vzniká sítnice ze ztluštělého povrchu těla, světločivné buňky míří ke světlu a slepá skvrna chybí.",
-     "en": "In the human retina the rods and cones sit at the back and the ganglion cells in front. That is because the vertebrate eye grows out of the brain. In cephalopods the retina forms from thickened body surface, the light-sensitive cells face the light and there is no blind spot."
+     "cs": "Proč má lidské oko dráty vpředu? Záleží na tom, z čeho vzniká. U zvířat s páteří vyroste oko z mozku jako výběžek. U chobotnic a jejich příbuzných vzniká z povrchu těla, a buňky proto míří rovnou ke světlu.",
+     "en": "Why does the human eye have its wires in front? It depends on what the eye grows from. In animals with a backbone it grows out of the brain. In octopuses and their relatives it forms from the surface of the body, so the cells point straight at the light."
     }
    ],
    "zdroj": [
@@ -3920,8 +3938,8 @@
    },
    "p": [
     {
-     "cs": "Světlo musí projít celou sítnicí, než dopadne na tyčinky a čípky. Pomáhají mu Müllerovy buňky, které ho vedou podobně jako optické vlákno, s malými ztrátami. Měřilo se to hlavně na očích morčat. V místě nejostřejšího vidění jsou ostatní vrstvy odsunuté stranou.",
-     "en": "Light has to pass through the whole retina before it reaches the rods and cones. Müller cells help by guiding it much like an optical fibre, with little loss. This was measured mainly in guinea pig eyes. At the spot of sharpest vision the other layers are pushed aside."
+     "cs": "Buňkám, které světlo mezi dráty vedou, se říká Müllerovy. Fungují podobně jako optické vlákno, kterým chodí internet. A v místě nejostřejšího vidění ostatní vrstvy uhýbají stranou, takže tam světlu nestojí v cestě skoro nic.",
+     "en": "The cells that guide light between the wires are called Müller cells. They work much like the optical fibre that carries the internet. And where your sight is sharpest, the other layers move aside, so almost nothing stands in the way of the light."
     }
    ],
    "zdroj": [
@@ -3938,8 +3956,8 @@
    },
    "p": [
     {
-     "cs": "U makaků reagovalo na velkou plochu přes slepou skvrnu 20 z 82 měřených buněk v mozku. K doplnění stačí, když barva přesáhne okraj skvrny o 0,05 stupně. Doplnění je tedy aktivní děj, ne jen přehlédnutí mezery.",
-     "en": "In macaques, 20 of 82 measured brain cells responded to a large surface covering the blind spot. Filling-in works as soon as the colour reaches 0.05 degrees beyond the edge of the spot. So it is an active process, not just a failure to notice the gap."
+     "cs": "Pracuje mozek na výplni opravdu, nebo mezeru jen přehlíží? Zkoušelo se to na opicích makacích. Vědci jim ukázali barevnou plochu, která slepou skvrnu zakryla, a měřili 82 buněk v mozku. Dvacet z nich se ozvalo, jako by barvu viděly. Mozek tedy výplň opravdu vyrábí.",
+     "en": "Does the brain really work on the filling, or does it just overlook the gap? This was tested on macaque monkeys. Scientists showed them a patch of colour that covered the blind spot and measured 82 cells in the brain. Twenty of them responded as if they saw the colour. So the brain really does make the filling."
     }
    ],
    "zdroj": [
@@ -3969,8 +3987,8 @@
    },
    "p": [
     {
-     "cs": "Barva blíž k bodu, na který se díváš, zaplní asi tři čtvrtiny skvrny. Barvy shora a zdola se setkají zhruba uprostřed. Autoři nerovnost spojují s tím, že kůra mozku zobrazuje střed zorného pole zvětšeně.",
-     "en": "The colour nearer to the point you look at fills about three quarters of the spot. Colours from above and below meet roughly in the middle. The authors link this imbalance to the way the brain’s cortex magnifies the centre of the visual field."
+     "cs": "Odkud si mozek barvu půjčí, když je na každé straně skvrny jiná? Víc prosadí tu, která je blíž k bodu, na který se díváš. Zaplní asi tři čtvrtiny skvrny. Autoři to spojují s tím, že střed pohledu má v mozku víc místa než okraj.",
+     "en": "Where does the brain borrow the colour if each side of the spot is different? The one closer to the point you are looking at wins out. It fills about three quarters of the spot. The authors link this to the centre of your gaze having more room in the brain than the edges."
     }
    ],
    "zdroj": [
@@ -4083,8 +4101,8 @@
    },
    "p": [
     {
-     "cs": "Mariotte v roce 1668 ze svého pokusu usoudil, že světlo nevnímá sítnice, ale cévnatka pod ní. Jean Pecquet mu odepsal, že orgánem vidění je sítnice. Pravdu měl Pecquet.",
-     "en": "From his 1668 experiment Mariotte concluded that light is sensed not by the retina but by the choroid beneath it. Jean Pecquet replied that the organ of sight is the retina. Pecquet was right."
+     "cs": "Mariotte ze svého pokusu usoudil něco, co nebyla pravda. Myslel si, že světlo nevnímá sítnice, ale vrstva s cévami pod ní. Lékař Jean Pecquet mu odepsal, že je to naopak. Pravdu měl Pecquet.",
+     "en": "Mariotte drew a wrong conclusion from his experiment. He thought that light was sensed not by the retina but by the layer of blood vessels beneath it. Jean Pecquet wrote back that it was the other way round. Pecquet was right."
     }
    ],
    "zdroj": [
