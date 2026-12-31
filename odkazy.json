@@ -1,15 +1,7 @@
 {
  "datum": "2026-12-31",
- "odkazu": 454,
- "nejde": [
-  {
-   "url": "https://keapaper.kea.ne.kr/RePEc/kea/keappr/KER-20200101-36-1-06.pdf",
-   "proc": "URLError [Errno -2] Name or service not known",
-   "kde": [
-    "vek: zdroj"
-   ]
-  }
- ],
+ "odkazu": 477,
+ "nejde": [],
  "blok": [
   {
    "url": "https://academic.oup.com/book/2388/chapter/142576950",
@@ -278,7 +270,7 @@
   },
   {
    "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
-   "proc": "HTTP 403",
+   "proc": "TimeoutError The read operation timed out",
    "kde": [
     "vasa: zdroj"
    ]
@@ -372,6 +364,13 @@
    ]
   },
   {
+   "url": "https://www.winewithseth.com/winewiki/south-facing-slopes-heat-maximization/",
+   "proc": "HTTP 429",
+   "kde": [
+    "zima: zdroj"
+   ]
+  },
+  {
    "url": "https://www2.cgd.ucar.edu/staff/andrew/papers/gettelman2002_jmsj.pdf",
    "proc": "HTTP 401",
    "kde": [
@@ -380,8 +379,8 @@
   }
  ],
  "citace": {
-  "nalezeno": 704,
-  "nejde_overit": 179,
+  "nalezeno": 727,
+  "nejde_overit": 181,
   "nenalezeno": [
    {
     "lekce": "hackeri",
@@ -398,7 +397,7 @@
    {
     "lekce": "vek",
     "tvrzeni": "Více než 51 milionů lidí",
-    "citace": "More than 51 million people in South Korea awoke on Wednesday",
+    "citace": "More than 51 million people in South Korea",
     "zdroj": "https://kslnewsradio.com/?p=2015055"
    },
    {
