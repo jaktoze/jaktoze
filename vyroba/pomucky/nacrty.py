@@ -118,6 +118,9 @@ N['trubka']={0:K([0,1],[0,2.1],[([[.5,2],[.6,1.67],[.7,1.43],[.8,1.25],[.9,1.11]
  1:P(('Studený ztratil|Cold air lost','13,6|13.6',13.6,M),('Horký získal|Hot air gained','11,2|11.2',11.2,C)),
  2:P(('Co rozepnutí dovoluje|What expanding allows','40 dílů|40 parts',40,S),('Co stojí rozdělení|What splitting costs','1 díl|1 part',1,C)),
  4:Os(('1928 až 1931|1928 to 1931','Ranque si všimne horka a zimy|Ranque notices the hot and the cold'),('1933','Mluví o tom před fyziky|He tells physicists about it'),('1947','Hilsch vydá článek a trubka se proslaví|Hilsch publishes and the tube becomes known'))}
+N['agloe']={1:Re('Skutečné silnice|Real roads','Jedno místo navíc|One extra place','Daleko od všeho|Far from everything'),
+ 2:Kr('Kreslíř si vymyslí jméno|A mapmaker makes up a name','Podnik si ho vezme z mapy|A business takes it from the map','Úřad si podnik zapíše|An office writes the business down','Druhá mapa ho má od úřadu|The second map has it from the office'),
+ 5:Os(('20. nebo 30. léta|1920s or 1930s','Agloe se objeví na mapě|Agloe appears on a map'),('1930','Firma koupí chatu a pojmenuje ji Agloe|A company buys a lodge and names it Agloe'),('2002','Kartograf vypráví o obchodu|A mapmaker tells of the store'),('2014','Agloe zmizí z map Googlu|Agloe vanishes from Google Maps'))}
 N['hulky']={0:P(('1 000 liber|1,000 pounds','dlaň|palm',9,O),('100 liber|100 pounds','palec|thumb',2.5,O),('20 liber|20 pounds','malíček|little finger',1.6,O),('1 libra|1 pound','zrnko ječmene|barley grain',.4,O)),
  1:Re('Celá hůlka|Whole stick','Zářezy podle částky|Notches for the amount','Rozštípnutí|Splitting','Delší: kdo zaplatil. Kratší: pokladna|Longer: the payer. Shorter: the treasury'),
  2:Os(('1789','Čtrnáct architektů varuje|Fourteen architects warn'),('1828','Varuje i Soane|Soane warns as well'),('1834','Palác shoří|The palace burns down')),

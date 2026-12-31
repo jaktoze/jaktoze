@@ -1,0 +1,4828 @@
+{
+ "id": "agloe",
+ "datum": "2027-01-07",
+ "styl": "skicak",
+ "znak": {
+  "typ": "mapz",
+  "dily": [
+   [
+    "obdelnik",
+    "#fbe3ae",
+    -1.2,
+    -0.95,
+    2.4,
+    1.9,
+    0.04
+   ],
+   [
+    "hladky",
+    "#a9dba0",
+    [
+     [
+      -1.05,
+      0.8
+     ],
+     [
+      -0.2,
+      0.85
+     ],
+     [
+      -0.35,
+      0.3
+     ],
+     [
+      -1.0,
+      0.2
+     ]
+    ]
+   ],
+   [
+    "hladky",
+    "#a9dba0",
+    [
+     [
+      0.35,
+      -0.2
+     ],
+     [
+      1.05,
+      -0.1
+     ],
+     [
+      1.0,
+      -0.8
+     ],
+     [
+      0.45,
+      -0.75
+     ]
+    ]
+   ],
+   [
+    "cara",
+    "#6fc3fa",
+    [
+     [
+      -1.15,
+      -0.35
+     ],
+     [
+      -0.55,
+      -0.2
+     ],
+     [
+      -0.1,
+      -0.55
+     ],
+     [
+      0.25,
+      -0.88
+     ]
+    ],
+    0.09
+   ],
+   [
+    "cara",
+    "#ff4a5f",
+    [
+     [
+      -1.15,
+      0.1
+     ],
+     [
+      -0.3,
+      0.05
+     ],
+     [
+      0.35,
+      0.3
+     ],
+     [
+      1.15,
+      0.25
+     ]
+    ],
+    0.09
+   ],
+   [
+    "cara",
+    "#d98f2b",
+    [
+     [
+      0.05,
+      0.88
+     ],
+     [
+      0.0,
+      0.2
+     ],
+     [
+      0.2,
+      -0.3
+     ],
+     [
+      0.15,
+      -0.55
+     ]
+    ],
+    0.07
+   ],
+   [
+    "kruh",
+    "#1b2559",
+    -0.62,
+    0.07,
+    0.08
+   ],
+   [
+    "kruh",
+    "#1b2559",
+    0.75,
+    0.28,
+    0.08
+   ],
+   [
+    "kruh",
+    "#1b2559",
+    0.03,
+    0.62,
+    0.07
+   ],
+   [
+    "kruh",
+    "#ff4a5f",
+    0,
+    0.2,
+    0.2
+   ]
+  ]
+ },
+ "obor": {
+  "cs": "Země a zeměpis",
+  "en": "Earth and geography"
+ },
+ "stitky": [
+  {
+   "cs": "historie",
+   "en": "history"
+  },
+  {
+   "cs": "omyly",
+   "en": "mistakes"
+  }
+ ],
+ "barvy": {
+  "pozadi": "#10261a",
+  "pozadi2": "#235038",
+  "akcent": "#ffd166"
+ },
+ "titul": {
+  "cs": "Město, které nikdo nepostavil",
+  "en": "The town that nobody built"
+ },
+ "uvod": {
+  "cs": "Jedeš podle mapy do města Agloe ve státě New York. Dorazíš na křižovatku a kolem je jen les a louka. Žádné domy, žádní lidé. Kreslíř mapy se přitom nespletl. To město tam nakreslil schválně. Proč?",
+  "en": "You follow a map to the town of Agloe in New York State. You reach a crossroads, and all around is just forest and a meadow. No houses, no people. Yet the mapmaker did not make a mistake. He drew that town there on purpose. Why?"
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Proč někdo nakreslil do mapy město, které neexistuje?",
+   "en": "Why did someone draw a town that does not exist on a map?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Aby poznal, kdo jeho mapu opsal",
+     "en": "To find out who had copied his map"
+    }
+   },
+   {
+    "t": {
+     "cs": "Aby tam přilákal turisty",
+     "en": "To attract tourists there"
+    },
+    "proc": {
+     "cs": "Vybral schválně místo, kam skoro nikdo nejezdil.",
+     "en": "He deliberately chose a place where almost nobody went."
+    }
+   },
+   {
+    "t": {
+     "cs": "Město tam kdysi stálo a zaniklo",
+     "en": "The town had once stood there and vanished"
+    },
+    "proc": {
+     "cs": "Nic tam nestálo. Byla tam jen prašná cesta.",
+     "en": "Nothing had stood there. There was only a dirt road."
+    }
+   },
+   {
+    "t": {
+     "cs": "Spletl si jméno vesnice odvedle",
+     "en": "He mixed up the name of a nearby village"
+    },
+    "proc": {
+     "cs": "Nespletl. Jméno Agloe si vymysleli dva lidé z jeho firmy.",
+     "en": "He did not. The name Agloe was made up by two people at his company."
+    }
+   },
+   {
+    "t": {
+     "cs": "Město se tam teprve mělo postavit",
+     "en": "The town was still going to be built"
+    },
+    "proc": {
+     "cs": "Nikdo ho stavět nechtěl. Mělo zůstat jen na papíře.",
+     "en": "Nobody wanted to build it. It was meant to stay on paper."
+    }
+   },
+   {
+    "t": {
+     "cs": "Byl to vtip pro kamaráda",
+     "en": "It was a joke for a friend"
+    },
+    "proc": {
+     "cs": "Vtip to nebyl. Firma si takhle chránila svou práci.",
+     "en": "It was no joke. The company was protecting its work this way."
+    }
+   }
+  ],
+  "odpoved": {
+   "cs": "Byla to past. Skutečná města má na mapě každý. Kdo má na mapě i vymyšlené Agloe, ten ho mohl vzít jen z jejich mapy, a tedy opisoval.",
+   "en": "It was a trap. Everyone has the real towns on their map. Anyone who also has the made-up Agloe could only have taken it from theirs, so they must have copied."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "Výrobci map si dřív do mapy schválně nakreslili vymyšlené město.",
+   "en": "Mapmakers used to draw a made-up town on a map on purpose."
+  },
+  {
+   "cs": "Když se objevilo i na mapě někoho jiného, věděli, že ji od nich opsal.",
+   "en": "When it turned up on somebody else’s map, they knew it had been copied from theirs."
+  },
+  {
+   "cs": "Jenže podle vymyšleného Agloe si prý někdo pojmenoval skutečný obchod.",
+   "en": "But they say somebody named a real store after the made-up Agloe."
+  }
+ ],
+ "nakres": {
+  "kresba": {
+   "prvky": {
+    "a0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -5,
+       -7.5
+      ],
+      [
+       -5,
+       -1.5
+      ],
+      [
+       5,
+       -1.5
+      ],
+      [
+       5,
+       -7.5
+      ]
+     ],
+     "barva": "#b4dfa8",
+     "rovne": 1,
+     "videt": 1,
+     "vrstva": 0.5
+    },
+    "a1": {
+     "typ": "clovek",
+     "pos": [
+      -2.5,
+      -1.5
+     ],
+     "m": 1.45,
+     "barva": "#5ab8ff",
+     "videt": 1,
+     "vrstva": 3,
+     "kolebani": 1.2
+    },
+    "a2": {
+     "typ": "auto",
+     "pos": [
+      -1.05,
+      -1.35
+     ],
+     "m": 0.72,
+     "videt": 1,
+     "vrstva": 3
+    },
+    "a3": {
+     "typ": "hora",
+     "pos": [
+      -1.5,
+      -1.5
+     ],
+     "m": 0.9,
+     "videt": 1,
+     "vrstva": 1
+    },
+    "a4": {
+     "typ": "mapka",
+     "dily": [
+      [
+       "obdelnik",
+       "#fbe3ae",
+       -1.2,
+       -0.95,
+       2.4,
+       1.9,
+       0.04
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         -1.05,
+         0.8
+        ],
+        [
+         -0.2,
+         0.85
+        ],
+        [
+         -0.35,
+         0.3
+        ],
+        [
+         -1.0,
+         0.2
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         0.35,
+         -0.2
+        ],
+        [
+         1.05,
+         -0.1
+        ],
+        [
+         1.0,
+         -0.8
+        ],
+        [
+         0.45,
+         -0.75
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fc3fa",
+       [
+        [
+         -1.15,
+         -0.35
+        ],
+        [
+         -0.55,
+         -0.2
+        ],
+        [
+         -0.1,
+         -0.55
+        ],
+        [
+         0.25,
+         -0.88
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -1.15,
+         0.1
+        ],
+        [
+         -0.3,
+         0.05
+        ],
+        [
+         0.35,
+         0.3
+        ],
+        [
+         1.15,
+         0.25
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#d98f2b",
+       [
+        [
+         0.05,
+         0.88
+        ],
+        [
+         0.0,
+         0.2
+        ],
+        [
+         0.2,
+         -0.3
+        ],
+        [
+         0.15,
+         -0.55
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       -0.62,
+       0.07,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.75,
+       0.28,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.03,
+       0.62,
+       0.07
+      ]
+     ],
+     "pos": [
+      1.75,
+      0.55
+     ],
+     "m": 1.05,
+     "videt": 1,
+     "vrstva": 3,
+     "vznaseni": 0.03
+    },
+    "a5": {
+     "typ": "sipka",
+     "od": [
+      -0.55,
+      0.35
+     ],
+     "do": [
+      0.35,
+      0.5
+     ],
+     "tl": 0.1,
+     "barva": "#5ab8ff",
+     "videt": 1,
+     "vrstva": 4
+    },
+    "a6": {
+     "typ": "strom",
+     "pos": [
+      2.7,
+      -1.5
+     ],
+     "m": 0.75,
+     "videt": 1,
+     "vrstva": 2,
+     "kolebani": 1
+    },
+    "b1": {
+     "typ": "mapka",
+     "dily": [
+      [
+       "obdelnik",
+       "#fbe3ae",
+       -1.2,
+       -0.95,
+       2.4,
+       1.9,
+       0.04
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         -1.05,
+         0.8
+        ],
+        [
+         -0.2,
+         0.85
+        ],
+        [
+         -0.35,
+         0.3
+        ],
+        [
+         -1.0,
+         0.2
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         0.35,
+         -0.2
+        ],
+        [
+         1.05,
+         -0.1
+        ],
+        [
+         1.0,
+         -0.8
+        ],
+        [
+         0.45,
+         -0.75
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fc3fa",
+       [
+        [
+         -1.15,
+         -0.35
+        ],
+        [
+         -0.55,
+         -0.2
+        ],
+        [
+         -0.1,
+         -0.55
+        ],
+        [
+         0.25,
+         -0.88
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -1.15,
+         0.1
+        ],
+        [
+         -0.3,
+         0.05
+        ],
+        [
+         0.35,
+         0.3
+        ],
+        [
+         1.15,
+         0.25
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#d98f2b",
+       [
+        [
+         0.05,
+         0.88
+        ],
+        [
+         0.0,
+         0.2
+        ],
+        [
+         0.2,
+         -0.3
+        ],
+        [
+         0.15,
+         -0.55
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       -0.62,
+       0.07,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.75,
+       0.28,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.03,
+       0.62,
+       0.07
+      ]
+     ],
+     "pos": [
+      18.4,
+      0.15
+     ],
+     "m": 1.12,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b2": {
+     "typ": "mapka",
+     "dily": [
+      [
+       "obdelnik",
+       "#fbe3ae",
+       -1.2,
+       -0.95,
+       2.4,
+       1.9,
+       0.04
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         -1.05,
+         0.8
+        ],
+        [
+         -0.2,
+         0.85
+        ],
+        [
+         -0.35,
+         0.3
+        ],
+        [
+         -1.0,
+         0.2
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         0.35,
+         -0.2
+        ],
+        [
+         1.05,
+         -0.1
+        ],
+        [
+         1.0,
+         -0.8
+        ],
+        [
+         0.45,
+         -0.75
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fc3fa",
+       [
+        [
+         -1.15,
+         -0.35
+        ],
+        [
+         -0.55,
+         -0.2
+        ],
+        [
+         -0.1,
+         -0.55
+        ],
+        [
+         0.25,
+         -0.88
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -1.15,
+         0.1
+        ],
+        [
+         -0.3,
+         0.05
+        ],
+        [
+         0.35,
+         0.3
+        ],
+        [
+         1.15,
+         0.25
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#d98f2b",
+       [
+        [
+         0.05,
+         0.88
+        ],
+        [
+         0.0,
+         0.2
+        ],
+        [
+         0.2,
+         -0.3
+        ],
+        [
+         0.15,
+         -0.55
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       -0.62,
+       0.07,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.75,
+       0.28,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.03,
+       0.62,
+       0.07
+      ]
+     ],
+     "pos": [
+      21.6,
+      0.15
+     ],
+     "m": 1.12,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b3": {
+     "typ": "cara",
+     "body": [
+      [
+       19.82,
+       0.28
+      ],
+      [
+       20.18,
+       0.28
+      ]
+     ],
+     "barva": "#1b2559",
+     "tl": 0.1,
+     "hladka": 0,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b4": {
+     "typ": "cara",
+     "body": [
+      [
+       19.82,
+       0.02
+      ],
+      [
+       20.18,
+       0.02
+      ]
+     ],
+     "barva": "#1b2559",
+     "tl": 0.1,
+     "hladka": 0,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b5": {
+     "typ": "otazn",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.24,
+         0.25
+        ],
+        [
+         -0.12,
+         0.45
+        ],
+        [
+         0.12,
+         0.46
+        ],
+        [
+         0.25,
+         0.28
+        ],
+        [
+         0.18,
+         0.08
+        ],
+        [
+         0.02,
+         -0.05
+        ],
+        [
+         0,
+         -0.2
+        ]
+       ],
+       0.13
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0,
+       -0.42,
+       0.09
+      ]
+     ],
+     "pos": [
+      20,
+      1.15
+     ],
+     "m": 0.85,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 4
+    },
+    "c1": {
+     "typ": "clovek",
+     "pos": [
+      38.9,
+      -1.9
+     ],
+     "m": 1.35,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "c2": {
+     "typ": "clovek",
+     "pos": [
+      41.35,
+      -1.9
+     ],
+     "m": 1.35,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "O": {
+     "typ": "pisO",
+     "dily": [
+      [
+       "cara",
+       "#5ab8ff",
+       [
+        [
+         0.29,
+         0.0
+        ],
+        [
+         0.268,
+         0.157
+        ],
+        [
+         0.205,
+         0.29
+        ],
+        [
+         0.111,
+         0.379
+        ],
+        [
+         0.0,
+         0.41
+        ],
+        [
+         -0.111,
+         0.379
+        ],
+        [
+         -0.205,
+         0.29
+        ],
+        [
+         -0.268,
+         0.157
+        ],
+        [
+         -0.29,
+         0.0
+        ],
+        [
+         -0.268,
+         -0.157
+        ],
+        [
+         -0.205,
+         -0.29
+        ],
+        [
+         -0.111,
+         -0.379
+        ],
+        [
+         -0.0,
+         -0.41
+        ],
+        [
+         0.111,
+         -0.379
+        ],
+        [
+         0.205,
+         -0.29
+        ],
+        [
+         0.268,
+         -0.157
+        ],
+        [
+         0.29,
+         -0.0
+        ]
+       ],
+       0.13
+      ]
+     ],
+     "pos": [
+      38.1,
+      0.95
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "G": {
+     "typ": "pisG",
+     "dily": [
+      [
+       "cara",
+       "#5ab8ff",
+       [
+        [
+         0.205,
+         0.29
+        ],
+        [
+         0.111,
+         0.379
+        ],
+        [
+         0.0,
+         0.41
+        ],
+        [
+         -0.111,
+         0.379
+        ],
+        [
+         -0.205,
+         0.29
+        ],
+        [
+         -0.268,
+         0.157
+        ],
+        [
+         -0.29,
+         0.0
+        ],
+        [
+         -0.268,
+         -0.157
+        ],
+        [
+         -0.205,
+         -0.29
+        ],
+        [
+         -0.111,
+         -0.379
+        ],
+        [
+         -0.0,
+         -0.41
+        ],
+        [
+         0.111,
+         -0.379
+        ],
+        [
+         0.205,
+         -0.29
+        ],
+        [
+         0.268,
+         -0.157
+        ],
+        [
+         0.29,
+         -0.02
+        ],
+        [
+         0.06,
+         -0.02
+        ]
+       ],
+       0.13
+      ]
+     ],
+     "pos": [
+      38.95,
+      0.95
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "L": {
+     "typ": "pisL",
+     "dily": [
+      [
+       "cara",
+       "#5ab8ff",
+       [
+        [
+         -0.2,
+         0.4
+        ],
+        [
+         -0.2,
+         -0.4
+        ],
+        [
+         0.24,
+         -0.4
+        ]
+       ],
+       0.13
+      ]
+     ],
+     "pos": [
+      39.8,
+      0.95
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "E": {
+     "typ": "pisE",
+     "dily": [
+      [
+       "cara",
+       "#ff9d3c",
+       [
+        [
+         0.24,
+         0.4
+        ],
+        [
+         -0.2,
+         0.4
+        ],
+        [
+         -0.2,
+         -0.4
+        ],
+        [
+         0.24,
+         -0.4
+        ]
+       ],
+       0.13
+      ],
+      [
+       "cara",
+       "#ff9d3c",
+       [
+        [
+         -0.2,
+         0
+        ],
+        [
+         0.16,
+         0
+        ]
+       ],
+       0.13
+      ]
+     ],
+     "pos": [
+      41.05,
+      0.95
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "A": {
+     "typ": "pisA",
+     "dily": [
+      [
+       "cara",
+       "#ff9d3c",
+       [
+        [
+         -0.27,
+         -0.4
+        ],
+        [
+         0,
+         0.4
+        ],
+        [
+         0.27,
+         -0.4
+        ]
+       ],
+       0.13
+      ],
+      [
+       "cara",
+       "#ff9d3c",
+       [
+        [
+         -0.16,
+         -0.12
+        ],
+        [
+         0.16,
+         -0.12
+        ]
+       ],
+       0.13
+      ]
+     ],
+     "pos": [
+      41.9,
+      0.95
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "d1": {
+     "typ": "mapka",
+     "dily": [
+      [
+       "obdelnik",
+       "#fbe3ae",
+       -1.2,
+       -0.95,
+       2.4,
+       1.9,
+       0.04
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         -1.05,
+         0.8
+        ],
+        [
+         -0.2,
+         0.85
+        ],
+        [
+         -0.35,
+         0.3
+        ],
+        [
+         -1.0,
+         0.2
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         0.35,
+         -0.2
+        ],
+        [
+         1.05,
+         -0.1
+        ],
+        [
+         1.0,
+         -0.8
+        ],
+        [
+         0.45,
+         -0.75
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fc3fa",
+       [
+        [
+         -1.15,
+         -0.35
+        ],
+        [
+         -0.55,
+         -0.2
+        ],
+        [
+         -0.1,
+         -0.55
+        ],
+        [
+         0.25,
+         -0.88
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -1.15,
+         0.1
+        ],
+        [
+         -0.3,
+         0.05
+        ],
+        [
+         0.35,
+         0.3
+        ],
+        [
+         1.15,
+         0.25
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#d98f2b",
+       [
+        [
+         0.05,
+         0.88
+        ],
+        [
+         0.0,
+         0.2
+        ],
+        [
+         0.2,
+         -0.3
+        ],
+        [
+         0.15,
+         -0.55
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       -0.62,
+       0.07,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.75,
+       0.28,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.03,
+       0.62,
+       0.07
+      ]
+     ],
+     "pos": [
+      58.35,
+      0.1
+     ],
+     "m": 1.15,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "d2": {
+     "typ": "mapka",
+     "dily": [
+      [
+       "obdelnik",
+       "#fbe3ae",
+       -1.2,
+       -0.95,
+       2.4,
+       1.9,
+       0.04
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         -1.05,
+         0.8
+        ],
+        [
+         -0.2,
+         0.85
+        ],
+        [
+         -0.35,
+         0.3
+        ],
+        [
+         -1.0,
+         0.2
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         0.35,
+         -0.2
+        ],
+        [
+         1.05,
+         -0.1
+        ],
+        [
+         1.0,
+         -0.8
+        ],
+        [
+         0.45,
+         -0.75
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fc3fa",
+       [
+        [
+         -1.15,
+         -0.35
+        ],
+        [
+         -0.55,
+         -0.2
+        ],
+        [
+         -0.1,
+         -0.55
+        ],
+        [
+         0.25,
+         -0.88
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -1.15,
+         0.1
+        ],
+        [
+         -0.3,
+         0.05
+        ],
+        [
+         0.35,
+         0.3
+        ],
+        [
+         1.15,
+         0.25
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#d98f2b",
+       [
+        [
+         0.05,
+         0.88
+        ],
+        [
+         0.0,
+         0.2
+        ],
+        [
+         0.2,
+         -0.3
+        ],
+        [
+         0.15,
+         -0.55
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       -0.62,
+       0.07,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.75,
+       0.28,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.03,
+       0.62,
+       0.07
+      ]
+     ],
+     "pos": [
+      61.65,
+      0.1
+     ],
+     "m": 1.15,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "d3": {
+     "typ": "bodm",
+     "dily": [
+      [
+       "kruh",
+       "#ff4a5f",
+       0,
+       0,
+       0.12
+      ]
+     ],
+     "pos": [
+      58.35,
+      0.32999999999999996
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "d4": {
+     "typ": "bodm",
+     "dily": [
+      [
+       "kruh",
+       "#ff4a5f",
+       0,
+       0,
+       0.12
+      ]
+     ],
+     "pos": [
+      61.65,
+      0.32999999999999996
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "d5": {
+     "typ": "lupa",
+     "pos": [
+      64.6,
+      1.5
+     ],
+     "m": 1.5,
+     "videt": 0,
+     "vrstva": 6
+    },
+    "e0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       75,
+       -7.45
+      ],
+      [
+       75,
+       -1.45
+      ],
+      [
+       85,
+       -1.45
+      ],
+      [
+       85,
+       -7.45
+      ]
+     ],
+     "barva": "#b4dfa8",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "e1": {
+     "typ": "obch",
+     "dily": [
+      [
+       "obdelnik",
+       "#fff4dc",
+       -1.2,
+       0,
+       2.4,
+       1.25,
+       0.02
+      ],
+      [
+       "tvar",
+       "#c96f1e",
+       [
+        [
+         -1.35,
+         1.25
+        ],
+        [
+         1.35,
+         1.25
+        ],
+        [
+         1.05,
+         1.75
+        ],
+        [
+         -1.05,
+         1.75
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#8a5a32",
+       -0.2,
+       0,
+       0.42,
+       0.78,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#6fc3fa",
+       -0.98,
+       0.4,
+       0.58,
+       0.45,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#6fc3fa",
+       0.42,
+       0.4,
+       0.58,
+       0.45,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#5fcb6d",
+       -0.85,
+       0.93,
+       1.7,
+       0.28,
+       0.04
+      ]
+     ],
+     "pos": [
+      80.55,
+      -1.45
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "e2": {
+     "typ": "clovek",
+     "pos": [
+      77.75,
+      -1.45
+     ],
+     "m": 1.35,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1.2
+    },
+    "e3": {
+     "typ": "mapka",
+     "dily": [
+      [
+       "obdelnik",
+       "#fbe3ae",
+       -1.2,
+       -0.95,
+       2.4,
+       1.9,
+       0.04
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         -1.05,
+         0.8
+        ],
+        [
+         -0.2,
+         0.85
+        ],
+        [
+         -0.35,
+         0.3
+        ],
+        [
+         -1.0,
+         0.2
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#a9dba0",
+       [
+        [
+         0.35,
+         -0.2
+        ],
+        [
+         1.05,
+         -0.1
+        ],
+        [
+         1.0,
+         -0.8
+        ],
+        [
+         0.45,
+         -0.75
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fc3fa",
+       [
+        [
+         -1.15,
+         -0.35
+        ],
+        [
+         -0.55,
+         -0.2
+        ],
+        [
+         -0.1,
+         -0.55
+        ],
+        [
+         0.25,
+         -0.88
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -1.15,
+         0.1
+        ],
+        [
+         -0.3,
+         0.05
+        ],
+        [
+         0.35,
+         0.3
+        ],
+        [
+         1.15,
+         0.25
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#d98f2b",
+       [
+        [
+         0.05,
+         0.88
+        ],
+        [
+         0.0,
+         0.2
+        ],
+        [
+         0.2,
+         -0.3
+        ],
+        [
+         0.15,
+         -0.55
+        ]
+       ],
+       0.07
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       -0.62,
+       0.07,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.75,
+       0.28,
+       0.08
+      ],
+      [
+       "kruh",
+       "#1b2559",
+       0.03,
+       0.62,
+       0.07
+      ]
+     ],
+     "pos": [
+      77.85,
+      1.2
+     ],
+     "m": 0.55,
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.04
+    },
+    "e4": {
+     "typ": "strom",
+     "pos": [
+      82.75,
+      -1.45
+     ],
+     "m": 0.95,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1
+    },
+    "f0": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       95,
+       -6.6
+      ],
+      [
+       95,
+       -0.6
+      ],
+      [
+       105,
+       -0.6
+      ],
+      [
+       105,
+       -6.6
+      ]
+     ],
+     "barva": "#b4dfa8",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 0.5
+    },
+    "f1": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       91,
+       -5.6
+      ],
+      [
+       99.65,
+       -0.6
+      ],
+      [
+       100.35,
+       -0.6
+      ],
+      [
+       109,
+       -5.6
+      ]
+     ],
+     "barva": "#aab0c0",
+     "rovne": 1,
+     "videt": 0,
+     "vrstva": 1
+    },
+    "f2": {
+     "typ": "cara",
+     "body": [
+      [
+       100,
+       -0.7
+      ],
+      [
+       100,
+       -1.3
+      ]
+     ],
+     "barva": "#ffffff",
+     "tl": 0.09,
+     "hladka": 0,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "f3": {
+     "typ": "cara",
+     "body": [
+      [
+       100,
+       -1.7
+      ],
+      [
+       100,
+       -2.5
+      ]
+     ],
+     "barva": "#ffffff",
+     "tl": 0.14,
+     "hladka": 0,
+     "videt": 0,
+     "vrstva": 2
+    },
+    "f4": {
+     "typ": "strom",
+     "pos": [
+      97.9,
+      -0.65
+     ],
+     "m": 1.0,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1,
+     "kopie": [
+      [
+       0,
+       0
+      ],
+      [
+       -0.95,
+       0.1,
+       0.85
+      ],
+      [
+       3.6,
+       0.05,
+       1.1
+      ],
+      [
+       4.6,
+       -0.1,
+       0.9
+      ]
+     ]
+    },
+    "f5": {
+     "typ": "mrak",
+     "pos": [
+      100.4,
+      1.35
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 1,
+     "vznaseni": 0.05
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     -0.05,
+     6.8,
+     4.5
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "a4": {
+       "vznaseni": 0.05
+      }
+     },
+     "kamera": [
+      0.05,
+      -0.05,
+      6.8,
+      4.5
+     ]
+    },
+    {
+     "zmeny": {
+      "a0": {
+       "videt": 0
+      },
+      "a1": {
+       "videt": 0
+      },
+      "a2": {
+       "videt": 0
+      },
+      "a3": {
+       "videt": 0
+      },
+      "a4": {
+       "videt": 0
+      },
+      "a5": {
+       "videt": 0
+      },
+      "a6": {
+       "videt": 0
+      },
+      "b1": {
+       "videt": 1
+      },
+      "b2": {
+       "videt": 1
+      },
+      "b3": {
+       "videt": 1
+      },
+      "b4": {
+       "videt": 1
+      },
+      "b5": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20,
+      0.2,
+      6.4,
+      4.0
+     ]
+    },
+    {
+     "zmeny": {
+      "b1": {
+       "videt": 0
+      },
+      "b2": {
+       "videt": 0
+      },
+      "b3": {
+       "videt": 0
+      },
+      "b4": {
+       "videt": 0
+      },
+      "b5": {
+       "videt": 0
+      },
+      "c1": {
+       "videt": 1
+      },
+      "c2": {
+       "videt": 1
+      },
+      "O": {
+       "videt": 1
+      },
+      "G": {
+       "videt": 1
+      },
+      "L": {
+       "videt": 1
+      },
+      "E": {
+       "videt": 1
+      },
+      "A": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Zamíchej písmena",
+       "en": "Shuffle the letters"
+      },
+      "zmeny": {
+       "A": {
+        "pos": [
+         38.35,
+         1.0
+        ]
+       },
+       "G": {
+        "pos": [
+         39.2,
+         1.0
+        ]
+       },
+       "L": {
+        "pos": [
+         40.0,
+         1.0
+        ]
+       },
+       "O": {
+        "pos": [
+         40.85,
+         1.0
+        ]
+       },
+       "E": {
+        "pos": [
+         41.7,
+         1.0
+        ]
+       }
+      },
+      "tempo": 2.6
+     },
+     "kamera": [
+      40.05,
+      -0.1,
+      5.6,
+      4.4
+     ]
+    },
+    {
+     "zmeny": {
+      "c1": {
+       "videt": 0
+      },
+      "c2": {
+       "videt": 0
+      },
+      "O": {
+       "videt": 0
+      },
+      "G": {
+       "videt": 0
+      },
+      "L": {
+       "videt": 0
+      },
+      "E": {
+       "videt": 0
+      },
+      "A": {
+       "videt": 0
+      },
+      "d1": {
+       "videt": 1
+      },
+      "d2": {
+       "videt": 1
+      },
+      "d3": {
+       "videt": 1
+      },
+      "d4": {
+       "videt": 0
+      },
+      "d5": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Prohlédni konkurenci",
+       "en": "Check the rival"
+      },
+      "zmeny": {
+       "d5": {
+        "pos": [
+         61.65,
+         0.33
+        ]
+       },
+       "d4": {
+        "videt": 1
+       }
+      },
+      "tempo": 2.4
+     },
+     "kamera": [
+      60,
+      0.2,
+      6.9,
+      4.3
+     ]
+    },
+    {
+     "zmeny": {
+      "d1": {
+       "videt": 0
+      },
+      "d2": {
+       "videt": 0
+      },
+      "d3": {
+       "videt": 0
+      },
+      "d4": {
+       "videt": 0
+      },
+      "d5": {
+       "videt": 0
+      },
+      "e0": {
+       "videt": 1
+      },
+      "e1": {
+       "videt": 1
+      },
+      "e2": {
+       "videt": 1
+      },
+      "e3": {
+       "videt": 1
+      },
+      "e4": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      80.1,
+      -0.05,
+      6.6,
+      4.5
+     ]
+    },
+    {
+     "zmeny": {
+      "e0": {
+       "videt": 0
+      },
+      "e1": {
+       "videt": 0
+      },
+      "e2": {
+       "videt": 0
+      },
+      "e3": {
+       "videt": 0
+      },
+      "e4": {
+       "videt": 0
+      },
+      "f0": {
+       "videt": 1
+      },
+      "f1": {
+       "videt": 1
+      },
+      "f2": {
+       "videt": 1
+      },
+      "f3": {
+       "videt": 1
+      },
+      "f4": {
+       "videt": 1
+      },
+      "f5": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      100,
+      -0.3,
+      6.6,
+      4.5
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "měsíce práce",
+      "en": "months of work"
+     },
+     "u": [
+      -1.9,
+      1.2
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "hotová mapa",
+      "en": "finished map"
+     },
+     "u": [
+      1.75,
+      1.85
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "jejich mapa",
+      "en": "their map"
+     },
+     "u": [
+      18.4,
+      1.55
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "naše mapa",
+      "en": "our map"
+     },
+     "u": [
+      21.6,
+      1.55
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "Otto G. Lindberg",
+      "en": "Otto G. Lindberg"
+     },
+     "u": [
+      38.9,
+      -2.15
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "Ernest Alpers",
+      "en": "Ernest Alpers"
+     },
+     "u": [
+      41.4,
+      -2.15
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "první mapa",
+      "en": "the first map"
+     },
+     "u": [
+      58.35,
+      1.5
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "mapa konkurence",
+      "en": "the rival’s map"
+     },
+     "u": [
+      61.65,
+      1.5
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "tečka Agloe",
+      "en": "the dot Agloe"
+     },
+     "u": [
+      58.35,
+      -1.3
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "obchod Agloe",
+      "en": "the Agloe store"
+     },
+     "u": [
+      80.55,
+      1.2
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "mapa od benzínky",
+      "en": "petrol station map"
+     },
+     "u": [
+      77.85,
+      1.95
+     ],
+     "od": 4,
+     "do": 4
+    }
+   ]
+  },
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Nakreslit pořádnou mapu dá spoustu práce. Musíš zjistit, kudy vedou silnice, jak se jmenuje každá vesnice a jak je co daleko. Opsat hotovou mapu je naopak hračka. V Americe se kdysi mapy opisovaly často a firmy, které je kreslily, tím přicházely o peníze.",
+     "en": "Drawing a proper map takes a lot of work. You have to find out where the roads go, what every village is called and how far apart things are. Copying a finished map, on the other hand, is child’s play. In America maps used to be copied often, and the companies that drew them lost money because of it."
+    },
+    "lenoch": {
+     "cs": "Nakreslit mapu je dřina. Opsat ji je snadné.",
+     "en": "Drawing a map is hard work. Copying it is easy."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Jak ale dokážeš, že někdo opisoval? Dáš obě mapy vedle sebe a jsou stejné. Jenže ten druhý řekne: „No jistě. Kreslíme přece stejné silnice a stejná města.“ A na to se nedá nic říct. Dobrá mapa se té druhé podobat musí.",
+     "en": "But how do you prove that someone copied? You put the two maps side by side and they are the same. But the other person says: “Of course. We are drawing the same roads and the same towns.” And there is no answer to that. A good map has to look like the other one."
+    },
+    "lenoch": {
+     "cs": "Obě mapy jsou stejné. Opis tím ale nedokážeš.",
+     "en": "Both maps are the same. But that does not prove copying."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Otto G. Lindberg vedl firmu, která kreslila silniční mapy. Se svým pomocníkem Ernestem Alpersem si vymysleli past. Vzali první písmena svých jmen, zamíchali je a vzniklo slovo Agloe. To napsali do mapy státu New York jako jméno malého městečka.",
+     "en": "Otto G. Lindberg ran a company that drew road maps. Together with his assistant Ernest Alpers he thought up a trap. They took the first letters of their names, shuffled them, and got the word Agloe. They wrote it on a map of New York State as the name of a little town."
+    },
+    "lenoch": {
+     "cs": "Z písmen svých jmen složili jméno vymyšleného města.",
+     "en": "They made a town’s name out of the letters of their own names."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Umístili ho na křižovatku prašných cest, kam skoro nikdo nejezdil. A čekali. Za pár let vyšla mapa velké konkurenční firmy Rand McNally. Lindberg na ni koukl a na stejném místě uviděl Agloe. Vymyšlené město nemohli najít v krajině. Museli ho opsat. Aspoň tak to vypadalo.",
+     "en": "They placed it at a crossing of dirt roads where almost nobody went. And they waited. A few years later the big rival company Rand McNally brought out a map. Lindberg looked at it and saw Agloe in the same spot. They could not have found a made-up town in the landscape. They must have copied it. At least that is how it looked."
+    },
+    "lenoch": {
+     "cs": "Vymyšlené Agloe se objevilo i na mapě konkurence.",
+     "en": "The made-up Agloe turned up on the rival’s map too."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Rand McNally se ale prý bránila: nic jsme neopsali, to místo je skutečné. Stojí tam přece obchod a jmenuje se Agloe. Odkud měl to jméno? Majitelé ho prý viděli na mapě, kterou rozdávaly benzínky. A tu kreslil Lindberg. Vymyšlené slovo se tak z papíru dostalo do opravdového světa.",
+     "en": "But Rand McNally is said to have defended itself: we copied nothing, the place is real. After all, there is a store there and it is called Agloe. Where did it get the name? The owners are said to have seen it on a map given out at petrol stations. And that one was drawn by Lindberg. So a made-up word got off the paper and into the real world."
+    },
+    "lenoch": {
+     "cs": "Podle mapy si prý někdo pojmenoval skutečný obchod.",
+     "en": "They say somebody named a real store after the map."
+    }
+   },
+   {
+    "popis": {
+     "cs": "A takhle to na tom místě vypadá dnes. Fotka je z prosince 2026. Silnice, svodidla, les a za ním kopec. Jestli tu obchod někdy stál, nezbylo po něm nic. Z celého města zůstalo jen jméno.",
+     "en": "And this is what the place looks like today. The photo is from December 2026. A road, a crash barrier, a forest and a hill behind it. If there ever was a store here, nothing is left of it. All that remains of the town is its name."
+    },
+    "lenoch": {
+     "cs": "Dnes je na místě Agloe jen silnice a les.",
+     "en": "Today there is only a road and forest at Agloe."
+    },
+    "foto": {
+     "kusy": [
+      {
+       "src": "foto-krizovatka.jpg",
+       "t": {
+        "cs": "Tady má podle mapy stát Agloe",
+        "en": "This is where the map puts Agloe"
+       },
+       "alt": {
+        "cs": "Fotka prázdné silnice se svodidly, v pozadí les a nízké zalesněné kopce pod mraky",
+        "en": "Photo of an empty road with a crash barrier, forest and low wooded hills under clouds behind it"
+       }
+      }
+     ],
+     "autor": {
+      "cs": "Foto: Mr. Matté, 6. prosince 2026, Wikimedia Commons.",
+      "en": "Photo: Mr. Matté, 6 December 2026, Wikimedia Commons."
+     },
+     "zdroj": "https://commons.wikimedia.org/wiki/File:NY_206_wb_at_Agloe,_Dec._2026.jpg",
+     "licence": [
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+     ]
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Lidé tam jezdí dodnes",
+    "en": "People still go there"
+   },
+   "p": [
+    {
+     "cs": "Městům, která jsou jen na mapě, se v angličtině říká papírová. Spisovatel John Green podle nich pojmenoval knihu Papírová města a Agloe v ní hraje důležitou roli. Když tam kvůli knize jel, našel jen pole a stodolu. Když kniha vyšla, začali tam jezdit i čtenáři a někteří tam nechávali její výtisky.",
+     "en": "Towns that exist only on a map are called paper towns. The writer John Green named his book Paper Towns after them, and Agloe plays an important part in it. When he went there for the book, he found only a field and a barn. Once the book was out, readers began to go there too, and some of them left copies of it behind."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     -0.05,
+     6.8,
+     3.4
+    ],
+    "prvky": {
+     "z": {
+      "typ": "mnohouhelnik",
+      "body": [
+       [
+        -5,
+        -7.0
+       ],
+       [
+        -5,
+        -1.0
+       ],
+       [
+        5,
+        -1.0
+       ],
+       [
+        5,
+        -7.0
+       ]
+      ],
+      "barva": "#b4dfa8",
+      "rovne": 1,
+      "videt": 1,
+      "vrstva": 0.5
+     },
+     "s": {
+      "typ": "stodola",
+      "dily": [
+       [
+        "obdelnik",
+        "#c0563f",
+        -0.9,
+        0,
+        1.8,
+        1.05,
+        0.02
+       ],
+       [
+        "tvar",
+        "#7b3a2c",
+        [
+         [
+          -1.05,
+          1.05
+         ],
+         [
+          -0.6,
+          1.55
+         ],
+         [
+          0.6,
+          1.55
+         ],
+         [
+          1.05,
+          1.05
+         ]
+        ]
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        -0.35,
+        0,
+        0.7,
+        0.75,
+        0.02
+       ],
+       [
+        "cara",
+        "#c0563f",
+        [
+         [
+          -0.35,
+          0
+         ],
+         [
+          0.35,
+          0.75
+         ]
+        ],
+        0.06
+       ],
+       [
+        "cara",
+        "#c0563f",
+        [
+         [
+          -0.35,
+          0.75
+         ],
+         [
+          0.35,
+          0
+         ]
+        ],
+        0.06
+       ]
+      ],
+      "pos": [
+       1.35,
+       -1.0
+      ],
+      "m": 1.25,
+      "videt": 1,
+      "vrstva": 2
+     },
+     "k": {
+      "typ": "knizka",
+      "dily": [
+       [
+        "obdelnik",
+        "#5ab8ff",
+        -0.32,
+        -0.42,
+        0.64,
+        0.84,
+        0.05
+       ],
+       [
+        "obdelnik",
+        "#ffffff",
+        -0.2,
+        0.08,
+        0.4,
+        0.2,
+        0.03
+       ]
+      ],
+      "pos": [
+       -0.65,
+       -1.0
+      ],
+      "m": 0.7,
+      "videt": 1,
+      "vrstva": 3,
+      "kopie": [
+       [
+        0,
+        0
+       ],
+       [
+        0.75,
+        -0.1
+       ],
+       [
+        1.5,
+        0.05
+       ]
+      ]
+     },
+     "c1": {
+      "typ": "clovek",
+      "pos": [
+       -2.3,
+       -1.0
+      ],
+      "m": 1.35,
+      "barva": "#a98bf0",
+      "videt": 1,
+      "vrstva": 3,
+      "kolebani": 1.2
+     },
+     "c2": {
+      "typ": "clovek",
+      "pos": [
+       -1.45,
+       -1.0
+      ],
+      "m": 1.25,
+      "barva": "#5fcb6d",
+      "videt": 1,
+      "vrstva": 3
+     },
+     "m": {
+      "typ": "mrak",
+      "pos": [
+       -1.6,
+       1.15
+      ],
+      "m": 0.55,
+      "videt": 1,
+      "vrstva": 1,
+      "vznaseni": 0.04
+     }
+    },
+    "popisky": []
+   }
+  },
+  {
+   "h": {
+    "cs": "Prozradit může i šířka silnice",
+    "en": "Even the width of a road can tell"
+   },
+   "p": [
+    {
+     "cs": "Opisování se dá poznat i bez vymyšlených měst. V roce 2001 zaplatil britský autoklub AA státním kartografům 20 milionů liber, protože používal jejich mapy bez dovolení. Prozradil ho styl kresby, třeba jak široké byly na mapě silnice. Žádnou schválnou chybu k tomu nebylo potřeba. Každá firma kreslí trochu jinak, podobně jako má každý člověk jiný rukopis.",
+     "en": "Copying can be spotted even without made-up towns. In 2001 the British motoring club AA paid the state mapmakers 20 million pounds because it had used their maps without permission. The drawing style gave it away, for example how wide the roads were on the map. No deliberate mistake was needed. Every company draws a little differently, just as every person has their own handwriting."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.8,
+     3.4
+    ],
+    "prvky": {
+     "p1": {
+      "typ": "mnohouhelnik",
+      "body": [
+       [
+        -3.0,
+        -1.1
+       ],
+       [
+        -3.0,
+        1.1
+       ],
+       [
+        -0.25,
+        1.1
+       ],
+       [
+        -0.25,
+        -1.1
+       ]
+      ],
+      "barva": "#fbe3ae",
+      "rovne": 1,
+      "vrstva": 1,
+      "videt": 1
+     },
+     "p2": {
+      "typ": "mnohouhelnik",
+      "body": [
+       [
+        0.25,
+        -1.1
+       ],
+       [
+        0.25,
+        1.1
+       ],
+       [
+        3.0,
+        1.1
+       ],
+       [
+        3.0,
+        -1.1
+       ]
+      ],
+      "barva": "#fbe3ae",
+      "rovne": 1,
+      "vrstva": 1,
+      "videt": 1
+     },
+     "r1": {
+      "typ": "cara",
+      "body": [
+       [
+        -2.9,
+        -0.4
+       ],
+       [
+        -1.6,
+        0.1
+       ],
+       [
+        -0.35,
+        0.35
+       ]
+      ],
+      "barva": "#d98f2b",
+      "tl": 0.3,
+      "hladka": 1,
+      "videt": 1,
+      "vrstva": 3
+     },
+     "r2": {
+      "typ": "cara",
+      "body": [
+       [
+        0.35,
+        -0.4
+       ],
+       [
+        1.65,
+        0.1
+       ],
+       [
+        2.9,
+        0.35
+       ]
+      ],
+      "barva": "#d98f2b",
+      "tl": 0.3,
+      "hladka": 1,
+      "videt": 1,
+      "vrstva": 3
+     },
+     "q1": {
+      "typ": "cara",
+      "body": [
+       [
+        -1.9,
+        1.0
+       ],
+       [
+        -1.6,
+        0.1
+       ],
+       [
+        -1.5,
+        -1.0
+       ]
+      ],
+      "barva": "#6fc3fa",
+      "tl": 0.12,
+      "hladka": 1,
+      "videt": 1,
+      "vrstva": 2
+     },
+     "q2": {
+      "typ": "cara",
+      "body": [
+       [
+        1.35,
+        1.0
+       ],
+       [
+        1.65,
+        0.1
+       ],
+       [
+        1.75,
+        -1.0
+       ]
+      ],
+      "barva": "#6fc3fa",
+      "tl": 0.12,
+      "hladka": 1,
+      "videt": 1,
+      "vrstva": 2
+     },
+     "l": {
+      "typ": "lupa",
+      "pos": [
+       1.75,
+       0.15
+      ],
+      "m": 1.25,
+      "videt": 1,
+      "vrstva": 6,
+      "vznaseni": 0.04
+     }
+    },
+    "popisky": []
+   }
+  },
+  {
+   "h": {
+    "cs": "Z internetu zmizelo za jeden týden",
+    "en": "Gone from the internet in one week"
+   },
+   "p": [
+    {
+     "cs": "Na papírových mapách se Agloe drželo ještě v 90. letech. Najít ho šlo i v mapách Googlu. V březnu 2014 o něm psal americký novinář Robert Krulwich. Těsně před vydáním článku se šel ještě jednou podívat a Agloe tam už nebylo. Někdo ho zrovna ten týden smazal. O rok později už tam ale zase bylo.",
+     "en": "On paper maps Agloe held on until the 1990s. You could find it on Google Maps too. In March 2014 the American journalist Robert Krulwich was writing about it. Just before the article came out he checked one more time, and Agloe was no longer there. Somebody had deleted it that very week. A year later, though, it was back."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.8,
+     3.2
+    ],
+    "prvky": {
+     "m": {
+      "typ": "mapka",
+      "dily": [
+       [
+        "obdelnik",
+        "#fbe3ae",
+        -1.2,
+        -0.95,
+        2.4,
+        1.9,
+        0.04
+       ],
+       [
+        "hladky",
+        "#a9dba0",
+        [
+         [
+          -1.05,
+          0.8
+         ],
+         [
+          -0.2,
+          0.85
+         ],
+         [
+          -0.35,
+          0.3
+         ],
+         [
+          -1.0,
+          0.2
+         ]
+        ]
+       ],
+       [
+        "hladky",
+        "#a9dba0",
+        [
+         [
+          0.35,
+          -0.2
+         ],
+         [
+          1.05,
+          -0.1
+         ],
+         [
+          1.0,
+          -0.8
+         ],
+         [
+          0.45,
+          -0.75
+         ]
+        ]
+       ],
+       [
+        "cara",
+        "#6fc3fa",
+        [
+         [
+          -1.15,
+          -0.35
+         ],
+         [
+          -0.55,
+          -0.2
+         ],
+         [
+          -0.1,
+          -0.55
+         ],
+         [
+          0.25,
+          -0.88
+         ]
+        ],
+        0.09
+       ],
+       [
+        "cara",
+        "#ff4a5f",
+        [
+         [
+          -1.15,
+          0.1
+         ],
+         [
+          -0.3,
+          0.05
+         ],
+         [
+          0.35,
+          0.3
+         ],
+         [
+          1.15,
+          0.25
+         ]
+        ],
+        0.09
+       ],
+       [
+        "cara",
+        "#d98f2b",
+        [
+         [
+          0.05,
+          0.88
+         ],
+         [
+          0.0,
+          0.2
+         ],
+         [
+          0.2,
+          -0.3
+         ],
+         [
+          0.15,
+          -0.55
+         ]
+        ],
+        0.07
+       ],
+       [
+        "kruh",
+        "#1b2559",
+        -0.62,
+        0.07,
+        0.08
+       ],
+       [
+        "kruh",
+        "#1b2559",
+        0.75,
+        0.28,
+        0.08
+       ],
+       [
+        "kruh",
+        "#1b2559",
+        0.03,
+        0.62,
+        0.07
+       ]
+      ],
+      "pos": [
+       0,
+       -0.35
+      ],
+      "m": 1.25,
+      "videt": 1,
+      "vrstva": 1
+     },
+     "s": {
+      "typ": "spendlik",
+      "dily": [
+       [
+        "tvar",
+        "#ff4a5f",
+        [
+         [
+          0,
+          -0.75
+         ],
+         [
+          -0.42,
+          0.12
+         ],
+         [
+          0.42,
+          0.12
+         ]
+        ]
+       ],
+       [
+        "kruh",
+        "#ff4a5f",
+        0,
+        0.32,
+        0.48
+       ],
+       [
+        "kruh",
+        "#ffffff",
+        0,
+        0.32,
+        0.2
+       ]
+      ],
+      "pos": [
+       0,
+       0.65
+      ],
+      "m": 0.85,
+      "videt": 1,
+      "vrstva": 4,
+      "vznaseni": 0.06
+     },
+     "k": {
+      "typ": "krizek",
+      "pos": [
+       0.95,
+       0.95
+      ],
+      "m": 0.55,
+      "videt": 1,
+      "vrstva": 5
+     }
+    },
+    "popisky": []
+   }
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Slovo, které nikdo neříká",
+   "en": "A word nobody says"
+  },
+  "p": [
+   {
+    "cs": "Stejnou past mají i slovníky. V jednom americkém slovníku z Oxfordu bylo slovo esquivalience. Mělo znamenat „schválné vyhýbání se povinnostem“. Vymysleli ho redaktoři, aby poznali, kdo od nich opisuje. A opravdu: později se objevilo i na webu Dictionary.com.",
+    "en": "Dictionaries set the same trap. The New Oxford American Dictionary had the word esquivalience. It was supposed to mean “deliberately avoiding your duties”. The editors made it up to find out who was copying from them. And sure enough, it later turned up on the website Dictionary.com."
+   }
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0.05,
+    6.8,
+    3.2
+   ],
+   "prvky": {
+    "k": {
+     "typ": "kniha",
+     "pos": [
+      0,
+      -1.05
+     ],
+     "m": 2.6,
+     "videt": 1,
+     "vrstva": 2
+    },
+    "l": {
+     "typ": "lupa",
+     "pos": [
+      1.05,
+      0.25
+     ],
+     "m": 0.9,
+     "videt": 1,
+     "vrstva": 5,
+     "vznaseni": 0.04
+    },
+    "q": {
+     "typ": "otazn",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.24,
+         0.25
+        ],
+        [
+         -0.12,
+         0.45
+        ],
+        [
+         0.12,
+         0.46
+        ],
+        [
+         0.25,
+         0.28
+        ],
+        [
+         0.18,
+         0.08
+        ],
+        [
+         0.02,
+         -0.05
+        ],
+        [
+         0,
+         -0.2
+        ]
+       ],
+       0.13
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0,
+       -0.42,
+       0.09
+      ]
+     ],
+     "pos": [
+      -1.9,
+      0.95
+     ],
+     "m": 0.75,
+     "videt": 1,
+     "vrstva": 3,
+     "kolebani": 4
+    }
+   },
+   "popisky": []
+  }
+ },
+ "pohledH": {
+  "cs": "Stál tam ten obchod doopravdy?",
+  "en": "Did that store really stand there?"
+ },
+ "pohled": [
+  {
+   "cs": "Vypráví se to všude, ale jisté to není. Starousedlíci tvrdí, že tam žádný obchod nikdy nebyl. Doložit se dá něco jiného. V květnu 1930 vznikla firma Agloe Lodge Farms. Koupila tam rybářskou chatu a přejmenovala ji na Agloe. Příběh o obchodu známe hlavně od jednoho kartografa, který ho vyprávěl v roce 2002. Záznam o soudu jsme nenašli.",
+   "en": "The story is told everywhere, but it is not certain. Long-time residents say that there was never any store there. Something else is on record: in May 1930 a company called Agloe Lodge Farms was set up, bought a fishing lodge there and renamed it Agloe. We know the story of the store mainly from one mapmaker who told it in 2002. We found no record of a court case."
+  }
+ ],
+ "pohledObr": {
+  "kamera": [
+   0,
+   0.05,
+   6.8,
+   3.6
+  ],
+  "prvky": {
+   "z": {
+    "typ": "mnohouhelnik",
+    "body": [
+     [
+      -5,
+      -7.2
+     ],
+     [
+      -5,
+      -1.2
+     ],
+     [
+      5,
+      -1.2
+     ],
+     [
+      5,
+      -7.2
+     ]
+    ],
+    "barva": "#b4dfa8",
+    "rovne": 1,
+    "videt": 1,
+    "vrstva": 0.5
+   },
+   "o": {
+    "typ": "cara",
+    "body": [
+     [
+      -3.0,
+      -1.2
+     ],
+     [
+      -3.0,
+      0.2
+     ],
+     [
+      -3.2,
+      0.2
+     ],
+     [
+      -2.8,
+      0.85
+     ],
+     [
+      -0.6,
+      0.85
+     ],
+     [
+      -0.2,
+      0.2
+     ],
+     [
+      -0.4,
+      0.2
+     ],
+     [
+      -0.4,
+      -1.2
+     ]
+    ],
+    "hladka": 0,
+    "tl": 0.07,
+    "barva": "#1b2559",
+    "carkovana": 1,
+    "vrstva": 3,
+    "videt": 1
+   },
+   "q": {
+    "typ": "otazn",
+    "dily": [
+     [
+      "cara",
+      "#ff4a5f",
+      [
+       [
+        -0.24,
+        0.25
+       ],
+       [
+        -0.12,
+        0.45
+       ],
+       [
+        0.12,
+        0.46
+       ],
+       [
+        0.25,
+        0.28
+       ],
+       [
+        0.18,
+        0.08
+       ],
+       [
+        0.02,
+        -0.05
+       ],
+       [
+        0,
+        -0.2
+       ]
+      ],
+      0.13
+     ],
+     [
+      "kruh",
+      "#ff4a5f",
+      0,
+      -0.42,
+      0.09
+     ]
+    ],
+    "pos": [
+     -1.7,
+     -0.3
+    ],
+    "m": 1.2,
+    "videt": 1,
+    "vrstva": 3,
+    "kolebani": 4
+   },
+   "s": {
+    "typ": "srub",
+    "dily": [
+     [
+      "obdelnik",
+      "#c98f5a",
+      -1.0,
+      0,
+      2.0,
+      0.95,
+      0.02
+     ],
+     [
+      "cara",
+      "#8a5a32",
+      [
+       [
+        -1,
+        0.32
+       ],
+       [
+        1,
+        0.32
+       ]
+      ],
+      0.05
+     ],
+     [
+      "cara",
+      "#8a5a32",
+      [
+       [
+        -1,
+        0.64
+       ],
+       [
+        1,
+        0.64
+       ]
+      ],
+      0.05
+     ],
+     [
+      "tvar",
+      "#7a4a2c",
+      [
+       [
+        -1.2,
+        0.95
+       ],
+       [
+        1.2,
+        0.95
+       ],
+       [
+        0,
+        1.75
+       ]
+      ]
+     ],
+     [
+      "obdelnik",
+      "#1b2559",
+      -0.17,
+      0,
+      0.34,
+      0.55,
+      0.03
+     ]
+    ],
+    "pos": [
+     1.75,
+     -1.2
+    ],
+    "m": 1.15,
+    "videt": 1,
+    "vrstva": 2
+   }
+  },
+  "popisky": [
+   {
+    "text": {
+     "cs": "obchod?",
+     "en": "the store?"
+    },
+    "u": [
+     -1.7,
+     1.35
+    ]
+   },
+   {
+    "text": {
+     "cs": "rybářská chata",
+     "en": "fishing lodge"
+    },
+    "u": [
+     1.75,
+     1.35
+    ]
+   }
+  ]
+ },
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Mohla to být náhoda?",
+    "en": "Could it have been chance?"
+   },
+   "p": [
+    {
+     "cs": "Mohla by si konkurence stejné jméno vymyslet sama? Z 26 písmen anglické abecedy jde složit skoro 12 milionů pětipísmenných slov. A Agloe by navíc muselo padnout na stejnou křižovatku. Proto stačí jedno jediné vymyšlené slovo a opisování je skoro jisté. Je to náš výpočet.",
+     "en": "Could the rival have made up the same name on its own? The 26 letters of the English alphabet give almost 12 million five-letter words. And Agloe would also have to land on the same crossroads. That is why a single made-up word is enough to make copying almost certain. This is our own calculation."
+    }
+   ],
+   "zdroj": [
+    "https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/"
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "26^5 = 11 881 376",
+     "en": "26^5 = 11,881,376"
+    },
+    "t": {
+     "cs": "kolik různých slov jde složit z pěti písmen",
+     "en": "how many different words five letters can make"
+    }
+   },
+   "kam": "k2"
+  },
+  {
+   "h": {
+    "cs": "Kam se past hodí",
+    "en": "Where to set a trap"
+   },
+   "p": [
+    {
+     "cs": "Past nesmí uškodit člověku, který podle mapy jede. Vymyslet velké město by bylo hloupé, každý by na to hned přišel a řidiči by bloudili. Proto kreslíři volili slepé uličky nebo osady daleko od všeho. Falešným ulicím se říká trap streets, tedy ulice jako past.",
+     "en": "A trap must not harm the person who follows the map. Making up a big city would be silly: everyone would notice at once, and drivers would get lost. So mapmakers chose dead-end lanes or hamlets far from everything. Fake streets are called trap streets."
+    }
+   ],
+   "zdroj": [
+    "https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/",
+    "https://en.wikipedia.org/wiki/Trap_street"
+   ],
+   "nacrt": {
+    "typ": "s",
+    "d": [
+     {
+      "cs": "Skutečné silnice",
+      "en": "Real roads"
+     },
+     {
+      "cs": "Jedno místo navíc",
+      "en": "One extra place"
+     },
+     {
+      "cs": "Daleko od všeho",
+      "en": "Far from everything"
+     }
+    ]
+   },
+   "kam": "k3"
+  },
+  {
+   "h": {
+    "cs": "Když se mapy opisují do kruhu",
+    "en": "When maps copy each other in a circle"
+   },
+   "p": [
+    {
+     "cs": "Podle vyprávění to šlo pěkně dokola. Kreslíř si vymyslí jméno. Někdo si podle něj pojmenuje podnik. Úřad si podnik zapíše. A druhá mapa se odvolá na úřad. Každý vypadá, že má dobrý zdroj, a přitom všichni mají ten jeden vymyšlený. Stejně se dnes šíří chyby na internetu.",
+     "en": "As the story goes, it all went round in a circle. A mapmaker makes up a name. Somebody names a business after it. An office writes the business down. And a second map points to the office. Everyone seems to have a good source, yet they all share the one that was made up. Mistakes spread on the internet in the same way today."
+    }
+   ],
+   "zdroj": [
+    "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story",
+    "https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/"
+   ],
+   "nacrt": {
+    "typ": "r",
+    "d": [
+     {
+      "cs": "Kreslíř si vymyslí jméno",
+      "en": "A mapmaker makes up a name"
+     },
+     {
+      "cs": "Podnik si ho vezme z mapy",
+      "en": "A business takes it from the map"
+     },
+     {
+      "cs": "Úřad si podnik zapíše",
+      "en": "An office writes the business down"
+     },
+     {
+      "cs": "Druhá mapa ho má od úřadu",
+      "en": "The second map has it from the office"
+     }
+    ]
+   },
+   "kam": "k4"
+  },
+  {
+   "h": {
+    "cs": "Pomohla by past u soudu?",
+    "en": "Would the trap help in court?"
+   },
+   "p": [
+    {
+     "cs": "Možná ne tak, jak by sis myslel. V roce 1992 se v New Yorku soudily dvě firmy kvůli mapám s falešnými ulicemi. Soud řekl, že vymyšlená ulice sama chráněná není. Jinak by se každý bál opsat obyčejnou informaci, protože by mohla být nastražená. Past tedy ukáže, kdo opisoval. Vyhrát spor kvůli ní samotné je těžší.",
+     "en": "Perhaps not the way you would think. In 1992 two companies in New York went to court over maps with fake streets. The court said that a made-up street is not protected in itself. Otherwise everyone would be afraid to copy ordinary information, because it might be planted. So a trap shows who has been copying. Winning a case because of the trap alone is harder."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/Trap_street"
+   ],
+   "kam": "t1"
+  },
+  {
+   "h": {
+    "cs": "Fotografka, která nikdy nežila",
+    "en": "The photographer who never lived"
+   },
+   "p": [
+    {
+     "cs": "Encyklopedie New Columbia měla v roce 1975 heslo o Lillian Virginii Mountweazelové. Měla fotit venkovské poštovní schránky a zahynout při výbuchu na cestě pro časopis Hořlaviny. Nikdy neexistovala. Takovým vymyšleným heslům se podle ní v angličtině začalo říkat mountweazel.",
+     "en": "In 1975 the New Columbia Encyclopedia had an entry on Lillian Virginia Mountweazel. She was said to have photographed rural mailboxes and died in an explosion while on assignment for Combustibles magazine. She never existed. Such made-up entries came to be called mountweazels after her."
+    }
+   ],
+   "zdroj": [
+    "https://languagehat.com/esquivalience-or-releasing-giant-turtles/",
+    "https://www.wordorigins.org/harmless-drudge/esquivalence-and-other-mountweazels"
+   ],
+   "kam": "p"
+  },
+  {
+   "h": {
+    "cs": "Co se neví",
+    "en": "What is not known"
+   },
+   "p": [
+    {
+     "cs": "Neshodnou se ani zdroje, kdy Agloe vzniklo. Jedny píšou 20. léta, jiné 30. léta. Skutečná firma se tak jmenovala už v květnu 1930. Jestli si jméno vzala z mapy, muselo na ní Agloe být dřív. Jenže odkud ho má, s jistotou nevíme. Původní mapu z těch let jsme sami neviděli.",
+     "en": "Sources do not even agree on when Agloe was created. Some say the 1920s, others the 1930s. A real company bore the name as early as May 1930. If it took the name from the map, Agloe must have been on it before then. But we do not know for sure where it got it. We have not seen the original map from those years ourselves."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/Agloe,_New_York",
+    "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story"
+   ],
+   "nevi": 1,
+   "nacrt": {
+    "typ": "o",
+    "d": [
+     [
+      {
+       "cs": "20. nebo 30. léta",
+       "en": "1920s or 1930s"
+      },
+      {
+       "cs": "Agloe se objeví na mapě",
+       "en": "Agloe appears on a map"
+      }
+     ],
+     [
+      "1930",
+      {
+       "cs": "Firma koupí chatu a pojmenuje ji Agloe",
+       "en": "A company buys a lodge and names it Agloe"
+      }
+     ],
+     [
+      "2002",
+      {
+       "cs": "Kartograf vypráví o obchodu",
+       "en": "A mapmaker tells of the store"
+      }
+     ],
+     [
+      "2014",
+      {
+       "cs": "Agloe zmizí z map Googlu",
+       "en": "Agloe vanishes from Google Maps"
+      }
+     ]
+    ]
+   },
+   "kam": "j"
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "5",
+    "en": "5"
+   },
+   "t": {
+    "cs": "písmen ze dvou jmen dalo jméno Agloe",
+    "en": "letters from two names made the name Agloe"
+   }
+  },
+  {
+   "c": {
+    "cs": "1930",
+    "en": "1930"
+   },
+   "t": {
+    "cs": "vznikla skutečná firma se jménem Agloe",
+    "en": "a real company with the name Agloe was set up"
+   }
+  },
+  {
+   "c": {
+    "cs": "2014",
+    "en": "2014"
+   },
+   "t": {
+    "cs": "zmizelo Agloe z map Googlu",
+    "en": "Agloe vanished from Google Maps"
+   }
+  },
+  {
+   "c": {
+    "cs": "20 milionů liber",
+    "en": "£20 million"
+   },
+   "t": {
+    "cs": "stálo britský autoklub opisování map",
+    "en": "is what copying maps cost a British motoring club"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Papírové město",
+    "en": "Paper town"
+   },
+   "p": {
+    "cs": "město, které je jen na mapě a ve skutečnosti neexistuje",
+    "en": "a town that is only on a map and does not really exist"
+   }
+  },
+  {
+   "t": {
+    "cs": "Kartograf",
+    "en": "Cartographer"
+   },
+   "p": {
+    "cs": "člověk, který kreslí mapy",
+    "en": "a person who draws maps"
+   }
+  },
+  {
+   "t": {
+    "cs": "Konkurence",
+    "en": "Rival company"
+   },
+   "p": {
+    "cs": "jiná firma, která prodává to samé",
+    "en": "another company that sells the same thing"
+   }
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "Proč nestačí, že jsou dvě mapy úplně stejné?",
+    "en": "Why is it not enough that two maps are exactly the same?"
+   },
+   "a": [
+    {
+     "cs": "Obě kreslí stejnou krajinu, takže se podobat musí",
+     "en": "Both show the same land, so they have to look alike"
+    },
+    {
+     "cs": "Mapy se totiž každý rok překreslují",
+     "en": "Because maps are redrawn every year"
+    },
+    {
+     "cs": "Stejné mapy se nesmějí ukazovat u soudu",
+     "en": "Identical maps must not be shown in court"
+    }
+   ],
+   "proc": {
+    "cs": "Silnice a města jsou tam, kde jsou. Správná mapa vyjde každému stejně.",
+    "en": "Roads and towns are where they are. A correct map comes out the same for everyone."
+   }
+  },
+  {
+   "q": {
+    "cs": "Kde by se past do mapy hodila nejlíp?",
+    "en": "Where would a trap work best on a map?"
+   },
+   "a": [
+    {
+     "cs": "Na samotě, kam skoro nikdo nejezdí",
+     "en": "In a lonely spot where hardly anyone goes"
+    },
+    {
+     "cs": "Uprostřed velkého města u nádraží",
+     "en": "In the middle of a big city by the station"
+    },
+    {
+     "cs": "Na dálnici, kterou jezdí tisíce aut",
+     "en": "On a motorway used by thousands of cars"
+    }
+   ],
+   "proc": {
+    "cs": "Tam nikomu neuškodí a hned tak si jí nikdo nevšimne.",
+    "en": "There it harms nobody, and nobody will notice it quickly."
+   }
+  },
+  {
+   "q": {
+    "cs": "Odkud se vzalo jméno Agloe?",
+    "en": "Where did the name Agloe come from?"
+   },
+   "a": [
+    {
+     "cs": "Z prvních písmen jmen dvou kreslířů",
+     "en": "From the first letters of two mapmakers’ names"
+    },
+    {
+     "cs": "Ze jména řeky, která tam teče",
+     "en": "From the name of a river that runs there"
+    },
+    {
+     "cs": "Od lidí, kteří tam kdysi žili",
+     "en": "From people who once lived there"
+    }
+   ],
+   "proc": {
+    "cs": "Otto G. Lindberg a Ernest Alpers zamíchali písmena O, G, L, E a A.",
+    "en": "Otto G. Lindberg and Ernest Alpers shuffled the letters O, G, L, E and A."
+   }
+  },
+  {
+   "q": {
+    "cs": "Učitel dá do testu jednu otázku se schválnou chybou v zadání. Čím se to podobá Agloe?",
+    "en": "A teacher puts one question with a deliberate mistake into a test. How is that like Agloe?"
+   },
+   "a": [
+    {
+     "cs": "Kdo má stejnou chybu, nejspíš opisoval",
+     "en": "Whoever repeats the mistake probably copied"
+    },
+    {
+     "cs": "Test díky tomu bude mnohem lehčí",
+     "en": "It makes the test much easier"
+    },
+    {
+     "cs": "Nikdo pak nemůže dostat jedničku",
+     "en": "After that nobody in the class can get a top mark"
+    }
+   ],
+   "proc": {
+    "cs": "Správně to může mít každý sám od sebe. Stejná zvláštní chyba prozradí opisování.",
+    "en": "Anyone can get the right answer on their own. The same odd mistake gives copying away."
+   }
+  },
+  {
+   "q": {
+    "cs": "Tři weby píšou totéž a všechny to mají z jednoho čtvrtého. Kolik máš zdrojů?",
+    "en": "Three websites say the same thing, and all of them took it from a fourth one. How many sources do you have?"
+   },
+   "a": [
+    {
+     "cs": "Jeden, protože ostatní jen opisují",
+     "en": "One, because the others only copy"
+    },
+    {
+     "cs": "Čtyři, protože to píšou čtyři weby",
+     "en": "Four, because four websites say it"
+    },
+    {
+     "cs": "Žádný, protože webům se věřit nedá",
+     "en": "None, because you cannot trust websites"
+    }
+   ],
+   "proc": {
+    "cs": "Přesně to se stalo s Agloe. Mapa, obchod i úřad měly jméno ze stejného místa.",
+    "en": "That is exactly what happened with Agloe. The map, the store and the office all had the name from the same place."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Nakresli plánek svého pokoje a přidej do něj jednu malou věc, která tam není. Jednomu kamarádovi dej plánek opsat. Druhého nech, ať pokoj nakreslí sám podle skutečnosti. Pak hádej, kdo opisoval. Poznáš to podle věci navíc.",
+   "en": "Draw a plan of your room and add one small thing that is not there. Give the plan to one friend to copy. Let another friend draw the room from real life. Then guess who copied. The extra thing will give it away."
+  },
+  "postup": [
+   {
+    "cs": "Nakresli plánek pokoje a přidej jednu věc, která tam není.",
+    "en": "Draw a plan of your room and add one thing that is not there."
+   },
+   {
+    "cs": "Jeden kamarád plánek opíše, druhý nakreslí pokoj sám.",
+    "en": "One friend copies the plan, another draws the room alone."
+   },
+   {
+    "cs": "Najdi, na kterém plánku je věc navíc. Ten je opsaný.",
+    "en": "Find which plan has the extra thing. That one is copied."
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "a1": {
+     "typ": "planek1",
+     "dily": [
+      [
+       "obdelnik",
+       "#fbe3ae",
+       -1.25,
+       -0.95,
+       2.5,
+       1.9,
+       0.04
+      ],
+      [
+       "obdelnik",
+       "#ffd9a8",
+       -1.0,
+       0.15,
+       0.8,
+       0.6,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#bfe2ff",
+       0.2,
+       0.2,
+       0.8,
+       0.5,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#d9f0d3",
+       -0.95,
+       -0.75,
+       0.7,
+       0.5,
+       0.03
+      ],
+      [
+       "kruh",
+       "#ffb3c0",
+       0.6,
+       -0.45,
+       0.24
+      ],
+      [
+       "tvar",
+       "#ff4a5f",
+       [
+        [
+         0.0,
+         0.18
+        ],
+        [
+         0.076,
+         -0.015
+        ],
+        [
+         0.285,
+         -0.027
+        ],
+        [
+         0.124,
+         -0.16
+        ],
+        [
+         0.176,
+         -0.363
+        ],
+        [
+         0.0,
+         -0.25
+        ],
+        [
+         -0.176,
+         -0.363
+        ],
+        [
+         -0.124,
+         -0.16
+        ],
+        [
+         -0.285,
+         -0.027
+        ],
+        [
+         -0.076,
+         -0.015
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      0,
+      0
+     ],
+     "m": 1.3,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "a2": {
+     "typ": "tuzka",
+     "dily": [
+      [
+       "tvar",
+       "#ffd21f",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0.18,
+         0.42
+        ],
+        [
+         1.1,
+         1.5
+        ],
+        [
+         1.4,
+         1.25
+        ],
+        [
+         0.45,
+         0.2
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#1b2559",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0.1,
+         0.22
+        ],
+        [
+         0.22,
+         0.1
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      0.18,
+      0.0
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 5,
+     "kolebani": 2
+    },
+    "b1": {
+     "typ": "clovek",
+     "pos": [
+      18.4,
+      -1.7
+     ],
+     "m": 1.35,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b2": {
+     "typ": "clovek",
+     "pos": [
+      21.4,
+      -1.7
+     ],
+     "m": 1.35,
+     "barva": "#ff9d3c",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b3": {
+     "typ": "planek1",
+     "dily": [
+      [
+       "obdelnik",
+       "#fbe3ae",
+       -1.25,
+       -0.95,
+       2.5,
+       1.9,
+       0.04
+      ],
+      [
+       "obdelnik",
+       "#ffd9a8",
+       -1.0,
+       0.15,
+       0.8,
+       0.6,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#bfe2ff",
+       0.2,
+       0.2,
+       0.8,
+       0.5,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#d9f0d3",
+       -0.95,
+       -0.75,
+       0.7,
+       0.5,
+       0.03
+      ],
+      [
+       "kruh",
+       "#ffb3c0",
+       0.6,
+       -0.45,
+       0.24
+      ],
+      [
+       "tvar",
+       "#ff4a5f",
+       [
+        [
+         0.0,
+         0.18
+        ],
+        [
+         0.076,
+         -0.015
+        ],
+        [
+         0.285,
+         -0.027
+        ],
+        [
+         0.124,
+         -0.16
+        ],
+        [
+         0.176,
+         -0.363
+        ],
+        [
+         0.0,
+         -0.25
+        ],
+        [
+         -0.176,
+         -0.363
+        ],
+        [
+         -0.124,
+         -0.16
+        ],
+        [
+         -0.285,
+         -0.027
+        ],
+        [
+         -0.076,
+         -0.015
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      18.4,
+      1.05
+     ],
+     "m": 0.5,
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.03
+    },
+    "b4": {
+     "typ": "otazn",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.24,
+         0.25
+        ],
+        [
+         -0.12,
+         0.45
+        ],
+        [
+         0.12,
+         0.46
+        ],
+        [
+         0.25,
+         0.28
+        ],
+        [
+         0.18,
+         0.08
+        ],
+        [
+         0.02,
+         -0.05
+        ],
+        [
+         0,
+         -0.2
+        ]
+       ],
+       0.13
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0,
+       -0.42,
+       0.09
+      ]
+     ],
+     "pos": [
+      21.4,
+      1.05
+     ],
+     "m": 0.75,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 4
+    },
+    "c1": {
+     "typ": "planek1",
+     "dily": [
+      [
+       "obdelnik",
+       "#fbe3ae",
+       -1.25,
+       -0.95,
+       2.5,
+       1.9,
+       0.04
+      ],
+      [
+       "obdelnik",
+       "#ffd9a8",
+       -1.0,
+       0.15,
+       0.8,
+       0.6,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#bfe2ff",
+       0.2,
+       0.2,
+       0.8,
+       0.5,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#d9f0d3",
+       -0.95,
+       -0.75,
+       0.7,
+       0.5,
+       0.03
+      ],
+      [
+       "kruh",
+       "#ffb3c0",
+       0.6,
+       -0.45,
+       0.24
+      ],
+      [
+       "tvar",
+       "#ff4a5f",
+       [
+        [
+         0.0,
+         0.18
+        ],
+        [
+         0.076,
+         -0.015
+        ],
+        [
+         0.285,
+         -0.027
+        ],
+        [
+         0.124,
+         -0.16
+        ],
+        [
+         0.176,
+         -0.363
+        ],
+        [
+         0.0,
+         -0.25
+        ],
+        [
+         -0.176,
+         -0.363
+        ],
+        [
+         -0.124,
+         -0.16
+        ],
+        [
+         -0.285,
+         -0.027
+        ],
+        [
+         -0.076,
+         -0.015
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      38.5,
+      0
+     ],
+     "m": 1.02,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "c2": {
+     "typ": "planek0",
+     "dily": [
+      [
+       "obdelnik",
+       "#fbe3ae",
+       -1.25,
+       -0.95,
+       2.5,
+       1.9,
+       0.04
+      ],
+      [
+       "obdelnik",
+       "#ffd9a8",
+       -1.0,
+       0.15,
+       0.8,
+       0.6,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#bfe2ff",
+       0.2,
+       0.2,
+       0.8,
+       0.5,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#d9f0d3",
+       -0.95,
+       -0.75,
+       0.7,
+       0.5,
+       0.03
+      ],
+      [
+       "kruh",
+       "#ffb3c0",
+       0.6,
+       -0.45,
+       0.24
+      ]
+     ],
+     "pos": [
+      41.5,
+      0
+     ],
+     "m": 1.02,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "c3": {
+     "typ": "lupa",
+     "pos": [
+      38.5,
+      -0.05
+     ],
+     "m": 0.75,
+     "videt": 0,
+     "vrstva": 6
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0,
+     5.6,
+     3.7
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "a1": {
+       "videt": 1
+      },
+      "a2": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0.1,
+      0.1,
+      5.4,
+      3.6
+     ]
+    },
+    {
+     "zmeny": {
+      "a1": {
+       "videt": 0
+      },
+      "a2": {
+       "videt": 0
+      },
+      "b1": {
+       "videt": 1
+      },
+      "b2": {
+       "videt": 1
+      },
+      "b3": {
+       "videt": 1
+      },
+      "b4": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      19.9,
+      -0.05,
+      5.6,
+      3.9
+     ]
+    },
+    {
+     "zmeny": {
+      "b1": {
+       "videt": 0
+      },
+      "b2": {
+       "videt": 0
+      },
+      "b3": {
+       "videt": 0
+      },
+      "b4": {
+       "videt": 0
+      },
+      "c1": {
+       "videt": 1
+      },
+      "c2": {
+       "videt": 1
+      },
+      "c3": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40,
+      0,
+      5.8,
+      3.7
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "co tam není",
+      "en": "not really there"
+     },
+     "u": [
+      1.95,
+      -0.15
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "opisuje",
+      "en": "copies"
+     },
+     "u": [
+      18.4,
+      -1.95
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "kreslí sám",
+      "en": "draws alone"
+     },
+     "u": [
+      21.4,
+      -1.95
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "mám tě!",
+      "en": "got you!"
+     },
+     "u": [
+      38.5,
+      1.3
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "poctivý",
+      "en": "honest"
+     },
+     "u": [
+      41.5,
+      1.3
+     ],
+     "od": 2,
+     "do": 2
+    }
+   ]
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Jsou vymyšlená místa i na dnešních mapách?",
+     "en": "Are there made-up places on today’s maps too?"
+    },
+    "hledej": {
+     "cs": "Argleton neexistující město Google mapy",
+     "en": "Argleton phantom settlement Google Maps"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jak vzniká mapa na internetu, kterou kreslí dobrovolníci?",
+     "en": "How is a map on the internet drawn by volunteers?"
+    },
+    "hledej": {
+     "cs": "OpenStreetMap jak se kreslí mapa dobrovolníci",
+     "en": "OpenStreetMap how volunteers map"
+    }
+   },
+   {
+    "q": {
+     "cs": "Dá se schválná chyba schovat i do hudby nebo fotky?",
+     "en": "Can a hidden mark be put into music or a photo?"
+    },
+    "hledej": {
+     "cs": "digitální vodoznak fotografie hudba",
+     "en": "digital watermark music photo"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Ostrov, který nebyl",
+     "en": "The island that was not there"
+    },
+    "proc": {
+     "cs": "Jak mohl na mapách sto let být ostrov, který loď nenašla?",
+     "en": "How could an island a ship never found stay on maps for a century?"
+    },
+    "hledej": {
+     "cs": "Sandy Island neexistující ostrov Google mapy",
+     "en": "Sandy Island phantom island"
+    }
+   },
+   {
+    "t": {
+     "cs": "Pohoří Kong",
+     "en": "The Mountains of Kong"
+    },
+    "proc": {
+     "cs": "Proč se na mapách Afriky kreslily hory, které tam nejsou?",
+     "en": "Why did maps of Africa show mountains that are not there?"
+    },
+    "hledej": {
+     "cs": "pohoří Kong neexistující hory mapa Afriky",
+     "en": "Mountains of Kong phantom mountains"
+    }
+   },
+   {
+    "t": {
+     "cs": "Proč je Grónsko na mapě obří",
+     "en": "Why Greenland looks huge"
+    },
+    "proc": {
+     "cs": "Která mapa lže, i když v ní žádná chyba není?",
+     "en": "Which map lies even though it has no mistake?"
+    },
+    "hledej": {
+     "cs": "Mercatorovo zobrazení Grónsko velikost",
+     "en": "Mercator projection Greenland size"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "What Are Paper Towns?",
+    "url": "https://www.youtube.com/watch?v=UUNAKChww2A",
+    "jazyk": "en",
+    "kanal": "vlogbrothers",
+    "delka": "3:05"
+   },
+   {
+    "nazev": "Paper towns and why learning is awesome | John Green",
+    "url": "https://www.youtube.com/watch?v=NgDGlcxYrhQ",
+    "jazyk": "en",
+    "kanal": "TED",
+    "delka": "18:11"
+   },
+   {
+    "nazev": "PAPÍROVÁ MĚSTA - Ochrana proti kopírování map.",
+    "url": "https://www.youtube.com/watch?v=949k1Q16pdM",
+    "jazyk": "cs",
+    "kanal": "Farky",
+    "delka": ""
+   }
+  ],
+  "blizke": [
+   "spenat",
+   "n-paprsky"
+  ],
+  "cteni": [
+   {
+    "nazev": "An Imaginary Town Becomes Real, Then Not. True Story (Robert Krulwich, NPR)",
+    "url": "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story",
+    "jazyk": "en"
+   },
+   {
+    "nazev": "Agloe: How a Completely Made Up New York Town Became Real (Frank Jacobs, Big Think)",
+    "url": "https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/",
+    "jazyk": "en"
+   },
+   {
+    "nazev": "John Green Reopens Search For Agloe, N.Y. (NPR)",
+    "url": "https://www.npr.org/2015/07/29/427464639/with-paper-towns-author-john-green-reopens-search-for-agloe-n-y",
+    "jazyk": "en"
+   },
+   {
+    "nazev": "Agloe, New York (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Agloe,_New_York",
+    "jazyk": "en"
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Mapy se často opisovaly",
+   "zdroj": "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story",
+   "citace": "Companies that create maps get their work copied all the time"
+  },
+  {
+   "tvrzeni": "Opis se těžko dokazuje, svět je stejný",
+   "zdroj": "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story",
+   "citace": "obviously maps are going to be identical"
+  },
+  {
+   "tvrzeni": "Totéž jinak (druhý zdroj)",
+   "zdroj": "https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/",
+   "citace": "How do you prove someone stole your map, if that map accurately reflects reality?"
+  },
+  {
+   "tvrzeni": "Lindberg vedl firmu General Drafting, Alpers byl pomocník",
+   "zdroj": "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story",
+   "citace": "director of the General Drafting Co., and his assistant, Ernest Alpers"
+  },
+  {
+   "tvrzeni": "Jméno z iniciál",
+   "zdroj": "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story",
+   "citace": "The name was a mix of the first letters in their names"
+  },
+  {
+   "tvrzeni": "Jméno z iniciál (druhý zdroj)",
+   "zdroj": "https://www.npr.org/2015/07/29/427464639/with-paper-towns-author-john-green-reopens-search-for-agloe-n-y",
+   "citace": "came up with the name by rearranging their initials"
+  },
+  {
+   "tvrzeni": "Křižovatka prašných cest, nic tam nebylo",
+   "zdroj": "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story",
+   "citace": "just a dirt road"
+  },
+  {
+   "tvrzeni": "Křižovatka dvou prašných cest",
+   "zdroj": "https://www.npr.org/2015/07/29/427464639/with-paper-towns-author-john-green-reopens-search-for-agloe-n-y",
+   "citace": "at the intersection of two dirt roads in the Catskill Mountains"
+  },
+  {
+   "tvrzeni": "Agloe na mapě Rand McNally",
+   "zdroj": "https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/",
+   "citace": "spotted Agloe on a map by Rand McNally, one of its main competitors"
+  },
+  {
+   "tvrzeni": "Obrana: obchod v záznamech okresu",
+   "zdroj": "https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/",
+   "citace": "it had obtained the coordinates for Agloe from county records"
+  },
+  {
+   "tvrzeni": "Majitelé jméno viděli na mapě Esso",
+   "zdroj": "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story",
+   "citace": "The owners had seen Agloe on a map distributed by Esso"
+  },
+  {
+   "tvrzeni": "Jméno obchodu z mapy (druhý zdroj)",
+   "zdroj": "https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/",
+   "citace": "the store had taken its name from a map by Esso"
+  },
+  {
+   "tvrzeni": "Místní historička: byla to past, mapa pro benzínky",
+   "zdroj": "https://www.pressreader.com/south-africa/sunday-times-1107/20140330/284979672723500",
+   "citace": "They put it there as a copyright trap"
+  },
+  {
+   "tvrzeni": "Starousedlíci: obchod tam nikdy nebyl",
+   "zdroj": "https://en.wikipedia.org/wiki/Agloe,_New_York",
+   "citace": "there was never a general store at the site"
+  },
+  {
+   "tvrzeni": "1930: firma Agloe Lodge Farms",
+   "zdroj": "https://en.wikipedia.org/wiki/Agloe,_New_York",
+   "citace": "In 1930, a business named Agloe Lodge Farms was incorporated"
+  },
+  {
+   "tvrzeni": "Chata přejmenovaná na Agloe Lodge",
+   "zdroj": "https://en.wikipedia.org/wiki/Agloe,_New_York",
+   "citace": "acquired a fishing lodge in the area and renamed it Agloe Lodge"
+  },
+  {
+   "tvrzeni": "Příběh vyprávěl kartograf Frank Brown v roce 2002",
+   "zdroj": "https://en.wikipedia.org/wiki/Agloe,_New_York",
+   "citace": "When recounting this story to the Road Map Collectors' Association in 2002"
+  },
+  {
+   "tvrzeni": "Na mapách do 90. let",
+   "zdroj": "https://en.wikipedia.org/wiki/Agloe,_New_York",
+   "citace": "continued to appear on maps as recently as the 1990s"
+  },
+  {
+   "tvrzeni": "Zmizelo z Googlu ten týden, březen 2014",
+   "zdroj": "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story",
+   "citace": "It was removed this week"
+  },
+  {
+   "tvrzeni": "V červenci 2015 zase na mapách Googlu",
+   "zdroj": "https://www.npr.org/2015/07/29/427464639/with-paper-towns-author-john-green-reopens-search-for-agloe-n-y",
+   "citace": "the town and its general store still show up"
+  },
+  {
+   "tvrzeni": "Soud 1992: falešná ulice sama chráněná není",
+   "zdroj": "https://en.wikipedia.org/wiki/Trap_street",
+   "citace": "held that trap streets are not"
+  },
+  {
+   "tvrzeni": "John Green našel jen pole a stodolu",
+   "zdroj": "https://www.npr.org/2015/07/29/427464639/with-paper-towns-author-john-green-reopens-search-for-agloe-n-y",
+   "citace": "all he found was a field and a barn"
+  },
+  {
+   "tvrzeni": "Fanoušci nechávali knihy",
+   "zdroj": "https://www.npr.org/2015/07/29/427464639/with-paper-towns-author-john-green-reopens-search-for-agloe-n-y",
+   "citace": "some of them would leave copies of his book there"
+  },
+  {
+   "tvrzeni": "Falešné ulice jako past",
+   "zdroj": "https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/",
+   "citace": "fictitious roads are often called"
+  },
+  {
+   "tvrzeni": "AA zaplatila 20 milionů liber",
+   "zdroj": "https://marketinglaw.osborneclarke.com/media-and-ip/aa-loses-way-in-map-dispute/",
+   "citace": "million settlement between Ordnance Survey and the AA"
+  },
+  {
+   "tvrzeni": "Prozradil ji styl, ne schválné chyby",
+   "zdroj": "https://en.wikipedia.org/wiki/Trap_street",
+   "citace": "were not deliberate errors but rather stylistic"
+  },
+  {
+   "tvrzeni": "Slovo esquivalience ve slovníku",
+   "zdroj": "https://www.wordorigins.org/harmless-drudge/esquivalence-and-other-mountweazels",
+   "citace": "esquivalience"
+  },
+  {
+   "tvrzeni": "Falešné heslo (druhý zdroj)",
+   "zdroj": "https://www.worldwidewords.org/ww-nih1.html",
+   "citace": "It has been discovered to be a fake entry"
+  },
+  {
+   "tvrzeni": "Objevilo se na Dictionary.com",
+   "zdroj": "https://www.wordorigins.org/harmless-drudge/esquivalence-and-other-mountweazels",
+   "citace": "Dictionary.com included the word"
+  },
+  {
+   "tvrzeni": "Lillian Virginia Mountweazel, 1975",
+   "zdroj": "https://languagehat.com/esquivalience-or-releasing-giant-turtles/",
+   "citace": "an entry for Lillian Virginia Mountweazel"
+  },
+  {
+   "tvrzeni": "Mountweazelová nikdy neexistovala",
+   "zdroj": "https://languagehat.com/esquivalience-or-releasing-giant-turtles/",
+   "citace": "that is because she never existed"
+  },
+  {
+   "tvrzeni": "Fotka místa z 6. 12. 2026, licence CC BY-SA 4.0",
+   "zdroj": "https://commons.wikimedia.org/wiki/File:NY_206_wb_at_Agloe,_Dec._2026.jpg",
+   "citace": "Attribution-Share Alike 4.0 International"
+  }
+ ]
+}

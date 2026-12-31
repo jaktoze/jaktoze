@@ -3847,6 +3847,7 @@
      "en": "the stick from the second picture, in pounds"
     }
    },
+   "kam": "k1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3899,8 +3900,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "k1"
+   }
   },
   {
    "h": {
@@ -3918,6 +3918,7 @@
     "https://collection.sciencemuseumgroup.org.uk/objects/co59715",
     "https://portal.pohoda.cz/dane-ucetnictvi-mzdy/ucetnictvi/dejiny-ucetnictvi-od-nejstarsich-dob-po-stredovek-1-cast/"
    ],
+   "kam": "k2",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -3938,8 +3939,7 @@
       "en": "Longer: the payer. Shorter: the treasury"
      }
     ]
-   },
-   "kam": "k2"
+   }
   },
   {
    "h": {
@@ -3955,6 +3955,7 @@
    "zdroj": [
     "https://www.parliament.uk/about/living-heritage/building/palace/estatehistory/reformation-1834/destruction-by-fire/"
    ],
+   "kam": "j",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -3980,8 +3981,7 @@
       }
      ]
     ]
-   },
-   "kam": "j"
+   }
   },
   {
    "h": {
@@ -3998,6 +3998,7 @@
     "https://en.wikipedia.org/wiki/Burning_of_Parliament",
     "https://historyofparliament.com/2025/10/16/the-westminster-fire-of-1834/"
    ],
+   "kam": "k4",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -4018,8 +4019,7 @@
       "en": "The fire is under the floor"
      }
     ]
-   },
-   "kam": "k4"
+   }
   },
   {
    "h": {
