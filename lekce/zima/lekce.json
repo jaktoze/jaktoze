@@ -79,8 +79,8 @@
   "akcent": "#ffd21f"
  },
  "titul": {
-  "cs": "Zima, když jsme Slunci nejblíž",
-  "en": "Winter when we are closest to the Sun"
+  "cs": "Jak je to doopravdy se zimou a Sluncem",
+  "en": "The truth about winter and the Sun"
  },
  "uvod": {
   "cs": "Každý rok začátkem ledna je Země nejblíž Slunci. V roce 2027 to vyjde na 3. ledna. Slunce je teď o pět milionů kilometrů blíž než v červenci. U kamen je přece tepleji zblízka. Tak proč mrzneš a koupat se chodíš, když je Slunce nejdál?",
@@ -4749,7 +4749,6 @@
      "en": "noon light: June divided by December"
     }
    },
-   "kam": "k3",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -4772,7 +4771,8 @@
       "#5ab8ff"
      ]
     ]
-   }
+   },
+   "kam": "k3"
   },
   {
    "h": {
@@ -4789,7 +4789,6 @@
     "https://aa.usno.navy.mil/faq/seasons_orbit",
     "https://www.scientificamerican.com/article/earths-aphelion-isnt-the-reason-for-the-seasons/"
    ],
-   "kam": "k0",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -4815,7 +4814,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "k0"
   },
   {
    "h": {
@@ -4832,7 +4832,6 @@
     "https://earthsky.org/astronomy-essentials/december-solstice-january-perihelion-related/",
     "https://aa.usno.navy.mil/faq/seasons_orbit"
    ],
-   "kam": "k0",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -4858,7 +4857,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "k0"
   },
   {
    "h": {
@@ -4867,8 +4867,8 @@
    },
    "p": [
     {
-     "cs": "Tyhle pomalé změny dráhy a náklonu souvisejí s dobami ledovými. Poslední asi milion let se ledové doby vracejí zhruba po sto tisících letech. Tak dlouho trvá i jedna ze změn dráhy, jenže ta sama o sobě mění množství světla jen málo. Proč tedy led přichází právě v tomhle rytmu, o tom se vědci pořád dohadují.",
-     "en": "These slow changes of path and tilt are linked to the ice ages. For about the last million years ice ages have come back roughly every hundred thousand years. One of the changes in the Earth’s path takes just as long, but by itself it alters the amount of light only a little. Why the ice keeps this particular rhythm is something scientists still argue about."
+     "cs": "Tyhle pomalé změny dráhy a náklonu souvisejí s dobami ledovými. Poslední asi milion let se ledové doby vracejí zhruba po sto tisících letech. Tak dlouho trvá i jedna ze změn dráhy, jenže ta sama o sobě mění množství světla jen málo. Proč tedy led přichází právě v tomhle rytmu, o tom se vědci pořád dohadují. Vysvětlení, na kterém by se shodli všichni, jsme nenašli.",
+     "en": "These slow changes of path and tilt are linked to the ice ages. For about the last million years ice ages have come back roughly every hundred thousand years. One of the changes in the Earth’s path takes just as long, but by itself it alters the amount of light only a little. Why the ice keeps this particular rhythm is something scientists still argue about. We found no explanation that they all agree on."
     }
    ],
    "zdroj": [

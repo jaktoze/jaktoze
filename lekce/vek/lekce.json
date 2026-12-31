@@ -6227,6 +6227,7 @@
      "en": "this year − year of birth + 1"
     }
    },
+   "kam": "k2",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -6243,8 +6244,7 @@
       "en": "plus 1"
      }
     ]
-   },
-   "kam": "k2"
+   }
   },
   {
    "h": {
@@ -6261,6 +6261,7 @@
     "https://view.asiae.co.kr/en/article/2022012000593047250",
     "https://www.rte.ie/news/world/2023/0628/1391526-south-korea-age"
    ],
+   "kam": "k5",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -6292,8 +6293,7 @@
       "#5fcb6d"
      ]
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -6310,6 +6310,7 @@
     "https://www.nippon.com/en/guide-to-japan/cs00087/",
     "https://japanese-wiki-corpus.github.io/culture/Traditional%20Japanese%20Age%20System.html"
    ],
+   "kam": "k1",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -6335,8 +6336,7 @@
       }
      ]
     ]
-   },
-   "kam": "k1"
+   }
   },
   {
    "h": {
@@ -6345,8 +6345,8 @@
    },
    "p": [
     {
-     "cs": "Proč vlastně jednička hned při narození? Často se říká, že se počítá i doba v bříšku maminky. Jiní tvrdí, že lidé tehdy v počítání nepoužívali nulu. Korejský odborník Jang Yoo-seung ale říká, že původ zůstává nejasný i badatelům. A u posunutých porodů jde o odhad ze statistiky. Nikdo se rodičů neptal jednoho po druhém.",
-     "en": "Why one right at birth, in fact? People often say that the time in the mother’s tummy is counted too. Others claim that people did not use zero for counting back then. But the Korean scholar Jang Yoo-seung says the origin remains unclear even to researchers. And the shifted births are an estimate from statistics. Nobody asked the parents one by one."
+     "cs": "Proč vlastně jednička hned při narození? Často se říká, že se počítá i doba v bříšku maminky. Jiní tvrdí, že lidé tehdy v počítání nepoužívali nulu. Korejský odborník Jang Yoo-seung ale říká, že původ zůstává nejasný i badatelům. My jsme také nenašli žádný doklad, který by to rozhodl. A u posunutých porodů jde o odhad ze statistiky. Nikdo se rodičů neptal jednoho po druhém.",
+     "en": "Why one right at birth, in fact? People often say that the time in the mother’s tummy is counted too. Others claim that people did not use zero for counting back then. But the Korean scholar Jang Yoo-seung says the origin remains unclear even to researchers. We found no evidence that would settle it either. And the shifted births are an estimate from statistics. Nobody asked the parents one by one."
     }
    ],
    "zdroj": [

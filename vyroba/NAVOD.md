@@ -56,6 +56,14 @@ Odkazy a doslovné citace hlídá každé pondělí `vyroba/odkazy.py` (běží 
 - `blok`: stránka roboty nepouští. Otevři ji v prohlížeči.
 - `nenalezeno`: věta ve zdroji není. Buď ji stránka přepsala (pak porovnej nové znění s lekcí), nebo se PDF špatně čte. Opravy zapiš do `vyroba/pomucky/opravy_zdroju.py`, ať je další spuštění skriptu lekce nesmaže.
 
+### Mluv za nás, za jaktoze.cz
+
+Správci se moc líbí, když lekce otevřeně řekne, co jsme sami našli a co ne. Pokračuj v tom v každé lekci, hlavně v části „Co se neví“.
+
+- Piš v první osobě množného čísla: „Další důkaz jsme nenašli.“ „Původní mapu jsme sami neviděli.“ „Tenhle výpočet je náš.“
+- Musí to být pravda. „Nenašli jsme“ napiš jen o tom, co jsi opravdu hledal, a „neviděli jsme“ o tom, co znáš jen z druhé ruky.
+- Stačí jedna nebo dvě věty na lekci. Čtenář má poznat, že za webem někdo stojí a zdroje čte. Nemá to být omluva.
+
 ## Co si přečíst, v tomhle pořadí
 
 1. `vyroba/tema.md` jaké téma projde a jaké ne
