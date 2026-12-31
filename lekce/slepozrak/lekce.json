@@ -3656,6 +3656,7 @@
      "en": "the chance of being right ten times in a row by luck with two options"
     }
    },
+   "kam": "k5",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -3684,8 +3685,7 @@
       "#5fcb6d"
      ]
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -3701,6 +3701,7 @@
    "zdroj": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493986"
    ],
+   "kam": "k4",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -3717,8 +3718,7 @@
       "en": "Area that recognises motion"
      }
     ]
-   },
-   "kam": "k4"
+   }
   },
   {
    "h": {
@@ -3753,6 +3753,7 @@
     "https://academic.oup.com/book/2388/chapter/142576950",
     "https://www.scientificamerican.com/article/subconscious-sight/"
    ],
+   "kam": "t0",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -3778,8 +3779,7 @@
       }
      ]
     ]
-   },
-   "kam": "t0"
+   }
   },
   {
    "h": {

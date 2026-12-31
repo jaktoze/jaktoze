@@ -118,6 +118,10 @@ N['trubka']={0:K([0,1],[0,2.1],[([[.5,2],[.6,1.67],[.7,1.43],[.8,1.25],[.9,1.11]
  1:P(('Studený ztratil|Cold air lost','13,6|13.6',13.6,M),('Horký získal|Hot air gained','11,2|11.2',11.2,C)),
  2:P(('Co rozepnutí dovoluje|What expanding allows','40 dílů|40 parts',40,S),('Co stojí rozdělení|What splitting costs','1 díl|1 part',1,C)),
  4:Os(('1928 až 1931|1928 to 1931','Ranque si všimne horka a zimy|Ranque notices the hot and the cold'),('1933','Mluví o tom před fyziky|He tells physicists about it'),('1947','Hilsch vydá článek a trubka se proslaví|Hilsch publishes and the tube becomes known'))}
+N['hulky']={0:P(('1 000 liber|1,000 pounds','dlaň|palm',9,O),('100 liber|100 pounds','palec|thumb',2.5,O),('20 liber|20 pounds','malíček|little finger',1.6,O),('1 libra|1 pound','zrnko ječmene|barley grain',.4,O)),
+ 1:Re('Celá hůlka|Whole stick','Zářezy podle částky|Notches for the amount','Rozštípnutí|Splitting','Delší: kdo zaplatil. Kratší: pokladna|Longer: the payer. Shorter: the treasury'),
+ 2:Os(('1789','Čtrnáct architektů varuje|Fourteen architects warn'),('1828','Varuje i Soane|Soane warns as well'),('1834','Palác shoří|The palace burns down')),
+ 3:Re('Suché dřevo hoří prudce|Dry wood burns fiercely','Komín se rozpálí|The flue overheats','Měď se roztaví|The copper melts','Oheň je pod podlahou|The fire is under the floor')}
 N['kostky']={0:P(('Devítka porazí|The nine beats','3 ze 3|3 of 3',3,C),('Pětka porazí|The five beats','2 ze 3|2 of 3',2,C),('Jednička porazí|The one beats','0 ze 3|0 of 3',0,C)),
  2:Kr('4 4 4 4 0 0','3 3 3 3 3 3','6 6 2 2 2 2','5 5 5 1 1 1'),
  3:P(('Modré : červené|Blue : red','42 : 37',[42,2,37],[M,'#fff',C]),('Zelené : modré|Green : blue','44 : 33',[44,4,33],[Z,'#fff',M]),('Červené : zelené|Red : green','42 : 37',[42,2,37],[C,'#fff',Z])),

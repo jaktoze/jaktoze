@@ -23,7 +23,7 @@ V = {
 }
 B = dict(l.split(': ') for l in '''priliv: dira-v-oceanu casiquiare
 slepa-skvrna: vterinovka slepozrak n-paprsky
-vasa: led-do-indie kontejner
+vasa: led-do-indie kontejner hulky
 pouste: casiquiare dira-v-oceanu
 kontejner: led-do-indie vasa
 tma: slunce-kompost n-paprsky
@@ -32,7 +32,7 @@ letadlo: tkanicky vasa trubka
 vterinovka: slepa-skvrna slepozrak n-paprsky
 hackeri: bez-bank kontejner
 dira-v-oceanu: priliv casiquiare
-bez-bank: ledviny hackeri
+bez-bank: ledviny hulky hackeri
 slunce-kompost: tma led-do-indie
 n-paprsky: spenat slepa-skvrna vterinovka vredy
 tkanicky: letadlo vterinovka
@@ -43,7 +43,8 @@ ledviny: bez-bank bunky-v-mame
 kostky: ledviny
 spenat: n-paprsky vredy
 trubka: letadlo n-paprsky
-slepozrak: slepa-skvrna vterinovka'''.split('\n'))
+slepozrak: slepa-skvrna vterinovka
+hulky: bez-bank vasa'''.split('\n'))
 if __name__ == '__main__':
     W = [w['id'] for w in json.load(open('tyden.json'))]
     for id in W:
