@@ -22,7 +22,7 @@
  ],
  "titul": {
   "cs": "Loď, která neplula ani půl hodiny",
-  "en": "The ship that sailed for less than half an hour"
+  "en": "The ship that sailed under half an hour"
  },
  "uvod": {
   "cs": "V srpnu 1628 vyplula ze Stockholmu Vasa, nová válečná loď švédského krále. Foukal jen slabý vítr. Ani ne za půl hodiny se převrátila a klesla ke dnu.",
@@ -4056,7 +4056,7 @@
   {
    "tvrzeni": "10. srpna 1628",
    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
-   "citace": "It was August 10, 1628, when what was supposed to be the most feared warship"
+   "citace": "It was August 10, 1628"
   },
   {
    "tvrzeni": "jedna z nejsilněji vyzbrojených lodí světa",
