@@ -94,6 +94,8 @@ Správce četl lekci o řece Casiquiare a celou dobu nevěděl, jaký problém s
 - Každý krok odpovídá na otázku, kterou v čtenáři nechal ten předchozí. Přečti si jen úvod a šest kroků. Pozná z nich někdo cizí, co je záhada a jak dopadla?
 - V článku se kresba sama dokreslí do konečné podoby a tlačítka v něm nejsou. Nepiš proto „můžeš přidat“ nebo „klepni“.
 
+**Test „a co?“ udělej už při výběru tématu, ne až u textu.** Řekni téma jednou větou někomu, koho obor nezajímá. Lekci o řece, která teče do dvou povodí, správce odmítl slovy „řeky se slévají, a co?“. Místo ní vznikla lekce o městě, které někdo schválně nakreslil do mapy, i když neexistuje. Funguje záhada s lidmi, úmyslem nebo pastí. Pouhá zvláštnost nestačí.
+
 ## Skutečné fotky
 
 Někdy je skutečná fotka lepší než kresba: když jde o barvu, krajinu, zvíře nebo věc, které by kreslené nikdo nevěřil. Stačí jedna nebo dvě na lekci, zbytek zůstává kreslený.
@@ -159,6 +161,15 @@ Každý den v týdnu má svůj obor:
 10. **Ověř živý web** a napiš správci, na který den lekce je, z čeho vychází a co zůstalo nejisté. Pak teprve začni další.
 
 Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, nezávislá AI.
+Když lekci znovu projde proti zdrojům tatáž AI, která ji psala, druhá kontrola to není. Oprav, co najdeš, ale do `overeno.json` nic nepiš.
+
+## Správa a odškrtávání
+
+- Správce si zkontrolované lekce odškrtává sám, ve správě nebo políčkem na konci článku. Ukládá se to do `kontroly.json` v projektu. **Nikdy ho neměň ani nevyplňuj za něj.**
+- `otisky.json` (dělá ho `vyroba/otisky.py` při nahrání) hlídá, jestli se český text od jeho kontroly změnil. Když ano, správa mu to ukáže. Výpočet musí být stejný jako `otisk()` ve `spravce.js`.
+- „Fakta čekají na druhou kontrolu“ ve správě znamená, že lekce není v `overeno.json`.
+- Po každé změně správy spusť `python3 vyroba/zkus_spravu.py svetly` a `tmavy`.
+- Lekci, která správce nebaví, nemaž. Dej jí v `tyden.json` `"vypnuto": true` a na ten den vyrob jinou.
 
 ## Na co si dát pozor
 

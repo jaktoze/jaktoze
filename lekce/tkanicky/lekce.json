@@ -2914,8 +2914,8 @@
    },
    "p": [
     {
-     "cs": "Mašle jsou vlastně dva uzlíky na sobě. Když oba stočíš na stejnou stranu, celý uzel se kroutí a mašle se otočí podél boty. Když druhý stočíš opačně než první, kroucení se vyruší. Mašle leží rovně a drží pevněji.",
-     "en": "A bow is really two small knots, one on top of the other. If you twist both the same way, the whole knot turns and the bow swings along the shoe. If you twist the second one the opposite way, the turning cancels out. The bow lies straight and holds better."
+     "cs": "Mašle jsou vlastně dva uzlíky na sobě. Když oba stočíš na stejnou stranu, celý uzel se kroutí a mašle se otočí podél boty. Když druhý stočíš opačně než první, kroucení se vyruší. Mašle leží rovně a drží pevněji. Proč přesně drží líp, vědci zatím jen tuší. Dokázat se jim to nepodařilo.",
+     "en": "A bow is really two small knots, one on top of the other. If you twist both the same way, the whole knot turns and the bow swings along the shoe. If you twist the second one the opposite way, the turning cancels out. The bow lies straight and holds better. Exactly why it holds better, the scientists only suspect so far. They have not managed to prove it."
     }
    ]
   },
@@ -5378,6 +5378,11 @@
    "tvrzeni": "Mašle slabšího uzlu se otočí podél boty, pomůže změnit první překřížení",
    "zdroj": "https://www.youtube.com/watch?v=zAFcV7zuUDA",
    "citace": ""
+  },
+  {
+   "tvrzeni": "Proč je slabý uzel slabší, vědci jen tuší (kroucení), neprokázali to",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684",
+   "citace": "We suspect, but have not been able to prove"
   }
  ]
 }
