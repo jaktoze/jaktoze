@@ -2,9 +2,9 @@ import sys,math
 from spol import *
 from hl1 import h
 MA='https://psp.cz/eknih/snemy/v060/1583/t024400.htm';WX='https://webexhibits.org/calendars/year-countries.html';RO='https://www.pas.rochester.edu/~blackman/ast104/calendars.html';TW='https://courses.lumenlearning.com/towson-astronomy/chapter/the-calendar/'
-PE='https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html';HF='https://historyfacts.com/?p=1670';BE='https://www.geocities.ws/christopherjbennett/ptolemies/chron/roman/046bc.htm';LM='https://lens.monash.edu/2019/07/12/1375683?amp=1';CK='https://www.johndcook.com/blog/2025/04/21/gregorian-backwards/'
+PE='https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html';HF='https://historyfacts.com/?p=1670';BE='https://www.geocities.ws/christopherjbennett/ptolemies/chron/roman/046bc.htm';LM='https://www.ebsco.com/research-starters/history/gregory-xiii-reforms-calendar';CK='https://www.johndcook.com/blog/2025/04/21/gregorian-backwards/'
 IQ='https://newsinfo.inquirer.net/120555/samoans-hop-into-future-1st-to-greet-2012';IT='https://www.irishtimes.com/news/samoa-sacrifices-24-hours-to-boost-trade-with-its-neighbours-1.16576';SA='https://www.dailysabah.com/world/2011/12/30/new-years-day-to-come-early-as-samoa-leaps-ahead';EM='https://www.emirates247.com/friday-disappears-as-samoa-leaps-forward-2011-12-31-1.435187';FX='https://www.foxnews.com/world/samoa-skips-friday-in-leap-across-international-date-line';SL='https://www.salon.com/2011/12/29/samoa_and_tokelau_to_cross_international_date_line_2/'
-TC='https://theconversation.com/why-the-uk-tax-year-starts-on-april-6-57247';HB='https://buecher.de/artikel/buch/why-the-tax-year-begins-on-sixth-april/54595749';HU='https://historic-uk.com/HistoryUK/HistoryofBritain/Give-us-our-eleven-days';TF='https://www.taylorfrancis.com/books/9781135362270/chapters/10.4324/9780203979938-17';AP='https://www.amusingplanet.com/2020/08/why-britain-lost-11-days-in-september.html'
+TC='https://theconversation.com/why-the-uk-tax-year-starts-on-april-6-57247';HB='https://buecher.de/artikel/buch/why-the-tax-year-begins-on-sixth-april/54595749';HU='https://historic-uk.com/HistoryUK/HistoryofBritain/Give-us-our-eleven-days';TF='https://www.history.com/articles/6-things-you-may-not-know-about-the-gregorian-calendar';AP='https://www.amusingplanet.com/2020/08/why-britain-lost-11-days-in-september.html'
 WL='https://en.wikipedia.org/wiki/List_of_adoption_dates_of_the_Gregorian_calendar_by_country';EV='https://encyclopediavirginia.org/entries/the-gregorian-calendar/';EH='https://www.youtube.com/watch?v=YGEccCwtVMg'
 TR,PA='#b4dfa8','#ffffff'
 C=lambda x,y,m,b=CE,**k:{'typ':'clovek','pos':[x,y],'m':m,'barva':b,'videt':0,'vrstva':3,**k}
@@ -144,11 +144,11 @@ L={'id':'dny','datum':'2027-01-01','styl':'skicak','znak':{'typ':'dnyz','dily':l
  ('Tehdy obchod hlavně s Amerikou a Evropou',IT,'most of Samoa’s trade then was with America and Europe'),
  ('Americká Samoa 125 km daleko zůstala na druhé straně',IQ,'about 125 km to the east of Samoa, is not making the switch'),
  ('Roky 1700, 1800 a 1900 nebyly přestupné, 2000 ano',CK,'but 1700, 1800, and 1900 were not'),
- ('Dnešní kalendář se splete o den asi za 3 000 let',LM,'it will take 3000 years for the Gregorian calendar to run ahead'),
+ ('Dnešní kalendář se splete o den asi za 3 000 let',LM,'This calendar would take three thousand'),
  ('Británie 1752, 11 dní, daňový rok prodloužen kvůli příjmům',TC,'the Treasury extended the 1752 tax year by adding on the 11 days'),
  ('Proč přesně 6. dubna (druhý zdroj, kniha)',HB,'produced a new tax year beginning on 6 April'),
  ('Nepokoje: většina historiků myslí, že nebyly',HU,'most historians now believe that these protests never happened'),
- ('Nepokoje jsou smyšlenka podle Hogartha (druhý zdroj)',TF,'shown to be an inspired fiction, set in motion by Hogarth'),
+ ('Nepokoje nebyly, nebo jsou hodně přehnané (druhý zdroj)',TF,'most historians now believe that these protests never occurred or were greatly exaggerated'),
  ('Prapor na Hogarthově obrazu',AP,'there is a black banner on the floor with the slogan'),
  ('Velikonoce se posouvaly',EV,'As Easter came later in the year at a rate of about one day'),
  ('Morava podle seznamu až v říjnu 1584',WL,'Moravia'),
