@@ -111,6 +111,10 @@ N['spenat']={0:Re('Článek|Article','Odkaz na zdroj|Reference','Text, který to
  1:Os(('kolem 1850|around 1850','Moleschott píše, že je špenát plný železa|Moleschott writes that spinach is full of iron'),('1872','Boussingault naměří mnohem méně|Boussingault finds far less'),('1892','Bunge: starší čísla jsou asi 16krát vyšší|Bunge: the older numbers are about 16 times too high'),('1932','Pepek mluví o vitaminu A|Popeye talks about vitamin A')),
  2:P(('100 g čerstvého|100 g of fresh','2,6 mg|2.6 mg',10,Z),('100 g sušeného|100 g of dried','asi 26 mg|about 26 mg',100,O)),
  4:Os(('1972','Bender: „možná“ posunutá čárka|Bender: “may” be a misplaced point'),('1981','Hamblin: bez zdroje a už bez „možná“|Hamblin: no source and no “may”'),('2010','Sutton hledá, Hamblin omyl přizná|Sutton searches, Hamblin admits it'))}
+N['trubka']={0:K([0,1],[0,2.1],[([[.5,2],[.6,1.67],[.7,1.43],[.8,1.25],[.9,1.11],[1,1]],M),([[0,0],[1,1]],C)],[(.5,2,'bez tření|no rubbing',M,12,4,'start'),(.5,.5,'stejné otáčky|same turns',C,12,16,'start')],[(0,'střed|middle'),(1,'stěna|wall')],[(1,'1×'),(2,'2×')],ox='kde vzduch krouží|where the air circles'),
+ 1:P(('Studený ztratil|Cold air lost','13,6|13.6',13.6,M),('Horký získal|Hot air gained','11,2|11.2',11.2,C)),
+ 2:P(('Co rozepnutí dovoluje|What expanding allows','40 dílů|40 parts',40,S),('Co stojí rozdělení|What splitting costs','1 díl|1 part',1,C)),
+ 4:Os(('1928 až 1931|1928 to 1931','Ranque si všimne horka a zimy|Ranque notices the hot and the cold'),('1933','Mluví o tom před fyziky|He tells physicists about it'),('1947','Hilsch vydá článek a trubka se proslaví|Hilsch publishes and the tube becomes known'))}
 N['kostky']={0:P(('Devítka porazí|The nine beats','3 ze 3|3 of 3',3,C),('Pětka porazí|The five beats','2 ze 3|2 of 3',2,C),('Jednička porazí|The one beats','0 ze 3|0 of 3',0,C)),
  2:Kr('4 4 4 4 0 0','3 3 3 3 3 3','6 6 2 2 2 2','5 5 5 1 1 1'),
  3:P(('Modré : červené|Blue : red','42 : 37',[42,2,37],[M,'#fff',C]),('Zelené : modré|Green : blue','44 : 33',[44,4,33],[Z,'#fff',M]),('Červené : zelené|Red : green','42 : 37',[42,2,37],[C,'#fff',Z])),

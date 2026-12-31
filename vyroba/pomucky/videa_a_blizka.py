@@ -28,7 +28,7 @@ pouste: casiquiare dira-v-oceanu
 kontejner: led-do-indie vasa
 tma: slunce-kompost n-paprsky
 vredy: bunky-v-mame spenat n-paprsky
-letadlo: tkanicky vasa
+letadlo: tkanicky vasa trubka
 vterinovka: slepa-skvrna n-paprsky
 hackeri: bez-bank kontejner
 dira-v-oceanu: priliv casiquiare
@@ -41,9 +41,10 @@ led-do-indie: kontejner vasa
 casiquiare: pouste dira-v-oceanu
 ledviny: bez-bank bunky-v-mame
 kostky: ledviny
-spenat: n-paprsky vredy'''.split('\n'))
+spenat: n-paprsky vredy
+trubka: letadlo n-paprsky'''.split('\n'))
 # u kterého kroku nákresu má článek posuvník
-POSUN = {'spenat': 1, 'priliv': 4, 'slepa-skvrna': 4, 'dira-v-oceanu': 2, 'bez-bank': 2, 'slunce-kompost': 3, 'n-paprsky': 3, 'bunky-v-mame': 2, 'led-do-indie': 4, 'vasa': 4, 'pouste': 3, 'kontejner': 3, 'tma': 4, 'vredy': 2, 'letadlo': 4, 'vterinovka': 4, 'hackeri': 2, 'tkanicky': 3, 'casiquiare': 2, 'ledviny': 1, 'kostky': 3}
+POSUN = {'trubka': 5, 'spenat': 1, 'priliv': 4, 'slepa-skvrna': 4, 'dira-v-oceanu': 2, 'bez-bank': 2, 'slunce-kompost': 3, 'n-paprsky': 3, 'bunky-v-mame': 2, 'led-do-indie': 4, 'vasa': 4, 'pouste': 3, 'kontejner': 3, 'tma': 4, 'vredy': 2, 'letadlo': 4, 'vterinovka': 4, 'hackeri': 2, 'tkanicky': 3, 'casiquiare': 2, 'ledviny': 1, 'kostky': 3}
 if __name__ == '__main__':
     W = [w['id'] for w in json.load(open('tyden.json'))]
     for id in W:
