@@ -11,8 +11,8 @@
  },
  {
   "datum": "2027-01-01",
-  "tema": "Jak se platí, když zavřou banky",
-  "jadro": "V Irsku byly v roce 1970 zavřené banky asi půl roku. Lidé si dál platili šeky, které neměl kdo proplatit."
+  "tema": "Dny, které nikdy nebyly",
+  "jadro": "V Praze po 6. lednu 1584 přišel hned 17. leden. Caesarův rok o 445 dnech a Samoa bez pátku."
  },
  {
   "datum": "2027-01-02",
@@ -80,14 +80,9 @@
   "jadro": "Finsku a Švédsku přibývá pevnina, protože se kůra pořád narovnává po ledovci z doby ledové."
  },
  {
-  "datum": "2027-01-22",
-  "tema": "Krysí ocásky z Hanoje",
-  "jadro": "V roce 1902 platil úřad za každý krysí ocásek. Lidé začali krysy pouštět bez ocásku a chovat."
- },
- {
   "datum": "2027-01-23",
-  "tema": "Dlaždice, která se nikdy neopakuje",
-  "jadro": "Tvar, který pokryje podlahu bez opakování vzoru, našel v roce 2022 amatér David Smith."
+  "tema": "Zamíchej karty a držíš něco, co ještě nikdy nebylo",
+  "jadro": "Balíček 52 karet jde seřadit asi 8 krát 10 na 67 způsoby, takže dobře zamíchané pořadí skoro jistě ještě nikdy nevzniklo. Vybral správce."
  },
  {
   "datum": "2027-01-24",
@@ -158,5 +153,15 @@
   "datum": "2027-02-08",
   "tema": "Mlýnek, který se točí na světle",
   "jadro": "Lopatky netlačí světlo. Točí jimi zbytek vzduchu v baňce, a kdyby tlačilo světlo, točily by se naopak."
+ },
+ {
+  "datum": "2027-02-12",
+  "tema": "Krysí ocásky z Hanoje",
+  "jadro": "V roce 1902 platil úřad za každý krysí ocásek. Lidé začali krysy pouštět bez ocásku a chovat."
+ },
+ {
+  "datum": "2027-02-13",
+  "tema": "Dlaždice, která se nikdy neopakuje",
+  "jadro": "Tvar, který pokryje podlahu bez opakování vzoru, našel v roce 2022 amatér David Smith."
  }
 ]

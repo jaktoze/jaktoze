@@ -17,6 +17,7 @@ V = {
 'tkanicky': [('Jak zavázat tkaničky, které se nerozvážou', 'StyleMate', YT + 'VL0rxRRFubg')],
 'bunky-v-mame': [('Vývoj plodu týden po týdnu', 'Babyweb CZ/SK', YT + 'FGeAscdP_u8')],
 'led-do-indie': [('Co naše babičky uměly a na co my jsme zapomněli: Led', 'Česká televize', 'https://www.ceskatelevize.cz/ivysilani/12059685760-co-nase-babicky-umely-a-na-co-my-jsme-zapomneli/219562220460011-led')],
+'dny': [('Přestupný den', 'CoJeCo.cz', YT + '8hmvGFbc-l4')],
 'agloe': [('PAPÍROVÁ MĚSTA - Ochrana proti kopírování map.', 'Farky', YT + '949k1Q16pdM')],
 'casiquiare': [('Štětcem a mačetou: výprava za spojením Orinoka a Amazonky', 'Česká televize', 'https://www.ceskatelevize.cz/ivysilani/10169743020-stetcem-a-macetou/20856226877')],
 'ledviny': [('Párová výměna ledvin', 'Česká televize, 90’ ČT24', 'https://www.ceskatelevize.cz/porady/11412378947-90-ct24/219411058131218/cast/740073/')],
@@ -30,7 +31,7 @@ kontejner: led-do-indie vasa
 tma: slunce-kompost n-paprsky
 vredy: bunky-v-mame spenat n-paprsky
 letadlo: tkanicky vasa trubka
-vterinovka: slepa-skvrna slepozrak n-paprsky
+vterinovka: dny slepa-skvrna slepozrak n-paprsky
 hackeri: bez-bank kontejner
 dira-v-oceanu: priliv agloe
 bez-bank: ledviny hulky hackeri
@@ -46,7 +47,8 @@ spenat: agloe n-paprsky vredy
 trubka: letadlo n-paprsky
 slepozrak: slepa-skvrna vterinovka
 hulky: bez-bank vasa
-agloe: spenat n-paprsky'''.split('\n'))
+agloe: spenat n-paprsky
+dny: vterinovka bez-bank'''.split('\n'))
 if __name__ == '__main__':
     W = [w['id'] for w in json.load(open('tyden.json'))]
     for id in W:

@@ -3521,6 +3521,7 @@
     "https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/",
     "https://en.wikipedia.org/wiki/Trap_street"
    ],
+   "kam": "k3",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -3537,8 +3538,7 @@
       "en": "Far from everything"
      }
     ]
-   },
-   "kam": "k3"
+   }
   },
   {
    "h": {
@@ -3555,6 +3555,7 @@
     "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story",
     "https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/"
    ],
+   "kam": "k4",
    "nacrt": {
     "typ": "r",
     "d": [
@@ -3575,8 +3576,7 @@
       "en": "The second map has it from the office"
      }
     ]
-   },
-   "kam": "k4"
+   }
   },
   {
    "h": {
@@ -3627,6 +3627,7 @@
     "https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story"
    ],
    "nevi": 1,
+   "kam": "j",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -3662,8 +3663,7 @@
       }
      ]
     ]
-   },
-   "kam": "j"
+   }
   }
  ],
  "hcisla": [
