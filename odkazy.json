@@ -1,8 +1,23 @@
 {
  "datum": "2026-12-31",
- "odkazu": 362,
+ "odkazu": 382,
  "nejde": [],
  "blok": [
+  {
+   "url": "https://academic.oup.com/book/2388/chapter/142576950",
+   "proc": "HTTP 403",
+   "kde": [
+    "slepozrak: Podrobněji",
+    "slepozrak: zdroj"
+   ]
+  },
+  {
+   "url": "https://academic.oup.com/book/53657",
+   "proc": "HTTP 403",
+   "kde": [
+    "slepozrak: zdroj"
+   ]
+  },
   {
    "url": "https://access.archive-ouverte.unige.ch/access/metadata/b733953d-82ae-427b-8547-a57912fd6414/download",
    "proc": "URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c",
@@ -57,6 +72,21 @@
    ]
   },
   {
+   "url": "https://dspace.vutbr.cz/handle/11012/40228",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: zdroj",
+    "trubka: článek"
+   ]
+  },
+  {
+   "url": "https://eapoe.org/WORKS/essays/eureka7.htm",
+   "proc": "URLError timed out",
+   "kde": [
+    "tma: zdroj"
+   ]
+  },
+  {
    "url": "https://farside.ph.utexas.edu/teaching/336L/Fluid/node173.html",
    "proc": "URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
    "kde": [
@@ -80,32 +110,10 @@
    ]
   },
   {
-   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9017440",
-   "proc": "HTTP 403",
-   "kde": [
-    "trubka: Podrobněji",
-    "trubka: zdroj"
-   ]
-  },
-  {
    "url": "https://indianapublicmedia.org/amomentofscience/flat-tires-and-diesel-engines.php",
    "proc": "HTTP 403",
    "kde": [
     "pouste: zdroj"
-   ]
-  },
-  {
-   "url": "https://infoscience.epfl.ch/record/162492?ln=en",
-   "proc": "HTTP 405",
-   "kde": [
-    "pouste: zdroj"
-   ]
-  },
-  {
-   "url": "https://link.aps.org/doi/10.1103/PhysRevLett.109.054504",
-   "proc": "HTTP 403",
-   "kde": [
-    "trubka: zdroj"
    ]
   },
   {
@@ -114,6 +122,15 @@
    "kde": [
     "pouste: Podrobněji",
     "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://ned.ipac.caltech.edu/level5/March06/Overduin/Overduin3.html",
+   "proc": "URLError timed out",
+   "kde": [
+    "tma: Podrobněji",
+    "tma: zdroj",
+    "tma: článek"
    ]
   },
   {
@@ -138,10 +155,25 @@
    ]
   },
   {
-   "url": "https://reference.org/news/Sun/7IXYRdhj",
+   "url": "https://perception.jhu.edu/files/PDFs/Misc/Phillips_Blindsight_PsychRev.pdf",
    "proc": "HTTP 403",
    "kde": [
-    "slunce-kompost: zdroj"
+    "slepozrak: zdroj",
+    "slepozrak: článek"
+   ]
+  },
+  {
+   "url": "https://philarchive.org/archive/MICIBP",
+   "proc": "HTTP 403",
+   "kde": [
+    "slepozrak: zdroj"
+   ]
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4839707",
+   "proc": "HTTP 429",
+   "kde": [
+    "slepa-skvrna: zdroj"
    ]
   },
   {
@@ -164,6 +196,13 @@
    "kde": [
     "trubka: zdroj",
     "trubka: článek"
+   ]
+  },
+  {
+   "url": "https://stock.periscopefilm.com/57214-shipping-by-container-ships-intermodal-transportation-promotional-film/",
+   "proc": "URLError timed out",
+   "kde": [
+    "kontejner: zdroj"
    ]
   },
   {
@@ -192,19 +231,31 @@
    ]
   },
   {
-   "url": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
-   "proc": "HTTP 403",
-   "kde": [
-    "n-paprsky: Podrobněji",
-    "n-paprsky: zdroj",
-    "n-paprsky: článek"
-   ]
-  },
-  {
    "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
    "proc": "HTTP 403",
    "kde": [
     "vasa: zdroj"
+   ]
+  },
+  {
+   "url": "https://www.compoundchem.com/2018/07/17/spinach/",
+   "proc": "HTTP 403",
+   "kde": [
+    "spenat: zdroj"
+   ]
+  },
+  {
+   "url": "https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning",
+   "proc": "HTTP 403",
+   "kde": [
+    "priliv: zdroj"
+   ]
+  },
+  {
+   "url": "https://www.exair.com/vt.html",
+   "proc": "HTTP 503",
+   "kde": [
+    "trubka: zdroj"
    ]
   },
   {
@@ -225,6 +276,13 @@
    ]
   },
   {
+   "url": "https://www.npr.org/transcripts/98590831",
+   "proc": "TimeoutError The read operation timed out",
+   "kde": [
+    "slepozrak: zdroj"
+   ]
+  },
+  {
    "url": "https://www.researchgate.net/publication/331556841_Spinach_in_Blunderland_How_the_myth_that_spinach_is_rich_in_iron_became_an_urban_academic_legend",
    "proc": "HTTP 403",
    "kde": [
@@ -242,6 +300,13 @@
    ]
   },
   {
+   "url": "https://www.statpearls.com/point-of-care/890",
+   "proc": "HTTP 403",
+   "kde": [
+    "slepozrak: zdroj"
+   ]
+  },
+  {
    "url": "https://www2.cgd.ucar.edu/staff/andrew/papers/gettelman2002_jmsj.pdf",
    "proc": "HTTP 401",
    "kde": [
@@ -250,8 +315,8 @@
   }
  ],
  "citace": {
-  "nalezeno": 583,
-  "nejde_overit": 132,
+  "nalezeno": 589,
+  "nejde_overit": 167,
   "nenalezeno": [
    {
     "lekce": "kontejner",
@@ -303,9 +368,9 @@
    },
    {
     "lekce": "dira-v-oceanu",
-    "tvrzeni": "GPS měří výšku od elipsoidu, k převodu je potřeba model geoidu; v USA (souvislé území) minus 8 až minus 53 metrů",
-    "citace": "related directly at least to the ellipsoid",
-    "zdroj": "https://svs.gsfc.nasa.gov/5660"
+    "tvrzeni": "GPS ukazuje výšku nad elipsoidem, ne nad mořem (druhý zdroj)",
+    "citace": "the height above the reference ellipsoid and not the height above true sea level",
+    "zdroj": "https://unavco.org/education/resources/tutorials-and-handouts/tutorials/geoid-gps-receivers.html"
    },
    {
     "lekce": "bunky-v-mame",
@@ -315,21 +380,9 @@
    },
    {
     "lekce": "trubka",
-    "tvrzeni": "Princip není dosud plně objasněn (VUT v Brně)",
-    "citace": "který není dosud plně objasněn",
-    "zdroj": "https://dspace.vutbr.cz/handle/11012/40228"
-   },
-   {
-    "lekce": "trubka",
     "tvrzeni": "Přehled 2020: úplná teorie chybí",
     "citace": "there is still no clear theory to explain the phenomenon completely",
     "zdroj": "https://uhra.herts.ac.uk/id/eprint/8487/1/Manuscript_for_Resubmission_Without_Mark.pdf"
-   },
-   {
-    "lekce": "trubka",
-    "tvrzeni": "Jeden proud horký, druhý studený, žádné pohyblivé díly",
-    "citace": "one hot and one cold, with no moving parts",
-    "zdroj": "https://www.exair.com/vt.html"
    }
   ]
  }
