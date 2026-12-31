@@ -1,0 +1,463 @@
+{
+ "datum": "2026-12-31",
+ "odkazu": 334,
+ "nejde": [
+  {
+   "url": "https://atmos.uw.edu/~salathe/papers/subtropwv/subtropwv.html",
+   "proc": "HTTP 404",
+   "kde": [
+    "pouste: Podrobněji",
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://cales.arizona.edu/~lmilich/dry.html",
+   "proc": "HTTP 404",
+   "kde": [
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://corpora.tika.apache.org/base/docs/govdocs1/218/218352.html",
+   "proc": "URLError [Errno -2] Name or service not known",
+   "kde": [
+    "vredy: zdroj"
+   ]
+  },
+  {
+   "url": "https://courses.ems.psu.edu/geog862/node/1820",
+   "proc": "HTTP 404",
+   "kde": [
+    "dira-v-oceanu: Podrobněji",
+    "dira-v-oceanu: zdroj"
+   ]
+  },
+  {
+   "url": "https://otik.uk.zcu.cz/bitstream/11025/50267/1/Bakalarska%20prace_Franc.pdf",
+   "proc": "URLError [Errno -2] Name or service not known",
+   "kde": [
+    "kostky: článek"
+   ]
+  },
+  {
+   "url": "https://sea.museum/2018/04/18/setting-the-standard",
+   "proc": "HTTP 404",
+   "kde": [
+    "kontejner: Podrobněji",
+    "kontejner: zdroj",
+    "kontejner: článek"
+   ]
+  },
+  {
+   "url": "https://www-mdp.eng.cam.ac.uk/web/library/enginfo/aerothermal_dvd_only/aero/fprops/statics/node24.html",
+   "proc": "URLError [Errno -2] Name or service not known",
+   "kde": [
+    "vasa: zdroj"
+   ]
+  },
+  {
+   "url": "https://www.uwa.edu.au/news/Article/2023/June/Why-is-the-sky-dark-at-night-The-200-year-history-of-a-question-that-transformed-our-understanding-of-th",
+   "proc": "HTTP 404",
+   "kde": [
+    "tma: Podrobněji"
+   ]
+  },
+  {
+   "url": "https://www.vasamuseet.se/besok/audioguide/audioguide-english/textversion/3.-the-shipwreck",
+   "proc": "HTTP 404",
+   "kde": [
+    "vasa: zdroj"
+   ]
+  },
+  {
+   "url": "https://www.vasamuseet.se/besok/audioguide/audioguide-english/textversion/8.-the-inquiry",
+   "proc": "HTTP 404",
+   "kde": [
+    "vasa: zdroj"
+   ]
+  },
+  {
+   "url": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "proc": "HTTP 404",
+   "kde": [
+    "vasa: zdroj"
+   ]
+  },
+  {
+   "url": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "proc": "HTTP 404",
+   "kde": [
+    "vasa: Podrobněji",
+    "vasa: zdroj",
+    "vasa: článek"
+   ]
+  },
+  {
+   "url": "https://www.vasamuseet.se/en/vasa-history/machine-of-war",
+   "proc": "HTTP 404",
+   "kde": [
+    "vasa: zdroj"
+   ]
+  },
+  {
+   "url": "https://www.vasamuseet.se/en/vasa-history/salvage",
+   "proc": "HTTP 404",
+   "kde": [
+    "vasa: zdroj"
+   ]
+  },
+  {
+   "url": "https://www.vasamuseet.se/globalassets/vasamuseet/dokument/skola/2026/t_teachers-guide-to-the-vasa-museum.pdf",
+   "proc": "HTTP 404",
+   "kde": [
+    "vasa: zdroj"
+   ]
+  },
+  {
+   "url": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "proc": "HTTP 404",
+   "kde": [
+    "letadlo: Podrobněji",
+    "letadlo: zdroj",
+    "letadlo: článek"
+   ]
+  }
+ ],
+ "blok": [
+  {
+   "url": "https://access.archive-ouverte.unige.ch/access/metadata/b733953d-82ae-427b-8547-a57912fd6414/download",
+   "proc": "URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c",
+   "kde": [
+    "casiquiare: zdroj"
+   ]
+  },
+  {
+   "url": "https://apps.dtic.mil/sti/pdfs/ADA053916.pdf",
+   "proc": "HTTP 403",
+   "kde": [
+    "kontejner: zdroj",
+    "kontejner: článek"
+   ]
+  },
+  {
+   "url": "https://c21.phas.ubc.ca/article/heat-balance-in-the-human-body-2",
+   "proc": "URLError timed out",
+   "kde": [
+    "slunce-kompost: Podrobněji",
+    "slunce-kompost: zdroj"
+   ]
+  },
+  {
+   "url": "https://core.ac.uk/download/72850951.pdf",
+   "proc": "HTTP 403",
+   "kde": [
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://dash.harvard.edu/entities/publication/73120378-f8c9-6bd4-e053-0100007fdf3b",
+   "proc": "HTTP 405",
+   "kde": [
+    "ledviny: zdroj"
+   ]
+  },
+  {
+   "url": "https://discovery-pp.ucl.ac.uk/id/eprint/1493370/1/Ford_et_al-2016-The_Cochrane_library.pdf",
+   "proc": "HTTP 403",
+   "kde": [
+    "vredy: zdroj"
+   ]
+  },
+  {
+   "url": "https://dnascience.plos.org/2012/10/25/male-dna-in-female-brains-revisited/",
+   "proc": "HTTP 403",
+   "kde": [
+    "bunky-v-mame: Podrobněji",
+    "bunky-v-mame: zdroj",
+    "bunky-v-mame: článek"
+   ]
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/336L/Fluid/node173.html",
+   "proc": "URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
+   "kde": [
+    "priliv: Podrobněji",
+    "priliv: zdroj"
+   ]
+  },
+  {
+   "url": "https://hogback.atmos.colostate.edu/cmmap/learn/climate/circ4.html",
+   "proc": "URLError timed out",
+   "kde": [
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://indianapublicmedia.org/amomentofscience/flat-tires-and-diesel-engines.php",
+   "proc": "HTTP 403",
+   "kde": [
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://meted.ucar.edu/ams/wim_2014/6b.html",
+   "proc": "URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c",
+   "kde": [
+    "pouste: Podrobněji",
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://news.artnet.com/art-world/vrak-museum-of-wrecks-applet-sweden-warship-wreck-2199959",
+   "proc": "HTTP 403",
+   "kde": [
+    "vasa: zdroj"
+   ]
+  },
+  {
+   "url": "https://news.ucsc.edu/?p=37063",
+   "proc": "HTTP 403",
+   "kde": [
+    "kostky: zdroj"
+   ]
+  },
+  {
+   "url": "https://onlinepubs.trb.org/onlinepubs/trnews/trnews246containerrevolution.pdf",
+   "proc": "URLError [Errno 111] Connection refused",
+   "kde": [
+    "kontejner: zdroj"
+   ]
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4839707",
+   "proc": "HTTP 429",
+   "kde": [
+    "slepa-skvrna: zdroj"
+   ]
+  },
+  {
+   "url": "https://reference.org/news/Sun/7IXYRdhj",
+   "proc": "HTTP 403",
+   "kde": [
+    "slunce-kompost: zdroj"
+   ]
+  },
+  {
+   "url": "https://sci.muni.cz/botany/rotreklova/pokusy/Zrak_slepa_skvrna.PDF",
+   "proc": "HTTP 403",
+   "kde": [
+    "slepa-skvrna: článek"
+   ]
+  },
+  {
+   "url": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
+   "proc": "HTTP 401",
+   "kde": [
+    "vredy: zdroj",
+    "vredy: článek"
+   ]
+  },
+  {
+   "url": "https://www.accuweather.com/en/weather-news/there-is-a-gravity-hole-in-the-indian-ocean-and-scientists-now-think-they-know-why/1564099",
+   "proc": "HTTP 403",
+   "kde": [
+    "dira-v-oceanu: Podrobněji",
+    "dira-v-oceanu: zdroj",
+    "dira-v-oceanu: článek"
+   ]
+  },
+  {
+   "url": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+   "proc": "HTTP 403",
+   "kde": [
+    "n-paprsky: Podrobněji",
+    "n-paprsky: zdroj",
+    "n-paprsky: článek"
+   ]
+  },
+  {
+   "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
+   "proc": "HTTP 403",
+   "kde": [
+    "vasa: zdroj"
+   ]
+  },
+  {
+   "url": "https://www.sciencenews.org/article/physics-trips-efforts-keep-shoelaces-tied",
+   "proc": "HTTP 403",
+   "kde": [
+    "tkanicky: zdroj",
+    "tkanicky: článek"
+   ]
+  },
+  {
+   "url": "https://www2.cgd.ucar.edu/staff/andrew/papers/gettelman2002_jmsj.pdf",
+   "proc": "HTTP 401",
+   "kde": [
+    "pouste: zdroj"
+   ]
+  }
+ ],
+ "citace": {
+  "nalezeno": 513,
+  "nejde_overit": 130,
+  "nenalezeno": [
+   {
+    "lekce": "slepa-skvrna",
+    "tvrzeni": "Oko obratlovců vzniká z výběžku mozku",
+    "citace": "optic primordia from the diencephalic region of the forebrain",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578360"
+   },
+   {
+    "lekce": "slepa-skvrna",
+    "tvrzeni": "U olihně vzniká sítnice z povrchové ztluštěniny",
+    "citace": "Placodal cells contribute to the retina",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578360"
+   },
+   {
+    "lekce": "slepa-skvrna",
+    "tvrzeni": "Makakové, 20 z 82 buněk odpovídalo",
+    "citace": "20 neurons (24%) were classified as responsive to the surface stimulus",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773023"
+   },
+   {
+    "lekce": "vasa",
+    "tvrzeni": "video 2: název, délka 12:13, první díl o zádi",
+    "citace": "In the first episode, we take you to the Stern Castle.",
+    "zdroj": "https://www.youtube.com/watch?v=yknLUNgMqOI"
+   },
+   {
+    "lekce": "kontejner",
+    "tvrzeni": "Smlouvy 1960 a 1966 (fond 29 milionů, zrušená záruka), druhý zdroj; tabulka hodin obsahuje 26 701 377 a 14 837 569, roky v ní nejsou čitelné",
+    "citace": "26 , 701 ,377",
+    "zdroj": "https://ageconsearch.umn.edu/record/318821/files/agecon-trf-0951.pdf"
+   },
+   {
+    "lekce": "tma",
+    "tvrzeni": "Jas slupky nezávisí na vzdálenosti, druhý zdroj",
+    "citace": "všechny slupky by tak měly přispívat k jasu oblohy stejným dílem",
+    "zdroj": "https://www.aldebaran.cz/produkty/tma/11_18.pdf"
+   },
+   {
+    "lekce": "tma",
+    "tvrzeni": "Nejtmavší pole 19,28; rozptyl 6,46; prach 3,74; slabé hvězdy 0,95; galaxie 6,61 + 0,73 + 0,10 (tabulka 5)",
+    "citace": "NCOB11 19.28 ± 0.41",
+    "zdroj": "https://arxiv.org/pdf/2407.06273"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Kyselé prostředí žaludku většině bakterií nevyhovuje",
+    "citace": "a highly acidic environment that is not suitable for any other known microorganism",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Hlen pocházel z prasečích žaludků",
+    "citace": "PGM was obtained from pig stomachs",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "V gelu se bakterie posunou jen o stovky nanometrů, bičíky se točí",
+    "citace": "undergoing displacements on the order of hundreds of nanometers only",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Po 27 minutách klesla kyselost a bakterie plavaly",
+    "citace": "after 27 min",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Rychlost 27 mikrometrů za sekundu",
+    "citace": "to be 27 ± 5 μm/s",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "U stěny je kyselosti málo díky hydrogenuhličitanu",
+    "citace": "bicarbonate secretion maintains a gradient from pH 2 in the gastric lumen",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Poměry modelu: poloviční šířka 0,45, délka bičíků 3,2, svazek 4 až 6",
+    "citace": "the bundle of 4–6 filaments is clearly discernible",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Bez ureázy nebo bez pohybu bakterie žaludek neosídlí",
+    "citace": "are able to successfully colonize the stomach",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Pokus s hlenem je model mimo tělo",
+    "citace": "does not reflect the full dynamics of the mucus layer in vivo",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2732822"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Zahnuté bakterie popsány už koncem 19. století",
+    "citace": "date back to the late 19th century",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1246068"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Kochovy postuláty 3 a 4 splněny pro zánět",
+    "citace": "requirements of Koch's third and fourth postulates had been met",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1246068"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Zánět, ne vřed: Marshall i Morris",
+    "citace": "Both developed signs of an acute gastric 'flu'-like illness",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4124396"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Bakterie a protizánětlivé léky jsou hlavní příčiny",
+    "citace": "Jejich celkový podíl na vzniku VGD je více jak 95%.",
+    "zdroj": "https://www.solen.cz/pdfs/med/2017/04/05.pdf"
+   },
+   {
+    "lekce": "vredy",
+    "tvrzeni": "Podíl bakterie klesá, podíl léků roste",
+    "citace": "Význam HP jako etiologického agens v posledních desetiletích klesá",
+    "zdroj": "https://www.solen.cz/pdfs/med/2017/04/05.pdf"
+   },
+   {
+    "lekce": "letadlo",
+    "tvrzeni": "Cessna 172F: vzletová hmotnost 1 043 kg",
+    "citace": "1043kg (2300lb)",
+    "zdroj": "https://www.gccports.com/aircraft-technical-data-details/cessna-172-skyhawk-early-models-175-skylark"
+   },
+   {
+    "lekce": "letadlo",
+    "tvrzeni": "Cessna 172F: nejvyšší cestovní rychlost 211 km/h",
+    "citace": "211 km/h (114 kt)",
+    "zdroj": "https://www.gccports.com/aircraft-technical-data-details/cessna-172-skyhawk-early-models-175-skylark"
+   },
+   {
+    "lekce": "hackeri",
+    "tvrzeni": "Slovník 1799 měl 8 464 položek, četli ho jen ředitelé linek; v noci a v mlze telegraf nefungoval",
+    "citace": "Seuls les directeurs de lignes sont capables de le déchiffrer",
+    "zdroj": "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf"
+   },
+   {
+    "lekce": "bunky-v-mame",
+    "tvrzeni": "Fetální buňky v jizvách po císařském řezu, u myší putují k poraněnému srdci; u autoimunitních nemocí častější, výsledky smíšené; příčinná role není prokázaná; hypotéza spolupráce a konfliktu",
+    "citace": "has not yet been definitively shown",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
+   },
+   {
+    "lekce": "ledviny",
+    "tvrzeni": "Zmizení listiny jiní lékaři popírají; prodávají hlavně chudí",
+    "citace": "It depends on how you define waiting list",
+    "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1819484"
+   }
+  ]
+ }
+}
