@@ -70,6 +70,7 @@ Odkazy a doslovné citace hlídá každé pondělí `vyroba/odkazy.py` (běží 
 Tohle si správce výslovně přál. Projdi to před nahráním bod po bodu.
 
 - [ ] **Název** platí doslova, neprozradí příčinu ani výsledek, chce se to číst a nezní jako titulek z novin. Pravidla a příklady jsou na konci `autor.md`. Totéž platí pro úvod.
+- [ ] **Z úvodu je hned jasné, co je na věci divného** a co se bude řešit (kapitola Ať je hned jasné, o co jde).
 - [ ] **Každé hlavní tvrzení má dva nezávislé zdroje** a hledal jsi i důkazy proti němu. Co není jisté, to text přiznává (kapitola Pravda na prvním místě).
 - [ ] **Aspoň dva štítky** nad názvem: obor dne a jeden nebo dva další.
 - [ ] **Hlavní text pochopí dvanáctileté dítě hned napoprvé.** Čte se jako jeden příběh, nic nepřeskakuje, každá věc je nejdřív představená (kdo, co, k čemu). Pravidla jsou v `autor.md`, vzor je lekce `n-paprsky`.
@@ -83,6 +84,33 @@ Tohle si správce výslovně přál. Projdi to před nahráním bod po bodu.
 - [ ] Česky i anglicky, nic není dvakrát, nikde vata. Angličtinu si celou přečti, název má anglicky nejvýš 8 slov.
 - [ ] Prohlédnuto na mobilu i na počítači, nahráno a ověřeno na živém webu.
 
+
+## Ať je hned jasné, o co jde
+
+Správce četl lekci o řece Casiquiare a celou dobu nevěděl, jaký problém se řeší. To se nesmí opakovat.
+
+- **Úvod řekne, co je na tom divného.** Nejdřív jak to bývá normálně, potom co je tady jinak, a nakonec jednoduchá otázka. Špatně: „Buache tvrdil, že řeka nemůže existovat. Humboldt po ní plul.“ Dobře: „Řeky se obvykle slévají. Tahle to má obráceně. Jak to, že tam teče?“
+- Jména lidí a letopočty nepatří na začátek, pokud bez nich příběh jde pochopit.
+- Každý krok odpovídá na otázku, kterou v čtenáři nechal ten předchozí. Přečti si jen úvod a šest kroků. Pozná z nich někdo cizí, co je záhada a jak dopadla?
+- V článku se kresba sama dokreslí do konečné podoby a tlačítka v něm nejsou. Nepiš proto „můžeš přidat“ nebo „klepni“.
+
+## Skutečné fotky
+
+Někdy je skutečná fotka lepší než kresba: když jde o barvu, krajinu, zvíře nebo věc, které by kreslené nikdo nevěřil. Stačí jedna nebo dvě na lekci, zbytek zůstává kreslený.
+
+- Jen fotky, které smíme použít: vlastní dílo státu (NASA, NOAA, USGS), volné dílo, CC0, CC BY nebo CC BY-SA. Licenci si přečti přímo na stránce s fotkou. Když tam není, fotku nepoužívej. Nikdy fotky z Googlu, z novin ani takové, na kterých jde poznat soukromou osobu.
+- Musí ukazovat přesně to, o čem se píše, ne něco podobného.
+- Dobrý zdroj jsou studie, ze kterých lekce čerpá (časopisy MDPI, PLOS a další mají u článku licenci CC BY), a Wikimedia Commons.
+- Ulož je jako `lekce/<id>/foto-neco.jpg`, poměr stran 4 : 3, šířka asi 1100 bodů, do 250 kB.
+- Do kroku nákresu nebo do oddílu textu přidej `foto`. Ukáže se místo kresby:
+
+```json
+"foto": {"kusy": [{"src": "foto-zacatek.jpg", "t": {"cs": "popisek", "en": "caption"}, "alt": {"cs": "co je na fotce vidět", "en": "what the photo shows"}}],
+ "autor": {"cs": "Foto: Jméno, rok, oříznuto.", "en": "Photo: Name, year, cropped."}, "zdroj": "https://…", "licence": ["CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"]}
+```
+
+- Kresbu v kroku nech. Použije se v PDF, v prezentaci a na obálce.
+- Vzor je lekce `casiquiare`, krok 6.
 
 ## Který den a jaké téma
 

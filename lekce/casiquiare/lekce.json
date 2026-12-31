@@ -69,8 +69,8 @@
   "en": "The river they said could not exist"
  },
  "uvod": {
-  "cs": "Slavný francouzský zeměpisec Buache tvrdil, že řeka jako Casiquiare nemůže existovat. V květnu 1800 po ní Alexander von Humboldt a Aimé Bonpland pluli deset dní.",
-  "en": "The famous French geographer Buache claimed that a river like the Casiquiare could not exist. In May 1800 Alexander von Humboldt and Aimé Bonpland spent ten days sailing on it."
+  "cs": "Řeky se obvykle slévají: malá doteče do větší. Casiquiare v Jižní Americe to má obráceně. Odtéká z jedné obří řeky a její voda skončí v druhé. Slavný francouzský zeměpisec Buache tvrdil, že nic takového být nemůže. Jak to, že tam přesto teče?",
+  "en": "Rivers usually flow together: a small one runs into a bigger one. The Casiquiare in South America does the opposite. It flows out of one giant river and its water ends up in another. The famous French geographer Buache insisted that there could be no such thing. So how come it is there?"
  },
  "zahada": {
   "otazka": {
@@ -142,16 +142,16 @@
  },
  "kratce": [
   {
-   "cs": "V Jižní Americe je řeka, která odtéká z jedné velké řeky do druhé.",
-   "en": "In South America there is a river that flows out of one great river and into another."
+   "cs": "Dvě velké řeky obvykle dělí kopec, a tak voda z jedné do druhé téct nemůže.",
+   "en": "Two great rivers are usually separated by a hill, so water cannot flow from one to the other."
   },
   {
-   "cs": "Je tam skoro rovina, takže ji voda při povodních nejspíš přetekla a vyhloubila si koryto.",
-   "en": "It is nearly flat there, so water most likely spilled across in floods and cut itself a channel."
+   "cs": "Mezi Orinokem a Amazonkou je ale rovina a voda ji při povodni nejspíš přetekla.",
+   "en": "But between the Orinoco and the Amazon there is a plain, and in a flood water most likely spilled over it."
   },
   {
-   "cs": "Slavný zeměpisec tvrdil, že to nejde, a do mapy tam nakreslil hory.",
-   "en": "A famous geographer said it could not be, and drew mountains there on his map."
+   "cs": "Vyhloubila si koryto a od té doby je spojuje řeka Casiquiare.",
+   "en": "It dug itself a channel, and ever since then the river Casiquiare has joined them."
   }
  ],
  "nakres": {
@@ -2526,8 +2526,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "V Jižní Americe tečou dvě obří řeky, Orinoko a Amazonka. Na jihu Venezuely se z Orinoka odděluje další řeka, Casiquiare (čti kasikjáre). Přes řeku Rio Negro doteče až do Amazonky. Dvě obří řeky jsou tak spojené vodou.",
-     "en": "Two giant rivers flow through South America, the Orinoco and the Amazon. In the south of Venezuela another river, the Casiquiare (say ka-see-KYAH-reh), splits off from the Orinoco. Through the Rio Negro it reaches the Amazon. So the two giants are joined by water."
+     "cs": "Podívej se na mapu. Modré čáry jsou dvě obří řeky, Orinoko a Amazonka. Každá teče do oceánu jinudy. Červená je Casiquiare (čti kasikjáre). Odděluje se z Orinoka a přes řeku Rio Negro donese vodu až do Amazonky. Lodí se tak dá z jedné obří řeky doplout do druhé.",
+     "en": "Look at the map. The blue lines are two giant rivers, the Orinoco and the Amazon. Each reaches the ocean its own way. The red one is the Casiquiare (say ka-see-KYAH-reh). It splits off from the Orinoco and carries water through the Rio Negro all the way to the Amazon. So you can get by boat from one giant river to the other."
     },
     "lenoch": {
      "cs": "Orinoko se dělí: část vody teče až do Amazonky.",
@@ -2536,8 +2536,8 @@
    },
    {
     "popis": {
-     "cs": "Co je na tom divného? Voda teče z kopce. Mezi dvěma řekami proto bývá vyvýšené místo, kterému se říká rozvodí. Déšť, který spadne na jednu stranu, steče do jedné řeky. Déšť z druhé strany steče do druhé. Řeky se tak nespojí.",
-     "en": "What is strange about that? Water flows downhill. So between two rivers there is usually a raised place, called a divide. Rain that falls on one side runs into one river. Rain on the other side runs into the other. So the rivers do not join."
+     "cs": "Co je na tom divného? Voda teče vždycky dolů. Mezi dvěma velkými řekami ale bývá vyšší místo, něco jako hřeben střechy. Říká se mu rozvodí. Déšť z něj stéká na obě strany a každá strana má svou řeku. Aby se voda dostala z jedné řeky do druhé, musela by téct do kopce. A to neumí.",
+     "en": "What is strange about that? Water always flows down. But between two great rivers there is usually higher ground, a bit like the ridge of a roof. It is called a divide. Rain runs off it to both sides, and each side has its own river. To get from one river to the other, water would have to flow uphill. And it cannot."
     },
     "lenoch": {
      "cs": "Řeky obvykle dělí kopec. Každá strana má svou vodu.",
@@ -2546,8 +2546,8 @@
    },
    {
     "popis": {
-     "cs": "Jenže tady je rozvodí skoro rovné. Když se Orinoko po deštích rozvodnilo, voda stoupla a nejspíš ho přetekla. Kousek Orinoka se tak vydal na druhou stranu, k řece Rio Negro.",
-     "en": "But here the divide is almost flat. When the Orinoco flooded after heavy rain, the water rose and most likely spilled over it. So a bit of the Orinoco set off to the other side, towards the Rio Negro."
+     "cs": "Jenže tady skoro žádný kopec není. Mezi Orinokem a řekou Rio Negro leží jen nízká rovina (na obrázku je schválně vyšší, ať je vidět). Když se Orinoko po velkých deštích rozvodnilo, voda ji nejspíš přetekla na druhou stranu. Podobně přeteče vana, když necháš puštěný kohoutek.",
+     "en": "But here there is hardly any hill. Between the Orinoco and the Rio Negro lies only a low plain (drawn higher in the picture on purpose, so that you can see it). When the Orinoco flooded after heavy rain, the water most likely spilled over it to the other side. A bath overflows in much the same way when you leave the tap on."
     },
     "lenoch": {
      "cs": "Tady je mezi nimi rovina. Při povodni ji voda přetekla.",
@@ -2556,8 +2556,8 @@
    },
    {
     "popis": {
-     "cs": "Tekoucí voda si cestu sama prohlubuje. Z občasné povodně proto vzniklo koryto, ve kterém voda teče pořád. Směrem k Rio Negro je to navíc víc než dvakrát prudší z kopce než po Orinoku. Voda tam teče rychleji a hloubí dál.",
-     "en": "Flowing water digs its own path deeper. So an occasional flood became a channel where water flows all the time. The way to the Rio Negro is also more than twice as steep as along the Orinoco. Water runs faster there and keeps digging."
+     "cs": "Povodeň ale časem opadne. Proč tudy voda teče dodnes? Tekoucí voda si cestu sama prohlubuje, protože odnáší písek a hlínu. Z mělké cestičky tak vzniklo koryto, kterým teče i bez povodně. K Rio Negro je to navíc víc než dvakrát prudší z kopce než dál po Orinoku. Voda tam proto teče rychleji a hloubí pořád dál.",
+     "en": "But a flood goes down in the end. So why does water still flow here today? Flowing water digs its own path deeper, because it carries away sand and soil. A shallow path became a channel where water flows even without a flood. The way to the Rio Negro is also more than twice as steep as the way on along the Orinoco. So the water runs faster there and keeps digging."
     },
     "lenoch": {
      "cs": "Voda si vyhloubila koryto a teče jím pořád.",
@@ -2566,8 +2566,8 @@
    },
    {
     "popis": {
-     "cs": "Kolik vody Orinoko takhle ztratí? Zhruba čtvrtinu. Představ si osm kapek, které připlují po horním Orinoku. Dvě odbočí do Casiquiare a šest pokračuje k moři. Je to průměr, během roku se podíl mění.",
-     "en": "How much water does the Orinoco lose this way? Roughly a quarter. Imagine eight drops coming down the upper Orinoco. Two turn off into the Casiquiare and six go on to the sea. That is an average, and the share changes during the year."
+     "cs": "Kolik vody si Casiquiare z Orinoka vezme? Zhruba čtvrtinu. Představ si osm kapek, které připlují po horním Orinoku. Dvě odbočí do Casiquiare a šest pokračuje k moři. Je to průměr, během roku se podíl mění.",
+     "en": "How much water does the Casiquiare take from the Orinoco? Roughly a quarter. Imagine eight drops coming down the upper Orinoco. Two turn off into the Casiquiare and six go on to the sea. That is an average, and the share changes during the year."
     },
     "lenoch": {
      "cs": "Tudy odtéká asi čtvrtina vody horního Orinoka.",
@@ -2576,12 +2576,47 @@
    },
    {
     "popis": {
-     "cs": "Cestou se řeka promění. Na začátku má světlou vodu z Orinoka. Pak do ní přitékají potoky z pralesa a ty mají vodu tmavou jako čaj. Vzniká to i podobně: barví je zbytky listí a rostlin. Na konci je tmavá celá Casiquiare.",
-     "en": "The river changes on the way. At the start it has pale water from the Orinoco. Then streams from the forest join it, and their water is as dark as tea. It happens in a similar way too: remains of leaves and plants colour it. By the end the whole Casiquiare is dark."
+     "cs": "Takhle ta řeka opravdu vypadá. Na první fotce se právě odděluje od Orinoka a má jeho světlou, kalnou vodu. Druhá fotka je z jejího konce, asi o 350 kilometrů dál. Tam je voda tmavá jako čaj. Obarvily ji potoky z pralesa, ve kterých se jako v čaji louhuje listí a zbytky rostlin.",
+     "en": "This is what the river really looks like. In the first photo it is just splitting off from the Orinoco and has its pale, cloudy water. The second photo is from its far end, about 350 kilometres further on. There the water is as dark as tea. It was coloured by forest streams in which leaves and plant remains steep, just like tea."
     },
     "lenoch": {
      "cs": "Cestou řeka ztmavne, přítoky nosí vodu z pralesa.",
      "en": "The river darkens as forest streams join it."
+    },
+    "foto": {
+     "kusy": [
+      {
+       "src": "foto-zacatek.jpg",
+       "t": {
+        "cs": "Začátek: Casiquiare odbočuje z Orinoka",
+        "en": "The start: the Casiquiare leaves the Orinoco"
+       },
+       "alt": {
+        "cs": "Letecká fotka: ze široké světle hnědé řeky odbočuje do pralesa užší řeka stejné barvy",
+        "en": "Aerial photo: a narrower river of the same pale brown colour leaves a wide river and runs into the forest"
+       }
+      },
+      {
+       "src": "foto-konec.jpg",
+       "t": {
+        "cs": "Konec: stejná řeka, tmavá voda",
+        "en": "The end: the same river, dark water"
+       },
+       "alt": {
+        "cs": "Letecká fotka: široká tmavá řeka se v zeleném pralese vlévá do Rio Negro",
+        "en": "Aerial photo: a wide dark river joins the Rio Negro in green forest"
+       }
+      }
+     ],
+     "autor": {
+      "cs": "Foto: Alain Laraque, z vrtulníku v září 2000, oříznuto.",
+      "en": "Photo: Alain Laraque, from a helicopter in September 2000, cropped."
+     },
+     "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068",
+     "licence": [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ]
     }
    }
   ]
@@ -2589,17 +2624,17 @@
  "text": [
   {
    "h": {
-    "cs": "Proč Buache nevěřil",
-    "en": "Why Buache did not believe it"
+    "cs": "Hory, které existovaly jen na mapě",
+    "en": "Mountains that existed only on a map"
    },
    "p": [
     {
-     "cs": "Buache byl přesvědčený, že velké řeky vždycky oddělují hory. Na mapu je proto nakreslil i sem, jen podle své teorie. Spojení dvou řek označil za „zeměpisnou zrůdnost“.",
-     "en": "Buache was convinced that mountains always separate great rivers. So he drew some on the map here too, purely from his theory. He called a link between the two rivers a “geographical monstrosity”."
+     "cs": "Buache si byl jistý, že velké řeky vždycky oddělují hory. Nakreslil je proto na mapu i sem, jen podle své teorie. Spojení řek označil za „zeměpisnou zrůdnost“.",
+     "en": "Buache was sure that mountains always separate great rivers. So he drew some on the map here too, purely from his theory. He called a link between the rivers a “geographical monstrosity”."
     },
     {
-     "cs": "Přitom jezuita Manuel Román podal zprávu o spojení už v roce 1744. Spor ukončil až Humboldt. Proplul tudy sám a tok řeky zakreslil do mapy.",
-     "en": "Yet the Jesuit Manuel Román had reported the link back in 1744. Only Humboldt settled the argument. He sailed through himself and put the river on a map."
+     "cs": "Místní lidé přitom o řece dávno věděli a jezuita Manuel Román o ní podal zprávu už v roce 1744. Spor skončil, když tudy v květnu 1800 proplul Alexander von Humboldt s Aimé Bonplandem. Plavba jim trvala deset dní a Humboldt pak řeku zakreslil do mapy.",
+     "en": "Yet local people had long known about the river, and the Jesuit Manuel Román had reported it back in 1744. The argument ended when Alexander von Humboldt and Aimé Bonpland sailed through in May 1800. The trip took them ten days, and Humboldt then put the river on a map."
     }
    ],
    "obr": {
@@ -2942,13 +2977,13 @@
   },
   {
    "h": {
-    "cs": "Z malé řeky velká",
-    "en": "A small river becomes a big one"
+    "cs": "Cestou zesílí sedmkrát",
+    "en": "It grows sevenfold on the way"
    },
    "p": [
     {
-     "cs": "V září 2000 řeku změřila výprava vědců. Na cestě dlouhé 356 kilometrů zesílí víc než sedmkrát. Většinu vody na konci tedy nemá z Orinoka. Přinesly ji přítoky z pralesa.",
-     "en": "In September 2000 a team of scientists measured the river. Over its 356 kilometres it grows more than sevenfold. So most of the water at its end is not from the Orinoco. The streams from the forest brought it."
+     "cs": "V září 2000 řeku změřila výprava vědců. Na začátku je to ještě docela malá řeka. O 356 kilometrů dál v ní teče víc než sedmkrát tolik vody. Tu vodu navíc nepřineslo Orinoko, ale přítoky z pralesa.",
+     "en": "In September 2000 a team of scientists measured the river. At the start it is still quite a small river. After 356 kilometres it carries more than seven times as much water. That extra water did not come from the Orinoco but from the forest streams."
     }
    ],
    "graf": {
@@ -2987,13 +3022,13 @@
   },
   {
    "h": {
-    "cs": "Orinoko prohrává",
-    "en": "The Orinoco is losing"
+    "cs": "Jednou si vezme všechno",
+    "en": "One day it will take it all"
    },
    "p": [
     {
-     "cs": "Nezůstane to tak napořád. Orinoko si za odbočkou zanáší dno bahnem a pískem, a tak tam teče čím dál pomaleji. Casiquiare si naopak cestu prohlubuje. Podle studie z roku 2018 proto jednou odvede do Amazonky celý horní tok Orinoka. Kdy to bude, nikdo neví.",
-     "en": "It will not stay like this forever. Past the fork, the Orinoco is filling its bed with mud and sand, so it flows more and more slowly there. The Casiquiare, on the other hand, keeps digging deeper. According to a study from 2018, it will one day carry the whole upper Orinoco to the Amazon. Nobody knows when."
+     "cs": "Obě řeky se o vodu přetahují a Orinoko prohrává. Za odbočkou si zanáší dno bahnem a pískem, a tak tam teče čím dál pomaleji. Casiquiare si naopak cestu prohlubuje. Podle studie z roku 2018 proto jednou odvede do Amazonky celý horní tok Orinoka. Kdy to bude, nikdo neví.",
+     "en": "The two rivers are in a tug of war over water, and the Orinoco is losing. Past the fork it fills its bed with mud and sand, so it flows more and more slowly there. The Casiquiare, on the other hand, keeps digging deeper. According to a study from 2018, it will one day carry the whole upper Orinoco to the Amazon. Nobody knows when."
     }
    ],
    "obr": {
@@ -3485,7 +3520,7 @@
    },
    "p": [
     {
-     "cs": "Místu, kde se řeka rozdělí do dvou povodí (území, ze kterých řeky sbírají vodu), se říká bifurkace. A když jedna řeka druhé postupně sebere vodu, mluví se o říčním pirátství. Orinoko tak podle studie přijde asi o 40 000 kilometrů čtverečních.",
+     "cs": "Místu, kde se řeka rozdělí do dvou povodí (území, ze kterých řeky sbírají vodu), se říká bifurkace. A když jedna řeka druhé postupně sebere vodu, mluví se o říčním pirátství. Orinoko tak podle studie přijde asi o 40 000 kilometrů čtverečních.",
      "en": "A place where a river splits into two basins (the areas from which rivers collect water) is called a bifurcation. And when one river gradually takes another’s water, it is known as river piracy. According to the study, the Orinoco will lose about 40,000 square kilometres this way."
     }
    ],
@@ -3660,7 +3695,7 @@
    ],
    "vzorec": {
     "f": {
-     "cs": "sklon = 21 m / 356 400 m = 0,0059 %",
+     "cs": "sklon = 21 m / 356 400 m = 0,0059 %",
      "en": "slope = 21 m / 356,400 m = 0.0059%"
     },
     "t": {
@@ -3700,7 +3735,7 @@
    },
    "p": [
     {
-     "cs": "Řeky se o vodu přetahují běžně, většinou to ale známe jen ze stop v krajině. Tady to vidíme uprostřed děje. Amazonka už takhle dřív získala asi 250 000 kilometrů čtverečních. Někdy to jde i rychle: v Kanadě ústup ledovce přesměroval řeku Slims během pár dní.",
+     "cs": "Řeky se o vodu přetahují běžně, většinou to ale známe jen ze stop v krajině. Tady to vidíme uprostřed děje. Amazonka už takhle dřív získala asi 250 000 kilometrů čtverečních. Někdy to jde i rychle: v Kanadě ústup ledovce přesměroval řeku Slims během pár dní.",
      "en": "Rivers often fight over water, but mostly we know it only from traces in the landscape. Here we see it happening. The Amazon has already gained about 250,000 square kilometres in this way. Sometimes it goes fast: in Canada a retreating glacier redirected the Slims River within days."
     }
    ],
@@ -3718,7 +3753,7 @@
        "en": "The Amazon gained earlier"
       },
       {
-       "cs": "250 000 km²",
+       "cs": "250 000 km²",
        "en": "250,000 km²"
       },
       250,
@@ -3730,7 +3765,7 @@
        "en": "Still to come from the Orinoco"
       },
       {
-       "cs": "40 000 km²",
+       "cs": "40 000 km²",
        "en": "40,000 km²"
       },
       40,
@@ -4961,6 +4996,16 @@
    "tvrzeni": "Grohmann a kol. to přičítají pohybům zemské kůry",
    "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
    "citace": "formation of Casiquiare canal by tectonic controls"
+  },
+  {
+   "tvrzeni": "Místní lidé o spojení věděli dávno, Španělé o něm slyšeli v 17. století",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": "from native people during the seventeenth century"
+  },
+  {
+   "tvrzeni": "Letecké fotky odbočky a soutoku, 10. září 2000",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": "taken from a helicopter by A. Laraque on September 10, 2000"
   }
  ]
 }
