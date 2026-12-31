@@ -76,8 +76,8 @@
      "en": "The ship had a cooling machine on board"
     },
     "proc": {
-     "cs": "Stroje na výrobu ledu dorazily do Kalkaty až v roce 1862. Loď z roku 1833 nic takového neměla.",
-     "en": "Ice-making machines reached Calcutta only in 1862. A ship in 1833 had nothing like that."
+     "cs": "Stroje na výrobu ledu se objevily až v roce 1862. Loď z roku 1833 nic takového neměla.",
+     "en": "Ice-making machines appeared only in 1862. A ship in 1833 had nothing like that."
     }
    },
    {
@@ -3472,6 +3472,9 @@
      "en": "In Calcutta they built a special store for the ice."
     }
    }
+  ],
+  "posun": [
+   4
   ]
  },
  "text": [
@@ -3673,15 +3676,15 @@
    },
    "p": [
     {
-     "cs": "Led se dělal i v Indii. V zimních nocích nechali lidé vodu zmrznout v mělkých jámách. Byla to ale spíš ledová kaše a stála 4 pence za libru (asi půl kila). Pevné kvádry z Ameriky stály jen jeden a půl penny.",
+     "cs": "Led se dělal i v Indii. V zimních nocích nechali lidé vodu zmrznout v mělkých jámách. Byla to ale spíš ledová kaše. Podle jednoho zdroje stála 4 pence za libru (asi půl kila) a pevné kvádry z Ameriky jen jeden a půl. Jiný zdroj píše jiné ceny, i podle něj ale vyšel americký led levněji.",
      "en": "Ice was made in India too. On winter nights people let water freeze in shallow pits. But it was more of a slush, and it cost 4 pence a pound (about half a kilo). The solid blocks from America cost only a penny and a half."
     }
    ],
    "graf": {
     "typ": "slo",
     "nadpis": {
-     "cs": "Cena ledu v Kalkatě za libru (asi půl kila)",
-     "en": "Price of ice in Calcutta per pound (about half a kilo)"
+     "cs": "Cena ledu v Kalkatě za libru, podle American Heritage",
+     "en": "Price of ice in Calcutta per pound, according to American Heritage"
     },
     "casti": [
      {
@@ -3718,8 +3721,8 @@
    },
    "p": [
     {
-     "cs": "V roce 1847 už do Kalkaty připlulo skoro 3 000 tun ledu. Pak ale lidé vymysleli stroje, které led vyrobí na místě. V Kalkatě začaly pracovat v roce 1862 a v roce 1878 tam vznikla celá továrna. Vozit led přes oceán ztratilo smysl.",
-     "en": "In 1847 almost 3,000 tons of ice arrived in Calcutta. But then people invented machines that make ice on the spot. They started work in Calcutta in 1862, and in 1878 a whole factory opened there. Shipping ice across the ocean no longer made sense."
+     "cs": "V roce 1847 už do Kalkaty připlulo skoro 3 000 tun ledu. Pak ale lidé vymysleli stroje, které led vyrobí na místě. Objevily se v roce 1862 a v roce 1878 vznikla první továrna na led v Indii. Vozit led přes oceán ztratilo smysl.",
+     "en": "In 1847 almost 3,000 tons of ice arrived in Calcutta. But then people invented machines that make ice on the spot. They appeared in 1862, and in 1878 the first ice factory in India was founded. Shipping ice across the ocean no longer made sense."
     },
     {
      "cs": "Jedna ledárna na americký led stojí dodnes. Najdeš ji v indickém městě Čennaj (dřív Madrás) a je v ní muzeum.",
@@ -5383,6 +5386,36 @@
    "tvrzeni": "Výpočet: 80 000 kg krát 334 kJ na kilogram, děleno 120 dny, je asi 2 600 W",
    "zdroj": "https://en.wikipedia.org/wiki/Enthalpy_of_fusion",
    "citace": ""
+  },
+  {
+   "tvrzeni": "Cesta měřila asi 25 000 km",
+   "zdroj": "https://www.downtoearth.org.in/coverage/americas-frozen-aid-1766",
+   "citace": "prepared it for the long 25,000-km journey"
+  },
+  {
+   "tvrzeni": "Obchod vzrostl ze 100 tun v roce 1833 na skoro 3 000 v roce 1847",
+   "zdroj": "https://www.downtoearth.org.in/coverage/americas-frozen-aid-1766",
+   "citace": "the trade increased to almost 3,000 tonnes in 1847"
+  },
+  {
+   "tvrzeni": "Stroje na led se ve světě objevily v roce 1862",
+   "zdroj": "https://www.downtoearth.org.in/coverage/americas-frozen-aid-1766",
+   "citace": "the world was introduced to ice-making machines"
+  },
+  {
+   "tvrzeni": "První indická továrna na led: Bengal Ice Company, 1878",
+   "zdroj": "https://www.downtoearth.org.in/coverage/americas-frozen-aid-1766",
+   "citace": "with the formation of the Bengal Ice Company, India's first ice factory"
+  },
+  {
+   "tvrzeni": "Ledárna v Madrásu z roku 1841 je dnes muzeum",
+   "zdroj": "https://www.downtoearth.org.in/coverage/americas-frozen-aid-1766",
+   "citace": "The Madras ice house, built in 1841"
+  },
+  {
+   "tvrzeni": "Jiný zdroj uvádí jiné ceny, ale americký led byl i podle něj levnější",
+   "zdroj": "https://www.downtoearth.org.in/coverage/americas-frozen-aid-1766",
+   "citace": "Massachusetts ice was cheaper than the Chinsurah slush"
   }
  ]
 }

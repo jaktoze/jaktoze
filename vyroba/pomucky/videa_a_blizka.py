@@ -41,6 +41,8 @@ led-do-indie: kontejner vasa
 casiquiare: pouste dira-v-oceanu
 ledviny: bez-bank bunky-v-mame
 kostky: ledviny'''.split('\n'))
+# u kterého kroku nákresu má článek posuvník
+POSUN = {'priliv': 4, 'slepa-skvrna': 4, 'dira-v-oceanu': 2, 'bez-bank': 2, 'slunce-kompost': 3, 'n-paprsky': 3, 'bunky-v-mame': 2, 'led-do-indie': 4, 'vasa': 4, 'pouste': 3, 'kontejner': 3, 'tma': 4, 'vredy': 2, 'letadlo': 4, 'vterinovka': 4, 'hackeri': 2, 'tkanicky': 3, 'casiquiare': 2, 'ledviny': 1, 'kostky': 3}
 if __name__ == '__main__':
     W = [w['id'] for w in json.load(open('tyden.json'))]
     for id in W:
@@ -49,4 +51,5 @@ if __name__ == '__main__':
         for v in D['videa']:
             if 'yknLUNgMqOI' in v['url']: v['nazev'] = 'Ombord på Vasa - avsnitt 1'
         D['blizke'] = [b for b in B.get(id, '').split() if b in W]
+        if id in POSUN: L['nakres']['posun'] = [POSUN[id]]
         open(c, 'w').write(json.dumps(L, ensure_ascii=False, indent=1))

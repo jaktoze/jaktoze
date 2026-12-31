@@ -2282,6 +2282,9 @@
      "en": "Hot and therefore lighter rock is the likely cause."
     }
    }
+  ],
+  "posun": [
+   2
   ]
  },
  "text": [
@@ -3986,18 +3989,13 @@
    "citace": "by more than 100 meters"
   },
   {
-   "tvrzeni": "Rozdíl geoidu od hladkého modelu je plus 85 až minus 106 metrů",
-   "zdroj": "https://courses.ems.psu.edu/geog862/node/1820",
-   "citace": ""
-  },
-  {
    "tvrzeni": "Proudy, vítr, teplota a slanost odchýlí hladinu od geoidu nejvýš o 1 až 2 metry",
-   "zdroj": "https://courses.ems.psu.edu/geog862/node/1820",
+   "zdroj": "https://www.e-education.psu.edu/geog862/node/1820",
    "citace": "deviate up to 1, even 2, meters from the geoid"
   },
   {
    "tvrzeni": "GPS měří výšku od elipsoidu, k převodu je potřeba model geoidu; v USA (souvislé území) minus 8 až minus 53 metrů",
-   "zdroj": "https://courses.ems.psu.edu/geog862/node/1820",
+   "zdroj": "https://www.e-education.psu.edu/geog862/node/1820",
    "citace": "related directly at least to the ellipsoid"
   },
   {
@@ -4059,6 +4057,11 @@
    "tvrzeni": "U tajícího ledovce hladina klesá, protože slaběji přitahuje moře",
    "zdroj": "https://sealevel.nasa.gov/resources/78",
    "citace": "as they lose mass, their gravitational pull slackens, and sea water migrates away"
+  },
+  {
+   "tvrzeni": "Rozdíl geoidu od hladkého modelu je plus 85 až minus 106 metrů",
+   "zdroj": "https://svs.gsfc.nasa.gov/5660",
+   "citace": "The geoid height ranges from +85 m"
   }
  ],
  "hloubka": [
@@ -4073,7 +4076,9 @@
      "en": "The shape of a calm sea is called the geoid. It is compared with a smooth, slightly flattened ball called an ellipsoid. At its highest the sea is 85 metres above it, at its lowest 106 metres below, and that is right by India. Wind, currents and temperature add a metre or two at most."
     }
    ],
-   "zdroj": "https://courses.ems.psu.edu/geog862/node/1820",
+   "zdroj": [
+    "https://www.e-education.psu.edu/geog862/node/1820"
+   ],
    "vzorec": {
     "f": {
      "cs": "N = T / γ",
@@ -4851,7 +4856,9 @@
      "en": "Out of nineteen computer runs a similarly low sea came out six times. Each time hot rock rose from the edge of a giant hot region under Africa. It had been disturbed by remains of the floor of a vanished ocean, the Tethys, which sank deep into the Earth. By this calculation today’s shape is about 20 million years old."
     }
    ],
-   "zdroj": "https://iisc.ac.in/unraveling-the-mystery-behind-the-earths-lowest-geoid-anomaly-in-the-indian-ocean/",
+   "zdroj": [
+    "https://iisc.ac.in/unraveling-the-mystery-behind-the-earths-lowest-geoid-anomaly-in-the-indian-ocean/"
+   ],
    "nacrt": {
     "typ": "t",
     "d": [
@@ -4879,7 +4886,9 @@
      "en": "Is the place by India really the deepest in the world? It depends what you compare the sea with. Petar Glišović and his team used a different model of the Earth, and for them the deepest place was near Antarctica. The sea did not change, they just measured from something else."
     }
    ],
-   "zdroj": "https://eos.org/articles/scientists-remap-earths-gravity",
+   "zdroj": [
+    "https://eos.org/articles/scientists-remap-earths-gravity"
+   ],
    "kam": "j"
   },
   {

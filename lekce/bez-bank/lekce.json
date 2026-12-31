@@ -3045,6 +3045,9 @@
      "en": "The banks opened, paid good cheques and returned bad ones."
     }
    }
+  ],
+  "posun": [
+   2
   ]
  },
  "text": [
@@ -4887,6 +4890,16 @@
    "tvrzeni": "Mary, hostinský, pekař a mlynář jsou vymyšlený příklad",
    "zdroj": "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/",
    "citace": ""
+  },
+  {
+   "tvrzeni": "Od května do listopadu 1970, dopady byly malé (nezávislý zdroj)",
+   "zdroj": "https://en.wikipedia.org/wiki/Irish_bank_strikes_(1966%E2%80%931976)",
+   "citace": "May 1 – November 17, 1970"
+  },
+  {
+   "tvrzeni": "Odhad 10 milionů šeků za 3 miliardy liber (jiný zdroj)",
+   "zdroj": "https://vinepair.com/articles/1970s-irish-pubs-bank-replacement/",
+   "citace": "10 million checks and IOUs worth 3 billion Irish pounds"
   }
  ]
 }

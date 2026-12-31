@@ -4869,6 +4869,9 @@
      "en": "They beat one another in a circle. The second pick always has the edge."
     }
    }
+  ],
+  "posun": [
+   3
   ]
  },
  "text": [
@@ -10184,8 +10187,8 @@
   ],
   "cteni": [
    {
-    "nazev": "Netranzitivní kostky a jejich využití (bakalářská práce, ZČU)",
-    "url": "https://otik.uk.zcu.cz/bitstream/11025/50267/1/Bakalarska%20prace_Franc.pdf",
+    "nazev": "Nestandardní sady hracích kostek, bakalářská práce (Univerzita Karlova)",
+    "url": "https://invenio.nusl.cz/record/333100?ln=en",
     "jazyk": "cs",
     "proc": {
      "cs": "Česky a podrobně, i s historií hracích kostek.",

@@ -3612,7 +3612,10 @@
      "do": 5
     }
    ]
-  }
+  },
+  "posun": [
+   4
+  ]
  },
  "text": [
   {
@@ -4000,7 +4003,7 @@
   "cteni": [
    {
     "nazev": "The inquest (Vasamuseet)",
-    "url": "https://www.vasamuseet.se/en/vasa-history/inquest",
+    "url": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
     "jazyk": "en",
     "proc": {
      "cs": "Podrobný průběh vyšetřování a co kdo vypověděl.",
@@ -4052,17 +4055,17 @@
  "fakta": [
   {
    "tvrzeni": "neděle 10. 8. 1628",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
    "citace": "10 August 1628 was a Sunday"
   },
   {
    "tvrzeni": "vyplutí mezi 4. a 5. hodinou od paláce",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
    "citace": "Vasa cast off from the palace between four and five o'clock."
   },
   {
    "tvrzeni": "nejsilněji vyzbrojená loď na Baltu",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/machine-of-war",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-war-machine",
    "citace": "the most powerfully armed ship in the Baltic, if not the world"
   },
   {
@@ -4087,22 +4090,22 @@
   },
   {
    "tvrzeni": "čtyři z deseti plachet",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
    "citace": "four of the ten sails were set, and a salute was fired."
   },
   {
    "tvrzeni": "první poryv, pomalý návrat",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
    "citace": "the ship heeled to port, but slowly, agonizingly recovered."
   },
   {
    "tvrzeni": "druhý poryv, voda",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
    "citace": "a much stronger gust pushed the ship so far over on its port side"
   },
   {
    "tvrzeni": "hloubka 32 m za několik minut",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
    "citace": "on the sea bed at a depth of 32 metres"
   },
   {
@@ -4131,16 +4134,6 @@
    "citace": "the centre of buoyancy of the ship moves laterally"
   },
   {
-   "tvrzeni": "střed vztlaku se při natočení posouvá",
-   "zdroj": "https://www-mdp.eng.cam.ac.uk/web/library/enginfo/aerothermal_dvd_only/aero/fprops/statics/node24.html",
-   "citace": "as the body rotates responding to any disturbance the center of buoyancy can shift"
-  },
-  {
-   "tvrzeni": "stabilní i s těžištěm nad středem ponořené části",
-   "zdroj": "https://www-mdp.eng.cam.ac.uk/web/library/enginfo/aerothermal_dvd_only/aero/fprops/statics/node24.html",
-   "citace": "stable even though the center of gravity is above the center of buoyancy"
-  },
-  {
    "tvrzeni": "metacentrická výška jako míra počáteční stability",
    "zdroj": "https://en.wikipedia.org/wiki/Metacenter",
    "citace": "The metacentric height (GM) is a measurement of the initial static stability"
@@ -4152,18 +4145,13 @@
   },
   {
    "tvrzeni": "příliš vysoká a těžká horní část proti malé ponořené",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
    "citace": "the upperworks of the hull are too tall and heavily built"
   },
   {
    "tvrzeni": "podvodní část příliš malá (druhý zdroj)",
    "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
    "citace": "the underwater part of the hull was too small"
-  },
-  {
-   "tvrzeni": "těžiště příliš vysoko",
-   "zdroj": "https://www.vasamuseet.se/besok/audioguide/audioguide-english/textversion/3.-the-shipwreck",
-   "citace": "The ship was unstable owing to the center of gravity being too high."
   },
   {
    "tvrzeni": "Hocker: změřen každý kus dřeva",
@@ -4187,7 +4175,7 @@
   },
   {
    "tvrzeni": "48 čtyřiadvacetiliberních, koule 10 kg",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/machine-of-war",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-war-machine",
    "citace": "round shot weighing ten kilograms each"
   },
   {
@@ -4211,18 +4199,13 @@
    "citace": "Her gun ports were open so that she could fire a salute."
   },
   {
-   "tvrzeni": "zavřené střílny, možná by se narovnala",
-   "zdroj": "https://www.vasamuseet.se/besok/audioguide/audioguide-english/textversion/3.-the-shipwreck",
-   "citace": "had the gunports been closed, the ship may have righted itself"
-  },
-  {
    "tvrzeni": "Brown: nepotopila by se",
    "zdroj": "https://www.britannia-naval-research-association.com/articles/the-vasa-story/",
    "citace": "closed on the lee side the ship would not have sunk"
   },
   {
    "tvrzeni": "120 tun kamene, snižuje těžiště",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "120 tons of stone in the bottom of the ship to lower the centre"
   },
   {
@@ -4247,13 +4230,13 @@
   },
   {
    "tvrzeni": "třicet mužů běhalo po horní palubě",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "thirty men ran back and forth over the upper deck"
   },
   {
-   "tvrzeni": "po třetím přeběhnutí zastaveno",
-   "zdroj": "https://www.vasamuseet.se/besok/audioguide/audioguide-english/textversion/8.-the-inquiry",
-   "citace": "After three rounds"
+   "tvrzeni": "zkoušku zastavil viceadmirál (časová osa muzea)",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/vasas-timeline",
+   "citace": "He has thirty men run back and forth across the deck"
   },
   {
    "tvrzeni": "třikrát (druhý zdroj)",
@@ -4262,7 +4245,7 @@
   },
   {
    "tvrzeni": "zkouška nejspíš 8. nebo 9. července",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "probably on the 8th or 9th of July"
   },
   {
@@ -4272,7 +4255,7 @@
   },
   {
    "tvrzeni": "Flemingův povzdech",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "If only His Majesty were at home!"
   },
   {
@@ -4302,22 +4285,22 @@
   },
   {
    "tvrzeni": "matematika stability o více než století později",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
    "citace": "mathematics we now use to predict stability and speed were more than a century"
   },
   {
    "tvrzeni": "kapitán: střízliví, děla přivázaná",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "He swore that the crew had been sober and the guns properly lashed."
   },
   {
    "tvrzeni": "komise 5. září, 17 členů",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "The inquest was called to order on 5 September"
   },
   {
    "tvrzeni": "Jacobsson: podle návrhu schváleného králem",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "the ship was built according to Master Henrik's design, which the king had approved."
   },
   {
@@ -4327,12 +4310,12 @@
   },
   {
    "tvrzeni": "Fleming nevyslechnut",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "Klas Fleming was not even questioned"
   },
   {
    "tvrzeni": "nikdo potrestán",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "In the end, no one was officially blamed or punished"
   },
   {
@@ -4357,12 +4340,12 @@
   },
   {
    "tvrzeni": "komise 17 členů",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "A special commission of 17 councillors and naval officers was formed"
   },
   {
    "tvrzeni": "málo „břicha“ pod těžkým vrškem",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "belly"
   },
   {
@@ -4382,7 +4365,7 @@
   },
   {
    "tvrzeni": "Jacobsson rozšířil Vasu asi o 40 cm",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/inquest",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest",
    "citace": "he had widened the ship slightly (around 40 centimetres)"
   },
   {
@@ -4471,13 +4454,8 @@
    "citace": "calm weather with a wind from the southwest"
   },
   {
-   "tvrzeni": "zavřené střílny: možná by vydržela aspoň o něco déle",
-   "zdroj": "https://www.vasamuseet.se/globalassets/vasamuseet/dokument/skola/2026/t_teachers-guide-to-the-vasa-museum.pdf",
-   "citace": "Vasa might have survived, at least for a little while longer."
-  },
-  {
    "tvrzeni": "zavřené střílny (druhá stránka muzea)",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/disaster",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident",
    "citace": "water could not have poured in, and the ship might have survived long enough"
   },
   {
@@ -4517,7 +4495,7 @@
   },
   {
    "tvrzeni": "Vasu vyzvedli 24. dubna 1961 po 333 letech",
-   "zdroj": "https://www.vasamuseet.se/en/vasa-history/salvage",
+   "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-raising",
    "citace": "when Vasa finally rose from the deep after 333 years in darkness"
   }
  ],
@@ -5261,7 +5239,7 @@
     }
    ],
    "zdroj": [
-    "https://www.vasamuseet.se/en/vasa-history/inquest"
+    "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest"
    ],
    "pridano": 1,
    "kam": "k3"

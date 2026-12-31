@@ -3823,7 +3823,10 @@
      "do": 5
     }
    ]
-  }
+  },
+  "posun": [
+   4
+  ]
  },
  "text": [
   {
@@ -5266,7 +5269,7 @@
     }
    ],
    "zdroj": [
-    "https://www.uwa.edu.au/news/Article/2023/June/Why-is-the-sky-dark-at-night-The-200-year-history-of-a-question-that-transformed-our-understanding-of-th"
+    "https://www.uwa.edu.au/news/Article/2023/June/Why-is-the-sky-dark-at-night-The-200-year-history-of-a-question-that-transformed-our-understanding-of-the-Universe"
    ],
    "kam": "k4"
   },
@@ -5341,7 +5344,7 @@
    ],
    "zdroj": [
     "https://aether.lbl.gov/www/classes/p10/Olbers.html",
-    "https://www.uwa.edu.au/news/Article/2023/June/Why-is-the-sky-dark-at-night-The-200-year-history-of-a-question-that-transformed-our-understanding-of-th"
+    "https://www.uwa.edu.au/news/Article/2023/June/Why-is-the-sky-dark-at-night-The-200-year-history-of-a-question-that-transformed-our-understanding-of-the-Universe"
    ],
    "pridano": 1,
    "nacrt": {

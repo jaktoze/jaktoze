@@ -2306,7 +2306,10 @@
      "do": 5
     }
    ]
-  }
+  },
+  "posun": [
+   3
+  ]
  },
  "text": [
   {
@@ -2692,11 +2695,6 @@
    "citace": "by radiating heat to space at infrared wavelengths and descend in response"
   },
   {
-   "tvrzeni": "Sestup řízený vyzařováním snižuje relativní vlhkost",
-   "zdroj": "https://atmos.uw.edu/~salathe/papers/subtropwv/subtropwv.html",
-   "citace": "radiatively driven subsidence appears to control the decrease in relative humidity"
-  },
-  {
    "tvrzeni": "Vzduch se směrem k pólu tísní",
    "zdroj": "https://hogback.atmos.colostate.edu/cmmap/learn/climate/circ4.html",
    "citace": "circumference of the Earth gets smaller at higher latitudes"
@@ -2725,11 +2723,6 @@
    "tvrzeni": "Obsah páry roste asi o 7 % na 1 °C",
    "zdroj": "https://courses.ems.psu.edu/earth103/node/558",
    "citace": "And warmer air can hold more moisture than can colder air."
-  },
-  {
-   "tvrzeni": "Sestup trvá dny: vzduchu z 200 na 500 hPa asi 8 dní",
-   "zdroj": "https://atmos.uw.edu/~salathe/papers/subtropwv/subtropwv.html",
-   "citace": "required for air to descend from 200 mb to 500 mb"
   },
   {
    "tvrzeni": "Klesající teplý vzduch zvyšuje stabilitu",
@@ -2815,11 +2808,6 @@
    "tvrzeni": "Gobi: daleko od oceánu, stíněná Himálajem",
    "zdroj": "https://www.livescience.com/planet-earth/why-are-deserts-dry",
    "citace": "the Gobi Desert in Central Asia, which is also shielded by the Himalayas"
-  },
-  {
-   "tvrzeni": "Gobi: vzdálené zdroje vlhkosti",
-   "zdroj": "https://cales.arizona.edu/~lmilich/dry.html",
-   "citace": "Distant moisture sources (e.g., Gobi);"
   },
   {
    "tvrzeni": "Pohoří severně od Tibetu, hlavně Changaj a Altaj, výrazně přispěla k suchu (recenzovaná studie)",
@@ -3016,13 +3004,12 @@
    },
    "p": [
     {
-     "cs": "Tomuhle koloběhu se říká Hadleyova buňka. Vzduch vystoupá do 12 až 15 kilometrů, tedy zhruba tam, kde létají dopravní letadla, a ještě výš. Nahoře ztrácí teplo a pak pomalu klesá. Než se dostane asi na polovinu té výšky, trvá to osm dní.",
-     "en": "This circulation is called the Hadley cell. Air climbs to 12 to 15 kilometres, about where airliners fly and higher. Up there it loses heat and then slowly sinks. It takes about eight days to come down to roughly half that height."
+     "cs": "Tomuhle koloběhu se říká Hadleyova buňka. Vzduch vystoupá do 12 až 15 kilometrů, tedy zhruba tam, kde létají dopravní letadla, a ještě výš. Nahoře ztrácí teplo a pak pomalu klesá.",
+     "en": "This circulation is called the Hadley cell. Air climbs to 12 to 15 kilometres, about where airliners fly and higher. Up there it loses heat and then slowly sinks."
     }
    ],
    "zdroj": [
-    "https://en.wikipedia.org/wiki/Hadley_cell",
-    "https://atmos.uw.edu/~salathe/papers/subtropwv/subtropwv.html"
+    "https://en.wikipedia.org/wiki/Hadley_cell"
    ],
    "nacrt": {
     "typ": "b",

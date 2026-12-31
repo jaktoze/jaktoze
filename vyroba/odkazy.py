@@ -28,6 +28,7 @@ def zkus(u):
         try:
             k, typ, b = stahni(z); s = text(b, typ, z)
             if 'ceskatelevize.cz' in u and 'nema prava pro internet' in unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower(): return 'nejde', 'video nejde přehrát', ''
+            if pmc and '<body' not in b.decode('utf-8', 'ignore'): return 'ok', 'jen abstrakt', '' # celý text nakladatel strojům nedává
             return 'ok', '', s
         except urllib.error.HTTPError as x:
             p = f'HTTP {x.code}'

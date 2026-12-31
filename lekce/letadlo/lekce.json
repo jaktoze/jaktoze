@@ -1402,7 +1402,10 @@
      ]
     }
    ]
-  }
+  },
+  "posun": [
+   4
+  ]
  },
  "text": [
   {
@@ -1855,8 +1858,8 @@
   ],
   "cteni": [
    {
-    "nazev": "How do wings work? (Holger Babinsky, Physics Education, 2003)",
-    "url": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+    "nazev": "How wings really work (University of Cambridge)",
+    "url": "https://www.cam.ac.uk/research/news/how-wings-really-work",
     "jazyk": "en",
     "proc": {
      "cs": "Odvození tlaku ze zakřivení proudu krok za krokem, s obrázky proudění a vysvětlením, proč nic nedokazuje foukání přes papír.",
@@ -1909,12 +1912,12 @@
   },
   {
    "tvrzeni": "Balíčky vzduchu se u zadní hrany nepotkají",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "They do not meet up at the trailing edge."
   },
   {
    "tvrzeni": "Kouř nad křídlem je zřetelně napřed před kouřem pod křídlem",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "the particles moving along the upper surface are clearly ahead"
   },
   {
@@ -1944,7 +1947,7 @@
   },
   {
    "tvrzeni": "Vzduch sleduje zakřivení povrchu nahoře i dole",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "the flow follows the local surface curvature on the upper and lower surfaces"
   },
   {
@@ -1959,7 +1962,7 @@
   },
   {
    "tvrzeni": "Na vnější straně zakřiveného proudu je vyšší tlak",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "the pressure increasing in the direction away from the centre of curvature"
   },
   {
@@ -1969,7 +1972,7 @@
   },
   {
    "tvrzeni": "U horního povrchu je tlak nižší než v okolí",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "at B the pressure is noticeably lower than that at A"
   },
   {
@@ -1979,12 +1982,12 @@
   },
   {
    "tvrzeni": "Pod tenkým křídlem je zakřivení proudu podobné jako nad ním",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "the amount of flow curvature below the wing is comparable to that above it"
   },
   {
    "tvrzeni": "Podél dráhy vzduchu s poklesem tlaku roste rychlost a naopak",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "if the pressure drops along a streamline, the velocity increases and vice versa"
   },
   {
@@ -2024,7 +2027,7 @@
   },
   {
    "tvrzeni": "Zatočení proudu potřebuje rozdíl tlaku, protože zrychlení způsobuje síla",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "applying Newton's second law, which states that force causes acceleration"
   },
   {
@@ -2049,7 +2052,7 @@
   },
   {
    "tvrzeni": "Při velkém úhlu se proud odtrhne, protože nestačí sledovat ohyb u přední hrany",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "the flow is no longer capable of following the sharp curvature near the nose"
   },
   {
@@ -2069,7 +2072,7 @@
   },
   {
    "tvrzeni": "Let vzhůru nohama je otázka úhlu náběhu",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "is simply a question of the angle of attack at which the aircraft flies"
   },
   {
@@ -2194,12 +2197,12 @@
   },
   {
    "tvrzeni": "Plachta je křídlo postavené na výšku",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "consider a sail that is nothing but a vertical wing"
   },
   {
    "tvrzeni": "Po obou stranách plachty je cesta téměř stejně dlouhá",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "more or less the same on both sides"
   },
   {
@@ -2209,7 +2212,7 @@
   },
   {
    "tvrzeni": "Zvednutí papíru foukáním nezpůsobuje samotný rozdíl rychlostí",
-   "zdroj": "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf",
+   "zdroj": "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001",
    "citace": "this is not because air is moving at different speeds on the two sides"
   },
   {
@@ -2277,7 +2280,7 @@
     }
    ],
    "zdroj": [
-    "https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf"
+    "https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001"
    ],
    "vzorec": {
     "f": {

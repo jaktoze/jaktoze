@@ -2584,6 +2584,9 @@
      "en": "The river darkens as forest streams join it."
     }
    }
+  ],
+  "posun": [
+   2
   ]
  },
  "text": [
@@ -4893,16 +4896,6 @@
    "citace": "taking a significant proportion of flow (20% to 30%)"
   },
   {
-   "tvrzeni": "Průtok 720 m³/s na začátku (10. 9. 2000) a 5 438 m³/s u ústí (11. 9. 2000)",
-   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
-   "citace": ""
-  },
-  {
-   "tvrzeni": "Voda se mění ze světlé na tmavou a kyselou, přítoky přinášejí rozpuštěné organické látky",
-   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
-   "citace": ""
-  },
-  {
    "tvrzeni": "Manuel Román spojení zaznamenal v roce 1744",
    "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
    "citace": "registered the existence of a connection between the Orinoco"
@@ -4911,11 +4904,6 @@
    "tvrzeni": "Humboldt a Bonpland tu pluli v květnu 1800 a spor ukončili",
    "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
    "citace": "navigated the Casiquiare Channel on 10 May 1800"
-  },
-  {
-   "tvrzeni": "Humboldtova mapa toku byla vydána v roce 1812",
-   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
-   "citace": ""
   },
   {
    "tvrzeni": "Buache odvodil pohoří mezi řekami ze své teorie a spojení nazval zeměpisnou zrůdností; Humboldt tu strávil deset dní",
@@ -4958,9 +4946,24 @@
    "citace": ""
   },
   {
-   "tvrzeni": "Grohmann a kol. přičítají odklonění řeky pohybům zemské kůry",
+   "tvrzeni": "Průtok na začátku 720 m³/s",
    "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
-   "citace": ""
+   "citace": "the one at the entrance to the Casiquiare (720"
+  },
+  {
+   "tvrzeni": "Voda je na konci kyselejší, pH 4,2",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": "more acidic (pH = 4.20)"
+  },
+  {
+   "tvrzeni": "Humboldtova mapa z roku 1812",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": "Map presented by Humboldt in 1812 showing the course of the Casiquiare"
+  },
+  {
+   "tvrzeni": "Grohmann a kol. to přičítají pohybům zemské kůry",
+   "zdroj": "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+   "citace": "formation of Casiquiare canal by tectonic controls"
   }
  ]
 }

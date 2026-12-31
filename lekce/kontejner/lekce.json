@@ -5698,7 +5698,10 @@
      "do": 5
     }
    ]
-  }
+  },
+  "posun": [
+   3
+  ]
  },
  "text": [
   {
@@ -8078,8 +8081,8 @@
     }
    },
    {
-    "nazev": "Setting the standard",
-    "url": "https://sea.museum/2018/04/18/setting-the-standard",
+    "nazev": "Boxing clever: How standardization built a global economy (ISO)",
+    "url": "https://www.iso.org/news/ref2215.html",
     "jazyk": "en",
     "proc": {
      "cs": "Úryvek z knihy historika Marca Levinsona o tom, jak se inženýři a firmy roky přeli o rozměry a rohy kontejneru.",
@@ -8267,18 +8270,13 @@
   },
   {
    "tvrzeni": "McLean 33 stop, Matson 24 stop",
-   "zdroj": "https://sea.museum/2018/04/18/setting-the-standard",
-   "citace": "started with boxes 33 feet long, while Matson Navigation"
+   "zdroj": "https://www.iso.org/news/ref2215.html",
+   "citace": "McLean’s initial containers were 33 ft"
   },
   {
    "tvrzeni": "33 stop je asi 10 metrů",
    "zdroj": "vypocet: 33 * 0.3048 = 10.06",
    "citace": ""
-  },
-  {
-   "tvrzeni": "Kontejner nezaručoval, že zboží půjde převézt",
-   "zdroj": "https://sea.museum/2018/04/18/setting-the-standard",
-   "citace": "putting your freight into a container did not assure that it could be transported"
   },
   {
    "tvrzeni": "ISO přijala rozměry v roce 1964",
@@ -8289,16 +8287,6 @@
    "tvrzeni": "V roce 1967 se o rohových dílech ještě jednalo",
    "zdroj": "https://ageconsearch.umn.edu/record/318010/files/agecon-trf-0119.pdf",
    "citace": "vital question of corner fitting or corner structure"
-  },
-  {
-   "tvrzeni": "McLeanova firma uvolnila patent na rohové díly a zámky",
-   "zdroj": "https://sea.museum/2018/04/18/setting-the-standard",
-   "citace": "released his company's patent on corner fittings and locking devices"
-  },
-  {
-   "tvrzeni": "Po normě mohli rejdaři investovat do čistě kontejnerových lodí",
-   "zdroj": "https://sea.museum/2018/04/18/setting-the-standard",
-   "citace": "The way was clear at last for ship lines to invest in ships"
   },
   {
    "tvrzeni": "První náklady nesly hlavně rejdařské firmy",
@@ -8673,7 +8661,7 @@
     }
    ],
    "zdroj": [
-    "https://sea.museum/2018/04/18/setting-the-standard",
+    "https://www.iso.org/news/ref2215.html",
     "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"
    ],
    "nacrt": {

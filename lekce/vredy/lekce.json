@@ -4290,7 +4290,10 @@
      "do": 5
     }
    ]
-  }
+  },
+  "posun": [
+   2
+  ]
  },
  "text": [
   {
@@ -5891,11 +5894,6 @@
    "tvrzeni": "Menší návratnost po odstranění bakterie, nezávislý zdroj",
    "zdroj": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
    "citace": "recurrence less common if Helicobacter was eradicated"
-  },
-  {
-   "tvrzeni": "Porada NIH 1994: po odstranění bakterie návrat pod 10 % za rok",
-   "zdroj": "https://corpora.tika.apache.org/base/docs/govdocs1/218/218352.html",
-   "citace": "to <10 percent in 1 year"
   },
   {
    "tvrzeni": "Bakterie u 30 až 50 % vředů v žaludku",

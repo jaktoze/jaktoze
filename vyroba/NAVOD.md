@@ -110,7 +110,8 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 ## Na co si dát pozor
 
 - Web nemá úvodní obrazovku: po otevření je hned dnešní lekce. První, co čtenář vidí, je název, `uvod` a první krok nákresu. První krok proto musí být srozumitelný sám.
-- `zahada` (otázka „Co myslíš?“) se na webu čtenáři neukazuje. Je jen v PDF, v prezentaci a na stránce pro vyhledávače. V lekci samotné se na ni neodkazuj.
+- `zahada` je tip před čtením: hned pod úvodem se ukáže otázka a **první tři možnosti** (správná a dvě špatné, pořadí web zamíchá). Jestli tip vyšel, se čtenář dozví až za obrázky. Otázka proto musí dávat smysl hned po úvodu, nesmí prozradit odpověď a odpověď musí být v krocích nákresu. První dvě špatné možnosti vyber nejlákavější a jejich `proc` napiš tak, aby čtenář pochopil, proč to tak není.
+- `nakres.posun`: číslo kroku (počítá se od nuly), pod kterým bude v článku posuvník. Vyber krok, kde pohyb nejlíp ukáže příčinu a následek. Krok musí mít `hybatko`.
 - Text neopakuje nákres. Přidá čísla, jak se na to přišlo, výjimky a co z toho plyne.
 - Špatné možnosti mají být omyly, kterým lidé věří. Správná nesmí být nápadně nejdelší.
 - **O ukládání dat a soukromí piš jen na stránku O webu.** Nikde jinde („nikam se to neukládá“ a podobně), čtenáře to tam nezajímá.
@@ -142,7 +143,7 @@ Ve složce `vyroba/pomucky/` je `spol.py` (společné zkratky a uložení lekce)
 
 ## Statistiky
 
-Počítá je GoatCounter, jen souhrnně a bez cookies. `/` je každá návštěva. `clovek` se pošle, jakmile se někdo stránky dotkne, posune ji nebo pohne myší, jinak po 15 vteřinách čtení. Všechno ostatní (`cast/ID/0–6`, `cas/ID/min`, `hloubka/ID`, `poslano/ID`, `video/ID`, `stazeno/…`, `jazyk/…`, `styl/…`) se počítá jen u lidí. Nic, podle čeho by šlo někoho poznat, se neposílá a posílat nesmí.
+Počítá je GoatCounter, jen souhrnně a bez cookies. `/` je každá návštěva. `clovek` se pošle, jakmile se někdo stránky dotkne, posune ji nebo pohne myší, jinak po 15 vteřinách čtení. Všechno ostatní (`cast/ID/0–6`, `cas/ID/min`, `hloubka/ID`, `poslano/ID`, `video/ID`, `stazeno/…`, `jazyk/…`, `styl/…`, `tip/ID`, `posun/ID`, `kviz`) se počítá jen u lidí. Nic, podle čeho by šlo někoho poznat, se neposílá a posílat nesmí.
 
 ## Náčrtky ve vědecké verzi
 
