@@ -118,6 +118,9 @@ N['trubka']={0:K([0,1],[0,2.1],[([[.5,2],[.6,1.67],[.7,1.43],[.8,1.25],[.9,1.11]
  1:P(('Studený ztratil|Cold air lost','13,6|13.6',13.6,M),('Horký získal|Hot air gained','11,2|11.2',11.2,C)),
  2:P(('Co rozepnutí dovoluje|What expanding allows','40 dílů|40 parts',40,S),('Co stojí rozdělení|What splitting costs','1 díl|1 part',1,C)),
  4:Os(('1928 až 1931|1928 to 1931','Ranque si všimne horka a zimy|Ranque notices the hot and the cold'),('1933','Mluví o tom před fyziky|He tells physicists about it'),('1947','Hilsch vydá článek a trubka se proslaví|Hilsch publishes and the tube becomes known'))}
+N['vek']={0:Re('letošní rok|this year','minus rok narození|minus birth year','plus 1|plus 1'),
+ 1:P(('Po korejsku|The Korean way','30',30,O),('Podle roku|By the year','29',29,M),('Po našem|Our way','28',28,Z)),
+ 2:Os(('1902','První japonský zákon|Japan’s first law'),('1950','Druhý japonský zákon|Japan’s second law'),('2023','Jižní Korea|South Korea'))}
 N['dny']={0:Re('11 minut za rok|11 minutes a year','128 let|128 years','celý den|a whole day'),
  1:Re('Praha: pondělí 6.|Prague: Monday 6','úterý 17.|Tuesday 17','středa 18.|Wednesday 18'),
  4:Os(('říjen 1582|October 1582','Řím|Rome'),('leden 1584|January 1584','Čechy|Bohemia'),('1584','Morava, měsíc je sporný|Moravia, month disputed'),('září 1752|September 1752','Británie|Britain'))}

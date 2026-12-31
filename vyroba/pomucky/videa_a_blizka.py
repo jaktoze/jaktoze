@@ -48,7 +48,8 @@ trubka: letadlo n-paprsky
 slepozrak: slepa-skvrna vterinovka
 hulky: bez-bank vasa
 agloe: spenat n-paprsky
-dny: vterinovka bez-bank'''.split('\n'))
+dny: vterinovka vek bez-bank
+vek: dny kostky'''.split('\n'))
 if __name__ == '__main__':
     W = [w['id'] for w in json.load(open('tyden.json'))]
     for id in W:

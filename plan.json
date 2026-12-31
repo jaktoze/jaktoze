@@ -16,13 +16,13 @@
  },
  {
   "datum": "2027-01-02",
-  "tema": "Slunce hřeje slaběji než kompost",
-  "jadro": "Kus středu Slunce vydá méně tepla než stejně velký kus kompostu. Žhavé je, protože je obrovské."
+  "tema": "Dvouleté miminko staré dvě hodiny",
+  "jadro": "Korejský věk: jedna hned při narození, další rok každému na Nový rok."
  },
  {
   "datum": "2027-01-03",
-  "tema": "Paprsky, které viděli jen někteří",
-  "jadro": "V roce 1903 popsaly desítky vědců N-paprsky. Host potají vyndal hranol a oni je viděli dál."
+  "tema": "Zima, když jsme Slunci nejblíž",
+  "jadro": "3. ledna 2027 je Země Slunci nejblíž, a přesto je zima. Může za to sklon osy."
  },
  {
   "datum": "2027-01-04",
@@ -85,11 +85,6 @@
   "jadro": "Balíček 52 karet jde seřadit asi 8 krát 10 na 67 způsoby, takže dobře zamíchané pořadí skoro jistě ještě nikdy nevzniklo. Vybral správce."
  },
  {
-  "datum": "2027-01-24",
-  "tema": "Jedna stopa na mnoha místech činu",
-  "jadro": "Policie roky hledala ženu podle stejné DNA z mnoha míst. DNA patřila pracovnici z výroby vatových tyčinek."
- },
- {
   "datum": "2027-01-26",
   "tema": "Pacienti, kteří nevědí, že ochrnuli",
   "jadro": "Po mrtvici někteří lidé tvrdí, že rukou hýbou, i když je ochrnutá. Nelžou, mozek jim o tom nedá vědět."
@@ -108,11 +103,6 @@
   "datum": "2027-01-29",
   "tema": "Dražba, kde vítěz platí cizí cenu",
   "jadro": "Když vítěz zaplatí druhou nejvyšší nabídku, vyplatí se každému říct pravdu."
- },
- {
-  "datum": "2027-01-30",
-  "tema": "Jak otočit jehlu skoro na žádném místě",
-  "jadro": "Jehla jde otočit dokola na ploše menší, než je jakékoli číslo, které řekneš."
  },
  {
   "datum": "2027-01-31",
@@ -150,6 +140,11 @@
   "jadro": "Při pohledu od Slunce se dráha Měsíce nikdy nestočí zpátky. Pořád se ohýbá ke Slunci."
  },
  {
+  "datum": "2027-02-07",
+  "tema": "Jedna stopa na mnoha místech činu",
+  "jadro": "Policie roky hledala ženu podle stejné DNA z mnoha míst. DNA patřila pracovnici z výroby vatových tyčinek."
+ },
+ {
   "datum": "2027-02-08",
   "tema": "Mlýnek, který se točí na světle",
   "jadro": "Lopatky netlačí světlo. Točí jimi zbytek vzduchu v baňce, a kdyby tlačilo světlo, točily by se naopak."
@@ -163,5 +158,10 @@
   "datum": "2027-02-13",
   "tema": "Dlaždice, která se nikdy neopakuje",
   "jadro": "Tvar, který pokryje podlahu bez opakování vzoru, našel v roce 2022 amatér David Smith."
+ },
+ {
+  "datum": "2027-02-20",
+  "tema": "Jak otočit jehlu skoro na žádném místě",
+  "jadro": "Jehla jde otočit dokola na ploše menší, než je jakékoli číslo, které řekneš."
  }
 ]

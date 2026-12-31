@@ -5191,6 +5191,7 @@
      "en": "how long the old calendar took to be a full day wrong"
     }
    },
+   "kam": "k3",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -5207,8 +5208,7 @@
       "en": "a whole day"
      }
     ]
-   },
-   "kam": "k3"
+   }
   },
   {
    "h": {
@@ -5225,6 +5225,7 @@
     "https://www.johndcook.com/blog/2025/04/21/gregorian-backwards/",
     "https://psp.cz/eknih/snemy/v060/1583/t024400.htm"
    ],
+   "kam": "k4",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -5241,8 +5242,7 @@
       "en": "Wednesday 18"
      }
     ]
-   },
-   "kam": "k4"
+   }
   },
   {
    "h": {
@@ -5295,6 +5295,7 @@
     "https://www.geocities.ws/christopherjbennett/ptolemies/chron/roman/046bc.htm"
    ],
    "nevi": 1,
+   "kam": "k2",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -5336,8 +5337,7 @@
       }
      ]
     ]
-   },
-   "kam": "k2"
+   }
   }
  ],
  "hcisla": [
@@ -6411,6 +6411,7 @@
   ],
   "blizke": [
    "vterinovka",
+   "vek",
    "bez-bank"
   ],
   "cteni": [
