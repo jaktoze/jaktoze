@@ -11,6 +11,27 @@ Každý den vyjde jedna krátká kreslená lekce, česky a anglicky. Čtou ji hl
 - **Umíš zapisovat do tohoto projektu na GitHubu:** pokračuj postupem níž.
 - **Neumíš:** nech si dát zadání ze správy webu (Nové lekce → Zkopírovat zadání). Výsledek vrátíš jako JSON a správce ho nahraje sám. Placené API se nepoužívá.
 
+## Pravda na prvním místě
+
+Tohle pravidlo má přednost před vším ostatním, i před zajímavostí. Správce ho výslovně chtěl.
+
+1. **Nevěř ničemu, co najdeš.** Ani zadání v `plan.json`, ani první stránce z hledání, ani tomu, co „všichni vědí“, ani sobě. U každého tvrzení se ptej: Odkud to ten zdroj ví? Měřil to, nebo to opsal? Kdo by s tím nesouhlasil a proč?
+2. **Aspoň dva nezávislé zdroje** pro každé tvrzení, na kterém lekce stojí: název, úvod, hlavní vysvětlení, každé překvapivé číslo. Dva články, které opsaly stejnou zprávu, jsou jeden zdroj. Vždycky se snaž dojít k původnímu: studii, dokumentu, měření, muzeu.
+3. **Schválně hledej, proč by to pravda být nemusela.** Ke každému tématu udělej aspoň jedno hledání typu „mýtus“, „vyvráceno“, „kritika“, „myth“, „debunked“, „criticism“, „replication“. Co najdeš, patří do Jiného pohledu, nebo téma změní.
+4. **Podle toho, jak to dopadne, to napiš:**
+   - *Potvrzeno z více nezávislých zdrojů* → napiš to rovně.
+   - *Zdroje se liší* → napiš obě čísla nebo oba názory a kdo co říká.
+   - *Je to jen z jednoho zdroje, z malé studie nebo z výpočtu* → řekni to přímo v textu („ukázala to jedna studie s 14 lidmi“, „vyšlo to z výpočtu, změřit to nikdo nedokázal“).
+   - *Není to jisté* → napiš „nejspíš“, „neví se“, „vědci se přou“. Nejistota není ostuda, čtenář ji má vidět.
+   - *Nejde to doložit* → do lekce to nepatří.
+5. **Slova „vždy“, „nikdy“, „všechno“, „první na světě“, „dokázalo“ a „způsobuje“** smíš použít, jen když je zdroj opravdu říká. Že se dvě věci dějí spolu, ještě neznamená, že jedna způsobuje druhou.
+6. **Co jde spočítat, spočítej znovu sám.** Vlastní výpočet v textu přiznej.
+7. **Po každém přepsání textu zkontroluj fakta znovu.** Při zjednodušování se nejsnáz ztratí podmínka („u některých“, „asi“, „v pokusu na myších“).
+8. Ke každému faktu patří do `fakta` odkaz a doslovná věta ze zdroje (`citace`). Když ji nemáš, najdi ji, nebo si přiznej, že to nemáš ověřené.
+9. Na konci si lekci přečti jako někdo, kdo ji chce vyvrátit. Správci pak napiš, co je jisté a co ne.
+
+Odkazy a doslovné citace hlídá každý týden `vyroba/odkazy.py` (běží sám na GitHubu, výsledek je v `odkazy.json`). Když tam něco svítí, oprav to dřív, než začneš novou lekci.
+
 ## Co si přečíst, v tomhle pořadí
 
 1. `vyroba/tema.md` jaké téma projde a jaké ne
@@ -25,6 +46,7 @@ Každý den vyjde jedna krátká kreslená lekce, česky a anglicky. Čtou ji hl
 Tohle si správce výslovně přál. Projdi to před nahráním bod po bodu.
 
 - [ ] **Název** platí doslova, neprozradí příčinu ani výsledek, chce se to číst a nezní jako titulek z novin. Pravidla a příklady jsou na konci `autor.md`. Totéž platí pro úvod.
+- [ ] **Každé hlavní tvrzení má dva nezávislé zdroje** a hledal jsi i důkazy proti němu. Co není jisté, to text přiznává (kapitola Pravda na prvním místě).
 - [ ] **Aspoň dva štítky** nad názvem: obor dne a jeden nebo dva další.
 - [ ] **Hlavní text pochopí dvanáctileté dítě hned napoprvé.** Čte se jako jeden příběh, nic nepřeskakuje, každá věc je nejdřív představená (kdo, co, k čemu). Pravidla jsou v `autor.md`, vzor je lekce `n-paprsky`.
 - [ ] **Jiný pohled** začíná otázkou (`pohledH`) a odpovídá na ni ve 40 až 75 slovech. Dává smysl i sám o sobě.
