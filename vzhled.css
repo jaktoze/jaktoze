@@ -315,3 +315,8 @@ details{box-shadow:0 1px 0 var(--li),0 -1px 0 var(--li)}summary{min-height:60px;
 /* obor dne nad kalendářem ve správě: v mobilu krátce, na počítači celý */
 .kal>small{align-self:end}.kal .kob{display:grid;place-items:center;margin-top:4px;padding:3px 1px;border-radius:8px;font:600 11px/1.3 Onest,sans-serif;letter-spacing:-.01em;color:#1b2559;overflow:hidden}.kal .kob span{display:block}.kal .kob .kod{display:none}
 @media(min-width:1000px){.kal>small{align-self:stretch;display:flex;flex-direction:column;padding:0}.kal>small{text-align:center}.kal .kob{flex:1;min-height:30px;padding:5px 8px;border-radius:10px;font-size:14px;line-height:1.25;letter-spacing:0}.kal .kob span{display:none}.kal .kob .kod{display:block}}
+/* přehled: výběr dnů a řazení lekcí */
+.odd{display:flex;gap:12px;max-width:440px;margin:0 0 18px}.odd .ep{flex:1;min-width:0;margin:0}.odd .pole{min-width:0}
+.rad{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:550;color:var(--mute)}.rad select{min-height:44px;padding:0 12px;border:0;border-radius:14px;background:var(--pl);color:var(--ink);font:600 16px Onest,system-ui,sans-serif}
+@media(max-width:759px){.nadp .obds{display:grid;grid-template-columns:repeat(3,1fr);width:100%}}
+@media(min-width:760px){.nadp .obds{width:auto}.nadp .obds button{flex:0 0 auto}}
