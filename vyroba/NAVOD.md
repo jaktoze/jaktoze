@@ -95,7 +95,7 @@ Do `overeno.json` přidej `id`, jen když fakta opravdu zkontrolovala druhá, ne
 - **Žádné vysvětlovací texty na webu.** Pod nadpis ani tlačítko nepiš větu, bez které se to obejde.
 - **Srozumitelnost je víc než stručnost.** Celá lekce má kolem 500 českých slov. Nic v ní ale není dvakrát a není v ní vata. Co ukáže nákres, to už text, příklad ani obrázek nezopakuje. Čtenář si v menu volí styl: rychlá, s animacemi, nebo článek. Poslední dva jsou jeden sloupec, obrázek a pod ním text, na mobilu i na počítači (tam asi 70 znaků na řádek). V článku jen kresby stojí.
 - Žádná vata, žádné pomlčky místo čárek, žádné „fascinující“. Krátké věty, odborné slovo hned vysvětlené v závorce.
-- U videí a článků ověř, že existují, a napiš jejich skutečný název. `jazyk` je cs, en, fr nebo de. Aspoň jedno video z YouTube. Česká videa hledej na YouTube, ČT edu a v archivu České televize. Když k tématu české není, nech jen anglická.
+- U videí a článků ověř, že existují, a napiš jejich skutečný název. `jazyk` je cs, en, fr nebo de. Aspoň jedno video z YouTube. Česká videa hledej na YouTube, ČT edu a v archivu České televize. Když k tématu české není, nech jen anglická. U pořadů České televize otevři stránku a podívej se, jestli jde video přehrát. Některé tam mají jen popis a nápis „Nelze přehrát“.
 - Citace ve `fakta` musí být doslova ze zdroje. Když ji nemáš, nech ji prázdnou, nic nevymýšlej.
 - Domácí pokus musí vyjít, být bezpečný a jít zvládnout sám do pěti minut.
 

@@ -17,7 +17,7 @@ V = {
 'tkanicky': [('Jak zavázat tkaničky, které se nerozvážou', 'StyleMate', YT + 'VL0rxRRFubg')],
 'bunky-v-mame': [('Vývoj plodu týden po týdnu', 'Babyweb CZ/SK', YT + 'FGeAscdP_u8')],
 'led-do-indie': [('Co naše babičky uměly a na co my jsme zapomněli: Led', 'Česká televize', 'https://www.ceskatelevize.cz/ivysilani/12059685760-co-nase-babicky-umely-a-na-co-my-jsme-zapomneli/219562220460011-led')],
-'casiquiare': [('Štětcem a mačetou: výprava za spojením Orinoka a Amazonky', 'Česká televize', 'https://www.ceskatelevize.cz/ivysilani/10169743020-stetcem-a-macetou/20856226877'), ('Alexander von Humboldt, vynálezce přírody', 'Česká televize', 'https://www.ceskatelevize.cz/porady/15908027516-alexander-von-humboldt-vynalezce-prirody/')],
+'casiquiare': [('Štětcem a mačetou: výprava za spojením Orinoka a Amazonky', 'Česká televize', 'https://www.ceskatelevize.cz/ivysilani/10169743020-stetcem-a-macetou/20856226877')],
 'ledviny': [('Párová výměna ledvin', 'Česká televize, 90’ ČT24', 'https://www.ceskatelevize.cz/porady/11412378947-90-ct24/219411058131218/cast/740073/')],
 'kostky': [('Pravděpodobnost nezávislých jevů: hod kostkou', 'KhanAcademyCzech', YT + 'JmOpJ8J9hd8')],
 }
