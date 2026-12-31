@@ -18,9 +18,9 @@
 "platno-2f0f406d.js"
 ],
 "spravce.js": [
-"spravce-b6a05ffb.js",
 "spravce-626487aa.js",
-"spravce-45bf9485.js"
+"spravce-45bf9485.js",
+"spravce-446db0cb.js"
 ],
 "stahni.js": [
 "stahni-b28621c0.js",
@@ -45,5 +45,8 @@
 ],
 "ctecka.js": [
 "ctecka-56ded01e.js"
+],
+"klicenka.js": [
+"klicenka-1e1d59cd.js"
 ]
 }
