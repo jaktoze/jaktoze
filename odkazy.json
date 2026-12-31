@@ -1,25 +1,7 @@
 {
  "datum": "2026-12-31",
- "odkazu": 343,
- "nejde": [
-  {
-   "url": "https://repository.rothamsted.ac.uk/download/bf833d673a8661893b796c80a07f69888864c0a3a67b87624befeb19e3940842/5822233/Spinach%20AS7334977570078721551890901247_content_1.pdf",
-   "proc": "HTTP 404",
-   "kde": [
-    "spenat: Podrobněji",
-    "spenat: zdroj",
-    "spenat: článek"
-   ]
-  },
-  {
-   "url": "https://www.e-education.psu.edu/geog862/node/1820",
-   "proc": "HTTP 404",
-   "kde": [
-    "dira-v-oceanu: Podrobněji",
-    "dira-v-oceanu: zdroj"
-   ]
-  }
- ],
+ "odkazu": 342,
+ "nejde": [],
  "blok": [
   {
    "url": "https://access.archive-ouverte.unige.ch/access/metadata/b733953d-82ae-427b-8547-a57912fd6414/download",
@@ -42,15 +24,6 @@
    "kde": [
     "slunce-kompost: Podrobněji",
     "slunce-kompost: zdroj"
-   ]
-  },
-  {
-   "url": "https://cogsci.nl/blog/can-you-see-while-your-eyes-move",
-   "proc": "URLError [Errno 101] Network is unreachable",
-   "kde": [
-    "vterinovka: Podrobněji",
-    "vterinovka: zdroj",
-    "vterinovka: článek"
    ]
   },
   {
@@ -143,20 +116,6 @@
    ]
   },
   {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4839707",
-   "proc": "HTTP 429",
-   "kde": [
-    "slepa-skvrna: zdroj"
-   ]
-  },
-  {
-   "url": "https://reference.org/news/Sun/7IXYRdhj",
-   "proc": "HTTP 403",
-   "kde": [
-    "slunce-kompost: zdroj"
-   ]
-  },
-  {
    "url": "https://sci.muni.cz/botany/rotreklova/pokusy/Zrak_slepa_skvrna.PDF",
    "proc": "HTTP 403",
    "kde": [
@@ -189,19 +148,17 @@
    ]
   },
   {
-   "url": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
-   "proc": "HTTP 403",
+   "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
+   "proc": "TimeoutError The read operation timed out",
    "kde": [
-    "n-paprsky: Podrobněji",
-    "n-paprsky: zdroj",
-    "n-paprsky: článek"
+    "vasa: zdroj"
    ]
   },
   {
-   "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
+   "url": "https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning",
    "proc": "HTTP 403",
    "kde": [
-    "vasa: zdroj"
+    "priliv: zdroj"
    ]
   },
   {
@@ -211,6 +168,15 @@
     "kontejner: Podrobněji",
     "kontejner: zdroj",
     "kontejner: článek"
+   ]
+  },
+  {
+   "url": "https://www.researchgate.net/publication/331556841_Spinach_in_Blunderland_How_the_myth_that_spinach_is_rich_in_iron_became_an_urban_academic_legend",
+   "proc": "HTTP 403",
+   "kde": [
+    "spenat: Podrobněji",
+    "spenat: zdroj",
+    "spenat: článek"
    ]
   },
   {
@@ -230,117 +196,9 @@
   }
  ],
  "citace": {
-  "nalezeno": 542,
-  "nejde_overit": 109,
+  "nalezeno": 571,
+  "nejde_overit": 96,
   "nenalezeno": [
-   {
-    "lekce": "vasa",
-    "tvrzeni": "video 2: název, délka 12:13, první díl o zádi",
-    "citace": "In the first episode, we take you to the Stern Castle.",
-    "zdroj": "https://www.youtube.com/watch?v=yknLUNgMqOI"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "Jacobsson: podle návrhu schváleného králem",
-    "citace": "the ship was built according to Master Henrik's design, which the king had approved.",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "Fleming nevyslechnut",
-    "citace": "Klas Fleming was not even questioned",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "nikdo potrestán",
-    "citace": "In the end, no one was officially blamed or punished",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "komise 17 členů",
-    "citace": "A special commission of 17 councillors and naval officers was formed",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "Jacobsson rozšířil Vasu asi o 40 cm",
-    "citace": "he had widened the ship slightly (around 40 centimetres)",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "neděle 10. 8. 1628",
-    "citace": "10 August 1628 was a Sunday",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "vyplutí mezi 4. a 5. hodinou od paláce",
-    "citace": "Vasa cast off from the palace between four and five o'clock.",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "čtyři z deseti plachet",
-    "citace": "four of the ten sails were set, and a salute was fired.",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "první poryv, pomalý návrat",
-    "citace": "the ship heeled to port, but slowly, agonizingly recovered.",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "druhý poryv, voda",
-    "citace": "a much stronger gust pushed the ship so far over on its port side",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "hloubka 32 m za několik minut",
-    "citace": "on the sea bed at a depth of 32 metres",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "příliš vysoká a těžká horní část proti malé ponořené",
-    "citace": "the upperworks of the hull are too tall and heavily built",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "matematika stability o více než století později",
-    "citace": "mathematics we now use to predict stability and speed were more than a century",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "zavřené střílny (druhá stránka muzea)",
-    "citace": "water could not have poured in, and the ship might have survived long enough",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "nejsilněji vyzbrojená loď na Baltu",
-    "citace": "the most powerfully armed ship in the Baltic, if not the world",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-war-machine"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "48 čtyřiadvacetiliberních, koule 10 kg",
-    "citace": "round shot weighing ten kilograms each",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-war-machine"
-   },
-   {
-    "lekce": "vasa",
-    "tvrzeni": "Vasu vyzvedli 24. dubna 1961 po 333 letech",
-    "citace": "when Vasa finally rose from the deep after 333 years in darkness",
-    "zdroj": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-raising"
-   },
    {
     "lekce": "kontejner",
     "tvrzeni": "Smlouvy 1960 a 1966 (fond 29 milionů, zrušená záruka), druhý zdroj; tabulka hodin obsahuje 26 701 377 a 14 837 569, roky v ní nejsou čitelné",
@@ -466,6 +324,12 @@
     "tvrzeni": "Slovník 1799 měl 8 464 položek, četli ho jen ředitelé linek; v noci a v mlze telegraf nefungoval",
     "citace": "Seuls les directeurs de lignes sont capables de le déchiffrer",
     "zdroj": "https://boutique.museedelaposte-lcl.net.extra.laposte.fr/system/files/fp_postes-telegraphes-telephones.pdf"
+   },
+   {
+    "lekce": "dira-v-oceanu",
+    "tvrzeni": "GPS měří výšku od elipsoidu, k převodu je potřeba model geoidu; v USA (souvislé území) minus 8 až minus 53 metrů",
+    "citace": "related directly at least to the ellipsoid",
+    "zdroj": "https://svs.gsfc.nasa.gov/5660"
    },
    {
     "lekce": "bunky-v-mame",
