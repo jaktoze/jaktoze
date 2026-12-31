@@ -32,9 +32,9 @@
 "stavebnice-724c9f06.js"
 ],
 "styl.css": [
-"styl-180d1635.css",
 "styl-c4b45c90.css",
-"styl-87d03649.css"
+"styl-87d03649.css",
+"styl-13fff288.css"
 ],
 "nahraj.js": [
 "nahraj-d727e030.js",
@@ -51,6 +51,7 @@
 "klicenka-1e1d59cd.js"
 ],
 "doplnky.js": [
-"doplnky-0d6c36fd.js"
+"doplnky-0d6c36fd.js",
+"doplnky-a0ba6427.js"
 ]
 }

@@ -56,7 +56,7 @@ html.tm :is(.il,.nab,.pok .po){background:#fdfdfb;border-radius:20px;overflow:hi
 html.tm #lin .st{background:#fdfdfb}html.tm #lin .tx>p{padding-top:12px}html.tm .im{background:#fdfdfb}
 html.tm :is(.karta .ob,.vkv img,.uci img,.hle img){background-color:var(--ob,#fdfdfb)}
 html.tm .sti small:not(.vyj){color:#1b2559}html.tm .hl .zn{color:var(--ink)}
-html.tm :is(.pod,.hlo) svg:not(.i) [stroke="#1b2559"],html.tm .kic{stroke:#dfe4f7}
+html.tm :is(.pod,.hlo) svg:not(.i) [stroke="#1b2559"]{stroke:#dfe4f7}html.tm .kic{stroke:#1b2559;color:#1b2559}
 html.tm .vn.nevi,html.tm .hka .nevi{background:#27305a!important}
 html.tm .pod span{background-image:linear-gradient(178deg,transparent 60%,#7a6a1e 62%,#7a6a1e 90%,transparent 92%)}
 html.tm .cten{background:#453c14;box-shadow:0 0 0 6px #453c14}html.tm #hlas{background:#e9ecf8;color:#1b2559;box-shadow:0 8px 28px #000a}html.tm #hlas button{color:#1b2559}html.tm #hlas button.hl1{background:#1b2559;color:#fff}
