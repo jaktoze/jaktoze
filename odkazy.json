@@ -1,7 +1,15 @@
 {
  "datum": "2026-12-31",
- "odkazu": 436,
- "nejde": [],
+ "odkazu": 454,
+ "nejde": [
+  {
+   "url": "https://keapaper.kea.ne.kr/RePEc/kea/keappr/KER-20200101-36-1-06.pdf",
+   "proc": "URLError [Errno -2] Name or service not known",
+   "kde": [
+    "vek: zdroj"
+   ]
+  }
+ ],
  "blok": [
   {
    "url": "https://academic.oup.com/book/2388/chapter/142576950",
@@ -159,6 +167,13 @@
    "kde": [
     "dny: Podrobněji",
     "dny: zdroj"
+   ]
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/?p=1787117",
+   "proc": "HTTP 403",
+   "kde": [
+    "vek: zdroj"
    ]
   },
   {
@@ -350,6 +365,13 @@
    ]
   },
   {
+   "url": "https://www.washingtontimes.com/news/2023/jun/29/south-koreans-grow-younger-overnight-as-country-ch/",
+   "proc": "HTTP 403",
+   "kde": [
+    "vek: zdroj"
+   ]
+  },
+  {
    "url": "https://www2.cgd.ucar.edu/staff/andrew/papers/gettelman2002_jmsj.pdf",
    "proc": "HTTP 401",
    "kde": [
@@ -358,8 +380,8 @@
   }
  ],
  "citace": {
-  "nalezeno": 687,
-  "nejde_overit": 175,
+  "nalezeno": 704,
+  "nejde_overit": 179,
   "nenalezeno": [
    {
     "lekce": "hackeri",
@@ -372,6 +394,12 @@
     "tvrzeni": "GPS ukazuje výšku nad elipsoidem, ne nad mořem (druhý zdroj)",
     "citace": "the height above the reference ellipsoid and not the height above true sea level",
     "zdroj": "https://unavco.org/education/resources/tutorials-and-handouts/tutorials/geoid-gps-receivers.html"
+   },
+   {
+    "lekce": "vek",
+    "tvrzeni": "Více než 51 milionů lidí",
+    "citace": "More than 51 million people in South Korea awoke on Wednesday",
+    "zdroj": "https://kslnewsradio.com/?p=2015055"
    },
    {
     "lekce": "bunky-v-mame",
