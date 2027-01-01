@@ -35,7 +35,7 @@ letadlo: tkanicky vasa trubka
 vterinovka: dny slepa-skvrna slepozrak n-paprsky
 hackeri: bez-bank kontejner
 dira-v-oceanu: nyos agloe zima
-bez-bank: ledviny hulky hackeri
+bez-bank: ledviny krysy hackeri
 slunce-kompost: zima tma led-do-indie
 n-paprsky: spenat slepa-skvrna vterinovka vredy
 tkanicky: letadlo vterinovka
@@ -52,7 +52,8 @@ agloe: spenat n-paprsky
 dny: vterinovka vek bez-bank
 vek: dny kostky
 zima: slunce-kompost dny vek
-nyos: dira-v-oceanu zima led-do-indie'''.split('\n'))
+nyos: dira-v-oceanu zima led-do-indie
+krysy: ledviny bez-bank spenat'''.split('\n'))
 if __name__ == '__main__':
     W = [w['id'] for w in json.load(open('tyden.json'))]
     for id in W:

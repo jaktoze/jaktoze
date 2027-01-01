@@ -121,6 +121,9 @@ N['trubka']={0:K([0,1],[0,2.1],[([[.5,2],[.6,1.67],[.7,1.43],[.8,1.25],[.9,1.11]
 N['zima']={0:P(('Konec června|Late June','100 %',100,Z),('Konec prosince|Late December','32 %',32,M)),
  1:Os(('2021','2. ledna|2 January'),('2023','4. ledna|4 January'),('2027','3. ledna|3 January')),
  2:Os(('1246','Nejblíž v den zimního slunovratu|Closest on the winter solstice'),('2027','3. ledna|3 January'),('6430','Až v březnu|Not until March'))}
+N['krysy']={0:Re('1 pár krys|1 pair of rats','35 až 70 mláďat za rok|35 to 70 young a year'),
+ 1:P(('Začátek 1902|Early 1902','1 cent',1,M),('Po stávkách|After strikes','2 centy|2 cents',2,Z),('1904','4 centy|4 cents',4,O)),
+ 2:Re('míň krys|fewer rats','ocásky|tails','peníze za ocásky|money for tails','víc krys|more rats')}
 N['nyos']={0:P(('U hladiny|At the surface','1×',1,M),('U dna|At the bottom','20×',20,O)),
  1:Re('voda ode dna|deep water','bublinky|bubbles','lehčí voda|lighter water','stoupá sama|rises by itself'),
  3:P(('Nejnižší odhad|Lowest estimate','0,1 mil. t',.1,M),('Nejvyšší odhad|Highest estimate','1,6 mil. t',1.6,O))}

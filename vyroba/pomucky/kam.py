@@ -29,7 +29,8 @@ agloe: k2 k3 k4 t1 p j
 dny: k3 k4 k4 k5 k2
 vek: k2 k5 k1 k0
 zima: k3 k0 k0 k5
-nyos: k2 k5 t0 k3'''.split('\n'))
+nyos: k2 k5 t0 k3
+krysy: k1 k1 k5 k4'''.split('\n'))
 if __name__ == '__main__':
     for id, x in N.items():
         c = f'lekce/{id}/lekce.json'
