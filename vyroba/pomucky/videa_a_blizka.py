@@ -43,7 +43,7 @@ bunky-v-mame: vredy ledviny
 led-do-indie: kontejner vasa
 casiquiare: pouste dira-v-oceanu
 ledviny: bez-bank bunky-v-mame
-kostky: ledviny
+kostky: karty ledviny
 spenat: agloe n-paprsky vredy
 trubka: letadlo n-paprsky
 slepozrak: slepa-skvrna vterinovka
@@ -53,7 +53,8 @@ dny: vterinovka vek bez-bank
 vek: dny kostky
 zima: slunce-kompost dny vek
 nyos: dira-v-oceanu zima led-do-indie
-krysy: ledviny bez-bank spenat'''.split('\n'))
+krysy: ledviny bez-bank spenat
+karty: kostky vek'''.split('\n'))
 if __name__ == '__main__':
     W = [w['id'] for w in json.load(open('tyden.json'))]
     for id in W:

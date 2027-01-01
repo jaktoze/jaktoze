@@ -4045,6 +4045,7 @@
      "en": "depth divided by ten metres gives water pressure in atmospheres"
     }
    },
+   "kam": "k2",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -4067,8 +4068,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "k2"
+   }
   },
   {
    "h": {
@@ -4085,6 +4085,7 @@
     "https://www.usgs.gov/media/images/exploding-lakes-cameroon",
     "https://ui.adsabs.harvard.edu/abs/2020JAfES.16703575H"
    ],
+   "kam": "k5",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -4105,8 +4106,7 @@
       "en": "rises by itself"
      }
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {
@@ -4140,6 +4140,7 @@
     "https://link.springer.com/chapter/10.1007/978-94-011-2310-5_8"
    ],
    "nevi": 1,
+   "kam": "k3",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -4162,8 +4163,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "k3"
+   }
   }
  ],
  "hcisla": [
