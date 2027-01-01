@@ -54,7 +54,8 @@ vek: dny kostky
 zima: slunce-kompost dny vek
 nyos: dira-v-oceanu zima led-do-indie
 krysy: ledviny bez-bank spenat
-karty: kostky vek'''.split('\n'))
+karty: kostky vek
+stopa: spenat hackeri krysy'''.split('\n'))
 if __name__ == '__main__':
     W = [w['id'] for w in json.load(open('tyden.json'))]
     for id in W:

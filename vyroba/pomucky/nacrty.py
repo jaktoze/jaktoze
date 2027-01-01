@@ -121,6 +121,9 @@ N['trubka']={0:K([0,1],[0,2.1],[([[.5,2],[.6,1.67],[.7,1.43],[.8,1.25],[.9,1.11]
 N['zima']={0:P(('Konec června|Late June','100 %',100,Z),('Konec prosince|Late December','32 %',32,M)),
  1:Os(('2021','2. ledna|2 January'),('2023','4. ledna|4 January'),('2027','3. ledna|3 January')),
  2:Os(('1246','Nejblíž v den zimního slunovratu|Closest on the winter solstice'),('2027','3. ledna|3 January'),('6430','Až v březnu|Not until March'))}
+N['stopa']={0:P(('Bavorsko|Bavaria','0',0,Z),('Ostatní místa|Other places','40',40,O)),
+ 1:Re('tyčinka|swab','čištění|cleaning','bakterie pryč|bacteria gone','DNA zůstala|DNA still there'),
+ 2:Re('nepoužitá tyčinka|unused swab','zkouška|test','má vyjít nic|should show nothing')}
 N['karty']={0:Os(('3!','6'),('5!','120'),('10!','3 628 800|3,628,800'),('52!','68 číslic|68 digits')),
  1:Re('sekundy od vzniku vesmíru|seconds since the universe began','krát osm miliard lidí|times eight billion people','28 číslic|28 digits'),
  2:P(('Běžní lidé|Most people','3 až 4|3 to 4',3.5,M),('Je potřeba|Needed','7',7,Z))}
