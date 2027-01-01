@@ -1,6 +1,6 @@
 {
  "datum": "2027-01-01",
- "odkazu": 518,
+ "odkazu": 534,
  "nejde": [],
  "blok": [
   {
@@ -56,8 +56,68 @@
    ]
   },
   {
+   "url": "https://courses.ems.psu.edu/astro801/content/l10_p2.html",
+   "proc": "URLError [Errno 101] Network is unreachable",
+   "kde": [
+    "tma: Podrobněji",
+    "tma: zdroj",
+    "tma: článek"
+   ]
+  },
+  {
+   "url": "https://courses.ems.psu.edu/earth103/node/558",
+   "proc": "URLError [Errno 101] Network is unreachable",
+   "kde": [
+    "pouste: Podrobněji",
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://courses.ems.psu.edu/earth111/book/export/html/752",
+   "proc": "URLError [Errno 101] Network is unreachable",
+   "kde": [
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo3/node/2048",
+   "proc": "URLError [Errno 101] Network is unreachable",
+   "kde": [
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo3/node/2160",
+   "proc": "URLError [Errno 101] Network is unreachable",
+   "kde": [
+    "pouste: Podrobněji",
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo3/print/l11_p7.html",
+   "proc": "URLError [Errno 101] Network is unreachable",
+   "kde": [
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo7/node/1993",
+   "proc": "URLError [Errno 101] Network is unreachable",
+   "kde": [
+    "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://courseware.e-education.psu.edu/courses/earth105new/content/lesson09/02.html",
+   "proc": "URLError [Errno 101] Network is unreachable",
+   "kde": [
+    "pouste: zdroj"
+   ]
+  },
+  {
    "url": "https://dash.harvard.edu/entities/publication/73120378-f8c9-6bd4-e053-0100007fdf3b",
-   "proc": "HTTP 405",
+   "proc": "HTTP 429",
    "kde": [
     "ledviny: zdroj"
    ]
@@ -75,6 +135,13 @@
    "proc": "HTTP 403",
    "kde": [
     "vredy: zdroj"
+   ]
+  },
+  {
+   "url": "https://diswww.mit.edu/menelaus/bt/11717",
+   "proc": "URLError timed out",
+   "kde": [
+    "karty: zdroj"
    ]
   },
   {
@@ -251,6 +318,14 @@
    ]
   },
   {
+   "url": "https://spacedaily.com/?p=768138",
+   "proc": "HTTP 403",
+   "kde": [
+    "karty: Podrobněji",
+    "karty: zdroj"
+   ]
+  },
+  {
    "url": "https://theculturetrip.com/asia/vietnam/articles/the-story-behind-hanois-rat-massacre-of-1902",
    "proc": "TimeoutError The read operation timed out",
    "kde": [
@@ -259,7 +334,7 @@
   },
   {
    "url": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
-   "proc": "HTTP 403",
+   "proc": "HTTP 401",
    "kde": [
     "vredy: zdroj",
     "vredy: článek"
@@ -373,6 +448,14 @@
    ]
   },
   {
+   "url": "https://www.sciencenews.org/article/disorder-deck-0",
+   "proc": "HTTP 403",
+   "kde": [
+    "karty: Podrobněji",
+    "karty: zdroj"
+   ]
+  },
+  {
    "url": "https://www.sciencenews.org/article/physics-trips-efforts-keep-shoelaces-tied",
    "proc": "HTTP 403",
    "kde": [
@@ -410,8 +493,8 @@
   }
  ],
  "citace": {
-  "nalezeno": 771,
-  "nejde_overit": 189,
+  "nalezeno": 766,
+  "nejde_overit": 211,
   "nenalezeno": [
    {
     "lekce": "hackeri",
