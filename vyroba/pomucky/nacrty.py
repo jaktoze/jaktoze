@@ -118,9 +118,10 @@ N['trubka']={0:K([0,1],[0,2.1],[([[.5,2],[.6,1.67],[.7,1.43],[.8,1.25],[.9,1.11]
  1:P(('Studený ztratil|Cold air lost','13,6|13.6',13.6,M),('Horký získal|Hot air gained','11,2|11.2',11.2,C)),
  2:P(('Co rozepnutí dovoluje|What expanding allows','40 dílů|40 parts',40,S),('Co stojí rozdělení|What splitting costs','1 díl|1 part',1,C)),
  4:Os(('1928 až 1931|1928 to 1931','Ranque si všimne horka a zimy|Ranque notices the hot and the cold'),('1933','Mluví o tom před fyziky|He tells physicists about it'),('1947','Hilsch vydá článek a trubka se proslaví|Hilsch publishes and the tube becomes known'))}
-N['zima']={0:P(('Konec června|Late June','100 %',100,Z),('Konec prosince|Late December','32 %',32,M)),
- 1:Os(('2021','2. ledna|2 January'),('2023','4. ledna|4 January'),('2027','3. ledna|3 January')),
- 2:Os(('1246','Nejblíž v den zimního slunovratu|Closest on the winter solstice'),('2027','3. ledna|3 January'),('6430','Až v březnu|Not until March'))}
+N['zima']={0:P(('Leden|January','147,1 mil. km|147.1m km',147.1,Z),('Červenec|July','152,1 mil. km|152.1m km',152.1,M)),
+ 1:P(('Konec června|Late June','100 %',100,Z),('Konec prosince|Late December','32 %',32,M)),
+ 2:Os(('2021','2. ledna|2 January'),('2023','4. ledna|4 January'),('2027','3. ledna|3 January')),
+ 3:Os(('1246','Nejblíž v den zimního slunovratu|Closest on the winter solstice'),('2027','3. ledna|3 January'),('6430','Až v březnu|Not until March'))}
 N['stopa']={0:P(('Bavorsko|Bavaria','0',0,Z),('Ostatní místa|Other places','40',40,O)),
  1:Re('tyčinka|swab','čištění|cleaning','bakterie pryč|bacteria gone','DNA zůstala|DNA still there'),
  2:Re('nepoužitá tyčinka|unused swab','zkouška|test','má vyjít nic|should show nothing')}
