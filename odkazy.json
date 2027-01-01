@@ -1,16 +1,7 @@
 {
  "datum": "2027-01-01",
- "odkazu": 499,
- "nejde": [
-  {
-   "url": "https://www3.nd.edu/~cneal/planetearth/Killer_Lakes.pdf",
-   "proc": "HTTP 404",
-   "kde": [
-    "nyos: Podrobněji",
-    "nyos: zdroj"
-   ]
-  }
- ],
+ "odkazu": 518,
+ "nejde": [],
  "blok": [
   {
    "url": "https://academic.oup.com/book/2388/chapter/142576950",
@@ -65,6 +56,13 @@
    ]
   },
   {
+   "url": "https://dash.harvard.edu/entities/publication/73120378-f8c9-6bd4-e053-0100007fdf3b",
+   "proc": "HTTP 405",
+   "kde": [
+    "ledviny: zdroj"
+   ]
+  },
+  {
    "url": "https://demonstrations.wolfram.com/RanqueHilschVortexTube/",
    "proc": "HTTP 503",
    "kde": [
@@ -86,28 +84,6 @@
     "bunky-v-mame: Podrobněji",
     "bunky-v-mame: zdroj",
     "bunky-v-mame: článek"
-   ]
-  },
-  {
-   "url": "https://dspace.vutbr.cz/handle/11012/40228",
-   "proc": "HTTP 403",
-   "kde": [
-    "trubka: zdroj",
-    "trubka: článek"
-   ]
-  },
-  {
-   "url": "https://eapoe.org/WORKS/essays/eureka7.htm",
-   "proc": "URLError timed out",
-   "kde": [
-    "tma: zdroj"
-   ]
-  },
-  {
-   "url": "https://earthsky.org/?p=2548",
-   "proc": "HTTP 520",
-   "kde": [
-    "zima: zdroj"
    ]
   },
   {
@@ -134,10 +110,25 @@
    ]
   },
   {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9017440",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: Podrobněji",
+    "trubka: zdroj"
+   ]
+  },
+  {
    "url": "https://indianapublicmedia.org/amomentofscience/flat-tires-and-diesel-engines.php",
    "proc": "HTTP 403",
    "kde": [
     "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://link.aps.org/doi/10.1103/PhysRevLett.109.054504",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: zdroj"
    ]
   },
   {
@@ -146,15 +137,6 @@
    "kde": [
     "pouste: Podrobněji",
     "pouste: zdroj"
-   ]
-  },
-  {
-   "url": "https://ned.ipac.caltech.edu/level5/March06/Overduin/Overduin3.html",
-   "proc": "URLError timed out",
-   "kde": [
-    "tma: Podrobněji",
-    "tma: zdroj",
-    "tma: článek"
    ]
   },
   {
@@ -194,6 +176,14 @@
    ]
   },
   {
+   "url": "https://ora.ox.ac.uk/objects/uuid:190cf345-f61c-4a90-b495-7160f99b8d07",
+   "proc": "HTTP 403",
+   "kde": [
+    "slepozrak: Podrobněji",
+    "slepozrak: zdroj"
+   ]
+  },
+  {
    "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html",
    "proc": "URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
    "kde": [
@@ -216,6 +206,13 @@
    ]
   },
   {
+   "url": "https://reference.org/news/Sun/7IXYRdhj",
+   "proc": "HTTP 403",
+   "kde": [
+    "slunce-kompost: zdroj"
+   ]
+  },
+  {
    "url": "https://research.tue.nl/en/publications/00475ab9-30af-4aed-974e-20e0c22919da",
    "proc": "HTTP 403",
    "kde": [
@@ -230,6 +227,22 @@
    ]
   },
   {
+   "url": "https://scienceblog.com/?p=605230",
+   "proc": "HTTP 403",
+   "kde": [
+    "krysy: Podrobněji",
+    "krysy: zdroj"
+   ]
+  },
+  {
+   "url": "https://scienceblog.com/sewer-crews-in-french-colonial-hanoi-killed-20114-rats-on-12-june-1902-alone-so-the-city-paid-a-bounty-per-tail-and-an-official-later-found-villagers-breeding-rats-outside-town-to-cash-in/",
+   "proc": "HTTP 403",
+   "kde": [
+    "krysy: Podrobněji",
+    "krysy: zdroj"
+   ]
+  },
+  {
    "url": "https://sciencedemonstrations.fas.harvard.edu/presentations/vortex-tube",
    "proc": "HTTP 403",
    "kde": [
@@ -238,15 +251,15 @@
    ]
   },
   {
-   "url": "https://stock.periscopefilm.com/57214-shipping-by-container-ships-intermodal-transportation-promotional-film/",
-   "proc": "URLError timed out",
+   "url": "https://theculturetrip.com/asia/vietnam/articles/the-story-behind-hanois-rat-massacre-of-1902",
+   "proc": "TimeoutError The read operation timed out",
    "kde": [
-    "kontejner: zdroj"
+    "krysy: zdroj"
    ]
   },
   {
    "url": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
-   "proc": "HTTP 401",
+   "proc": "HTTP 403",
    "kde": [
     "vredy: zdroj",
     "vredy: článek"
@@ -261,6 +274,14 @@
    ]
   },
   {
+   "url": "https://worldhistoryconnected.press.uillinois.edu/15.2/vann_interview.html",
+   "proc": "HTTP 503",
+   "kde": [
+    "krysy: zdroj",
+    "krysy: článek"
+   ]
+  },
+  {
    "url": "https://www.accuweather.com/en/weather-news/there-is-a-gravity-hole-in-the-indian-ocean-and-scientists-now-think-they-know-why/1564099",
    "proc": "HTTP 403",
    "kde": [
@@ -270,31 +291,19 @@
    ]
   },
   {
+   "url": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+   "proc": "HTTP 403",
+   "kde": [
+    "n-paprsky: Podrobněji",
+    "n-paprsky: zdroj",
+    "n-paprsky: článek"
+   ]
+  },
+  {
    "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
    "proc": "HTTP 403",
    "kde": [
     "vasa: zdroj"
-   ]
-  },
-  {
-   "url": "https://www.compoundchem.com/2018/07/17/spinach/",
-   "proc": "HTTP 403",
-   "kde": [
-    "spenat: zdroj"
-   ]
-  },
-  {
-   "url": "https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning",
-   "proc": "HTTP 403",
-   "kde": [
-    "priliv: zdroj"
-   ]
-  },
-  {
-   "url": "https://www.exair.com/vt.html",
-   "proc": "HTTP 503",
-   "kde": [
-    "trubka: zdroj"
    ]
   },
   {
@@ -401,8 +410,8 @@
   }
  ],
  "citace": {
-  "nalezeno": 735,
-  "nejde_overit": 203,
+  "nalezeno": 771,
+  "nejde_overit": 189,
   "nenalezeno": [
    {
     "lekce": "hackeri",
@@ -430,27 +439,39 @@
    },
    {
     "lekce": "trubka",
+    "tvrzeni": "Princip není dosud plně objasněn (VUT v Brně)",
+    "citace": "který není dosud plně objasněn",
+    "zdroj": "https://dspace.vutbr.cz/handle/11012/40228"
+   },
+   {
+    "lekce": "trubka",
     "tvrzeni": "Přehled 2020: úplná teorie chybí",
     "citace": "there is still no clear theory to explain the phenomenon completely",
     "zdroj": "https://uhra.herts.ac.uk/id/eprint/8487/1/Manuscript_for_Resubmission_Without_Mark.pdf"
    },
    {
-    "lekce": "nyos",
-    "tvrzeni": "Jediná trubka stačí odvádět přítok plynu",
-    "citace": "could match the natural CO2 recharge rate",
-    "zdroj": "https://ui.adsabs.harvard.edu/abs/2020JAfES.16703575H"
+    "lekce": "trubka",
+    "tvrzeni": "Jeden proud horký, druhý studený, žádné pohyblivé díly",
+    "citace": "one hot and one cold, with no moving parts",
+    "zdroj": "https://www.exair.com/vt.html"
    },
    {
     "lekce": "nyos",
-    "tvrzeni": "Jen dva zapsané výbuchy jezer",
-    "citace": "it is one of only two recorded limnic eruptions in history",
-    "zdroj": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+    "tvrzeni": "Jediná trubka stačí odvádět přítok plynu",
+    "citace": "the continuous operation of no more than a single degassing pipe",
+    "zdroj": "https://ui.adsabs.harvard.edu/abs/2020JAfES.16703575H"
    },
    {
     "lekce": "kontejner",
     "tvrzeni": "Smlouvy 1960 a 1966 (fond 29 milionů, zrušená záruka), druhý zdroj; tabulka hodin obsahuje 26 701 377 a 14 837 569, roky v ní nejsou čitelné",
     "citace": "26 , 701 ,377",
     "zdroj": "https://ageconsearch.umn.edu/record/318821/files/agecon-trf-0951.pdf"
+   },
+   {
+    "lekce": "krysy",
+    "tvrzeni": "Prasat přibylo o 23 až 130 procent",
+    "citace": "pig density and occupancy rates increased 23-130%",
+    "zdroj": "https://ui.adsabs.harvard.edu/abs/2017WSBu...41..548D"
    },
    {
     "lekce": "tma",
