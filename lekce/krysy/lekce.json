@@ -6588,6 +6588,7 @@
      "en": "rats killed divided by the young of one pair in a year"
     }
    },
+   "kam": "k1",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -6600,8 +6601,7 @@
       "en": "35 to 70 young a year"
      }
     ]
-   },
-   "kam": "k1"
+   }
   },
   {
    "h": {
@@ -6618,6 +6618,7 @@
     "https://scienceblog.com/sewer-crews-in-french-colonial-hanoi-killed-20114-rats-on-12-june-1902-alone-so-the-city-paid-a-bounty-per-tail-and-an-official-later-found-villagers-breeding-rats-outside-town-to-cash-in/",
     "https://scienceblog.com/?p=605230"
    ],
+   "kam": "k1",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -6652,8 +6653,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "k1"
+   }
   },
   {
    "h": {
@@ -6670,6 +6670,7 @@
     "https://en.wikipedia.org/wiki/Goodhart%27s_law",
     "https://en.wikipedia.org/wiki/Perverse_incentive"
    ],
+   "kam": "k5",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -6690,8 +6691,7 @@
       "en": "more rats"
      }
     ]
-   },
-   "kam": "k5"
+   }
   },
   {
    "h": {

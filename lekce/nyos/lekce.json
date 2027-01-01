@@ -4045,7 +4045,6 @@
      "en": "depth divided by ten metres gives water pressure in atmospheres"
     }
    },
-   "kam": "k2",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -4068,7 +4067,8 @@
       "#ff9d3c"
      ]
     ]
-   }
+   },
+   "kam": "k2"
   },
   {
    "h": {
@@ -4085,7 +4085,6 @@
     "https://www.usgs.gov/media/images/exploding-lakes-cameroon",
     "https://ui.adsabs.harvard.edu/abs/2020JAfES.16703575H"
    ],
-   "kam": "k5",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -4106,7 +4105,8 @@
       "en": "rises by itself"
      }
     ]
-   }
+   },
+   "kam": "k5"
   },
   {
    "h": {
@@ -4120,8 +4120,7 @@
     }
    ],
    "zdroj": [
-    "https://www.smithsonianmag.com/science-nature/defusing-africas-killer-lakes-88765263/",
-    "https://www3.nd.edu/~cneal/planetearth/Killer_Lakes.pdf"
+    "https://www.smithsonianmag.com/science-nature/defusing-africas-killer-lakes-88765263/"
    ],
    "kam": "t0"
   },
@@ -4141,7 +4140,6 @@
     "https://link.springer.com/chapter/10.1007/978-94-011-2310-5_8"
    ],
    "nevi": 1,
-   "kam": "k3",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -4164,7 +4162,8 @@
       "#ff9d3c"
      ]
     ]
-   }
+   },
+   "kam": "k3"
   }
  ],
  "hcisla": [
@@ -4985,11 +4984,6 @@
  "fakta": [
   {
    "tvrzeni": "Ráno bylo ticho, ani ptáci, ani hmyz",
-   "zdroj": "https://www3.nd.edu/~cneal/planetearth/Killer_Lakes.pdf",
-   "citace": "songbirds and insects was absent"
-  },
-  {
-   "tvrzeni": "Totéž (druhý zdroj)",
    "zdroj": "https://www.iflscience.com/in-1986-something-at-lake-nyos-killed-1800-people-in-one-night-it-took-months-to-figure-out-what-83303",
    "citace": "no birdsong, no calls from crickets or cicadas"
   },
@@ -5066,7 +5060,7 @@
   {
    "tvrzeni": "Jediná trubka stačí odvádět přítok plynu",
    "zdroj": "https://ui.adsabs.harvard.edu/abs/2020JAfES.16703575H",
-   "citace": "could match the natural CO2 recharge rate"
+   "citace": "the continuous operation of no more than a single degassing pipe"
   },
   {
    "tvrzeni": "Monoun 1984, 37 lidí",
@@ -5075,8 +5069,8 @@
   },
   {
    "tvrzeni": "Jen dva zapsané výbuchy jezer",
-   "zdroj": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
-   "citace": "it is one of only two recorded limnic eruptions in history"
+   "zdroj": "https://en.wikipedia.org/wiki/Limnic_eruption",
+   "citace": "this phenomenon has been observed twice"
   },
   {
    "tvrzeni": "Spor: sopka, nebo jezero, rozhodlo doplňování plynu",
