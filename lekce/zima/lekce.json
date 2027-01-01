@@ -397,195 +397,31 @@
      "kolebani": 6
     },
     "b1": {
-     "typ": "rovi",
+     "typ": "draha",
      "dily": [
       [
-       "cara",
-       "#aab4d6",
-       [
-        [
-         1.9,
-         0.0
-        ],
-        [
-         1.877,
-         0.133
-        ],
-        [
-         1.807,
-         0.263
-        ],
-        [
-         1.693,
-         0.386
-        ],
-        [
-         1.537,
-         0.5
-        ],
-        [
-         1.344,
-         0.601
-        ],
-        [
-         1.117,
-         0.688
-        ],
-        [
-         0.863,
-         0.757
-        ],
-        [
-         0.587,
-         0.808
-        ],
-        [
-         0.297,
-         0.84
-        ],
-        [
-         0.0,
-         0.85
-        ],
-        [
-         -0.297,
-         0.84
-        ],
-        [
-         -0.587,
-         0.808
-        ],
-        [
-         -0.863,
-         0.757
-        ],
-        [
-         -1.117,
-         0.688
-        ],
-        [
-         -1.344,
-         0.601
-        ],
-        [
-         -1.537,
-         0.5
-        ],
-        [
-         -1.693,
-         0.386
-        ],
-        [
-         -1.807,
-         0.263
-        ],
-        [
-         -1.877,
-         0.133
-        ],
-        [
-         -1.9,
-         0.0
-        ],
-        [
-         -1.877,
-         -0.133
-        ],
-        [
-         -1.807,
-         -0.263
-        ],
-        [
-         -1.693,
-         -0.386
-        ],
-        [
-         -1.537,
-         -0.5
-        ],
-        [
-         -1.344,
-         -0.601
-        ],
-        [
-         -1.117,
-         -0.688
-        ],
-        [
-         -0.863,
-         -0.757
-        ],
-        [
-         -0.587,
-         -0.808
-        ],
-        [
-         -0.297,
-         -0.84
-        ],
-        [
-         -0.0,
-         -0.85
-        ],
-        [
-         0.297,
-         -0.84
-        ],
-        [
-         0.587,
-         -0.808
-        ],
-        [
-         0.863,
-         -0.757
-        ],
-        [
-         1.117,
-         -0.688
-        ],
-        [
-         1.344,
-         -0.601
-        ],
-        [
-         1.537,
-         -0.5
-        ],
-        [
-         1.693,
-         -0.386
-        ],
-        [
-         1.807,
-         -0.263
-        ],
-        [
-         1.877,
-         -0.133
-        ],
-        [
-         1.9,
-         -0.0
-        ]
-       ],
-       0.05
+       "kruh",
+       "#eaf2ff",
+       0,
+       0,
+       2.05
       ]
      ],
      "pos": [
       40,
-      1.6
+      0
      ],
-     "m": 1,
+     "m": 1.0,
      "videt": 0,
      "vrstva": 1
     },
     "b2": {
      "typ": "slunce",
      "pos": [
-      40.5,
-      1.6
+      40.034,
+      0
      ],
-     "m": 0.66,
+     "m": 0.62,
      "videt": 0,
      "vrstva": 3,
      "kolebani": 4
@@ -754,10 +590,10 @@
       ]
      ],
      "pos": [
-      41.9,
-      1.6
+      42.05,
+      0
      ],
-     "m": 0.32,
+     "m": 0.36,
      "videt": 0,
      "vrstva": 3
     },
@@ -925,459 +761,50 @@
       ]
      ],
      "pos": [
-      38.1,
-      1.6
+      37.95,
+      0
      ],
-     "m": 0.32,
+     "m": 0.36,
      "videt": 0,
      "vrstva": 3
     },
     "k1": {
-     "typ": "kruhd",
-     "dily": [
+     "typ": "cara",
+     "body": [
       [
-       "kruh",
-       "#eaf2ff",
-       0,
-       0,
-       1.4
+       38.3,
+       0
+      ],
+      [
+       39.5,
+       0
       ]
      ],
-     "pos": [
-      40,
-      -1.55
-     ],
-     "m": 1.0,
+     "barva": "#ff4a5f",
+     "tl": 0.07,
+     "hladka": 0,
      "videt": 0,
-     "vrstva": 1
+     "vrstva": 3
     },
     "k2": {
-     "typ": "slunce",
-     "pos": [
-      40.023,
-      -1.55
+     "typ": "cara",
+     "body": [
+      [
+       40.57,
+       0
+      ],
+      [
+       41.7,
+       0
+      ]
      ],
-     "m": 0.42,
+     "barva": "#5ab8ff",
+     "tl": 0.07,
+     "hladka": 0,
      "videt": 0,
-     "vrstva": 3,
-     "kolebani": 4
+     "vrstva": 3
     },
     "k3": {
-     "typ": "zemL",
-     "dily": [
-      [
-       "kruh",
-       "#8fd3ff",
-       0,
-       0,
-       0.8
-      ],
-      [
-       "hladky",
-       "#8fdc9a",
-       [
-        [
-         -0.274,
-         0.5
-        ],
-        [
-         0.154,
-         0.609
-        ],
-        [
-         0.494,
-         0.386
-        ],
-        [
-         0.466,
-         0.071
-        ],
-        [
-         0.094,
-         0.09
-        ],
-        [
-         -0.236,
-         0.211
-        ]
-       ]
-      ],
-      [
-       "hladky",
-       "#8fdc9a",
-       [
-        [
-         -0.131,
-         -0.052
-        ],
-        [
-         0.17,
-         -0.237
-        ],
-        [
-         -0.015,
-         -0.538
-        ],
-        [
-         -0.284,
-         -0.531
-        ],
-        [
-         -0.323,
-         -0.242
-        ]
-       ]
-      ],
-      [
-       "tvar",
-       "#1b255955",
-       [
-        [
-         0.0,
-         -0.8
-        ],
-        [
-         0.178,
-         -0.78
-        ],
-        [
-         0.347,
-         -0.721
-        ],
-        [
-         0.499,
-         -0.625
-        ],
-        [
-         0.625,
-         -0.499
-        ],
-        [
-         0.721,
-         -0.347
-        ],
-        [
-         0.78,
-         -0.178
-        ],
-        [
-         0.8,
-         0.0
-        ],
-        [
-         0.78,
-         0.178
-        ],
-        [
-         0.721,
-         0.347
-        ],
-        [
-         0.625,
-         0.499
-        ],
-        [
-         0.499,
-         0.625
-        ],
-        [
-         0.347,
-         0.721
-        ],
-        [
-         0.178,
-         0.78
-        ],
-        [
-         0.0,
-         0.8
-        ]
-       ]
-      ],
-      [
-       "cara",
-       "#ff4a5f",
-       [
-        [
-         0.326,
-         0.753
-        ],
-        [
-         0.477,
-         1.101
-        ]
-       ],
-       0.08
-      ],
-      [
-       "cara",
-       "#ff4a5f",
-       [
-        [
-         -0.326,
-         -0.753
-        ],
-        [
-         -0.477,
-         -1.101
-        ]
-       ],
-       0.08
-      ]
-     ],
-     "pos": [
-      41.4,
-      -1.55
-     ],
-     "m": 0.26,
-     "videt": 0,
-     "vrstva": 3
-    },
-    "k4": {
-     "typ": "zemC",
-     "dily": [
-      [
-       "kruh",
-       "#8fd3ff",
-       0,
-       0,
-       0.8
-      ],
-      [
-       "hladky",
-       "#8fdc9a",
-       [
-        [
-         -0.274,
-         0.5
-        ],
-        [
-         0.154,
-         0.609
-        ],
-        [
-         0.494,
-         0.386
-        ],
-        [
-         0.466,
-         0.071
-        ],
-        [
-         0.094,
-         0.09
-        ],
-        [
-         -0.236,
-         0.211
-        ]
-       ]
-      ],
-      [
-       "hladky",
-       "#8fdc9a",
-       [
-        [
-         -0.131,
-         -0.052
-        ],
-        [
-         0.17,
-         -0.237
-        ],
-        [
-         -0.015,
-         -0.538
-        ],
-        [
-         -0.284,
-         -0.531
-        ],
-        [
-         -0.323,
-         -0.242
-        ]
-       ]
-      ],
-      [
-       "tvar",
-       "#1b255955",
-       [
-        [
-         0.0,
-         0.8
-        ],
-        [
-         -0.178,
-         0.78
-        ],
-        [
-         -0.347,
-         0.721
-        ],
-        [
-         -0.499,
-         0.625
-        ],
-        [
-         -0.625,
-         0.499
-        ],
-        [
-         -0.721,
-         0.347
-        ],
-        [
-         -0.78,
-         0.178
-        ],
-        [
-         -0.8,
-         0.0
-        ],
-        [
-         -0.78,
-         -0.178
-        ],
-        [
-         -0.721,
-         -0.347
-        ],
-        [
-         -0.625,
-         -0.499
-        ],
-        [
-         -0.499,
-         -0.625
-        ],
-        [
-         -0.347,
-         -0.721
-        ],
-        [
-         -0.178,
-         -0.78
-        ],
-        [
-         -0.0,
-         -0.8
-        ]
-       ]
-      ],
-      [
-       "cara",
-       "#ff4a5f",
-       [
-        [
-         0.326,
-         0.753
-        ],
-        [
-         0.477,
-         1.101
-        ]
-       ],
-       0.08
-      ],
-      [
-       "cara",
-       "#ff4a5f",
-       [
-        [
-         -0.326,
-         -0.753
-        ],
-        [
-         -0.477,
-         -1.101
-        ]
-       ],
-       0.08
-      ]
-     ],
-     "pos": [
-      38.6,
-      -1.55
-     ],
-     "m": 0.26,
-     "videt": 0,
-     "vrstva": 3
-    },
-    "k5": {
-     "typ": "c147",
-     "dily": [
-      [
-       "cara",
-       "#1b2559",
-       [
-        [
-         -0.63,
-         0.18
-        ],
-        [
-         -0.46,
-         0.32
-        ],
-        [
-         -0.46,
-         -0.32
-        ]
-       ],
-       0.09
-      ],
-      [
-       "cara",
-       "#1b2559",
-       [
-        [
-         0.08,
-         -0.32
-        ],
-        [
-         0.08,
-         0.32
-        ],
-        [
-         -0.2,
-         -0.1
-        ],
-        [
-         0.2,
-         -0.1
-        ]
-       ],
-       0.09
-      ],
-      [
-       "cara",
-       "#1b2559",
-       [
-        [
-         0.31,
-         0.32
-        ],
-        [
-         0.7,
-         0.32
-        ],
-        [
-         0.44,
-         -0.32
-        ]
-       ],
-       0.09
-      ]
-     ],
-     "pos": [
-      42.25,
-      -1.55
-     ],
-     "m": 0.6,
-     "videt": 0,
-     "vrstva": 3
-    },
-    "k6": {
      "typ": "c152",
      "dily": [
       [
@@ -1555,10 +982,83 @@
       ]
      ],
      "pos": [
-      37.75,
-      -1.55
+      38.95,
+      0.36
      ],
-     "m": 0.6,
+     "m": 0.5,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "k4": {
+     "typ": "c147",
+     "dily": [
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         -0.63,
+         0.18
+        ],
+        [
+         -0.46,
+         0.32
+        ],
+        [
+         -0.46,
+         -0.32
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.08,
+         -0.32
+        ],
+        [
+         0.08,
+         0.32
+        ],
+        [
+         -0.2,
+         -0.1
+        ],
+        [
+         0.2,
+         -0.1
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0.31,
+         0.32
+        ],
+        [
+         0.7,
+         0.32
+        ],
+        [
+         0.44,
+         -0.32
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      41.1,
+      0.36
+     ],
+     "m": 0.5,
      "videt": 0,
      "vrstva": 3
     },
@@ -3036,19 +2536,13 @@
       },
       "k4": {
        "videt": 1
-      },
-      "k5": {
-       "videt": 1
-      },
-      "k6": {
-       "videt": 1
       }
      },
      "kamera": [
       40,
-      -0.1,
-      5.4,
-      6.6
+      0,
+      5.2,
+      5.6
      ]
     },
     {
@@ -3075,12 +2569,6 @@
        "videt": 0
       },
       "k4": {
-       "videt": 0
-      },
-      "k5": {
-       "videt": 0
-      },
-      "k6": {
        "videt": 0
       },
       "c1": {
@@ -3300,24 +2788,12 @@
    "popisky": [
     {
      "text": {
-      "cs": "takhle se to často kreslí",
-      "en": "how it is often drawn"
+      "cs": "skoro kruh, ale ne úplně",
+      "en": "almost a circle, but not quite"
      },
      "u": [
       40,
-      2.8
-     ],
-     "od": 0,
-     "do": 0
-    },
-    {
-     "text": {
-      "cs": "takhle to opravdu je",
-      "en": "how it really is"
-     },
-     "u": [
-      40,
-      0.25
+      2.4
      ],
      "od": 0,
      "do": 0
@@ -3328,8 +2804,8 @@
       "en": "July"
      },
      "u": [
-      38.0,
-      0.95
+      38.95,
+      -0.33
      ],
      "od": 0,
      "do": 0
@@ -3340,32 +2816,20 @@
       "en": "January"
      },
      "u": [
-      42.0,
-      0.95
+      41.1,
+      -0.33
      ],
      "od": 0,
      "do": 0
     },
     {
      "text": {
-      "cs": "červenec",
-      "en": "July"
+      "cs": "čísla jsou v milionech kilometrů",
+      "en": "numbers are in millions of km"
      },
      "u": [
-      37.62,
-      -2.15
-     ],
-     "od": 0,
-     "do": 0
-    },
-    {
-     "text": {
-      "cs": "leden",
-      "en": "January"
-     },
-     "u": [
-      42.3,
-      -2.15
+      40,
+      -2.4
      ],
      "od": 0,
      "do": 0
@@ -3495,8 +2959,8 @@
   "kroky": [
    {
     "popis": {
-     "cs": "Země neobíhá kolem Slunce úplně přesně po kruhu. Na jedné straně je k němu trochu blíž. V lednu je od něj 147 milionů kilometrů, v červenci 152 milionů. Je to rozdíl jen asi tří procent a dráha vypadá skoro jako kruh. Kdyby ale roční období dělala vzdálenost, muselo by nám být nejtepleji v lednu.",
-     "en": "The Earth does not go round the Sun in a perfect circle. On one side it is a little closer. In January it is 147 million kilometres away, in July 152 million. That is a difference of only about three percent, and the path looks almost like a circle. But if distance made the seasons, January would have to be our warmest month."
+     "cs": "Takhle vypadá dráha Země kolem Slunce. Je to skoro kruh, ale ne úplně: z jedné strany je to ke Slunci o kousek blíž. V lednu je to k němu 147 milionů kilometrů, v červenci 152 milionů. Rozdíl jsou jen asi tři procenta, a tak ho na obrázku okem skoro nepoznáš. Kdyby ale roční období dělala vzdálenost, muselo by nám být nejtepleji v lednu.",
+     "en": "This is what the Earth’s path round the Sun looks like. It is almost a circle, but not quite: on one side the Sun is a little closer. In January it is 147 million kilometres away, in July 152 million. The difference is only about three percent, so you can hardly see it in the picture. But if distance made the seasons, January would have to be our warmest month."
     },
     "lenoch": {
      "cs": "V lednu je Země Slunci o 5 milionů kilometrů blíž než v červenci.",
