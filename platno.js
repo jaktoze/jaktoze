@@ -52,10 +52,10 @@ export class Platno {
     for (const { p } of this.prvky) if (!ZIVE.has(p.typ) && !p.dily && !MODELY[p.typ] && p.typ !== 'skupina') throw Error(`Neznámý model ${p.typ}`);
     this.popisky = (d.popisky ?? []).map(p => { const e = document.createElement('span'); if (p.velky) e.className = 'velky'; return { text: p.text, d: e, def: p, videt: 0 }; }); this.lab.replaceChildren(...this.popisky.map(p => p.d)); this.p = this.cil = -1; this.t = 0; this.u = 0; this.velikost();
   }
-  krok(i, hned) { if (i !== this.cil) { this.u = 0; this.smer = 1; this.pauza = .9; } this.cil = i; if (hned || this.klid.matches) this.p = i; }
+  krok(i, hned) { if (i !== this.cil) { this.u = 0; this.smer = 1; this.pauza = 2.5; } this.cil = i; if (hned || this.klid.matches) this.p = i; }
   snimek(dt) {
     if (!this.d || !this.w) return; const d = this.cil - this.p; this.p = Math.abs(d) < .002 ? this.cil : this.p + Math.sign(d) * Math.min(Math.abs(d), Math.max(.14, Math.min(1.3, Math.abs(d) * 2.6)) * dt); if (!this.klid.matches) this.t += dt;
-    const H = this.hyb(); if (H && !this.klid.matches && Math.abs(d) < .3) { this.pauza -= dt; if (this.pauza <= 0) { this.u += this.smer * dt / (H.tempo ?? 3.2); if (this.u >= 1) { this.u = 1; this.smer = -1; this.pauza = 1.1; } if (this.u <= 0) { this.u = 0; this.smer = 1; this.pauza = .9; } } } this.kresli();
+    const H = this.hyb(); if (H && !this.klid.matches && Math.abs(d) < .3) { this.pauza -= dt; if (this.pauza <= 0) { this.u += this.smer * dt / (H.tempo ?? 3.2); const vym = H.vymena ??= Object.values(H.zmeny ?? {}).some(z => z?.videt != null); /* když se obrázek vymění za jiný, drží déle, ať se dá v klidu prohlédnout */ if (this.u >= 1) { this.u = 1; this.smer = -1; this.pauza = vym ? 5 : 2.2; } if (this.u <= 0) { this.u = 0; this.smer = 1; this.pauza = vym ? 4 : 1.6; } } } this.kresli();
   }
   stav(id, vlastni) { // hodnoty prvku v čase p, včetně hybátka
     const i = mez(Math.floor(this.p) + 1, 0, this.stavy.length - 1), j = Math.min(this.stavy.length - 1, i + 1), k = hladce(this.p + 1 - i), A = this.stavy[i], B = this.stavy[j], eu = hladce(this.u), c = Math.round(this.cil) + 1, uA = i === c ? eu : 0, uB = j === c ? eu : 0; if (vlastni) return [A.kam, B.kam, k];

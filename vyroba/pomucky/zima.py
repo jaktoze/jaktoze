@@ -24,12 +24,12 @@ def sver(u,L,w,x0): # pruh světla široký w dopadá pod úhlem u; vrací polyg
 sl,pl=sver(63.4,2.5,.6,79.5);sz,pz=sver(16.5,2.2,.6,78.1)
 Sv=lambda b,**k:{'typ':'mnohouhelnik','body':b,'barva':'#ffdc4a','rovne':1,'videt':0,'vrstva':1,**k}
 slo=lambda hh,b,s:[["obdelnik",b,-.4,-1.2,.8,hh,.04]]+cis(s,IN,0,-1.2+hh+.32,.55,.07)
-S0=('a1','a2','a3','a4','a5');S1=('b1','b2','b3','b4');S2=('c1','c2','c3','c4','c5');S3=('d1','d2','d3','d4');S4=('e1','e2','e3','e4');S5=('f1','f2','f3','f4','f5','f6')
+S0=('a1','a2','a3','a4','a5');S1=('b1','b2','b3','b4','k1','k2','k3','k4','k5','k6');S2=('c1','c2','c3','c4','c5');S3=('d1','d2','d3','d4');S4=('e1','e2','e3','e4');S5=('f1','f2','f3','f4','f5','f6')
 s21='#ffffff'
 K={'prvky':{
  'a1':v(M_('slunce',-1.55,.75,1.5,kolebani=4)),'a2':v(Zm(0,-1.55,'#eaf4ff')),'a3':v(C(1.35,-1.55,2.0,MO,kolebani=2)),'a4':v(Di('cepi',cep,1.35,1.0,1.55,kolebani=2,vrstva=5)),'a5':v(Di('vlo',vlo,2.35,.9,.9,kolebani=6)),'a6':v(Di('vlo',vlo,.3,-.45,.7,kolebani=6)),
- 'k1':Di('kruhd',[["kruh",'#eaf2ff',0,0,1.5]],40,0,1.0,vrstva=1),'k2':M_('slunce',40.025,0,.42,kolebani=4),'k3':Di('zemL',zemen(1),41.5,0,.24),'k4':Di('zemC',zemen(-1),38.5,0,.24),'k5':Di('c147',cis(147,IN),42.35,0,.72),'k6':Di('c152',cis(152,IN),37.65,0,.72),
- 'b1':Di('rovi',rov,40,0,1.1,vrstva=1),'b2':M_('slunce',40.5,0,.85,kolebani=4),'b3':Di('zemL',zemen(1),42.47,0,.4),'b4':Di('zemC',zemen(-1),37.53,0,.4),
+ 'b1':Di('rovi',[["cara",'#aab4d6',EL(0,0,1.9,.85,0,360,40),.05]],40,1.6,1,vrstva=1),'b2':M_('slunce',40.5,1.6,.66,kolebani=4),'b3':Di('zemL',zemen(1),41.9,1.6,.32),'b4':Di('zemC',zemen(-1),38.1,1.6,.32),
+ 'k1':Di('kruhd',[["kruh",'#eaf2ff',0,0,1.4]],40,-1.55,1.0,vrstva=1),'k2':M_('slunce',40.023,-1.55,.42,kolebani=4),'k3':Di('zemL',zemen(1),41.4,-1.55,.26),'k4':Di('zemC',zemen(-1),38.6,-1.55,.26),'k5':Di('c147',cis(147,IN),42.25,-1.55,.6),'k6':Di('c152',cis(152,IN),37.75,-1.55,.6),
  'c1':Di('deskz','' or desk('#eaf4ff'),58.4,0),'c2':C(58.4,-1.25,1.75,MO,kolebani=2),'c3':Di('cepi',cep,58.4,1.03,1.36,kolebani=2,vrstva=5),'c4':Di('deskl',desk('#ffefb8'),61.6,0),'c5':C(61.6,-1.25,1.75,OR,vrstva=4),'c6':Di('bryl',bry,61.6,.82,1.2,vrstva=5),'c7':M_('slunce',62.6,.9,.42,kolebani=4),'c8':Di('vlo',vlo,57.5,.95,.8,kolebani=6),
  'x1':M_('slunce',80.0,20,.95,kolebani=4),'x2':Di('zemL',zemen(1,106.6),82.2,20,1.1),'x3':Di('zemC',zemen(-1,26.6),77.8,20,1.1),
  'd0':Zm(80.2,-1,w=5),'d1':Sv(sl),'d2':Ca([[79.5,-1],[79.5+pl,-1]],OR,.16),'d3':M_('slunce',81.25,1.65,1.0,kolebani=4),
@@ -37,13 +37,13 @@ K={'prvky':{
  'e1':Di('pasl',pas(16.4),100,.75),'e2':Di('pasz',pas(8),100,-.75),
  'f1':Di('sl100',slo(1.0,SE,100),118.0,0),'f2':Di('sl107',slo(1.07,ZL,107),119.0,0),'f3':Di('slL',slo(2.1,ZL,3),121.2,0),'f4':Di('slZ',slo(.7,SE,1),122.2,0),'f0':Zm(120.1,-1.2,w=5)},
  'uvod':{'kamera':[0,0,6.0,4.4]},'kroky':[
- {'zmeny':{**n(('a1','a2','a3','a4','a5','a6')),**g(*S1)},'hybatko':{'co':t('Ukaž skutečný tvar','Show the true shape'),'zmeny':{**n(S1),**g('k1','k2','k3','k4','k5','k6')},'tempo':1.6},'kamera':[40,-.1,6.2,4.4]},
- {'zmeny':{**n((*S1,'k1','k2','k3','k4','k5','k6')),**g(*S2,'c6','c7','c8')},'kamera':[60,.1,6.6,4.4]},
+ {'zmeny':{**n(('a1','a2','a3','a4','a5','a6')),**g(*S1)},'kamera':[40,-.1,5.4,6.6]},
+ {'zmeny':{**n(S1),**g(*S2,'c6','c7','c8')},'kamera':[60,.1,6.6,4.4]},
  {'zmeny':{**n((*S2,'c6','c7','c8')),**g('x1','x2')},'hybatko':{'co':t('Přeleť do července','Fly round to July'),'zmeny':{**n(('x2',)),**g('x3')},'tempo':1.8},'kamera':[80,20,6.6,4.4]},
  {'zmeny':{**n(('x1','x2','x3')),**g('d0','d1','d2','d3')},'hybatko':{'co':t('Sniž slunce jako v zimě','Lower the Sun as in winter'),'zmeny':{**n(('d1','d2','d3')),**g('d5','d6','d7')},'tempo':1.8},'kamera':[80.45,.1,6.8,4.8]},
  {'zmeny':{**n(('d0','d1','d2','d3','d5','d6','d7')),**g('e1','e2')},'kamera':[100,0,5.6,4.2]},
  {'zmeny':{**n(('e1','e2')),**g('f0','f1','f2','f3','f4')},'kamera':[120.1,.05,6.2,4.4]}],
- 'popisky':[P([42.45,-.85],'leden','January',0,0),P([37.55,-.85],'červenec','July',0,0),P([40,-2.0],'nejdřív přehnaně, pak doopravdy','exaggerated first, then true to life',0,0),
+ 'popisky':[P([40,2.8],'takhle se to často kreslí','how it is often drawn',0,0),P([40,.25],'takhle to opravdu je','how it really is',0,0),P([38.0,.95],'červenec','July',0,0),P([42.0,.95],'leden','January',0,0),P([37.62,-2.15],'červenec','July',0,0),P([42.3,-2.15],'leden','January',0,0),
  P([58.4,-1.8],'u nás v lednu','here in January',1,1),P([61.6,-1.8],'v Austrálii v lednu','Australia in January',1,1),
  P([80,18.35],'červená tečka: Česko v poledne','red dot: Czechia at noon',2,2),
  P([80.3,-1.5],'takhle velký kus země se ohřívá','this much ground gets warmed',3,3),
