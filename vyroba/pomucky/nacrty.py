@@ -121,6 +121,9 @@ N['trubka']={0:K([0,1],[0,2.1],[([[.5,2],[.6,1.67],[.7,1.43],[.8,1.25],[.9,1.11]
 N['zima']={0:P(('Konec června|Late June','100 %',100,Z),('Konec prosince|Late December','32 %',32,M)),
  1:Os(('2021','2. ledna|2 January'),('2023','4. ledna|4 January'),('2027','3. ledna|3 January')),
  2:Os(('1246','Nejblíž v den zimního slunovratu|Closest on the winter solstice'),('2027','3. ledna|3 January'),('6430','Až v březnu|Not until March'))}
+N['nyos']={0:P(('U hladiny|At the surface','1×',1,M),('U dna|At the bottom','20×',20,O)),
+ 1:Re('voda ode dna|deep water','bublinky|bubbles','lehčí voda|lighter water','stoupá sama|rises by itself'),
+ 3:P(('Nejnižší odhad|Lowest estimate','0,1 mil. t',.1,M),('Nejvyšší odhad|Highest estimate','1,6 mil. t',1.6,O))}
 N['vek']={0:Re('letošní rok|this year','minus rok narození|minus birth year','plus 1|plus 1'),
  1:P(('Po korejsku|The Korean way','30',30,O),('Podle roku|By the year','29',29,M),('Po našem|Our way','28',28,Z)),
  2:Os(('1902','První japonský zákon|Japan’s first law'),('1950','Druhý japonský zákon|Japan’s second law'),('2023','Jižní Korea|South Korea'))}

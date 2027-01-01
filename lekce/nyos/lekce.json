@@ -1,0 +1,5137 @@
+{
+ "id": "nyos",
+ "datum": "2027-01-14",
+ "styl": "skicak",
+ "znak": {
+  "typ": "nyosz",
+  "dily": [
+   [
+    "hladky",
+    "#dfe9ff",
+    [
+     [
+      -0.06,
+      0.1
+     ],
+     [
+      -0.5,
+      -0.05
+     ],
+     [
+      -0.55,
+      -0.4
+     ],
+     [
+      -0.3,
+      -0.42
+     ]
+    ]
+   ],
+   [
+    "hladky",
+    "#dfe9ff",
+    [
+     [
+      0.06,
+      0.1
+     ],
+     [
+      0.5,
+      -0.05
+     ],
+     [
+      0.55,
+      -0.4
+     ],
+     [
+      0.3,
+      -0.42
+     ]
+    ]
+   ],
+   [
+    "hladky",
+    "#5a6590",
+    [
+     [
+      0,
+      0.22
+     ],
+     [
+      -0.15,
+      0.02
+     ],
+     [
+      -0.12,
+      -0.38
+     ],
+     [
+      0,
+      -0.48
+     ],
+     [
+      0.12,
+      -0.38
+     ],
+     [
+      0.15,
+      0.02
+     ]
+    ]
+   ],
+   [
+    "kruh",
+    "#33407a",
+    0,
+    0.3,
+    0.15
+   ],
+   [
+    "kruh",
+    "#ff4a5f",
+    -0.1,
+    0.36,
+    0.06
+   ],
+   [
+    "kruh",
+    "#ff4a5f",
+    0.1,
+    0.36,
+    0.06
+   ]
+  ]
+ },
+ "obor": {
+  "cs": "Země a zeměpis",
+  "en": "Earth and geography"
+ },
+ "stitky": [
+  {
+   "cs": "příroda",
+   "en": "nature"
+  },
+  {
+   "cs": "objevy",
+   "en": "discoveries"
+  }
+ ],
+ "barvy": {
+  "pozadi": "#12233f",
+  "pozadi2": "#3b5f8f",
+  "akcent": "#ffd21f"
+ },
+ "titul": {
+  "cs": "Ráno, kdy nebzučela ani moucha",
+  "en": "The morning when not even a fly buzzed"
+ },
+ "uvod": {
+  "cs": "Ráno 22. srpna 1986 šel jeden muž v africkém Kamerunu dolů do údolí. Nezpívali ptáci, necvrkal hmyz, nebzučela jediná moucha. Přes noc tam zemřelo asi 1 700 lidí i jejich krávy. Přitom nic nehořelo a domy stály. Co se v noci stalo?",
+  "en": "On the morning of 22 August 1986 a man in Cameroon, in Africa, walked down into the valley. No birds sang, no insects chirped, not one fly buzzed. Some 1,700 people and their cattle had died overnight. Yet nothing had burned and the houses were standing. What had happened in the night?"
+ },
+ "zahada": {
+  "otazka": {
+   "cs": "Co v údolí zabilo lidi, zvířata i mouchy?",
+   "en": "What killed people, animals and even flies in the valley?"
+  },
+  "moznosti": [
+   {
+    "t": {
+     "cs": "Plyn, který vyletěl z blízkého jezera",
+     "en": "Gas that burst out of a nearby lake"
+    }
+   },
+   {
+    "t": {
+     "cs": "Jed, který někdo nasypal do studny",
+     "en": "Poison that somebody put in the well"
+    },
+    "proc": {
+     "cs": "Mouchy ze studny nepijí. A zemřeli lidé v několika vesnicích naráz.",
+     "en": "Flies do not drink from wells. And people died in several villages at once."
+    }
+   },
+   {
+    "t": {
+     "cs": "Láva z vybuchlé sopky nad vesnicí",
+     "en": "Lava from a volcano above the village"
+    },
+    "proc": {
+     "cs": "Žádná láva tam nebyla, domy zůstaly stát.",
+     "en": "There was no lava, and the houses were left standing."
+    }
+   },
+   {
+    "t": {
+     "cs": "Zemětřesení, které zbořilo domy",
+     "en": "An earthquake that knocked down the houses"
+    },
+    "proc": {
+     "cs": "Domy nespadly a mouchám by otřesy nevadily.",
+     "en": "The houses did not fall, and shaking would not hurt flies."
+    }
+   },
+   {
+    "t": {
+     "cs": "Nakažlivá nemoc ze zvířat",
+     "en": "A disease caught from animals"
+    },
+    "proc": {
+     "cs": "Nemoc nezabije všechny za jednu noc.",
+     "en": "No disease kills everyone in a single night."
+    }
+   },
+   {
+    "t": {
+     "cs": "Blesky při velké bouři",
+     "en": "Lightning in a big storm"
+    },
+    "proc": {
+     "cs": "Blesk zasáhne jedno místo, ne celé údolí.",
+     "en": "Lightning strikes one spot, not a whole valley."
+    }
+   }
+  ],
+  "odpoved": {
+   "cs": "Na dně jezera se dlouho hromadil plyn, stejný jako v limonádě. V noci naráz vyrazil ven, stekl do údolí a vytlačil vzduch.",
+   "en": "Gas had long been building up at the bottom of the lake, the same gas as in fizzy drinks. That night it burst out all at once, flowed into the valley and pushed away the air."
+  }
+ },
+ "kratce": [
+  {
+   "cs": "V jednom africkém jezeře se na dně nahromadil plyn, stejný jako v limonádě.",
+   "en": "Gas built up at the bottom of an African lake, the same gas as in fizzy drinks."
+  },
+  {
+   "cs": "Jednou v noci vyrazil ven, stekl do údolí a lidé neměli co dýchat.",
+   "en": "One night it burst out, flowed down the valley and left people with no air to breathe."
+  },
+  {
+   "cs": "Dnes ho z jezera pouští ven trubka, aby se to už nestalo.",
+   "en": "Today a pipe lets it out of the lake, so that it does not happen again."
+  }
+ ],
+ "nakres": {
+  "kresba": {
+   "prvky": {
+    "a1": {
+     "typ": "kraja",
+     "dily": [
+      [
+       "tvar",
+       "#8fd3ff",
+       [
+        [
+         -2.56,
+         0.45
+        ],
+        [
+         -2.3,
+         -0.6
+        ],
+        [
+         -1.5,
+         -0.6
+        ],
+        [
+         -1.135,
+         0.45
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#4f8fe0",
+       [
+        [
+         -2.41,
+         -0.15
+        ],
+        [
+         -2.3,
+         -0.6
+        ],
+        [
+         -1.5,
+         -0.6
+        ],
+        [
+         -1.34,
+         -0.15
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#d8c19a",
+       [
+        [
+         -3.5,
+         -1.9
+        ],
+        [
+         -3.5,
+         0.9
+        ],
+        [
+         -2.7,
+         1.0
+        ],
+        [
+         -2.3,
+         -0.6
+        ],
+        [
+         -1.5,
+         -0.6
+        ],
+        [
+         -1.1,
+         0.55
+        ],
+        [
+         0.5,
+         -1.0
+        ],
+        [
+         1.8,
+         -1.0
+        ],
+        [
+         2.25,
+         0.5
+        ],
+        [
+         3.5,
+         0.55
+        ],
+        [
+         3.5,
+         -1.9
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         -3.5,
+         0.9
+        ],
+        [
+         -2.7,
+         1.0
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         -1.1,
+         0.55
+        ],
+        [
+         0.5,
+         -1.0
+        ],
+        [
+         1.8,
+         -1.0
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         2.25,
+         0.5
+        ],
+        [
+         3.5,
+         0.55
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      0,
+      0
+     ],
+     "m": 1,
+     "videt": 1,
+     "vrstva": 3
+    },
+    "a2": {
+     "typ": "chys",
+     "dily": [
+      [
+       "obdelnik",
+       "#e6b98a",
+       -0.42,
+       0,
+       0.84,
+       0.55,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#7a4a2c",
+       -0.11,
+       0,
+       0.22,
+       0.36,
+       0.02
+      ],
+      [
+       "tvar",
+       "#e8c65a",
+       [
+        [
+         -0.62,
+         0.5
+        ],
+        [
+         0,
+         1.02
+        ],
+        [
+         0.62,
+         0.5
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      0.8,
+      -1.0
+     ],
+     "m": 0.8,
+     "videt": 1,
+     "vrstva": 3
+    },
+    "a3": {
+     "typ": "chys",
+     "dily": [
+      [
+       "obdelnik",
+       "#e6b98a",
+       -0.42,
+       0,
+       0.84,
+       0.55,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#7a4a2c",
+       -0.11,
+       0,
+       0.22,
+       0.36,
+       0.02
+      ],
+      [
+       "tvar",
+       "#e8c65a",
+       [
+        [
+         -0.62,
+         0.5
+        ],
+        [
+         0,
+         1.02
+        ],
+        [
+         0.62,
+         0.5
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      1.42,
+      -1.0
+     ],
+     "m": 0.72,
+     "videt": 1,
+     "vrstva": 3
+    },
+    "a4": {
+     "typ": "chys",
+     "dily": [
+      [
+       "obdelnik",
+       "#e6b98a",
+       -0.42,
+       0,
+       0.84,
+       0.55,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#7a4a2c",
+       -0.11,
+       0,
+       0.22,
+       0.36,
+       0.02
+      ],
+      [
+       "tvar",
+       "#e8c65a",
+       [
+        [
+         -0.62,
+         0.5
+        ],
+        [
+         0,
+         1.02
+        ],
+        [
+         0.62,
+         0.5
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      3.0,
+      0.52
+     ],
+     "m": 0.72,
+     "videt": 1,
+     "vrstva": 3
+    },
+    "a5": {
+     "typ": "clovek",
+     "pos": [
+      2.5,
+      0.5
+     ],
+     "m": 0.78,
+     "barva": "#5ab8ff",
+     "videt": 1,
+     "vrstva": 3
+    },
+    "a6": {
+     "typ": "moucha",
+     "dily": [
+      [
+       "hladky",
+       "#dfe9ff",
+       [
+        [
+         -0.06,
+         0.1
+        ],
+        [
+         -0.5,
+         -0.05
+        ],
+        [
+         -0.55,
+         -0.4
+        ],
+        [
+         -0.3,
+         -0.42
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#dfe9ff",
+       [
+        [
+         0.06,
+         0.1
+        ],
+        [
+         0.5,
+         -0.05
+        ],
+        [
+         0.55,
+         -0.4
+        ],
+        [
+         0.3,
+         -0.42
+        ]
+       ]
+      ],
+      [
+       "hladky",
+       "#5a6590",
+       [
+        [
+         0,
+         0.22
+        ],
+        [
+         -0.15,
+         0.02
+        ],
+        [
+         -0.12,
+         -0.38
+        ],
+        [
+         0,
+         -0.48
+        ],
+        [
+         0.12,
+         -0.38
+        ],
+        [
+         0.15,
+         0.02
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#33407a",
+       0,
+       0.3,
+       0.15
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       -0.1,
+       0.36,
+       0.06
+      ],
+      [
+       "kruh",
+       "#ff4a5f",
+       0.1,
+       0.36,
+       0.06
+      ]
+     ],
+     "pos": [
+      0.35,
+      0.95
+     ],
+     "m": 1.15,
+     "videt": 1,
+     "vrstva": 3,
+     "vznaseni": 0.05
+    },
+    "a7": {
+     "typ": "skrt1",
+     "dily": [
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.42,
+         -0.42
+        ],
+        [
+         0.42,
+         0.42
+        ]
+       ],
+       0.08
+      ],
+      [
+       "cara",
+       "#ff4a5f",
+       [
+        [
+         -0.42,
+         0.42
+        ],
+        [
+         0.42,
+         -0.42
+        ]
+       ],
+       0.08
+      ]
+     ],
+     "pos": [
+      0.35,
+      0.92
+     ],
+     "m": 1.55,
+     "videt": 1,
+     "vrstva": 5
+    },
+    "b1": {
+     "typ": "jezA",
+     "dily": [
+      [
+       "tvar",
+       "#8fd3ff",
+       [
+        [
+         -1.833,
+         0.4
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.833,
+         0.4
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#4f8fe0",
+       [
+        [
+         -1.5,
+         -0.6
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.5,
+         -0.6
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#d8c19a",
+       [
+        [
+         -3,
+         -2.1
+        ],
+        [
+         -3,
+         0.6
+        ],
+        [
+         -1.9,
+         0.6
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.9,
+         0.6
+        ],
+        [
+         3,
+         0.6
+        ],
+        [
+         3,
+         -2.1
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         -3,
+         0.6
+        ],
+        [
+         -1.9,
+         0.6
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         1.9,
+         0.6
+        ],
+        [
+         3,
+         0.6
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      40,
+      0
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b2": {
+     "typ": "jezB",
+     "dily": [
+      [
+       "tvar",
+       "#d98a6a",
+       [
+        [
+         -1.7406,
+         0.12
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.7406,
+         0.12
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#c96f55",
+       [
+        [
+         -1.5,
+         -0.6
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.5,
+         -0.6
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#d8c19a",
+       [
+        [
+         -3,
+         -2.1
+        ],
+        [
+         -3,
+         0.6
+        ],
+        [
+         -1.9,
+         0.6
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.9,
+         0.6
+        ],
+        [
+         3,
+         0.6
+        ],
+        [
+         3,
+         -2.1
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         -3,
+         0.6
+        ],
+        [
+         -1.9,
+         0.6
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         1.9,
+         0.6
+        ],
+        [
+         3,
+         0.6
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      40,
+      0
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b3": {
+     "typ": "cara",
+     "body": [
+      [
+       38.17,
+       0.4
+      ],
+      [
+       41.83,
+       0.4
+      ]
+     ],
+     "barva": "#5ab8ff",
+     "tl": 0.05,
+     "hladka": 0,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "c1": {
+     "typ": "jezC",
+     "dily": [
+      [
+       "tvar",
+       "#8fd3ff",
+       [
+        [
+         -1.833,
+         0.4
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.833,
+         0.4
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#4f8fe0",
+       [
+        [
+         -1.5,
+         -0.6
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.5,
+         -0.6
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -1.1,
+       -0.8,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.7,
+       -1.1,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.35,
+       -0.8,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       -1.2,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.35,
+       -0.9,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.7,
+       -1.2,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       1.05,
+       -0.85,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.9,
+       -1.35,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.1,
+       -0.75,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.9,
+       -1.35,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.3,
+       -1.35,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.45,
+       -1.38,
+       0.05
+      ],
+      [
+       "tvar",
+       "#d8c19a",
+       [
+        [
+         -3,
+         -2.1
+        ],
+        [
+         -3,
+         0.6
+        ],
+        [
+         -1.9,
+         0.6
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.9,
+         0.6
+        ],
+        [
+         3,
+         0.6
+        ],
+        [
+         3,
+         -2.1
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         -3,
+         0.6
+        ],
+        [
+         -1.9,
+         0.6
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         1.9,
+         0.6
+        ],
+        [
+         3,
+         0.6
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      58.9,
+      0
+     ],
+     "m": 0.92,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "c2": {
+     "typ": "plynz",
+     "dily": [
+      [
+       "cara",
+       "#5ab8ff",
+       [
+        [
+         -0.5,
+         -2.05
+        ],
+        [
+         -0.42,
+         -1.9
+        ],
+        [
+         -0.56,
+         -1.75
+        ],
+        [
+         -0.5,
+         -1.6
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#5ab8ff",
+       [
+        [
+         0,
+         -2.05
+        ],
+        [
+         0.08,
+         -1.9
+        ],
+        [
+         -0.06,
+         -1.75
+        ],
+        [
+         0,
+         -1.6
+        ]
+       ],
+       0.06
+      ],
+      [
+       "cara",
+       "#5ab8ff",
+       [
+        [
+         0.5,
+         -2.05
+        ],
+        [
+         0.58,
+         -1.9
+        ],
+        [
+         0.44,
+         -1.75
+        ],
+        [
+         0.5,
+         -1.6
+        ]
+       ],
+       0.06
+      ]
+     ],
+     "pos": [
+      58.9,
+      0
+     ],
+     "m": 0.92,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 1
+    },
+    "c3": {
+     "typ": "lahA",
+     "dily": [
+      [
+       "tvar",
+       "#dff2e4",
+       [
+        [
+         -0.42,
+         -1.2
+        ],
+        [
+         -0.42,
+         0.25
+        ],
+        [
+         -0.17,
+         0.72
+        ],
+        [
+         -0.17,
+         1.02
+        ],
+        [
+         0.17,
+         1.02
+        ],
+        [
+         0.17,
+         0.72
+        ],
+        [
+         0.42,
+         0.25
+        ],
+        [
+         0.42,
+         -1.2
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#bfe3f7",
+       [
+        [
+         -0.38,
+         -1.16
+        ],
+        [
+         -0.38,
+         0.2
+        ],
+        [
+         0.38,
+         0.2
+        ],
+        [
+         0.38,
+         -1.16
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#ff4a5f",
+       -0.22,
+       1.0,
+       0.44,
+       0.22,
+       0.04
+      ]
+     ],
+     "pos": [
+      62.4,
+      -0.35
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "d1": {
+     "typ": "jezC",
+     "dily": [
+      [
+       "tvar",
+       "#8fd3ff",
+       [
+        [
+         -1.833,
+         0.4
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.833,
+         0.4
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#4f8fe0",
+       [
+        [
+         -1.5,
+         -0.6
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.5,
+         -0.6
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -1.1,
+       -0.8,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.7,
+       -1.1,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.35,
+       -0.8,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       -1.2,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.35,
+       -0.9,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.7,
+       -1.2,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       1.05,
+       -0.85,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.9,
+       -1.35,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.1,
+       -0.75,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.9,
+       -1.35,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.3,
+       -1.35,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.45,
+       -1.38,
+       0.05
+      ],
+      [
+       "tvar",
+       "#d8c19a",
+       [
+        [
+         -3,
+         -2.1
+        ],
+        [
+         -3,
+         0.6
+        ],
+        [
+         -1.9,
+         0.6
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.9,
+         0.6
+        ],
+        [
+         3,
+         0.6
+        ],
+        [
+         3,
+         -2.1
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         -3,
+         0.6
+        ],
+        [
+         -1.9,
+         0.6
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         1.9,
+         0.6
+        ],
+        [
+         3,
+         0.6
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      80,
+      -0.25
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "d2": {
+     "typ": "fontA",
+     "dily": [
+      [
+       "hladky",
+       "#d8efff",
+       [
+        [
+         -0.25,
+         -0.9
+        ],
+        [
+         -0.35,
+         0.2
+        ],
+        [
+         -0.95,
+         0.9
+        ],
+        [
+         -0.8,
+         1.35
+        ],
+        [
+         -0.3,
+         1.25
+        ],
+        [
+         0,
+         1.6
+        ],
+        [
+         0.35,
+         1.25
+        ],
+        [
+         0.85,
+         1.35
+        ],
+        [
+         0.95,
+         0.9
+        ],
+        [
+         0.35,
+         0.2
+        ],
+        [
+         0.25,
+         -0.9
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.5,
+       1.05,
+       0.07
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       1.25,
+       0.07
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.5,
+       1.0,
+       0.07
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.05,
+       0.6,
+       0.07
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.1,
+       0.1,
+       0.07
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.08,
+       -0.4,
+       0.07
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.25,
+       0.85,
+       0.07
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.25,
+       0.9,
+       0.07
+      ]
+     ],
+     "pos": [
+      80,
+      -0.05
+     ],
+     "m": 1.15,
+     "videt": 0,
+     "vrstva": 3,
+     "vznaseni": 0.04
+    },
+    "e1": {
+     "typ": "kraja",
+     "dily": [
+      [
+       "tvar",
+       "#d98a6a",
+       [
+        [
+         -2.56,
+         0.33
+        ],
+        [
+         -2.3,
+         -0.6
+        ],
+        [
+         -1.5,
+         -0.6
+        ],
+        [
+         -1.135,
+         0.33
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#c96f55",
+       [
+        [
+         -2.41,
+         -0.15
+        ],
+        [
+         -2.3,
+         -0.6
+        ],
+        [
+         -1.5,
+         -0.6
+        ],
+        [
+         -1.34,
+         -0.15
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#d8c19a",
+       [
+        [
+         -3.5,
+         -1.9
+        ],
+        [
+         -3.5,
+         0.9
+        ],
+        [
+         -2.7,
+         1.0
+        ],
+        [
+         -2.3,
+         -0.6
+        ],
+        [
+         -1.5,
+         -0.6
+        ],
+        [
+         -1.1,
+         0.55
+        ],
+        [
+         0.5,
+         -1.0
+        ],
+        [
+         1.8,
+         -1.0
+        ],
+        [
+         2.25,
+         0.5
+        ],
+        [
+         3.5,
+         0.55
+        ],
+        [
+         3.5,
+         -1.9
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         -3.5,
+         0.9
+        ],
+        [
+         -2.7,
+         1.0
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         -1.1,
+         0.55
+        ],
+        [
+         0.5,
+         -1.0
+        ],
+        [
+         1.8,
+         -1.0
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         2.25,
+         0.5
+        ],
+        [
+         3.5,
+         0.55
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      100,
+      0
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "e2": {
+     "typ": "chys",
+     "dily": [
+      [
+       "obdelnik",
+       "#e6b98a",
+       -0.42,
+       0,
+       0.84,
+       0.55,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#7a4a2c",
+       -0.11,
+       0,
+       0.22,
+       0.36,
+       0.02
+      ],
+      [
+       "tvar",
+       "#e8c65a",
+       [
+        [
+         -0.62,
+         0.5
+        ],
+        [
+         0,
+         1.02
+        ],
+        [
+         0.62,
+         0.5
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      100.8,
+      -1.0
+     ],
+     "m": 0.8,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "e3": {
+     "typ": "chys",
+     "dily": [
+      [
+       "obdelnik",
+       "#e6b98a",
+       -0.42,
+       0,
+       0.84,
+       0.55,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#7a4a2c",
+       -0.11,
+       0,
+       0.22,
+       0.36,
+       0.02
+      ],
+      [
+       "tvar",
+       "#e8c65a",
+       [
+        [
+         -0.62,
+         0.5
+        ],
+        [
+         0,
+         1.02
+        ],
+        [
+         0.62,
+         0.5
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      101.42,
+      -1.0
+     ],
+     "m": 0.72,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "e4": {
+     "typ": "chys",
+     "dily": [
+      [
+       "obdelnik",
+       "#e6b98a",
+       -0.42,
+       0,
+       0.84,
+       0.55,
+       0.03
+      ],
+      [
+       "obdelnik",
+       "#7a4a2c",
+       -0.11,
+       0,
+       0.22,
+       0.36,
+       0.02
+      ],
+      [
+       "tvar",
+       "#e8c65a",
+       [
+        [
+         -0.62,
+         0.5
+        ],
+        [
+         0,
+         1.02
+        ],
+        [
+         0.62,
+         0.5
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      103.0,
+      0.52
+     ],
+     "m": 0.72,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "e5": {
+     "typ": "mrakp",
+     "dily": [
+      [
+       "hladky",
+       "#d9cdf2",
+       [
+        [
+         -2.45,
+         0.5
+        ],
+        [
+         -2.2,
+         1.25
+        ],
+        [
+         -1.6,
+         1.45
+        ],
+        [
+         -1.05,
+         1.05
+        ],
+        [
+         -0.2,
+         0.15
+        ],
+        [
+         0.6,
+         -0.3
+        ],
+        [
+         1.3,
+         -0.25
+        ],
+        [
+         1.86,
+         -0.35
+        ],
+        [
+         1.75,
+         -0.95
+        ],
+        [
+         0.55,
+         -0.95
+        ],
+        [
+         -0.4,
+         -0.1
+        ],
+        [
+         -1.05,
+         0.58
+        ],
+        [
+         -1.2,
+         0.5
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      100,
+      0
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "e6": {
+     "typ": "clovek",
+     "pos": [
+      102.5,
+      0.5
+     ],
+     "m": 0.78,
+     "barva": "#5ab8ff",
+     "videt": 0,
+     "vrstva": 3
+    },
+    "e7": {
+     "typ": "sipka",
+     "od": [
+      98.95,
+      1.0
+     ],
+     "do": [
+      100.25,
+      -0.2
+     ],
+     "tl": 0.1,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 4
+    },
+    "f1": {
+     "typ": "jezC",
+     "dily": [
+      [
+       "tvar",
+       "#8fd3ff",
+       [
+        [
+         -1.833,
+         0.4
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.833,
+         0.4
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#4f8fe0",
+       [
+        [
+         -1.5,
+         -0.6
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.5,
+         -0.6
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -1.1,
+       -0.8,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.7,
+       -1.1,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.35,
+       -0.8,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       -1.2,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.35,
+       -0.9,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.7,
+       -1.2,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       1.05,
+       -0.85,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.9,
+       -1.35,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.1,
+       -0.75,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.9,
+       -1.35,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.3,
+       -1.35,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.45,
+       -1.38,
+       0.05
+      ],
+      [
+       "tvar",
+       "#d8c19a",
+       [
+        [
+         -3,
+         -2.1
+        ],
+        [
+         -3,
+         0.6
+        ],
+        [
+         -1.9,
+         0.6
+        ],
+        [
+         -1.2,
+         -1.5
+        ],
+        [
+         1.2,
+         -1.5
+        ],
+        [
+         1.9,
+         0.6
+        ],
+        [
+         3,
+         0.6
+        ],
+        [
+         3,
+         -2.1
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         -3,
+         0.6
+        ],
+        [
+         -1.9,
+         0.6
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#6fb36a",
+       [
+        [
+         1.9,
+         0.6
+        ],
+        [
+         3,
+         0.6
+        ]
+       ],
+       0.09
+      ]
+     ],
+     "pos": [
+      120,
+      -0.35
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "f2": {
+     "typ": "trub",
+     "dily": [
+      [
+       "obdelnik",
+       "#8a94b8",
+       -0.07,
+       -1.75,
+       0.14,
+       1.75,
+       0.02
+      ]
+     ],
+     "pos": [
+      120,
+      0.05
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 4
+    },
+    "f3": {
+     "typ": "vorx",
+     "dily": [
+      [
+       "obdelnik",
+       "#b98a5e",
+       -0.45,
+       -0.08,
+       0.9,
+       0.18,
+       0.03
+      ]
+     ],
+     "pos": [
+      120,
+      0.08
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 5
+    },
+    "f4": {
+     "typ": "gejz",
+     "dily": [
+      [
+       "cara",
+       "#8fd3ff",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         -0.02,
+         0.9
+        ],
+        [
+         -0.036,
+         1.054
+        ],
+        [
+         -0.081,
+         1.189
+        ],
+        [
+         -0.15,
+         1.29
+        ],
+        [
+         -0.235,
+         1.343
+        ],
+        [
+         -0.325,
+         1.343
+        ],
+        [
+         -0.41,
+         1.29
+        ],
+        [
+         -0.479,
+         1.189
+        ],
+        [
+         -0.524,
+         1.054
+        ],
+        [
+         -0.54,
+         0.9
+        ],
+        [
+         -0.58,
+         0.45
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8fd3ff",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0.02,
+         0.9
+        ],
+        [
+         0.036,
+         1.054
+        ],
+        [
+         0.081,
+         1.189
+        ],
+        [
+         0.15,
+         1.29
+        ],
+        [
+         0.235,
+         1.343
+        ],
+        [
+         0.325,
+         1.343
+        ],
+        [
+         0.41,
+         1.29
+        ],
+        [
+         0.479,
+         1.189
+        ],
+        [
+         0.524,
+         1.054
+        ],
+        [
+         0.54,
+         0.9
+        ],
+        [
+         0.58,
+         0.45
+        ]
+       ],
+       0.09
+      ],
+      [
+       "cara",
+       "#8fd3ff",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1.5
+        ]
+       ],
+       0.12
+      ],
+      [
+       "kruh",
+       "#8fd3ff",
+       -0.75,
+       0.3,
+       0.05
+      ],
+      [
+       "kruh",
+       "#8fd3ff",
+       0.75,
+       0.3,
+       0.05
+      ],
+      [
+       "kruh",
+       "#8fd3ff",
+       -0.3,
+       1.55,
+       0.05
+      ],
+      [
+       "kruh",
+       "#8fd3ff",
+       0.25,
+       1.6,
+       0.05
+      ]
+     ],
+     "pos": [
+      120,
+      0.15
+     ],
+     "m": 1.05,
+     "videt": 0,
+     "vrstva": 4,
+     "vznaseni": 0.04
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0.1,
+     -0.1,
+     6.8,
+     4.2
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "a5": {
+       "kolebani": 1
+      }
+     },
+     "kamera": [
+      0.1,
+      -0.15,
+      6.9,
+      4.4
+     ]
+    },
+    {
+     "zmeny": {
+      "a1": {
+       "videt": 0
+      },
+      "a2": {
+       "videt": 0
+      },
+      "a3": {
+       "videt": 0
+      },
+      "a4": {
+       "videt": 0
+      },
+      "a5": {
+       "videt": 0
+      },
+      "a6": {
+       "videt": 0
+      },
+      "a7": {
+       "videt": 0
+      },
+      "b1": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Ukaž ráno po katastrofě",
+       "en": "Show the morning after"
+      },
+      "zmeny": {
+       "b1": {
+        "videt": 0
+       },
+       "b2": {
+        "videt": 1
+       },
+       "b3": {
+        "videt": 1
+       }
+      },
+      "tempo": 1.6
+     },
+     "kamera": [
+      40,
+      -0.6,
+      6.3,
+      4.4
+     ]
+    },
+    {
+     "zmeny": {
+      "b1": {
+       "videt": 0
+      },
+      "b2": {
+       "videt": 0
+      },
+      "b3": {
+       "videt": 0
+      },
+      "c1": {
+       "videt": 1
+      },
+      "c2": {
+       "videt": 1
+      },
+      "c3": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      60,
+      -0.55,
+      7.2,
+      4.6
+     ]
+    },
+    {
+     "zmeny": {
+      "c1": {
+       "videt": 0
+      },
+      "c2": {
+       "videt": 0
+      },
+      "c3": {
+       "videt": 0
+      },
+      "d1": {
+       "videt": 1
+      }
+     },
+     "hybatko": {
+      "co": {
+       "cs": "Otevři jezero",
+       "en": "Open the lake"
+      },
+      "zmeny": {
+       "d2": {
+        "videt": 1
+       }
+      },
+      "tempo": 1.6
+     },
+     "kamera": [
+      80,
+      -0.2,
+      6.3,
+      4.9
+     ]
+    },
+    {
+     "zmeny": {
+      "d1": {
+       "videt": 0
+      },
+      "d2": {
+       "videt": 0
+      },
+      "e1": {
+       "videt": 1
+      },
+      "e2": {
+       "videt": 1
+      },
+      "e3": {
+       "videt": 1
+      },
+      "e4": {
+       "videt": 1
+      },
+      "e5": {
+       "videt": 1
+      },
+      "e6": {
+       "videt": 1
+      },
+      "e7": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      100.1,
+      -0.15,
+      6.9,
+      4.4
+     ]
+    },
+    {
+     "zmeny": {
+      "e1": {
+       "videt": 0
+      },
+      "e2": {
+       "videt": 0
+      },
+      "e3": {
+       "videt": 0
+      },
+      "e4": {
+       "videt": 0
+      },
+      "e5": {
+       "videt": 0
+      },
+      "e6": {
+       "videt": 0
+      },
+      "e7": {
+       "videt": 0
+      },
+      "f1": {
+       "videt": 1
+      },
+      "f2": {
+       "videt": 1
+      },
+      "f3": {
+       "videt": 1
+      },
+      "f4": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      120,
+      -0.35,
+      6.3,
+      4.6
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "jezero",
+      "en": "lake"
+     },
+     "u": [
+      -1.9,
+      -1.35
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "vesnice",
+      "en": "village"
+     },
+     "u": [
+      1.0,
+      -1.5
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "dům na srázu",
+      "en": "house on the cliff"
+     },
+     "u": [
+      2.72,
+      -1.02
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "hladina klesla asi o metr",
+      "en": "the lake dropped about a metre"
+     },
+     "u": [
+      40,
+      -1.95
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "plyn ze sopky",
+      "en": "gas from the volcano"
+     },
+     "u": [
+      58.9,
+      -2.3
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "zavřená limonáda",
+      "en": "closed fizzy drink"
+     },
+     "u": [
+      62.4,
+      -2.3
+     ],
+     "od": 2,
+     "do": 2
+    },
+    {
+     "text": {
+      "cs": "voda stoupá, bublinky rostou",
+      "en": "water rises, bubbles grow"
+     },
+     "u": [
+      80,
+      -2.05
+     ],
+     "od": 3,
+     "do": 3
+    },
+    {
+     "text": {
+      "cs": "plyn stéká jako voda",
+      "en": "gas flows like water"
+     },
+     "u": [
+      100.9,
+      -1.45
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "ve skutečnosti není vidět",
+      "en": "in reality it is invisible"
+     },
+     "u": [
+      100.65,
+      1.72
+     ],
+     "od": 4,
+     "do": 4
+    },
+    {
+     "text": {
+      "cs": "trubka dlouhá 200 metrů",
+      "en": "a pipe 200 metres long"
+     },
+     "u": [
+      120,
+      -2.15
+     ],
+     "od": 5,
+     "do": 5
+    }
+   ]
+  },
+  "kroky": [
+   {
+    "popis": {
+     "cs": "Ten muž se jmenoval Ephriam Che. Přežil, protože měl dům vysoko na srázu nad jezerem Nyos. Dole v údolí zemřel skoro každý. Nikde ale nebyly stopy boje ani ohně. Lidé leželi tam, kde zrovna večer byli. To je první stopa: záleželo na tom, jak vysoko kdo bydlel.",
+     "en": "The man was called Ephriam Che. He survived because his house stood high on a cliff above Lake Nyos. Down in the valley almost everyone had died. But there was no sign of a fight or a fire. People lay where they had been that evening. That is the first clue: it mattered how high up you lived."
+    },
+    "lenoch": {
+     "cs": "Kdo bydlel vysoko, většinou přežil. Dole v údolí zemřel skoro každý.",
+     "en": "Those living high up mostly survived. Almost everyone in the valley died."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Druhá stopa byla v jezeře. Večer předtím bylo modré. Ráno mělo barvu rzi a vody v něm bylo asi o metr méně. Rezavá voda bývala dole u dna. Něco ji tedy v noci zvedlo až nahoru a z jezera přitom něco uteklo.",
+     "en": "The second clue was in the lake. The evening before it had been blue. In the morning it was the colour of rust, and the water was about a metre lower. Rusty water belonged down at the bottom. So something had lifted it to the top in the night, and something had escaped from the lake."
+    },
+    "lenoch": {
+     "cs": "Modré jezero ráno zrezlo a ubylo v něm vody.",
+     "en": "By morning the blue lake had turned rusty and lost some of its water."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Jezero leží v kráteru staré sopky. Z hlubin pod ním pomalu prosakuje oxid uhličitý, tedy plyn, který dělá bublinky v limonádě. Rozpouštěl se ve vodě u dna. Nahoru nemohl, protože ho tam držela tíha dvou set metrů vody. Fungovala jako víčko na láhvi.",
+     "en": "The lake lies in the crater of an old volcano. From deep below, carbon dioxide slowly seeps in. That is the gas that makes bubbles in fizzy drinks. It dissolved in the water near the bottom. It could not get out, because the weight of two hundred metres of water held it there, like the cap on a bottle."
+    },
+    "lenoch": {
+     "cs": "Plyn ze sopky se schovával u dna. Voda nad ním byla jako víčko.",
+     "en": "Volcanic gas hid at the bottom. The water above was like a cap."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Ten večer něco pohnulo vodou u dna a kus jí vystoupal výš. Tam už na ni netlačilo tolik vody, a tak v ní vznikly bublinky. Bublinky vodu nadlehčily, ta stoupala rychleji a táhla za sebou další. Jezero vystříklo jako limonáda, když prudce otevřeš láhev.",
+     "en": "That evening something stirred the water at the bottom, and some of it rose. Higher up there was less water pressing on it, so bubbles formed. The bubbles made the water lighter, so it rose faster and pulled more water after it. The lake spurted like a fizzy drink when you open the bottle too fast."
+    },
+    "lenoch": {
+     "cs": "Voda u dna se pohnula, zpěnila se a jezero vystříklo jako limonáda.",
+     "en": "The deep water moved, foamed up and spurted like a fizzy drink."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Oxid uhličitý je asi jedenapůlkrát těžší než vzduch. Neodletěl proto k nebi, ale stékal po svahu do údolí jako voda. Vrstva byla vysoká asi padesát metrů a dostala se přes dvacet kilometrů daleko. Vytlačila vzduch, takže dole nebylo co dýchat. Lidem, zvířatům ani mouchám.",
+     "en": "Carbon dioxide is about one and a half times heavier than air. So it did not fly up into the sky but flowed down the slope into the valley like water. The layer was about fifty metres deep and travelled over twenty kilometres. It pushed the air away, so down there nothing was left to breathe. Not for people, animals or flies."
+    },
+    "lenoch": {
+     "cs": "Plyn je těžší než vzduch. Stekl do údolí a vzduch vytlačil.",
+     "en": "The gas is heavier than air. It filled the valley instead of air."
+    }
+   },
+   {
+    "popis": {
+     "cs": "Plyn se do jezera vracel, a tak hrozilo, že se to zopakuje. V roce 2001 proto inženýři spustili ke dnu trubku. Voda jí od té doby stoupá a na hladině z ní tryská vysoký gejzír. Plyn uniká pomalu, po troškách, a vítr ho rozfouká. Dokud trubka funguje, jezero takovou zásobu nenastřádá.",
+     "en": "The gas kept coming back into the lake, so it could have happened again. In 2001 engineers lowered a pipe to the bottom. Since then water has been rising through it, and a tall fountain shoots from the surface. The gas escapes slowly, little by little, and the wind blows it away. As long as the pipe works, the lake cannot save up such a store."
+    },
+    "lenoch": {
+     "cs": "Od roku 2001 pouští trubka plyn ven po troškách.",
+     "en": "Since 2001 a pipe has been letting the gas out little by little."
+    }
+   }
+  ]
+ },
+ "text": [
+  {
+   "h": {
+    "cs": "Podobné jezero varovalo o dva roky dřív",
+    "en": "A similar lake gave a warning two years earlier"
+   },
+   "p": [
+    {
+     "cs": "Nyos nebyl první. V srpnu 1984 zemřelo u jezera Monoun, také v Kamerunu, 37 lidí. Nikdy předtím nikdo nic takového nepopsal, a tak se dlouho nevědělo, co je zabilo. Teprve po Nyosu do sebe obě záhady zapadly. Jiné takové výbuchy jezer zapsané nemáme.",
+     "en": "Nyos was not the first. In August 1984, 37 people died near Lake Monoun, also in Cameroon. Nobody had ever described anything like it, so for a long time it was not clear what had killed them. Only after Nyos did the two mysteries fit together. No other exploding lakes are on record."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.8,
+     3.0
+    ],
+    "prvky": {
+     "a": {
+      "typ": "mj",
+      "dily": [
+       [
+        "tvar",
+        "#8fd3ff",
+        [
+         [
+          -0.9,
+          0.25
+         ],
+         [
+          -0.6,
+          -0.45
+         ],
+         [
+          0.6,
+          -0.45
+         ],
+         [
+          0.9,
+          0.25
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#4f8fe0",
+        [
+         [
+          -0.73,
+          -0.12
+         ],
+         [
+          -0.6,
+          -0.45
+         ],
+         [
+          0.6,
+          -0.45
+         ],
+         [
+          0.73,
+          -0.12
+         ]
+        ]
+       ]
+      ],
+      "pos": [
+       -1.7,
+       -0.1
+      ],
+      "m": 1.35,
+      "videt": 1,
+      "vrstva": 3
+     },
+     "b": {
+      "typ": "mj",
+      "dily": [
+       [
+        "tvar",
+        "#8fd3ff",
+        [
+         [
+          -0.9,
+          0.25
+         ],
+         [
+          -0.6,
+          -0.45
+         ],
+         [
+          0.6,
+          -0.45
+         ],
+         [
+          0.9,
+          0.25
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#4f8fe0",
+        [
+         [
+          -0.73,
+          -0.12
+         ],
+         [
+          -0.6,
+          -0.45
+         ],
+         [
+          0.6,
+          -0.45
+         ],
+         [
+          0.73,
+          -0.12
+         ]
+        ]
+       ]
+      ],
+      "pos": [
+       1.7,
+       -0.1
+      ],
+      "m": 1.35,
+      "videt": 1,
+      "vrstva": 3
+     },
+     "s": {
+      "typ": "sipka",
+      "od": [
+       -0.4,
+       0.0
+      ],
+      "do": [
+       0.4,
+       0.0
+      ],
+      "tl": 0.1,
+      "barva": "#5ab8ff",
+      "videt": 1,
+      "vrstva": 4
+     }
+    },
+    "popisky": [
+     {
+      "text": {
+       "cs": "jezero Monoun, 1984",
+       "en": "Lake Monoun, 1984"
+      },
+      "u": [
+       -1.7,
+       0.75
+      ]
+     },
+     {
+      "text": {
+       "cs": "jezero Nyos, 1986",
+       "en": "Lake Nyos, 1986"
+      },
+      "u": [
+       1.7,
+       0.75
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": {
+    "cs": "Hádka, kterou rozhodlo samo jezero",
+    "en": "An argument settled by the lake itself"
+   },
+   "p": [
+    {
+     "cs": "Vědci se zpočátku přeli. Jedni říkali, že pod jezerem vybuchla sopka. Druzí tvrdili, že plyn byl celou dobu rozpuštěný ve vodě. Kdo měl pravdu, se ukázalo v dalších letech. U dna zase přibýval plyn, tiše a bez jediného výbuchu. Přesně to by voda v roli skladiště dělala.",
+     "en": "At first scientists argued. Some said that a volcano had erupted under the lake. Others claimed that the gas had been dissolved in the water all along. The following years showed who was right. Gas was building up at the bottom again, quietly and without any eruption. That is exactly what you would expect if the water was the store."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.8,
+     3.2
+    ],
+    "prvky": {
+     "a": {
+      "typ": "sopk",
+      "dily": [
+       [
+        "tvar",
+        "#b98a5e",
+        [
+         [
+          -1.0,
+          -0.7
+         ],
+         [
+          -0.28,
+          0.55
+         ],
+         [
+          0.28,
+          0.55
+         ],
+         [
+          1.0,
+          -0.7
+         ]
+        ]
+       ],
+       [
+        "hladky",
+        "#ff4a5f",
+        [
+         [
+          -0.28,
+          0.55
+         ],
+         [
+          -0.1,
+          0.38
+         ],
+         [
+          0,
+          0.2
+         ],
+         [
+          0.12,
+          0.4
+         ],
+         [
+          0.28,
+          0.55
+         ],
+         [
+          0.1,
+          0.95
+         ],
+         [
+          -0.05,
+          0.75
+         ],
+         [
+          -0.2,
+          1.0
+         ]
+        ]
+       ]
+      ],
+      "pos": [
+       -1.8,
+       -0.1
+      ],
+      "m": 1.15,
+      "videt": 1,
+      "vrstva": 3
+     },
+     "q": {
+      "typ": "otaz",
+      "dily": [
+       [
+        "cara",
+        "#ff4a5f",
+        [
+         [
+          -0.24,
+          0.25
+         ],
+         [
+          -0.12,
+          0.45
+         ],
+         [
+          0.12,
+          0.46
+         ],
+         [
+          0.25,
+          0.28
+         ],
+         [
+          0.18,
+          0.08
+         ],
+         [
+          0.02,
+          -0.05
+         ],
+         [
+          0,
+          -0.2
+         ]
+        ],
+        0.13
+       ],
+       [
+        "kruh",
+        "#ff4a5f",
+        0,
+        -0.42,
+        0.09
+       ]
+      ],
+      "pos": [
+       0,
+       0
+      ],
+      "m": 1.0,
+      "videt": 1,
+      "vrstva": 3,
+      "kolebani": 4
+     },
+     "b": {
+      "typ": "lahB",
+      "dily": [
+       [
+        "tvar",
+        "#dff2e4",
+        [
+         [
+          -0.42,
+          -1.2
+         ],
+         [
+          -0.42,
+          0.25
+         ],
+         [
+          -0.17,
+          0.72
+         ],
+         [
+          -0.17,
+          1.02
+         ],
+         [
+          0.17,
+          1.02
+         ],
+         [
+          0.17,
+          0.72
+         ],
+         [
+          0.42,
+          0.25
+         ],
+         [
+          0.42,
+          -1.2
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#bfe3f7",
+        [
+         [
+          -0.38,
+          -1.16
+         ],
+         [
+          -0.38,
+          0.2
+         ],
+         [
+          0.38,
+          0.2
+         ],
+         [
+          0.38,
+          -1.16
+         ]
+        ]
+       ],
+       [
+        "kruh",
+        "#ffffff",
+        -0.2,
+        -0.9,
+        0.05
+       ],
+       [
+        "kruh",
+        "#ffffff",
+        0.1,
+        -0.7,
+        0.06
+       ],
+       [
+        "kruh",
+        "#ffffff",
+        -0.05,
+        -0.35,
+        0.07
+       ],
+       [
+        "kruh",
+        "#ffffff",
+        0.22,
+        -0.1,
+        0.06
+       ],
+       [
+        "kruh",
+        "#ffffff",
+        -0.22,
+        -0.05,
+        0.07
+       ],
+       [
+        "kruh",
+        "#ffffff",
+        0.05,
+        0.12,
+        0.06
+       ],
+       [
+        "kruh",
+        "#ffffff",
+        0.2,
+        -0.95,
+        0.05
+       ]
+      ],
+      "pos": [
+       1.8,
+       -0.05
+      ],
+      "m": 1.0,
+      "videt": 1,
+      "vrstva": 3
+     }
+    },
+    "popisky": []
+   }
+  },
+  {
+   "h": {
+    "cs": "Třetí jezero vyrábí elektřinu",
+    "en": "The third lake makes electricity"
+   },
+   "p": [
+    {
+     "cs": "Stejně nabité je ještě jezero Kivu mezi Rwandou a Kongem. Je mnohem větší a kolem něj žijí asi dva miliony lidí. Kromě oxidu uhličitého má u dna i metan, plyn, který se dá spálit. Rwanda ho proto čerpá a vyrábí z něj elektřinu. Firma doufá, že tím zároveň zmenší nebezpečí.",
+     "en": "Lake Kivu, between Rwanda and Congo, is loaded in the same way. It is far bigger, and about two million people live around it. Besides carbon dioxide it holds methane near the bottom, a gas that burns. So Rwanda pumps it out and makes electricity from it. The company hopes this also makes the lake less dangerous."
+    }
+   ],
+   "obr": {
+    "kamera": [
+     0,
+     0,
+     6.8,
+     3.0
+    ],
+    "prvky": {
+     "a": {
+      "typ": "mj",
+      "dily": [
+       [
+        "tvar",
+        "#8fd3ff",
+        [
+         [
+          -0.9,
+          0.25
+         ],
+         [
+          -0.6,
+          -0.45
+         ],
+         [
+          0.6,
+          -0.45
+         ],
+         [
+          0.9,
+          0.25
+         ]
+        ]
+       ],
+       [
+        "tvar",
+        "#4f8fe0",
+        [
+         [
+          -0.73,
+          -0.12
+         ],
+         [
+          -0.6,
+          -0.45
+         ],
+         [
+          0.6,
+          -0.45
+         ],
+         [
+          0.73,
+          -0.12
+         ]
+        ]
+       ]
+      ],
+      "pos": [
+       -1.7,
+       -0.2
+      ],
+      "m": 1.5,
+      "videt": 1,
+      "vrstva": 3
+     },
+     "s": {
+      "typ": "sipka",
+      "od": [
+       -0.1,
+       0
+      ],
+      "do": [
+       0.9,
+       0
+      ],
+      "tl": 0.12,
+      "barva": "#5ab8ff",
+      "videt": 1,
+      "vrstva": 4
+     },
+     "z": {
+      "typ": "zarov",
+      "dily": [
+       [
+        "kruh",
+        "#ffd21f",
+        0,
+        0.15,
+        0.55
+       ],
+       [
+        "obdelnik",
+        "#8a94b8",
+        -0.24,
+        -0.68,
+        0.48,
+        0.34,
+        0.05
+       ],
+       [
+        "cara",
+        "#ff9d3c",
+        [
+         [
+          -0.18,
+          0.0
+         ],
+         [
+          -0.08,
+          0.25
+         ],
+         [
+          0.08,
+          0.0
+         ],
+         [
+          0.18,
+          0.25
+         ]
+        ],
+        0.06
+       ]
+      ],
+      "pos": [
+       2.0,
+       0
+      ],
+      "m": 1.35,
+      "videt": 1,
+      "vrstva": 3
+     }
+    },
+    "popisky": []
+   }
+  }
+ ],
+ "priklad": {
+  "h": {
+   "cs": "Stejný plyn si hlídají vinaři",
+   "en": "Winemakers watch out for the same gas"
+  },
+  "p": [
+   {
+    "cs": "Nemusíš jezdit do Afriky. Oxid uhličitý vzniká i ve sklepě, když kvasí víno. Není vidět ani cítit a drží se dole u podlahy. Proto se do takového sklepa nechodí, dokud se pořádně nevyvětrá. Slovinská policie radí vinařům starý trik: zapálit svíčku. Když rychle zhasne, okamžitě pryč a větrat. Nikdy to nezkoušej a do sklepa s kvasícím vínem sám nelez.",
+    "en": "You do not have to travel to Africa. Carbon dioxide also forms in a cellar when wine ferments. You can neither see nor smell it, and it stays low near the floor. So nobody should enter such a cellar until it has been well aired. The Slovenian police give winemakers an old tip: light a candle. If it quickly goes out, leave at once and air the place. Never try this, and never go into a cellar with fermenting wine on your own."
+   }
+  ],
+  "obr": {
+   "kamera": [
+    0,
+    0,
+    6.8,
+    3.2
+   ],
+   "prvky": {
+    "z": {
+     "typ": "mnohouhelnik",
+     "body": [
+      [
+       -5,
+       -7.2
+      ],
+      [
+       -5,
+       -1.2
+      ],
+      [
+       5,
+       -1.2
+      ],
+      [
+       5,
+       -7.2
+      ]
+     ],
+     "barva": "#b4dfa8",
+     "rovne": 1,
+     "videt": 1,
+     "vrstva": 0.5
+    },
+    "a": {
+     "typ": "sud",
+     "dily": [
+      [
+       "hladky",
+       "#b98a5e",
+       [
+        [
+         -0.5,
+         -0.7
+        ],
+        [
+         -0.62,
+         0
+        ],
+        [
+         -0.5,
+         0.7
+        ],
+        [
+         0.5,
+         0.7
+        ],
+        [
+         0.62,
+         0
+        ],
+        [
+         0.5,
+         -0.7
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6b4a2c",
+       [
+        [
+         -0.57,
+         0.38
+        ],
+        [
+         0.57,
+         0.38
+        ]
+       ],
+       0.08
+      ],
+      [
+       "cara",
+       "#6b4a2c",
+       [
+        [
+         -0.57,
+         -0.38
+        ],
+        [
+         0.57,
+         -0.38
+        ]
+       ],
+       0.08
+      ]
+     ],
+     "pos": [
+      -2.3,
+      -0.38
+     ],
+     "m": 1.15,
+     "videt": 1,
+     "vrstva": 3
+    },
+    "b": {
+     "typ": "sud",
+     "dily": [
+      [
+       "hladky",
+       "#b98a5e",
+       [
+        [
+         -0.5,
+         -0.7
+        ],
+        [
+         -0.62,
+         0
+        ],
+        [
+         -0.5,
+         0.7
+        ],
+        [
+         0.5,
+         0.7
+        ],
+        [
+         0.62,
+         0
+        ],
+        [
+         0.5,
+         -0.7
+        ]
+       ]
+      ],
+      [
+       "cara",
+       "#6b4a2c",
+       [
+        [
+         -0.57,
+         0.38
+        ],
+        [
+         0.57,
+         0.38
+        ]
+       ],
+       0.08
+      ],
+      [
+       "cara",
+       "#6b4a2c",
+       [
+        [
+         -0.57,
+         -0.38
+        ],
+        [
+         0.57,
+         -0.38
+        ]
+       ],
+       0.08
+      ]
+     ],
+     "pos": [
+      -0.8,
+      -0.38
+     ],
+     "m": 1.15,
+     "videt": 1,
+     "vrstva": 3
+    },
+    "p": {
+     "typ": "mlha",
+     "dily": [
+      [
+       "hladky",
+       "#d9cdf2cc",
+       [
+        [
+         -2.9,
+         -0.3
+        ],
+        [
+         -1.5,
+         -0.18
+        ],
+        [
+         0,
+         -0.3
+        ],
+        [
+         1.5,
+         -0.18
+        ],
+        [
+         2.9,
+         -0.3
+        ],
+        [
+         2.9,
+         -0.95
+        ],
+        [
+         0,
+         -0.98
+        ],
+        [
+         -2.9,
+         -0.95
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      0,
+      -0.2
+     ],
+     "m": 1,
+     "videt": 1,
+     "vrstva": 4
+    },
+    "s1": {
+     "typ": "svicA",
+     "dily": [
+      [
+       "obdelnik",
+       "#fff3d0",
+       -0.13,
+       -0.5,
+       0.26,
+       0.7,
+       0.03
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0.2
+        ],
+        [
+         0,
+         0.32
+        ]
+       ],
+       0.05
+      ]
+     ],
+     "pos": [
+      0.9,
+      -0.7
+     ],
+     "m": 1.0,
+     "videt": 1,
+     "vrstva": 5
+    },
+    "s2": {
+     "typ": "svicB",
+     "dily": [
+      [
+       "obdelnik",
+       "#fff3d0",
+       -0.13,
+       -0.5,
+       0.26,
+       0.7,
+       0.03
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0.2
+        ],
+        [
+         0,
+         0.32
+        ]
+       ],
+       0.05
+      ],
+      [
+       "hladky",
+       "#ff9d3c",
+       [
+        [
+         -0.11,
+         0.34
+        ],
+        [
+         0,
+         0.72
+        ],
+        [
+         0.11,
+         0.34
+        ],
+        [
+         0,
+         0.24
+        ]
+       ]
+      ]
+     ],
+     "pos": [
+      2.3,
+      0.55
+     ],
+     "m": 1.0,
+     "videt": 1,
+     "vrstva": 5
+    },
+    "po": {
+     "typ": "polic",
+     "dily": [
+      [
+       "obdelnik",
+       "#b98a5e",
+       -0.7,
+       -0.08,
+       1.4,
+       0.16,
+       0.03
+      ]
+     ],
+     "pos": [
+      2.3,
+      -0.02
+     ],
+     "m": 1,
+     "videt": 1,
+     "vrstva": 5
+    }
+   },
+   "popisky": []
+  }
+ },
+ "pohledH": {
+  "cs": "Může takhle vybuchnout i jezero u nás?",
+  "en": "Could a lake near you do this too?"
+ },
+ "pohled": [
+  {
+   "cs": "Skoro jistě ne. Musí se sejít dvě věci naráz. Zespodu musí dlouho přitékat plyn ze sopky a voda u dna se nesmí míchat s tou nahoře. Jezera, která jsou takhle nabitá, zná věda jen tři a všechna leží v Africe: Nyos, Monoun a Kivu. Vědci po katastrofě hledali další a žádné stejně nebezpečné jsme v jejich zprávách nenašli.",
+   "en": "Almost certainly not. Two things have to come together. Gas from a volcano must flow in from below for a long time. And the bottom water must not mix with the water on top. Science knows only three lakes loaded like this, and all of them are in Africa: Nyos, Monoun and Kivu. After the disaster scientists looked for more, and we found no other equally dangerous one in their reports."
+  }
+ ],
+ "pohledObr": {
+  "kamera": [
+   0,
+   0,
+   6.8,
+   3.0
+  ],
+  "prvky": {
+   "j0": {
+    "typ": "mj",
+    "dily": [
+     [
+      "tvar",
+      "#8fd3ff",
+      [
+       [
+        -0.9,
+        0.25
+       ],
+       [
+        -0.6,
+        -0.45
+       ],
+       [
+        0.6,
+        -0.45
+       ],
+       [
+        0.9,
+        0.25
+       ]
+      ]
+     ],
+     [
+      "tvar",
+      "#4f8fe0",
+      [
+       [
+        -0.73,
+        -0.12
+       ],
+       [
+        -0.6,
+        -0.45
+       ],
+       [
+        0.6,
+        -0.45
+       ],
+       [
+        0.73,
+        -0.12
+       ]
+      ]
+     ]
+    ],
+    "pos": [
+     -2.3,
+     0
+    ],
+    "m": 0.85,
+    "videt": 1,
+    "vrstva": 3
+   },
+   "j1": {
+    "typ": "mj",
+    "dily": [
+     [
+      "tvar",
+      "#8fd3ff",
+      [
+       [
+        -0.9,
+        0.25
+       ],
+       [
+        -0.6,
+        -0.45
+       ],
+       [
+        0.6,
+        -0.45
+       ],
+       [
+        0.9,
+        0.25
+       ]
+      ]
+     ],
+     [
+      "tvar",
+      "#4f8fe0",
+      [
+       [
+        -0.73,
+        -0.12
+       ],
+       [
+        -0.6,
+        -0.45
+       ],
+       [
+        0.6,
+        -0.45
+       ],
+       [
+        0.73,
+        -0.12
+       ]
+      ]
+     ]
+    ],
+    "pos": [
+     -0.35,
+     0
+    ],
+    "m": 0.95,
+    "videt": 1,
+    "vrstva": 3
+   },
+   "j2": {
+    "typ": "mj",
+    "dily": [
+     [
+      "tvar",
+      "#8fd3ff",
+      [
+       [
+        -0.9,
+        0.25
+       ],
+       [
+        -0.6,
+        -0.45
+       ],
+       [
+        0.6,
+        -0.45
+       ],
+       [
+        0.9,
+        0.25
+       ]
+      ]
+     ],
+     [
+      "tvar",
+      "#4f8fe0",
+      [
+       [
+        -0.73,
+        -0.12
+       ],
+       [
+        -0.6,
+        -0.45
+       ],
+       [
+        0.6,
+        -0.45
+       ],
+       [
+        0.73,
+        -0.12
+       ]
+      ]
+     ]
+    ],
+    "pos": [
+     1.9,
+     0
+    ],
+    "m": 1.45,
+    "videt": 1,
+    "vrstva": 3
+   }
+  },
+  "popisky": [
+   {
+    "text": {
+     "cs": "Monoun",
+     "en": "Monoun"
+    },
+    "u": [
+     -2.3,
+     -0.85
+    ]
+   },
+   {
+    "text": {
+     "cs": "Nyos",
+     "en": "Nyos"
+    },
+    "u": [
+     -0.35,
+     -0.85
+    ]
+   },
+   {
+    "text": {
+     "cs": "Kivu, mnohem větší",
+     "en": "Kivu, far bigger"
+    },
+    "u": [
+     1.9,
+     -1.05
+    ]
+   }
+  ]
+ },
+ "hloubka": [
+  {
+   "h": {
+    "cs": "Kolik plynu unese hluboká voda",
+    "en": "How much gas deep water can hold"
+   },
+   "p": [
+    {
+     "cs": "Každých deset metrů vody přidá zhruba takový tlak, jakým na nás tlačí celé ovzduší. Dvě stě metrů hluboko je to tedy asi dvacetkrát víc. Čím větší tlak, tím víc plynu se ve vodě udrží. U dna Nyosu se ho proto vejde zhruba dvacetkrát víc než u hladiny. V roce 2001 byla voda nasycená až na 97 procent.",
+     "en": "Every ten metres of water adds roughly as much pressure as the whole atmosphere puts on us. So two hundred metres down it is about twenty times more. The greater the pressure, the more gas water can hold. That is why the bottom of Nyos has room for about twenty times more gas than the surface. In 2001 the water was up to 97 percent full."
+    }
+   ],
+   "zdroj": [
+    "https://www.atlasobscura.com/articles/15665",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1242283"
+   ],
+   "vzorec": {
+    "f": {
+     "cs": "200 m ÷ 10 m = 20",
+     "en": "200 m ÷ 10 m = 20"
+    },
+    "t": {
+     "cs": "hloubka děleno deseti metry dá tlak vody v atmosférách",
+     "en": "depth divided by ten metres gives water pressure in atmospheres"
+    }
+   },
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "U hladiny",
+       "en": "At the surface"
+      },
+      "1×",
+      1,
+      "#5ab8ff"
+     ],
+     [
+      {
+       "cs": "U dna",
+       "en": "At the bottom"
+      },
+      "20×",
+      20,
+      "#ff9d3c"
+     ]
+    ]
+   },
+   "kam": "k2"
+  },
+  {
+   "h": {
+    "cs": "Proč trubka nepotřebuje pumpu",
+    "en": "Why the pipe needs no pump"
+   },
+   "p": [
+    {
+     "cs": "Čerpadlo stačí jen na začátek. Jakmile vodu ze dna trochu zvedne, objeví se v ní bublinky, voda zlehkne a stoupá sama. Gejzír měl podle americké geologické služby výšku kolem 36 metrů. Je to stejný děj jako v noci katastrofy, jen uzavřený v úzké trubce. Podle výpočtu z roku 2020 už jediná trubka stačí odvádět tolik plynu, kolik ho přiteče.",
+     "en": "A pump is needed only at the start. Once it lifts the deep water a little, bubbles appear, the water gets lighter and rises by itself. The US Geological Survey gives the height of the fountain as about 36 metres. It is the same process as on the night of the disaster, only trapped in a narrow pipe. According to a 2020 study, a single pipe is now enough to carry away as much gas as flows in."
+    }
+   ],
+   "zdroj": [
+    "https://www.usgs.gov/media/images/exploding-lakes-cameroon",
+    "https://ui.adsabs.harvard.edu/abs/2020JAfES.16703575H"
+   ],
+   "nacrt": {
+    "typ": "s",
+    "d": [
+     {
+      "cs": "voda ode dna",
+      "en": "deep water"
+     },
+     {
+      "cs": "bublinky",
+      "en": "bubbles"
+     },
+     {
+      "cs": "lehčí voda",
+      "en": "lighter water"
+     },
+     {
+      "cs": "stoupá sama",
+      "en": "rises by itself"
+     }
+    ]
+   },
+   "kam": "k5"
+  },
+  {
+   "h": {
+    "cs": "Staré příběhy o zlých jezerech",
+    "en": "Old stories about evil lakes"
+   },
+   "p": [
+    {
+     "cs": "Antropoložka Eugenia Shanklin sbírala v okolí pověsti, ve kterých jezera zabíjejí lidi nebo se stěhují. Myslí si, že některé mohou být vzpomínkou na skutečné neštěstí z dávné doby. Lidé z okolí prý také od pradávna stavěli domy radši výš. Jisté to ale není, pověst se nedá změřit ani datovat.",
+     "en": "The anthropologist Eugenia Shanklin collected local legends in which lakes kill people or move from place to place. She thinks that some may be memories of a real disaster long ago. People in the area are also said to have preferred building their houses on high ground. But this is not certain. A legend cannot be measured or dated."
+    }
+   ],
+   "zdroj": [
+    "https://www.smithsonianmag.com/science-nature/defusing-africas-killer-lakes-88765263/",
+    "https://www3.nd.edu/~cneal/planetearth/Killer_Lakes.pdf"
+   ],
+   "kam": "t0"
+  },
+  {
+   "h": {
+    "cs": "Co se neví",
+    "en": "What is not known"
+   },
+   "p": [
+    {
+     "cs": "Co vodu u dna pohnulo, nikdo neviděl. Nejčastěji se mluví o sesuvu kamení do jezera, někdo navrhuje studený déšť nebo malý otřes. Důkaz, který by to rozhodl, jsme nenašli. Zdroje se liší i v tom, kolik plynu uniklo: od sta tisíc tun až po 1,6 milionu. Počet obětí se uvádí od 1 700 do 1 800, nejčastěji 1 746.",
+     "en": "Nobody saw what stirred the water at the bottom. Most often people mention rocks sliding into the lake, some suggest cold rain or a small tremor. We found no evidence that would settle it. The sources also differ on how much gas escaped: from a hundred thousand tonnes to 1.6 million. The number of victims is given as 1,700 to 1,800, most often 1,746."
+    }
+   ],
+   "zdroj": [
+    "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+    "https://link.springer.com/chapter/10.1007/978-94-011-2310-5_8"
+   ],
+   "nevi": 1,
+   "nacrt": {
+    "typ": "p",
+    "d": [
+     [
+      {
+       "cs": "Nejnižší odhad",
+       "en": "Lowest estimate"
+      },
+      "0,1 mil. t",
+      0.1,
+      "#5ab8ff"
+     ],
+     [
+      {
+       "cs": "Nejvyšší odhad",
+       "en": "Highest estimate"
+      },
+      "1,6 mil. t",
+      1.6,
+      "#ff9d3c"
+     ]
+    ]
+   },
+   "kam": "k3"
+  }
+ ],
+ "hcisla": [
+  {
+   "c": {
+    "cs": "1 746",
+    "en": "1,746"
+   },
+   "t": {
+    "cs": "obětí uvádí většina zdrojů",
+    "en": "victims, according to most sources"
+   }
+  },
+  {
+   "c": {
+    "cs": "200 m",
+    "en": "200 m"
+   },
+   "t": {
+    "cs": "vody drželo plyn u dna",
+    "en": "of water held the gas at the bottom"
+   }
+  },
+  {
+   "c": {
+    "cs": "1,5krát",
+    "en": "1.5 times"
+   },
+   "t": {
+    "cs": "je oxid uhličitý těžší než vzduch",
+    "en": "heavier than air is carbon dioxide"
+   }
+  },
+  {
+   "c": {
+    "cs": "3",
+    "en": "3"
+   },
+   "t": {
+    "cs": "taková jezera na světě známe",
+    "en": "such lakes are known in the world"
+   }
+  }
+ ],
+ "pojmy": [
+  {
+   "t": {
+    "cs": "Oxid uhličitý",
+    "en": "Carbon dioxide"
+   },
+   "p": {
+    "cs": "plyn, který vydechujeme a který dělá bublinky v limonádě",
+    "en": "the gas we breathe out, which also makes the bubbles in fizzy drinks"
+   }
+  },
+  {
+   "t": {
+    "cs": "Kráter",
+    "en": "Crater"
+   },
+   "p": {
+    "cs": "prohlubeň po výbuchu sopky",
+    "en": "the hollow left by a volcanic explosion"
+   }
+  },
+  {
+   "t": {
+    "cs": "Limnická erupce",
+    "en": "Limnic eruption"
+   },
+   "p": {
+    "cs": "odborný název pro jezero, které naráz vypustí plyn",
+    "en": "the scientific name for a lake letting out its gas all at once"
+   }
+  }
+ ],
+ "otazky": [
+  {
+   "q": {
+    "cs": "Proč přežil muž, který bydlel na srázu?",
+    "en": "Why did the man living on the cliff survive?"
+   },
+   "a": [
+    {
+     "cs": "Těžký plyn zůstal pod ním v údolí",
+     "en": "The heavy gas stayed below him in the valley"
+    },
+    {
+     "cs": "Jeho dům měl silnější zdi než ostatní",
+     "en": "His house had thicker walls than the others"
+    },
+    {
+     "cs": "Byl tu noc na cestách",
+     "en": "He was travelling that night"
+    }
+   ],
+   "proc": {
+    "cs": "Plyn se držel při zemi a stékal dolů.",
+    "en": "The gas hugged the ground and flowed downhill."
+   }
+  },
+  {
+   "q": {
+    "cs": "Která stopa ukazovala na jezero?",
+    "en": "Which clue pointed to the lake?"
+   },
+   "a": [
+    {
+     "cs": "Změnilo barvu a ubylo v něm vody",
+     "en": "It changed colour and lost some water"
+    },
+    {
+     "cs": "Přes noc úplně zamrzlo i se dnem",
+     "en": "It froze overnight, right down to the bottom"
+    },
+    {
+     "cs": "Plavaly v něm popel a láva",
+     "en": "Ash and lava were floating in it"
+    }
+   ],
+   "proc": {
+    "cs": "Voda ode dna se dostala nahoru a něco uniklo.",
+    "en": "Water from the bottom had come to the top and something had escaped."
+   }
+  },
+  {
+   "q": {
+    "cs": "Co se stane, když otevřeš limonádu v místnosti s mnohem vyšším tlakem vzduchu?",
+    "en": "What happens if you open a fizzy drink in a room with very high air pressure?"
+   },
+   "a": [
+    {
+     "cs": "Bublinek bude méně než doma",
+     "en": "There will be fewer bubbles than at home"
+    },
+    {
+     "cs": "Láhev vystříkne mnohem víc než doma",
+     "en": "It will spurt much more than at home"
+    },
+    {
+     "cs": "Limonáda okamžitě zmrzne",
+     "en": "The drink will freeze at once"
+    }
+   ],
+   "proc": {
+    "cs": "Vysoký tlak drží plyn v nápoji, stejně jako hluboká voda v jezeře.",
+    "en": "High pressure keeps the gas in the drink, just as deep water does in the lake."
+   }
+  },
+  {
+   "q": {
+    "cs": "Čím se ukázalo, že plyn byl ve vodě už předtím?",
+    "en": "What showed that the gas had been in the water all along?"
+   },
+   "a": [
+    {
+     "cs": "U dna se zase tiše hromadil",
+     "en": "It quietly built up at the bottom again"
+    },
+    {
+     "cs": "Vědci našli pod jezerem čerstvou lávu",
+     "en": "Scientists found fresh lava under the lake"
+    },
+    {
+     "cs": "Lidé ho předtím cítili ve vesnici",
+     "en": "People had smelled it in the village before"
+    }
+   ],
+   "proc": {
+    "cs": "Ke hromadění nebyl potřeba žádný výbuch sopky.",
+    "en": "No volcanic eruption was needed for it to build up."
+   }
+  },
+  {
+   "q": {
+    "cs": "Proč trubka jezero zabezpečí?",
+    "en": "Why does the pipe make the lake safer?"
+   },
+   "a": [
+    {
+     "cs": "Plyn uniká průběžně a nenahromadí se",
+     "en": "Gas escapes all the time and cannot pile up"
+    },
+    {
+     "cs": "Trubka přivádí ke dnu čerstvý vzduch",
+     "en": "It carries fresh air down to the bottom"
+    },
+    {
+     "cs": "Trubka ucpe díru do sopky",
+     "en": "It plugs the hole into the volcano"
+    }
+   ],
+   "proc": {
+    "cs": "Nebezpečná je velká zásoba, která unikne naráz.",
+    "en": "What is dangerous is a big store escaping all at once."
+   }
+  }
+ ],
+ "badej": {
+  "zkus": {
+   "cs": "Vyrob si jezero v láhvi. Vezmi průhlednou láhev perlivé vody, která chvíli stála v klidu. Dokud je zavřená, bublinky skoro nevidíš. Pomalu ji otevři nad dřezem a sleduj, odkud vyrazí. Potom ji zase pevně zavři a počkej. Proč bublinky ustaly, když je plyn pořád uvnitř?",
+   "en": "Make a lake in a bottle. Take a clear bottle of sparkling water that has been standing still for a while. As long as it is closed, you see hardly any bubbles. Open it slowly over the sink and watch where they rush out. Then close it tightly again and wait. Why did the bubbles stop, when the gas is still inside?"
+  },
+  "postup": [
+   {
+    "cs": "Prohlédni si zavřenou láhev perlivé vody. Vidíš bublinky?",
+    "en": "Look at a closed bottle of sparkling water. Can you see bubbles?"
+   },
+   {
+    "cs": "Pomalu ji otevři nad dřezem a sleduj bublinky.",
+    "en": "Open it slowly over the sink and watch the bubbles."
+   },
+   {
+    "cs": "Pevně ji zavři a pár minut počkej. Co se změnilo?",
+    "en": "Close it tightly and wait a few minutes. What has changed?"
+   }
+  ],
+  "kresba": {
+   "prvky": {
+    "a1": {
+     "typ": "lahA",
+     "dily": [
+      [
+       "tvar",
+       "#dff2e4",
+       [
+        [
+         -0.42,
+         -1.2
+        ],
+        [
+         -0.42,
+         0.25
+        ],
+        [
+         -0.17,
+         0.72
+        ],
+        [
+         -0.17,
+         1.02
+        ],
+        [
+         0.17,
+         1.02
+        ],
+        [
+         0.17,
+         0.72
+        ],
+        [
+         0.42,
+         0.25
+        ],
+        [
+         0.42,
+         -1.2
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#bfe3f7",
+       [
+        [
+         -0.38,
+         -1.16
+        ],
+        [
+         -0.38,
+         0.2
+        ],
+        [
+         0.38,
+         0.2
+        ],
+        [
+         0.38,
+         -1.16
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#ff4a5f",
+       -0.22,
+       1.0,
+       0.44,
+       0.22,
+       0.04
+      ]
+     ],
+     "pos": [
+      0,
+      0
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b1": {
+     "typ": "lahB",
+     "dily": [
+      [
+       "tvar",
+       "#dff2e4",
+       [
+        [
+         -0.42,
+         -1.2
+        ],
+        [
+         -0.42,
+         0.25
+        ],
+        [
+         -0.17,
+         0.72
+        ],
+        [
+         -0.17,
+         1.02
+        ],
+        [
+         0.17,
+         1.02
+        ],
+        [
+         0.17,
+         0.72
+        ],
+        [
+         0.42,
+         0.25
+        ],
+        [
+         0.42,
+         -1.2
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#bfe3f7",
+       [
+        [
+         -0.38,
+         -1.16
+        ],
+        [
+         -0.38,
+         0.2
+        ],
+        [
+         0.38,
+         0.2
+        ],
+        [
+         0.38,
+         -1.16
+        ]
+       ]
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.2,
+       -0.9,
+       0.05
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.1,
+       -0.7,
+       0.06
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.05,
+       -0.35,
+       0.07
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.22,
+       -0.1,
+       0.06
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       -0.22,
+       -0.05,
+       0.07
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.05,
+       0.12,
+       0.06
+      ],
+      [
+       "kruh",
+       "#ffffff",
+       0.2,
+       -0.95,
+       0.05
+      ]
+     ],
+     "pos": [
+      20,
+      0
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "b2": {
+     "typ": "vicko",
+     "dily": [
+      [
+       "obdelnik",
+       "#ff4a5f",
+       -0.28,
+       -0.14,
+       0.56,
+       0.28,
+       0.05
+      ]
+     ],
+     "pos": [
+      21.05,
+      0.9
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3,
+     "kolebani": 6
+    },
+    "c1": {
+     "typ": "lahC",
+     "dily": [
+      [
+       "tvar",
+       "#dff2e4",
+       [
+        [
+         -0.42,
+         -1.2
+        ],
+        [
+         -0.42,
+         0.25
+        ],
+        [
+         -0.17,
+         0.72
+        ],
+        [
+         -0.17,
+         1.02
+        ],
+        [
+         0.17,
+         1.02
+        ],
+        [
+         0.17,
+         0.72
+        ],
+        [
+         0.42,
+         0.25
+        ],
+        [
+         0.42,
+         -1.2
+        ]
+       ]
+      ],
+      [
+       "tvar",
+       "#bfe3f7",
+       [
+        [
+         -0.38,
+         -1.16
+        ],
+        [
+         -0.38,
+         0.2
+        ],
+        [
+         0.38,
+         0.2
+        ],
+        [
+         0.38,
+         -1.16
+        ]
+       ]
+      ],
+      [
+       "obdelnik",
+       "#ff4a5f",
+       -0.22,
+       1.0,
+       0.44,
+       0.22,
+       0.04
+      ]
+     ],
+     "pos": [
+      40,
+      0
+     ],
+     "m": 1.25,
+     "videt": 0,
+     "vrstva": 3
+    },
+    "c2": {
+     "typ": "sipka",
+     "od": [
+      40.95,
+      1.75
+     ],
+     "do": [
+      40.35,
+      1.45
+     ],
+     "tl": 0.1,
+     "barva": "#ff4a5f",
+     "videt": 0,
+     "vrstva": 4
+    },
+    "c3": {
+     "typ": "hodi",
+     "dily": [
+      [
+       "kruh",
+       "#ffffff",
+       0,
+       0,
+       0.6
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0.4
+        ]
+       ],
+       0.08
+      ],
+      [
+       "cara",
+       "#1b2559",
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0.28,
+         0.1
+        ]
+       ],
+       0.08
+      ]
+     ],
+     "pos": [
+      41.5,
+      -0.3
+     ],
+     "m": 1,
+     "videt": 0,
+     "vrstva": 3
+    }
+   },
+   "uvod": {
+    "kamera": [
+     0,
+     0,
+     4.8,
+     3.8
+    ]
+   },
+   "kroky": [
+    {
+     "zmeny": {
+      "a1": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      0,
+      0,
+      4.8,
+      3.8
+     ]
+    },
+    {
+     "zmeny": {
+      "a1": {
+       "videt": 0
+      },
+      "b1": {
+       "videt": 1
+      },
+      "b2": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      20.2,
+      0,
+      4.8,
+      3.8
+     ]
+    },
+    {
+     "zmeny": {
+      "b1": {
+       "videt": 0
+      },
+      "b2": {
+       "videt": 0
+      },
+      "c1": {
+       "videt": 1
+      },
+      "c2": {
+       "videt": 1
+      },
+      "c3": {
+       "videt": 1
+      }
+     },
+     "kamera": [
+      40.4,
+      0.05,
+      4.8,
+      3.9
+     ]
+    }
+   ],
+   "popisky": [
+    {
+     "text": {
+      "cs": "bublinky nevidíš",
+      "en": "no bubbles to see"
+     },
+     "u": [
+      0,
+      -1.75
+     ],
+     "od": 0,
+     "do": 0
+    },
+    {
+     "text": {
+      "cs": "bublinky vyrazí",
+      "en": "bubbles rush out"
+     },
+     "u": [
+      20,
+      -1.75
+     ],
+     "od": 1,
+     "do": 1
+    },
+    {
+     "text": {
+      "cs": "bublinky skoro ustanou",
+      "en": "bubbles almost stop"
+     },
+     "u": [
+      40,
+      -1.75
+     ],
+     "od": 2,
+     "do": 2
+    }
+   ]
+  },
+  "ptej": [
+   {
+    "q": {
+     "cs": "Kde v Česku bublá plyn z hlubin země?",
+     "en": "Where in Czechia does gas bubble up from deep below?"
+    },
+    "hledej": {
+     "cs": "Soos bahenní sopky oxid uhličitý",
+     "en": "Soos mud volcanoes carbon dioxide"
+    }
+   },
+   {
+    "q": {
+     "cs": "Proč limonáda vystříkne, když s ní zatřepeš?",
+     "en": "Why does a fizzy drink spurt when you shake it?"
+    },
+    "hledej": {
+     "cs": "proč limonáda po zatřepání vystříkne",
+     "en": "why shaken soda fizzes over"
+    }
+   },
+   {
+    "q": {
+     "cs": "Jak poznají horníci plyn, který není vidět?",
+     "en": "How did miners detect gas they could not see?"
+    },
+    "hledej": {
+     "cs": "kanárek v dole plyn",
+     "en": "canary in a coal mine gas"
+    }
+   }
+  ],
+  "temata": [
+   {
+    "t": {
+     "cs": "Jezero Kivu",
+     "en": "Lake Kivu"
+    },
+    "proc": {
+     "cs": "Jak se z nebezpečného jezera vyrábí elektřina?",
+     "en": "How do you make electricity from a dangerous lake?"
+    },
+    "hledej": {
+     "cs": "jezero Kivu metan elektrárna",
+     "en": "Lake Kivu methane power plant"
+    }
+   },
+   {
+    "t": {
+     "cs": "Psí jeskyně u Neapole",
+     "en": "The Cave of Dogs"
+    },
+    "proc": {
+     "cs": "Proč v jedné jeskyni omdlévali psi, a lidé ne?",
+     "en": "Why did dogs faint in one cave while people did not?"
+    },
+    "hledej": {
+     "cs": "Psí jeskyně Neapol oxid uhličitý",
+     "en": "Grotta del Cane carbon dioxide"
+    }
+   },
+   {
+    "t": {
+     "cs": "Nemoc z hloubky",
+     "en": "The bends"
+    },
+    "proc": {
+     "cs": "Proč se potápěč nesmí vynořit moc rychle?",
+     "en": "Why must a diver not come up too fast?"
+    },
+    "hledej": {
+     "cs": "dekompresní nemoc potápěči bublinky",
+     "en": "decompression sickness divers bubbles"
+    }
+   }
+  ]
+ },
+ "dal": {
+  "videa": [
+   {
+    "nazev": "Limnic Eruptions: When Lakes Explode",
+    "url": "https://www.youtube.com/watch?v=o8AonDeS8HY",
+    "jazyk": "en",
+    "kanal": "SciShow",
+    "delka": "3:56"
+   },
+   {
+    "nazev": "Why This Lake Is Mysteriously Deadly",
+    "url": "https://www.youtube.com/watch?v=RAg2hMTtZsU",
+    "jazyk": "en",
+    "kanal": "BBC Earth Science",
+    "delka": "8:24"
+   }
+  ],
+  "blizke": [
+   "dira-v-oceanu",
+   "zima",
+   "led-do-indie"
+  ],
+  "cteni": [
+   {
+    "nazev": "Lake Nyos, Cameroon (NASA)",
+    "url": "https://science.nasa.gov/earth-science/programs/research-analysis/lake-nyos-cameroon/",
+    "jazyk": "en"
+   },
+   {
+    "nazev": "Defusing Africa’s Killer Lakes (Smithsonian Magazine)",
+    "url": "https://www.smithsonianmag.com/science-nature/defusing-africas-killer-lakes-88765263/",
+    "jazyk": "en"
+   },
+   {
+    "nazev": "Exploding Lakes in Cameroon, fotografie gejzíru (USGS)",
+    "url": "https://www.usgs.gov/media/images/exploding-lakes-cameroon",
+    "jazyk": "en"
+   },
+   {
+    "nazev": "Degassing Lakes Nyos and Monoun (PNAS)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1242283",
+    "jazyk": "en"
+   }
+  ]
+ },
+ "fakta": [
+  {
+   "tvrzeni": "Ráno bylo ticho, ani ptáci, ani hmyz",
+   "zdroj": "https://www3.nd.edu/~cneal/planetearth/Killer_Lakes.pdf",
+   "citace": "songbirds and insects was absent"
+  },
+  {
+   "tvrzeni": "Totéž (druhý zdroj)",
+   "zdroj": "https://www.iflscience.com/in-1986-something-at-lake-nyos-killed-1800-people-in-one-night-it-took-months-to-figure-out-what-83303",
+   "citace": "no birdsong, no calls from crickets or cicadas"
+  },
+  {
+   "tvrzeni": "Na mrtvých nebyly mouchy, i ty uhynuly",
+   "zdroj": "https://www.smithsonianmag.com/science-nature/defusing-africas-killer-lakes-88765263/",
+   "citace": "The flies were dead too"
+  },
+  {
+   "tvrzeni": "Ephriam Che bydlel na srázu nad jezerem",
+   "zdroj": "https://www.smithsonianmag.com/science-nature/defusing-africas-killer-lakes-88765263/",
+   "citace": "was in his mud-brick house on a cliff above Nyos"
+  },
+  {
+   "tvrzeni": "Žádné stopy násilí",
+   "zdroj": "https://sciencealert.com/?p=33844",
+   "citace": "they found no disturbances, no violence"
+  },
+  {
+   "tvrzeni": "Nejméně 1700 mrtvých, sopka přímo nevybuchla",
+   "zdroj": "https://pubs.usgs.gov/of/1987/0097/report.pdf",
+   "citace": "caused the deaths of at least 1700 people"
+  },
+  {
+   "tvrzeni": "Skoro 1800 lidí (druhý zdroj)",
+   "zdroj": "https://science.nasa.gov/earth-science/programs/research-analysis/lake-nyos-cameroon/",
+   "citace": "The suffocating gas killed nearly 1,800 people"
+  },
+  {
+   "tvrzeni": "Jezero ráno rezavé",
+   "zdroj": "https://www.smithsonianmag.com/science-nature/defusing-africas-killer-lakes-88765263/",
+   "citace": "normally crystal blue, had turned a dull red"
+  },
+  {
+   "tvrzeni": "Hladina klesla asi o metr",
+   "zdroj": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+   "citace": "The level of the lake dropped by about a metre"
+  },
+  {
+   "tvrzeni": "Rezavá barva je železo z vody ode dna",
+   "zdroj": "https://eos.org/uncategorized/cameroons-lake-nyos-gas-burst-30-years-later",
+   "citace": "red coloration from iron oxides stirred up"
+  },
+  {
+   "tvrzeni": "Plyn prosakuje zespodu a hromadí se u dna",
+   "zdroj": "https://pubs.usgs.gov/of/1987/0097/report.pdf",
+   "citace": "dissolved in groundwater has been accumulating in the"
+  },
+  {
+   "tvrzeni": "Hloubka přes 200 metrů",
+   "zdroj": "https://www.scientificamerican.com/blog/history-of-geology/august-21-1986-the-lake-nyos-catastrophe/",
+   "citace": "more than 200m deep"
+  },
+  {
+   "tvrzeni": "1,5krát těžší než vzduch, vrstva asi 50 metrů, 23 kilometrů",
+   "zdroj": "https://volcanoes.sdsu.edu/Nyos.html",
+   "citace": "The deadly cloud was about 50 meters thick"
+  },
+  {
+   "tvrzeni": "Těžší než vzduch, 50 metrů (druhý zdroj)",
+   "zdroj": "https://www.scientificamerican.com/blog/history-of-geology/august-21-1986-the-lake-nyos-catastrophe/",
+   "citace": "the gas formed a 50m thick asphyxiating layer"
+  },
+  {
+   "tvrzeni": "Trubka od roku 2001, tok se udrží sám",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1242283",
+   "citace": "the process becomes spontaneous and self-sustaining"
+  },
+  {
+   "tvrzeni": "Gejzír asi 120 stop, bez pumpy",
+   "zdroj": "https://www.usgs.gov/media/images/exploding-lakes-cameroon",
+   "citace": "the fountain is about 120 feet high"
+  },
+  {
+   "tvrzeni": "Jediná trubka stačí odvádět přítok plynu",
+   "zdroj": "https://ui.adsabs.harvard.edu/abs/2020JAfES.16703575H",
+   "citace": "could match the natural CO2 recharge rate"
+  },
+  {
+   "tvrzeni": "Monoun 1984, 37 lidí",
+   "zdroj": "https://theconversation.com/rwanda-extracts-methane-from-lake-kivu-for-electricity-how-it-works-133952",
+   "citace": "gas burst in 1984 killed 37 people"
+  },
+  {
+   "tvrzeni": "Jen dva zapsané výbuchy jezer",
+   "zdroj": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+   "citace": "it is one of only two recorded limnic eruptions in history"
+  },
+  {
+   "tvrzeni": "Spor: sopka, nebo jezero, rozhodlo doplňování plynu",
+   "zdroj": "https://eos.org/uncategorized/cameroons-lake-nyos-gas-burst-30-years-later",
+   "citace": "there was disagreement over whether the cause for the gas release"
+  },
+  {
+   "tvrzeni": "Kivu: dva miliony lidí, metan a elektřina",
+   "zdroj": "https://www.taipeitimes.com/News/world/archives/2022/01/21/2003771814",
+   "citace": "Only three such lakes exist in the world"
+  },
+  {
+   "tvrzeni": "Kivu: metan z hlubin",
+   "zdroj": "https://theconversation.com/rwanda-extracts-methane-from-lake-kivu-for-electricity-how-it-works-133952",
+   "citace": "exceptionally large amounts of dissolved carbon dioxide and methane"
+  },
+  {
+   "tvrzeni": "Vinný sklep: svíčka, hned pryč a větrat",
+   "zdroj": "https://www.policija.si/eng/prevention/personal-safety/grape-harvest-time-do-not-stay-in-unventilated-wine-cellars",
+   "citace": "Place a burning candle in the room"
+  },
+  {
+   "tvrzeni": "Plyn se ve sklepě drží u podlahy (druhý zdroj)",
+   "zdroj": "https://www.rtvslo.si/zdravje/vinogradniki-in-sadjarji-pozor-redno-zracite-kleti/266811",
+   "citace": "gostejši od zraka in se zato zadržuje nizko pri tleh"
+  },
+  {
+   "tvrzeni": "Při kvašení uniká plyn, který není cítit",
+   "zdroj": "https://www.businessinfo.cz/clanky/vinari-se-snazi-zkrotit-oxid-uhlicity-a-zpetne-jej-vyuzit/",
+   "citace": "Může být přitom nebezpečný, protože není cítit"
+  },
+  {
+   "tvrzeni": "Tlak 20krát větší, rozpustnost také",
+   "zdroj": "https://www.atlasobscura.com/articles/15665",
+   "citace": "the pressure is intense: 20 times larger than that at the surface"
+  },
+  {
+   "tvrzeni": "Voda nasycená až na 97 procent",
+   "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1242283",
+   "citace": "gas saturation levels up to 97%"
+  },
+  {
+   "tvrzeni": "Pověsti jako vzpomínka na neštěstí",
+   "zdroj": "https://www.smithsonianmag.com/science-nature/defusing-africas-killer-lakes-88765263/",
+   "citace": "suggests that people around Nyos have long been aware"
+  },
+  {
+   "tvrzeni": "Spouštěč není znám",
+   "zdroj": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+   "citace": "What triggered the catastrophic outgassing is not known"
+  },
+  {
+   "tvrzeni": "Otřes se nedá úplně vyloučit",
+   "zdroj": "https://link.springer.com/chapter/10.1007/978-94-011-2310-5_8",
+   "citace": "such a trigger cannot be completely ruled out"
+  }
+ ]
+}
