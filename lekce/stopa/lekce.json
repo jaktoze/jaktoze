@@ -5434,6 +5434,7 @@
     "https://www.tagesspiegel.de/gesellschaft/panorama/phantom-von-heilbronn-gab-es-womoglich-nie-3791794.html",
     "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn"
    ],
+   "kam": "k2",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -5456,8 +5457,7 @@
       "#ff9d3c"
      ]
     ]
-   },
-   "kam": "k2"
+   }
   },
   {
    "h": {
@@ -5474,6 +5474,7 @@
     "https://fcn.police.uk/news/2021-09/forensic-consumables-how-manage-risk-dna-contamination",
     "https://www.iso.org/news/2016/07/Ref2094.html"
    ],
+   "kam": "k4",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -5494,8 +5495,7 @@
       "en": "DNA still there"
      }
     ]
-   },
-   "kam": "k4"
+   }
   },
   {
    "h": {
@@ -5511,6 +5511,7 @@
    "zdroj": [
     "https://content.time.com/time/quotes/0,26174,1888126,00.html"
    ],
+   "kam": "t2",
    "nacrt": {
     "typ": "s",
     "d": [
@@ -5527,8 +5528,7 @@
       "en": "should show nothing"
      }
     ]
-   },
-   "kam": "t2"
+   }
   },
   {
    "h": {

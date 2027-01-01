@@ -83,8 +83,8 @@
   "en": "The truth about winter and the Sun"
  },
  "uvod": {
-  "cs": "Každý rok začátkem ledna je Země nejblíž Slunci. V roce 2027 to vyjde na 3. ledna. Slunce je teď o pět milionů kilometrů blíž než v červenci. U kamen je přece tepleji zblízka. Tak proč mrzneš a koupat se chodíš, když je Slunce nejdál?",
-  "en": "Every year in early January the Earth is at its closest to the Sun. In 2027 that falls on 3 January. The Sun is now five million kilometres nearer than in July. A stove feels warmer from close up. So why are you freezing, and swimming when the Sun is farthest?"
+  "cs": "Jednou za rok je Země nejblíž Slunci. Letos je to právě dneska (3. ledna 2027). Slunce je teď o pět milionů kilometrů blíž než v červenci. U kamen je přece tepleji zblízka. Tak proč mrzneš a koupat se chodíš, když je Slunce nejdál?",
+  "en": "Once a year the Earth is at its closest to the Sun. This year it is today (3 January 2027). The Sun is now five million kilometres nearer than in July. A stove feels warmer from close up. So why are you freezing, and swimming when the Sun is farthest?"
  },
  "zahada": {
   "otazka": {
@@ -4749,7 +4749,6 @@
      "en": "noon light: June divided by December"
     }
    },
-   "kam": "k3",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -4772,7 +4771,8 @@
       "#5ab8ff"
      ]
     ]
-   }
+   },
+   "kam": "k3"
   },
   {
    "h": {
@@ -4789,7 +4789,6 @@
     "https://aa.usno.navy.mil/faq/seasons_orbit",
     "https://www.scientificamerican.com/article/earths-aphelion-isnt-the-reason-for-the-seasons/"
    ],
-   "kam": "k0",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -4815,7 +4814,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "k0"
   },
   {
    "h": {
@@ -4832,7 +4832,6 @@
     "https://earthsky.org/astronomy-essentials/december-solstice-january-perihelion-related/",
     "https://aa.usno.navy.mil/faq/seasons_orbit"
    ],
-   "kam": "k0",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -4858,7 +4857,8 @@
       }
      ]
     ]
-   }
+   },
+   "kam": "k0"
   },
   {
    "h": {
