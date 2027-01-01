@@ -102,3 +102,4 @@ Odpověz jen JSON bez textu okolo: {"kresba":{…},"pokus":{…}}
 
 Potom dostaneš snímky, jak to opravdu vypadá, a výsledek automatické kontroly. Prohlédni si každý snímek jako přísný výtvarný redaktor: je věc poznat, je dost velká, nepřekrývá se něco, sedí s větou? Odpověz `{"hotovo":true}`, nebo pošli jen změny: `{"opravy":[{"cesta":["kresba","prvky","dum","pos"],"hodnota":[0,1]},{"cesta":["kresba","popisky",3],"smaz":true}]}`. Cesta začíná `kresba` nebo `pokus`. Když maže víc položek stejného seznamu, začni od nejvyššího čísla.
 - `presne: 1` u `cara` a `mnohouhelnik` skoro vypne ruční roztřesení čáry. Jen pro kresby v přesném měřítku (vzor: dráha Země v `zima.py`).
+- Na mobilu dostane kresba výšku podle poměru stran `kamera` (nejvýš asi 1 : 1,14), takže vysoká kresba se už nezmenší. Nejvíc 6 popisků naráz. Vždy se podívej na skutečnou stránku přes `projdi.py 390`, ne jen na `snimky_kresby.py`, ten ukazuje kresbu větší než mobil.

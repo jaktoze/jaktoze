@@ -24,17 +24,26 @@ def sver(u,L,w,x0): # pruh světla široký w dopadá pod úhlem u; vrací polyg
 sl,pl=sver(63.4,2.5,.6,79.5);sz,pz=sver(16.5,2.2,.6,78.1)
 Sv=lambda b,**k:{'typ':'mnohouhelnik','body':b,'barva':'#ffdc4a','rovne':1,'videt':0,'vrstva':1,**k}
 slo=lambda hh,b,s:[["obdelnik",b,-.4,-1.2,.8,hh,.04]]+cis(s,IN,0,-1.2+hh+.32,.55,.07)
-# skutečná dráha Země v měřítku: velká poloosa 149,6, výstřednost 0,0167, Slunce v ohnisku (0,0), leden vpravo
-AR=2.15/149.6
-DRAHA=[[round(149.6*(1-.0167**2)/(1+.0167*math.cos(math.radians(u)))*math.cos(math.radians(u))*AR,4),round(149.6*(1-.0167**2)/(1+.0167*math.cos(math.radians(u)))*math.sin(math.radians(u))*AR,4)] for u in range(0,360,4)]
-KRUH147=[[round(147.1*AR*math.cos(math.radians(u)),4),round(147.1*AR*math.sin(math.radians(u)),4)] for u in range(0,360,4)]
-S0=('a1','a2','a3','a4','a5');S1=('b1','b5','b6','b2','b3','b4','k1','k2','k3','k4');S2=('c1','c2','c3','c4','c5');S3=('d1','d2','d3','d4');S4=('e1','e2','e3','e4');S5=('f1','f2','f3','f4','f5','f6')
+# skutečná dráha Země v měřítku: velká poloosa 149,6, výstřednost 0,0167, Slunce v ohnisku, leden vpravo; pod ní obě vzdálenosti ve stejném měřítku pod sebou
+NOC='#26336b'
+def shora(u): # Země při pohledu shora, tma vždy na straně od Slunce
+    return [["kruh",OC,0,0,.8],["hladky",PE,[[-.5,.2],[-.15,.5],[.25,.42],[.3,.1],[-.1,0]]],["hladky",PE,[[0,-.2],[.35,-.25],[.2,-.6],[-.15,-.5]]],["tvar",'#1b2559aa',EL(0,0,.8,.8,u-90,u+90)]]
+KM=3.85/152.1;X0=38.13
+def rada(y,km,pre):
+    b=X0+km*KM
+    return {pre+'1':M_('slunce',X0-.42,y,.42,kolebani=4),pre+'2':Ca([[X0,y],[X0+147.1*KM,y]],MO,.13,presne=1),**({pre+'3':Ca([[X0+147.1*KM+.03,y],[b-.02,y]],CE,.2,vrstva=4,presne=1)} if km>150 else {}),pre+'4':Di('sh0',shora(0),round(b+.27,3),y,.34)}
+RD=1.3;DY=1.35;rr=lambda u:149.6*(1-.0167**2)/(1+.0167*math.cos(math.radians(u)))*RD/149.6
+bd=lambda u:[round(40+rr(u)*math.cos(math.radians(u)),4),round(DY+rr(u)*math.sin(math.radians(u)),4)]
+OBD=[[37.3,DY-1.62],[42.7,DY-1.62],[42.7,DY+1.62],[37.3,DY+1.62]]
+HV=[["cara",'#ffffff',[[round(x,2),round(y,2)],[round(x+.015,2),round(y,2)]],.045] for x,y in [(-2.4,1.3),(-1.9,.75),(-2.2,-.7),(-1.5,-1.3),(-1.55,1.25),(-.6,-.75),(.55,.8),(-.7,.65),(.75,-.7),(1.5,1.35),(2.35,1.05),(1.85,-.8),(2.4,-1.3),(1.35,-1.35),(1.9,.62),(-2.45,.45),(2.5,-.5)]]
+PV={'n1':{'typ':'mnohouhelnik','body':OBD,'barva':NOC,'rovne':1,'bez':1,'presne':1,'videt':0,'vrstva':0},'n2':{'typ':'mnohouhelnik','body':OBD,'barva':NOC,'rovne':1,'uhel':.8,'videt':0,'vrstva':0,'a':.95},'n3':Di('hvezd',HV,40,DY,1.0,vrstva=0),
+ 'o0':Ca([bd(u) for u in range(0,364,4)],'#ffffff',.045,vrstva=1,presne=1),'o1':M_('slunce',40,DY,.62,kolebani=4),**{f'o{i+2}':Di(f'sh{u}',shora(u),*bd(u),.32) for i,u in enumerate((0,90,180,270))},
+ **rada(-1.12,147.1,'l'),**rada(-2.12,152.1,'c_')}
+S0=('a1','a2','a3','a4','a5');S1=tuple(PV);S2=('c1','c2','c3','c4','c5');S3=('d1','d2','d3','d4');S4=('e1','e2','e3','e4');S5=('f1','f2','f3','f4','f5','f6')
 s21='#ffffff'
 K={'prvky':{
  'a1':v(M_('slunce',-1.55,.75,1.5,kolebani=4)),'a2':v(Zm(0,-1.55,'#eaf4ff')),'a3':v(C(1.35,-1.55,2.0,MO,kolebani=2)),'a4':v(Di('cepi',cep,1.35,1.0,1.55,kolebani=2,vrstva=5)),'a5':v(Di('vlo',vlo,2.35,.9,.9,kolebani=6)),'a6':v(Di('vlo',vlo,.3,-.45,.7,kolebani=6)),
- 'b1':{'typ':'mnohouhelnik','body':[[round(40+x,4),y] for x,y in DRAHA],'barva':CE,'rovne':1,'bez':1,'presne':1,'videt':0,'vrstva':0},'b5':{'typ':'mnohouhelnik','body':[[round(40+x,4),y] for x,y in KRUH147],'barva':'#eaf2ff','rovne':1,'bez':1,'presne':1,'videt':0,'vrstva':1},'b6':Ca([[round(40+x,4),y] for x,y in DRAHA+DRAHA[:1]],IN,.035,vrstva=2,presne=1),
- 'b2':M_('slunce',40,0,.6,kolebani=4),'b3':Di('zemL',zemen(1),42.2,0,.3),'b4':Di('zemC',zemen(-1),37.74,0,.3),
- 'k1':Ca([[38.1,0],[39.45,0]],CE,.06),'k2':Ca([[40.55,0],[41.88,0]],MO,.06),'k3':Di('c152',cis(152,IN),38.8,.38,.5),'k4':Di('c147',cis(147,IN),41.2,.38,.5),
+ **PV,
  'c1':Di('deskz','' or desk('#eaf4ff'),58.4,0),'c2':C(58.4,-1.25,1.75,MO,kolebani=2),'c3':Di('cepi',cep,58.4,1.03,1.36,kolebani=2,vrstva=5),'c4':Di('deskl',desk('#ffefb8'),61.6,0),'c5':C(61.6,-1.25,1.75,OR,vrstva=4),'c6':Di('bryl',bry,61.6,.82,1.2,vrstva=5),'c7':M_('slunce',62.6,.9,.42,kolebani=4),'c8':Di('vlo',vlo,57.5,.95,.8,kolebani=6),
  'x1':M_('slunce',80.0,20,.95,kolebani=4),'x2':Di('zemL',zemen(1,106.6),82.2,20,1.1),'x3':Di('zemC',zemen(-1,26.6),77.8,20,1.1),
  'd0':Zm(80.2,-1,w=5),'d1':Sv(sl),'d2':Ca([[79.5,-1],[79.5+pl,-1]],OR,.16),'d3':M_('slunce',81.25,1.65,1.0,kolebani=4),
@@ -42,13 +51,13 @@ K={'prvky':{
  'e1':Di('pasl',pas(16.4),100,.75),'e2':Di('pasz',pas(8),100,-.75),
  'f1':Di('sl100',slo(1.0,SE,100),118.0,0),'f2':Di('sl107',slo(1.07,ZL,107),119.0,0),'f3':Di('slL',slo(2.1,ZL,3),121.2,0),'f4':Di('slZ',slo(.7,SE,1),122.2,0),'f0':Zm(120.1,-1.2,w=5)},
  'uvod':{'kamera':[0,0,6.0,4.4]},'kroky':[
- {'zmeny':{**n(('a1','a2','a3','a4','a5','a6')),**g(*S1)},'kamera':[39.97,-.12,5.3,6.0]},
+ {'zmeny':{**n(('a1','a2','a3','a4','a5','a6')),**g(*S1)},'kamera':[40,.28,5.5,6.25]},
  {'zmeny':{**n(S1),**g(*S2,'c6','c7','c8')},'kamera':[60,.1,6.6,4.4]},
  {'zmeny':{**n((*S2,'c6','c7','c8')),**g('x1','x2')},'hybatko':{'co':t('Přeleť do července','Fly round to July'),'zmeny':{**n(('x2',)),**g('x3')},'tempo':1.8},'kamera':[80,20,6.6,4.4]},
  {'zmeny':{**n(('x1','x2','x3')),**g('d0','d1','d2','d3')},'hybatko':{'co':t('Sniž slunce jako v zimě','Lower the Sun as in winter'),'zmeny':{**n(('d1','d2','d3')),**g('d5','d6','d7')},'tempo':1.8},'kamera':[80.45,.1,6.8,4.8]},
  {'zmeny':{**n(('d0','d1','d2','d3','d5','d6','d7')),**g('e1','e2')},'kamera':[100,0,5.6,4.2]},
  {'zmeny':{**n(('e1','e2')),**g('f0','f1','f2','f3','f4')},'kamera':[120.1,.05,6.2,4.4]}],
- 'popisky':[P([40,2.5],'skutečná dráha Země','the Earth’s real path',0,0),P([38.8,-.33],'červenec','July',0,0),P([41.2,-.33],'leden','January',0,0),P([40,-2.5],'červený proužek: o tolik','red strip: this much',0,0),P([40,-2.82],'je v červenci dál','farther away in July',0,0),
+ 'popisky':[P([40,3.25],'skutečná dráha Země','the Earth’s real path',0,0),P([37.97,DY+.5],'červenec','July',0,0),P([42.0,DY+.5],'leden','January',0,0),P([40,-.68],'leden: 147 milionů km','January: 147 million km',0,0),P([40,-1.68],'červenec: 152 milionů km','July: 152 million km',0,0),P([41.25,-2.64],'o 5 milionů dál','5 million farther',0,0),
  P([58.4,-1.8],'u nás v lednu','here in January',1,1),P([61.6,-1.8],'v Austrálii v lednu','Australia in January',1,1),
  P([80,18.35],'červená tečka: Česko v poledne','red dot: Czechia at noon',2,2),
  P([80.3,-1.5],'takhle velký kus země se ohřívá','this much ground gets warmed',3,3),
@@ -88,7 +97,7 @@ L={'id':'zima','datum':'2027-01-03','styl':'skicak','znak':{'typ':'zimz','dily':
  t('V lednu se naše půlka odklání, a tak Slunce svítí nízko, šikmo a krátce.','In January our half leans away, so the Sun shines low, at a slant and briefly.'),
  t('V Austrálii je ve stejnou chvíli léto.','In Australia it is summer at that very moment.')],
 'nakres':{'kresba':K,'kroky':[
- {'popis':t('Takhle opravdu vypadá dráha Země kolem Slunce. Je to skoro kruh, jen Slunce není přesně uprostřed. V lednu jsme od něj 147 milionů kilometrů, v červenci 152 milionů. Rozdíl jsou asi tři procenta, a právě tak tlustý je ten červený proužek. Země a Slunce jsou na obrázku zvětšené. Kdyby roční období dělala vzdálenost, muselo by nám být nejtepleji v lednu.','This is what the Earth’s path round the Sun really looks like. It is almost a circle, only the Sun is not exactly in the middle. In January we are 147 million kilometres from it, in July 152 million. The difference is about three percent, and that is how thick the red strip is. The Earth and the Sun are drawn bigger than they should be. If distance made the seasons, January would have to be our warmest month.'),'lenoch':t('V lednu je Země Slunci o 5 milionů kilometrů blíž než v červenci.','In January the Earth is 5 million km closer to the Sun.')},
+ {'popis':t('Takhle opravdu vypadá dráha Země kolem Slunce. Je to skoro kruh, jen Slunce není přesně uprostřed. Proto jsme k němu v lednu blíž než v červenci. Srovnej si pod tím obě vzdálenosti: liší se jen o ten červený kousek, asi o tři procenta. Země a Slunce jsou nakreslené větší. Kdyby roční období dělala vzdálenost, muselo by nám být nejtepleji v lednu.','This is what the Earth’s path round the Sun really looks like. It is almost a circle, only the Sun is not exactly in the middle. That is why we are closer to it in January than in July. Compare the two distances below: they differ only by the red bit, about three percent. The Earth and the Sun are drawn bigger. If distance made the seasons, January would have to be our warmest month.'),'lenoch':t('V lednu je Země Slunci o 5 milionů kilometrů blíž než v červenci.','In January the Earth is 5 million km closer to the Sun.')},
  {'popis':t('Zkusíme to ověřit. Kdyby rozhodovala vzdálenost, byla by zima na celé Zemi naráz, protože celá Země je od Slunce stejně daleko. Jenže v Austrálii je v lednu léto. Lidé se tam koupou, zatímco my bruslíme. Vzdálenost to tedy být nemůže.','Let us test it. If distance decided, winter would come to the whole Earth at once, because the whole Earth is equally far from the Sun. But in Australia January is summer. People swim there while we go skating. So it cannot be the distance.'),'lenoch':t('V Austrálii je v lednu léto. Vzdálenost to tedy není.','In Australia January is summer. So it is not the distance.')},
  {'popis':t('Pravý důvod je, že Země je nakloněná. A kolem Slunce letí pořád nakloněná na stejnou stranu. V lednu se proto naše severní půlka od Slunce odklání. O půl roku později je Země na opačné straně Slunce a ta samá půlka se k němu naklání.','The real reason is that the Earth is tilted. And it flies round the Sun always tilted the same way. So in January our northern half leans away from the Sun. Half a year later the Earth is on the opposite side of the Sun, and the same half leans towards it.'),'lenoch':t('Země je nakloněná. V lednu se naše půlka odklání od Slunce.','The Earth is tilted. In January our half leans away from the Sun.')},
  {'popis':t('Když se odkláníme, vidíme Slunce nízko nad obzorem. Jeho světlo pak nedopadá shora, ale šikmo, a rozlije se na větší kus země. V Praze se koncem prosince v poledne stejné světlo roztáhne zhruba na třikrát větší plochu než koncem června. Každé místo ho tak dostane třikrát míň.','When we lean away, we see the Sun low above the horizon. Its light does not come from above but at a slant, so it spreads over a bigger piece of ground. In Prague at noon in late December the same light spreads over about three times the area it covers in late June. So each spot gets a third as much.'),'lenoch':t('Nízké slunce svítí šikmo. Stejné světlo ohřívá třikrát větší kus země.','A low Sun shines at a slant. Its light spreads three times wider.')},
