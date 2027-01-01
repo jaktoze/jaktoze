@@ -101,3 +101,4 @@ Kroky: 1. Nalij do pekáče na dva prsty vody. 2. Pomalu ho kývej tam a zpátky
 Odpověz jen JSON bez textu okolo: {"kresba":{…},"pokus":{…}}
 
 Potom dostaneš snímky, jak to opravdu vypadá, a výsledek automatické kontroly. Prohlédni si každý snímek jako přísný výtvarný redaktor: je věc poznat, je dost velká, nepřekrývá se něco, sedí s větou? Odpověz `{"hotovo":true}`, nebo pošli jen změny: `{"opravy":[{"cesta":["kresba","prvky","dum","pos"],"hodnota":[0,1]},{"cesta":["kresba","popisky",3],"smaz":true}]}`. Cesta začíná `kresba` nebo `pokus`. Když maže víc položek stejného seznamu, začni od nejvyššího čísla.
+- `presne: 1` u `cara` a `mnohouhelnik` skoro vypne ruční roztřesení čáry. Jen pro kresby v přesném měřítku (vzor: dráha Země v `zima.py`).
