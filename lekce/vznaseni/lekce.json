@@ -5427,9 +5427,14 @@
    "citace": "about four minutes of flight"
   },
   {
-   "tvrzeni": "Oblek uzvedne 144 kg (druhý zdroj)",
+   "tvrzeni": "Tah 317 liber, tedy asi 144 kg",
+   "zdroj": "https://www.aopa.org/news-and-media/all-news/2020/october/08/jet-suit-rescue-demonstrated",
+   "citace": "produce 317 pounds of thrust"
+  },
+  {
+   "tvrzeni": "Totéž (druhý zdroj)",
    "zdroj": "https://issuu.com/spguide/docs/sp_s_airbuz_1-2021/s/11657416",
-   "citace": "produces 144 kg of thrust"
+   "citace": "144 kg of thrust"
   },
   {
    "tvrzeni": "Hodně vzduchu pomalu je levnější",
