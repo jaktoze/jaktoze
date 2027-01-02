@@ -1,6 +1,6 @@
 {
- "datum": "2027-01-01",
- "odkazu": 550,
+ "datum": "2027-01-02",
+ "odkazu": 581,
  "nejde": [],
  "blok": [
   {
@@ -116,21 +116,6 @@
    ]
   },
   {
-   "url": "https://dash.harvard.edu/entities/publication/73120378-f8c9-6bd4-e053-0100007fdf3b",
-   "proc": "HTTP 429",
-   "kde": [
-    "ledviny: zdroj"
-   ]
-  },
-  {
-   "url": "https://demonstrations.wolfram.com/RanqueHilschVortexTube/",
-   "proc": "HTTP 503",
-   "kde": [
-    "trubka: Podrobněji",
-    "trubka: zdroj"
-   ]
-  },
-  {
    "url": "https://discovery-pp.ucl.ac.uk/id/eprint/1493370/1/Ford_et_al-2016-The_Cochrane_library.pdf",
    "proc": "HTTP 403",
    "kde": [
@@ -154,21 +139,6 @@
    ]
   },
   {
-   "url": "https://dspace.vutbr.cz/handle/11012/40228",
-   "proc": "HTTP 403",
-   "kde": [
-    "trubka: zdroj",
-    "trubka: článek"
-   ]
-  },
-  {
-   "url": "https://eapoe.org/WORKS/essays/eureka7.htm",
-   "proc": "URLError timed out",
-   "kde": [
-    "tma: zdroj"
-   ]
-  },
-  {
    "url": "https://farside.ph.utexas.edu/teaching/336L/Fluid/node173.html",
    "proc": "URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
    "kde": [
@@ -182,6 +152,13 @@
    "kde": [
     "stopa: Podrobněji",
     "stopa: zdroj"
+   ]
+  },
+  {
+   "url": "https://flightglobal.com/aerospace/aalto-buoyed-by-zephyrs-record-67-day-flight-despite-vehicles-loss/162847.article",
+   "proc": "HTTP 403",
+   "kde": [
+    "vznaseni: zdroj"
    ]
   },
   {
@@ -200,10 +177,25 @@
    ]
   },
   {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9017440",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: Podrobněji",
+    "trubka: zdroj"
+   ]
+  },
+  {
    "url": "https://indianapublicmedia.org/amomentofscience/flat-tires-and-diesel-engines.php",
    "proc": "HTTP 403",
    "kde": [
     "pouste: zdroj"
+   ]
+  },
+  {
+   "url": "https://link.aps.org/doi/10.1103/PhysRevLett.109.054504",
+   "proc": "HTTP 403",
+   "kde": [
+    "trubka: zdroj"
    ]
   },
   {
@@ -212,15 +204,6 @@
    "kde": [
     "pouste: Podrobněji",
     "pouste: zdroj"
-   ]
-  },
-  {
-   "url": "https://ned.ipac.caltech.edu/level5/March06/Overduin/Overduin3.html",
-   "proc": "URLError timed out",
-   "kde": [
-    "tma: Podrobněji",
-    "tma: zdroj",
-    "tma: článek"
    ]
   },
   {
@@ -260,6 +243,14 @@
    ]
   },
   {
+   "url": "https://ora.ox.ac.uk/objects/uuid:190cf345-f61c-4a90-b495-7160f99b8d07",
+   "proc": "HTTP 403",
+   "kde": [
+    "slepozrak: Podrobněji",
+    "slepozrak: zdroj"
+   ]
+  },
+  {
    "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html",
    "proc": "URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
    "kde": [
@@ -279,6 +270,13 @@
    "proc": "HTTP 403",
    "kde": [
     "slepozrak: zdroj"
+   ]
+  },
+  {
+   "url": "https://reference.org/news/Sun/7IXYRdhj",
+   "proc": "HTTP 403",
+   "kde": [
+    "slunce-kompost: zdroj"
    ]
   },
   {
@@ -336,7 +334,7 @@
   },
   {
    "url": "https://web-archive.southampton.ac.uk/cogprints.org/678/1/ulcers_two.htm",
-   "proc": "HTTP 401",
+   "proc": "HTTP 403",
    "kde": [
     "vredy: zdroj",
     "vredy: článek"
@@ -351,6 +349,14 @@
    ]
   },
   {
+   "url": "https://worldhistoryconnected.press.uillinois.edu/15.2/vann_interview.html",
+   "proc": "HTTP 503",
+   "kde": [
+    "krysy: zdroj",
+    "krysy: článek"
+   ]
+  },
+  {
    "url": "https://www.accuweather.com/en/weather-news/there-is-a-gravity-hole-in-the-indian-ocean-and-scientists-now-think-they-know-why/1564099",
    "proc": "HTTP 403",
    "kde": [
@@ -360,24 +366,19 @@
    ]
   },
   {
+   "url": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays",
+   "proc": "HTTP 403",
+   "kde": [
+    "n-paprsky: Podrobněji",
+    "n-paprsky: zdroj",
+    "n-paprsky: článek"
+   ]
+  },
+  {
    "url": "https://www.chiefscientist.gov.au/sites/default/files/vasacasestudy.pdf",
    "proc": "TimeoutError The read operation timed out",
    "kde": [
     "vasa: zdroj"
-   ]
-  },
-  {
-   "url": "https://www.compoundchem.com/2018/07/17/spinach/",
-   "proc": "HTTP 403",
-   "kde": [
-    "spenat: zdroj"
-   ]
-  },
-  {
-   "url": "https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning",
-   "proc": "HTTP 403",
-   "kde": [
-    "priliv: zdroj"
    ]
   },
   {
@@ -447,6 +448,14 @@
    ]
   },
   {
+   "url": "https://www.polyu.edu.hk/aae/AAEVirtualLab/modules/rotorcraft/",
+   "proc": "HTTP 403",
+   "kde": [
+    "vznaseni: Podrobněji",
+    "vznaseni: zdroj"
+   ]
+  },
+  {
    "url": "https://www.researchgate.net/publication/331556841_Spinach_in_Blunderland_How_the_myth_that_spinach_is_rich_in_iron_became_an_urban_academic_legend",
    "proc": "HTTP 403",
    "kde": [
@@ -469,13 +478,6 @@
    "kde": [
     "tkanicky: zdroj",
     "tkanicky: článek"
-   ]
-  },
-  {
-   "url": "https://www.srf.ch/wissen/mensch/hightech-in-der-forensik-die-besten-detektive-sitzen-im-labor",
-   "proc": "HTTP 403",
-   "kde": [
-    "stopa: zdroj"
    ]
   },
   {
@@ -508,8 +510,8 @@
   }
  ],
  "citace": {
-  "nalezeno": 766,
-  "nejde_overit": 232,
+  "nalezeno": 805,
+  "nejde_overit": 217,
   "nenalezeno": [
    {
     "lekce": "hackeri",
@@ -534,6 +536,18 @@
     "tvrzeni": "Fetální buňky v jizvách po císařském řezu, u myší putují k poraněnému srdci; u autoimunitních nemocí častější, výsledky smíšené; příčinná role není prokázaná; hypotéza spolupráce a konfliktu",
     "citace": "has not yet been definitively shown",
     "zdroj": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/"
+   },
+   {
+    "lekce": "casiquiare",
+    "tvrzeni": "Amazonka časem převezme 40 000 km² horního Orinoka (Česko má 78 871 km²); studie Stokes, Goldberg, Perron 2018",
+    "citace": "40,000 square kilometers of the Orinoco's headwaters",
+    "zdroj": "https://phys.org/news/2018-08-amazon-river-pirating-neighboring-rio.pdf"
+   },
+   {
+    "lekce": "trubka",
+    "tvrzeni": "Princip není dosud plně objasněn (VUT v Brně)",
+    "citace": "který není dosud plně objasněn",
+    "zdroj": "https://dspace.vutbr.cz/handle/11012/40228"
    },
    {
     "lekce": "trubka",
@@ -588,6 +602,12 @@
     "tvrzeni": "Podíl bakterie klesá, podíl léků roste",
     "citace": "Význam HP jako etiologického agens v posledních desetiletích klesá",
     "zdroj": "https://www.solen.cz/pdfs/med/2017/04/05.pdf"
+   },
+   {
+    "lekce": "vznaseni",
+    "tvrzeni": "Oblek uzvedne 144 kg (druhý zdroj)",
+    "citace": "produces 144 kg of thrust",
+    "zdroj": "https://issuu.com/spguide/docs/sp_s_airbuz_1-2021/s/11657416"
    },
    {
     "lekce": "letadlo",
