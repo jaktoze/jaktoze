@@ -32,7 +32,8 @@ zima: k0 k3 k0 k0 k5
 nyos: k2 k5 t0 k3
 krysy: k1 k1 k5 k4
 karty: k2 k3 k4 k5
-stopa: k2 k4 t2 k5'''.split('\n'))
+stopa: k2 k4 t2 k5
+vznaseni: k0 j k2 k3 k5'''.split('\n'))
 if __name__ == '__main__':
     for id, x in N.items():
         c = f'lekce/{id}/lekce.json'

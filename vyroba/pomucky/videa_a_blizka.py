@@ -22,6 +22,7 @@ V = {
 'agloe': [('PAPÍROVÁ MĚSTA - Ochrana proti kopírování map.', 'Farky', YT + '949k1Q16pdM')],
 'casiquiare': [('Štětcem a mačetou: výprava za spojením Orinoka a Amazonky', 'Česká televize', 'https://www.ceskatelevize.cz/ivysilani/10169743020-stetcem-a-macetou/20856226877')],
 'ledviny': [('Párová výměna ledvin', 'Česká televize, 90’ ČT24', 'https://www.ceskatelevize.cz/porady/11412378947-90-ct24/219411058131218/cast/740073/')],
+'vznaseni': [('Proč letadlo může letět', 'Česká televize, ČT edu', 'https://edu.ceskatelevize.cz/video/7571-proc-letadlo-muze-letet')],
 'kostky': [('Pravděpodobnost nezávislých jevů: hod kostkou', 'KhanAcademyCzech', YT + 'JmOpJ8J9hd8')],
 }
 B = dict(l.split(': ') for l in '''priliv: dira-v-oceanu tma
@@ -38,14 +39,14 @@ dira-v-oceanu: nyos agloe zima
 bez-bank: ledviny krysy hackeri
 slunce-kompost: zima tma led-do-indie
 n-paprsky: spenat slepa-skvrna vterinovka vredy
-tkanicky: letadlo vterinovka
+tkanicky: vznaseni vterinovka
 bunky-v-mame: vredy ledviny
 led-do-indie: kontejner vasa
 casiquiare: pouste dira-v-oceanu
 ledviny: bez-bank bunky-v-mame
 kostky: karty ledviny
 spenat: agloe n-paprsky vredy
-trubka: letadlo n-paprsky
+trubka: vznaseni n-paprsky
 slepozrak: slepa-skvrna vterinovka
 hulky: bez-bank vasa
 agloe: spenat n-paprsky
@@ -55,7 +56,8 @@ zima: slunce-kompost dny vek
 nyos: dira-v-oceanu zima led-do-indie
 krysy: ledviny bez-bank spenat
 karty: kostky vek
-stopa: spenat hackeri krysy'''.split('\n'))
+stopa: spenat hackeri krysy
+vznaseni: trubka tkanicky zima'''.split('\n'))
 if __name__ == '__main__':
     W = [w['id'] for w in json.load(open('tyden.json'))]
     for id in W:

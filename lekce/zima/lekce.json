@@ -5905,6 +5905,7 @@
      "en": "difference in distance divided by the larger distance"
     }
    },
+   "kam": "k0",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -5933,8 +5934,7 @@
       "#5ab8ff"
      ]
     ]
-   },
-   "kam": "k0"
+   }
   },
   {
    "h": {
@@ -5961,6 +5961,7 @@
      "en": "noon light: June divided by December"
     }
    },
+   "kam": "k3",
    "nacrt": {
     "typ": "p",
     "d": [
@@ -5983,8 +5984,7 @@
       "#5ab8ff"
      ]
     ]
-   },
-   "kam": "k3"
+   }
   },
   {
    "h": {
@@ -6001,6 +6001,7 @@
     "https://aa.usno.navy.mil/faq/seasons_orbit",
     "https://www.scientificamerican.com/article/earths-aphelion-isnt-the-reason-for-the-seasons/"
    ],
+   "kam": "k0",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -6026,8 +6027,7 @@
       }
      ]
     ]
-   },
-   "kam": "k0"
+   }
   },
   {
    "h": {
@@ -6044,6 +6044,7 @@
     "https://earthsky.org/astronomy-essentials/december-solstice-january-perihelion-related/",
     "https://aa.usno.navy.mil/faq/seasons_orbit"
    ],
+   "kam": "k0",
    "nacrt": {
     "typ": "o",
     "d": [
@@ -6069,8 +6070,7 @@
       }
      ]
     ]
-   },
-   "kam": "k0"
+   }
   },
   {
    "h": {

@@ -122,6 +122,9 @@ N['zima']={0:P(('Leden|January','147,1 mil. km|147.1m km',147.1,Z),('Červenec|J
  1:P(('Konec června|Late June','100 %',100,Z),('Konec prosince|Late December','32 %',32,M)),
  2:Os(('2021','2. ledna|2 January'),('2023','4. ledna|4 January'),('2027','3. ledna|3 January')),
  3:Os(('1246','Nejblíž v den zimního slunovratu|Closest on the winter solstice'),('2027','3. ledna|3 January'),('6430','Až v březnu|Not until March'))}
+N['vznaseni']={0:P(('Váha letadla|Weight of the plane','575 t',575,M),('Kolik by zvedly motory|What the engines could lift','127 t',127,O)),
+ 2:P(('Rotor široký 10 m|Rotor 10 m wide','2,2 kW|2.2 kW',2.2,Z),('Rotor široký 1 m|Rotor 1 m wide','22 kW',22,C)),
+ 3:P(('Studený vzduch|Cold air','1,2 kg|1.2 kg',1.2,M),('Horký vzduch|Hot air','0,95 kg|0.95 kg',.95,O),('Helium|Helium','0,17 kg|0.17 kg',.17,Y))}
 N['stopa']={0:P(('Bavorsko|Bavaria','0',0,Z),('Ostatní místa|Other places','40',40,O)),
  1:Re('tyčinka|swab','čištění|cleaning','bakterie pryč|bacteria gone','DNA zůstala|DNA still there'),
  2:Re('nepoužitá tyčinka|unused swab','zkouška|test','má vyjít nic|should show nothing')}
